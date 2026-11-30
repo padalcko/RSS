@@ -8,6 +8,16 @@ Canonical HTML page: https://raccoon-studio.com.ua/en/blog/
 
 SEO, AI, web development and automation. We write about what we actually test.
 
+![Raccoon and AI agent comparing products during Black Friday 2026.](https://raccoon-studio.com.ua/images/blog/black-friday-2026-agentic-commerce.webp)
+
+Artificial Intelligence
+
+## [Black Friday 2026: AI Finds, Compares and Buys. Are Consumers Ready?](https://raccoon-studio.com.ua/en/blog/black-friday-2026-ai-shopping-agents/)
+
+A few years ago, preparing for Black Friday meant opening dozens of browser tabs. Shoppers compared prices, read reviews, checked product specifications and tried to determine whether a discount was genuinely worthwhile.
+
+Oleksandr Padalko · 30/11/2026 · 6 min read
+
 ![Raccoon analysing Google search results and AI-powered search.](https://raccoon-studio.com.ua/images/blog/seo-2026-google-ai-search.webp)
 
 SEO

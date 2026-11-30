@@ -73,6 +73,11 @@ def article_body(article,lang):
  blocks=source(article,lang).split('\n\n')
  intro=blocks.pop(0)
  intro=re.sub(r"^#\s+", "", intro)
+ signature=None
+ if article.get('signatureAsAuthorBox'):
+  signature=blocks[-3:]
+  assert signature==[c['author'],'Raccoon SEO Studio','Wrocław, 2026'], (article['id'],lang,signature)
+  blocks=blocks[:-3]
  body='\n'.join(table_html(b) if article.get('tables') and b.startswith('| ') else f'<h3>{e(b[4:])}</h3>' if b.startswith('### ') else f'<h2>{e(b[3:])}</h2>' if b.startswith('## ') else f'<p>{e(b)}</p>' for b in blocks)
  if article.get('inlineFigures'):
   figures={'N8N_WORKFLOW':('n8n-email-assistant-workflow.webp',2172,724,'blog-figure'), 'TELEGRAM_REPORT':('ai-email-assistant-telegram-report.webp',1192,1320,'blog-figure blog-figure--telegram')}
@@ -80,11 +85,22 @@ def article_body(article,lang):
    filename,width,height,cls=figures[m[1]]
    return f'<figure class="{cls}"><img src="/images/blog/{filename}" alt="{m[2]}" width="{width}" height="{height}" loading="lazy" decoding="async"><figcaption>{m[3]}</figcaption></figure>'
   body=re.sub(r'<p>\[INSERT_IMAGE_(N8N_WORKFLOW|TELEGRAM_REPORT)\]</p>\n<p>Alt: (.*?)</p>\n<p>Figcaption: (.*?)</p>',figure,body)
- related=[a for a in ARTICLES if a['id']!=article['id'] and a['category']==article['category'] and lang in a['translations'] and ('relatedIds' not in article or a['id'] in article['relatedIds'])][:3]
+ related=[a for a in ARTICLES if a['id']!=article['id'] and lang in a['translations'] and (a['id'] in article['relatedIds'] if 'relatedIds' in article else a['category']==article['category'])][:3]
  if article.get('orderedLists'):
   body=re.sub(r'<p>(1\. .*?)</p>', lambda m: '<ol>'+''.join('<li>'+re.sub(r'^\d+\. ', '', line)+'</li>' for line in m[1].splitlines())+'</ol>', body, flags=re.S)
  if article.get('unorderedLists'):
   body=re.sub(r'<p>(- .*?)</p>', lambda m: '<ul>'+''.join('<li>'+line[2:]+'</li>' for line in m[1].splitlines())+'</ul>', body, flags=re.S)
+ if article.get('commerceInsights'):
+  insights=t['commerceInsights']
+  def metrics(title,values):
+   return '<aside class="blog-insight" aria-label="'+e(title)+'"><dl>'+''.join('<dt>'+e(label)+'</dt><dd>'+e(value)+'</dd>' for value,label in values)+'</dl></aside>'
+  sales=metrics(insights['salesTitle'],insights['sales'])
+  trust=metrics(insights['trustTitle'],insights['trust'])
+  steps='<aside class="blog-insight blog-insight--steps" aria-label="'+e(insights['stepsTitle'])+'">'+''.join('<span>'+e(step)+'</span>' for step in insights['steps'])+'</aside>'
+  for heading,visual in zip(insights['headings'],(sales,steps,trust)):
+   marker='<h2>'+e(heading)+'</h2>'
+   assert marker in body, (article['id'],lang,heading)
+   body=body.replace(marker,marker+visual,1)
  if t.get('audio'):
   audio=t['audio']
   player=f'''<aside class="blog-audio" aria-labelledby="audio-heading"><h2 id="audio-heading">{e(audio['heading'])}</h2><p>{e(audio['name'])}</p><p>{e(audio['caption'])}</p><audio controls preload="metadata" aria-label="{e(audio['name'])}"><source src="{audio['src']}" type="audio/mp4">{e(audio['fallback'])}</audio></aside>'''
@@ -104,7 +120,8 @@ def article_body(article,lang):
   text=e(t['serviceLinkText'])
   body=body.replace(text, f'<a href="{home(lang)}#services">{text}</a>', 1)
  sources_html=('<section class="blog-prose blog-sources"><h2>'+e(t['sourcesHeading'])+'</h2><ul>'+''.join(f'<li><a href="{e(url,quote=True)}">{e(label)}</a></li>' for url,label in zip(article['sources'],t['sourceLabels']))+'</ul></section>') if article.get('sources') else ''
- html=f'''<div class="container blog-article-container">{bc}<article><header class="blog-article-heading"><p class="blog-category">{category_label(article,lang)}</p><h1>{e(t['title'])}</h1><p class="blog-intro" data-article-intro>{e(intro)}</p><div class="blog-meta"><span>{c['author']}</span><time datetime="{article['published']}">{date_label(article['published'],lang)}</time><span>{minutes(article,lang)} {c['minutes']}</span></div></header><img class="blog-article-image" src="{article['image']}" alt="{e(t.get('imageAlt',c['image']))}" width="{article.get('imageWidth',1200)}" height="{article.get('imageHeight',675)}" fetchpriority="high" decoding="async"><div class="blog-prose" data-article-body>{body}</div>{sources_html}<aside class="blog-author"><h2>{c['authorLabel']}</h2><p>{c['author']}</p><p>Frontend Developer / SEO Engineer</p><p>Raccoon SEO Studio</p></aside></article>{cta_html}{related_html}</div>'''
+ author_html=(f'<aside class="blog-author"><h2>{c["authorLabel"]}</h2>'+''.join(f'<p>{e(line)}</p>' for line in signature)+'</aside>') if signature else (f'<aside class="blog-author"><h2>{c["authorLabel"]}</h2><p>{c["author"]}</p><p>Frontend Developer / SEO Engineer</p><p>Raccoon SEO Studio</p></aside>' if article.get('showAuthorBox',True) else '')
+ html=f'''<div class="container blog-article-container">{bc}<article><header class="blog-article-heading"><p class="blog-category">{category_label(article,lang)}</p><h1>{e(t['title'])}</h1><p class="blog-intro" data-article-intro>{e(intro)}</p><div class="blog-meta"><span>{c['author']}</span><time datetime="{article['published']}">{date_label(article['published'],lang)}</time><span>{minutes(article,lang)} {c['minutes']}</span></div></header><img class="blog-article-image" src="{article['image']}" alt="{e(t.get('imageAlt',c['image']))}" width="{article.get('imageWidth',1200)}" height="{article.get('imageHeight',675)}" fetchpriority="high" decoding="async"><div class="blog-prose" data-article-body>{body}</div>{sources_html}{author_html}</article>{cta_html}{related_html}</div>'''
 
  return re.sub(r'<img class="blog-article-image"[^>]*>', '', html) if not article['image'] else html
 

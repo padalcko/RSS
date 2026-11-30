@@ -238,6 +238,16 @@ GA4, GTM, Search Console, відстеження конверсій та ана�
 
 SEO, AI, розробка сайтів та автоматизація. Пишемо про те, що перевіряємо на практиці.
 
+![Єнот та AI-агент порівнюють товари під час Black Friday 2026.](https://raccoon-studio.com.ua/images/blog/black-friday-2026-agentic-commerce.webp)
+
+Штучний інтелект
+
+### [Black Friday 2026: AI знаходить, порівнює та купує. Але чи готова до цього людина?](https://raccoon-studio.com.ua/blog/black-friday-2026-ai-agenty-pokupky/)
+
+Ще кілька років тому підготовка до Black Friday починалася з відкриття десятків вкладок у браузері. Люди порівнювали ціни, читали відгуки, перевіряли характеристики товарів та намагалися зрозуміти, чи справді магазин пропонує знижку.
+
+Олександр Падалко · 30.11.2026 · 5 хв читання
+
 ![Єнот аналізує результати Google та генеративного пошуку зі штучним інтелектом.](https://raccoon-studio.com.ua/images/blog/seo-2026-google-ai-search.webp)
 
 SEO
@@ -871,6 +881,242 @@ SEO давно не зводиться до того, скільки разів 
 Frontend Developer / SEO Engineer
 
 Raccoon SEO Studio
+
+---
+
+## Black Friday 2026: AI знаходить, порівнює та купує. Але чи готова до цього людина?
+
+Мова: Українська
+
+Канонічна HTML-сторінка: https://raccoon-studio.com.ua/blog/black-friday-2026-ai-agenty-pokupky/
+
+> Як AI-агенти шукають товари, порівнюють ціни та оформлюють покупки. Результати Black Friday 2026 і розвиток Agentic Commerce.
+
+Штучний інтелект
+
+Ще кілька років тому підготовка до Black Friday починалася з відкриття десятків вкладок у браузері. Люди порівнювали ціни, читали відгуки, перевіряли характеристики товарів та намагалися зрозуміти, чи справді магазин пропонує знижку.
+
+Олександр Падалко · 30.11.2026 · 5 хв читання
+
+![Єнот та AI-агент порівнюють товари під час Black Friday 2026.](https://raccoon-studio.com.ua/images/blog/black-friday-2026-agentic-commerce.webp)
+
+У 2026 році частину цієї роботи вже можна делегувати штучному інтелекту. Причому йдеться не лише про пошук інформації. Деякі AI-агенти вже здатні оформлювати замовлення та здійснювати покупки від імені користувача.
+
+Black Friday став можливістю побачити, наскільки покупці та продавці готові до такого формату електронної комерції.
+
+### Що показав Black Friday 2026
+
+Онлайн-продажі у США
+
+$13,1 млрд
+
+Зростання продажів за рік
+
++11%
+
+Зміна ефективності конверсії AI-трафіку
+
++68%
+
+[За даними Adobe Analytics, які 28 листопада опублікував Reuters](https://www.reuters.com/business/retail-consumer/black-friday-online-shopping-rises-131-billion-us-adobe-analytics-data-shows-2026-11-28/), американські споживачі витратили в інтернет-магазинах $13,1 млрд. Це на 11% більше, ніж роком раніше.
+
+Ефективність конверсії трафіку з чат-ботів та браузерів із функціями AI зросла на 68% порівняно з попереднім роком.
+
+[Ще у вересні Adobe прогнозувала](https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record) зростання переходів з AI-інструментів на сайти американських рітейлерів на 130% протягом святкового сезону. Для самого Black Friday прогноз становив 95%.
+
+Це саме прогноз трафіку, а не кількості покупок, здійснених агентами.
+
+Змінюється і ставлення споживачів до технології. [За результатами опитування YouGov](https://yougov.com/en-us/articles/55893-which-ai-tools-will-americans-use-to-navigate-black-friday-and-cyber-monday-in-2026), 34% американських покупців, які планували скористатися розпродажами Black Friday або Cyber Monday у 2026 році, були схильні використовувати AI. Роком раніше таких було 16%.
+
+### Що таке Agentic Commerce
+
+Agentic Commerce, або агентна комерція, є напрямком електронної торгівлі, у якому [AI-агент виконує окремі етапи покупки](https://raccoon-studio.com.ua/blog/yak-pratsiuiut-ai-ahenty/) від імені користувача.
+
+На відміну від звичайного чат-бота, який надає інформацію, агент може послідовно виконувати дії для досягнення поставленої мети.
+
+Наприклад, покупець просить знайти ноутбук вартістю до 4000 PLN, з 16 ГБ оперативної пам'яті, хорошим акумулятором та можливістю підключення двох моніторів.
+
+Агент шукає відповідні моделі, порівнює пропозиції магазинів, аналізує доступні відгуки, перевіряє умови доставки та формує рекомендації.
+
+Якщо платформа підтримує оформлення замовлень, агент також може підготувати кошик та провести покупку в межах наданих користувачем дозволів.
+
+### Як відбувається покупка через AI-агента
+
+ПотребаПошукПорівнянняПідготовка замовленняПідтвердження покупки
+
+Процес можна умовно розділити на п'ять етапів:
+
+1. Користувач описує потребу, бюджет та вимоги до товару.
+2. Агент знаходить відповідні пропозиції.
+3. AI порівнює ціни, характеристики, доступність товару та умови доставки.
+4. Агент пропонує варіанти або готує замовлення.
+5. Користувач підтверджує покупку, якщо відповідна платформа та продавець підтримують такий сценарій.
+
+Не всі AI-системи підтримують повний цикл. У багатьох випадках покупець отримує рекомендацію та посилання на інтернет-магазин, де самостійно завершує замовлення.
+
+### Як AI-агенти вже здійснюють покупки
+
+У листопаді 2026 року [IBM опублікувала матеріал](https://www.ibm.com/think/news/black-friday-ai-agents-online-shopping) про розвиток агентної комерції та різні підходи компаній до автоматизації покупок.
+
+#### OpenAI та ChatGPT Wallet
+
+За інформацією IBM, на початку листопада OpenAI представила ChatGPT Wallet. Ця функція дозволяє AI-агентам dots виконувати покупки від імені користувача.
+
+На момент публікації можливість була доступна для користувачів Pro у США.
+
+Для проведення транзакції необхідне підтвердження людини за допомогою біометрії. Також використовується одноразовий номер картки, що обмежує передачу реальних платіжних реквізитів.
+
+#### Meta Muse та Amazon
+
+Meta розвиває власного AI-агента Muse, який отримав можливості здійснення покупок у вересні 2026 року.
+
+Amazon обмежив доступ Muse, пояснивши це тим, що агент не ідентифікував себе належним чином під час роботи з сайтом.
+
+Станом на 25 листопада, за інформацією IBM, компанії вели переговори щодо можливості прямої інтеграції.
+
+Цей випадок показує, що продавці зацікавлені не тільки в автоматизації продажів, але й у контролі доступу до власних систем та даних клієнтів.
+
+#### Walmart
+
+Walmart обрав іншу модель взаємодії з агентами.
+
+Компанія передбачила окремий профіль агента, пов'язаний з обліковим записом покупця. Користувач може встановити ліміт витрат.
+
+Такий підхід дозволяє розмежувати дії людини та автоматизованого помічника.
+
+#### United Airlines
+
+У туристичній галузі автоматизація має додаткові обмеження.
+
+За інформацією IBM, United Airlines дозволяє AI-агентам шукати тарифи, але не дозволяє їм самостійно купувати квитки.
+
+Таким чином, можливість знайти пропозицію не завжди означає можливість оформити покупку.
+
+### Практичний експеримент Reuters
+
+30 листопада 2026 року [Reuters опублікував результати тестування Meta Muse](https://www.reuters.com/technology/can-an-ai-shopping-assistant-make-santas-job-easier-2026-11-30/).
+
+Агент отримав завдання підібрати та придбати п'ять подарунків із загальним бюджетом $200.
+
+Він запропонував відповідні товари, зміг оформити декілька покупок та не перевищив бюджет. Водночас під час виконання завдання виникали проблеми з доступом до магазинів, авторизацією та оформленням замовлень.
+
+Лише два з п'яти придбаних подарунків були доставлені у встановлений термін.
+
+Експеримент показав, що технологія вже здатна виконувати реальні комерційні операції, але надійність повного циклу покупки залишається обмеженою.
+
+### Чи готові люди довірити AI свої гроші?
+
+Використовують AI як основний інструмент хоча б для одного завдання
+
+39%
+
+Готові дозволити AI завершити покупку
+
+16%
+
+[Дослідження Deloitte Holiday Retail Survey 2026](https://s3.amazonaws.com/media.mediapost.com/uploads/DI_2026-Holiday-Retail-Survey.pdf), у якому взяли участь 3700 респондентів, показало цікаву різницю.
+
+39% опитаних використовують генеративний AI як основний інструмент хоча б для одного із завдань, пов'язаних зі святковими покупками.
+
+Водночас лише 16% погодилися б дозволити штучному інтелекту завершити покупку за їхнім дозволом.
+
+Схожі тенденції спостерігаються в Європі. [За даними окремого дослідження Deloitte](https://services.google.com/fh/files/emails/deloitte-the-state-of-agentic-commerce-in-europe.pdf), понад половина європейських споживачів вже використовують AI для покупок. Польща входить до групи країн, де цей показник перевищує 60%.
+
+Однак європейські споживачі охочіше делегують пошук та порівняння інформації, ніж остаточне рішення про придбання товару.
+
+### Що змінюється для інтернет-магазинів
+
+У процесі електронної комерції з'являється новий учасник. Між покупцем та продавцем може працювати AI-агент, який аналізує пропозиції ще до того, як людина відвідає конкретний сайт.
+
+Для роботи такого агента важливі доступні й актуальні дані про:
+
+- характеристики товару;
+
+- вартість та наявність;
+
+- доставку;
+
+- гарантію;
+
+- умови повернення;
+
+- продавця та його репутацію.
+
+Саме тут з'являється практичний зв'язок агентної комерції з [AEO та GEO](https://raccoon-studio.com.ua/blog/geo-prosuvannia-chatgpt-google-ai/). Інформація про товари повинна бути зрозумілою не лише покупцям, а й системам, які допомагають їм знаходити та порівнювати пропозиції.
+
+При цьому немає підстав вважати, що структуровані дані самі по собі гарантують рекомендацію товару штучним інтелектом.
+
+### Чи зникнуть звичайні інтернет-магазини?
+
+Поки що дані свідчать про інше. AI дедалі активніше використовується на етапі пошуку товарів, але багато покупців продовжують самостійно оформлювати замовлення.
+
+Інтернет-магазини залишаються джерелом інформації, місцем здійснення транзакцій та каналом взаємодії з клієнтами.
+
+Змінюється передусім шлях, яким покупець до них потрапляє.
+
+Black Friday 2026 показує, що агентна комерція вже перестала бути лише концепцією. Пошук, порівняння та окремі операції купівлі стають завданнями AI-агентів.
+
+Проте технологічна можливість провести транзакцію ще не означає готовності людини повністю передати контроль над своїми фінансами.
+
+Поки покупці вчаться довіряти агентам, продавці та платіжні системи створюють правила, за якими ця довіра зможе працювати на практиці.
+
+### Джерела
+
+- [Adobe Analytics. Holiday Shopping Forecast 2026. 28.09.2026.](https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record)
+
+- [Reuters. US online spending on Black Friday. 28.11.2026.](https://www.reuters.com/business/retail-consumer/black-friday-online-shopping-rises-131-billion-us-adobe-analytics-data-shows-2026-11-28/)
+
+- [IBM. This Black Friday, AI agents head to checkout. 25.11.2026.](https://www.ibm.com/think/news/black-friday-ai-agents-online-shopping)
+
+- [YouGov. AI tools during Black Friday and Cyber Monday. 04.11.2026.](https://yougov.com/en-us/articles/55893-which-ai-tools-will-americans-use-to-navigate-black-friday-and-cyber-monday-in-2026)
+
+- [Deloitte. 2026 Holiday Retail Survey, p. 18.](https://s3.amazonaws.com/media.mediapost.com/uploads/DI_2026-Holiday-Retail-Survey.pdf)
+
+- [Deloitte. The Human and the Agent: The State of Agentic Commerce in Europe.](https://services.google.com/fh/files/emails/deloitte-the-state-of-agentic-commerce-in-europe.pdf)
+
+- [Reuters. Practical test of Meta Muse. 30.11.2026.](https://www.reuters.com/technology/can-an-ai-shopping-assistant-make-santas-job-easier-2026-11-30/)
+
+- [CX Network. Agentic commerce and Black Friday. 05.11.2026.](https://www.cxnetwork.com/cx-experience/articles/agentic-commerce-retail-golden-quarter-black-friday)
+
+### Про автора
+
+Олександр Падалко
+
+Raccoon SEO Studio
+
+Wrocław, 2026
+
+### Пов’язані статті
+
+![Єнот аналізує результати Google та генеративного пошуку зі штучним інтелектом.](https://raccoon-studio.com.ua/images/blog/seo-2026-google-ai-search.webp)
+
+SEO
+
+#### [SEO у 2026 році: як залучати клієнтів із Google та штучного інтелекту](https://raccoon-studio.com.ua/blog/seo-2026-google-ai-search/)
+
+Чому високі позиції в Google більше не гарантують стабільного трафіку, як штучний інтелект змінює пошук та що з цим робити власникам бізнесу.
+
+Олександр Падалко · 25.11.2026 · 8 хв читання
+
+![Єнот Raccoon SEO Studio пояснює архітектуру AI-агентів та їхню взаємодію з цифровими інструментами.](https://raccoon-studio.com.ua/images/blog/how-ai-agents-work-cover.webp)
+
+AI та автоматизація
+
+#### [Анатомія AI-агента: як насправді працюють агенти штучного інтелекту](https://raccoon-studio.com.ua/blog/yak-pratsiuiut-ai-ahenty/)
+
+Як AI-агенти виконують завдання, користуються інструментами та приймають рішення. Практичні приклади автоматизації на n8n, можливості та обмеження.
+
+Олександр Падалко · 24.11.2026 · 14 хв читання
+
+![Єнот Raccoon SEO Studio розповідає про GEO та видимість бізнесу в ChatGPT, Google AI і Perplexity.](https://raccoon-studio.com.ua/images/blog/geo-raccoon-studio.png)
+
+SEO
+
+#### [GEO-просування у 2026 році. Як зробити так, щоб ChatGPT і Google AI помітили ваш бізнес?](https://raccoon-studio.com.ua/blog/geo-prosuvannia-chatgpt-google-ai/)
+
+Як зробити інформацію про бізнес зрозумілою та доступною для систем AI-пошуку? Практичний огляд GEO для компаній в Україні та Європі.
+
+Raccoon SEO Studio · 21.11.2026 · 9 хв читання
 
 ---
 
@@ -4621,6 +4867,16 @@ Canonical HTML page: https://raccoon-studio.com.ua/en/blog/
 
 SEO, AI, web development and automation. We write about what we actually test.
 
+![Raccoon and AI agent comparing products during Black Friday 2026.](https://raccoon-studio.com.ua/images/blog/black-friday-2026-agentic-commerce.webp)
+
+Artificial Intelligence
+
+### [Black Friday 2026: AI Finds, Compares and Buys. Are Consumers Ready?](https://raccoon-studio.com.ua/en/blog/black-friday-2026-ai-shopping-agents/)
+
+A few years ago, preparing for Black Friday meant opening dozens of browser tabs. Shoppers compared prices, read reviews, checked product specifications and tried to determine whether a discount was genuinely worthwhile.
+
+Oleksandr Padalko · 30/11/2026 · 6 min read
+
 ![Raccoon analysing Google search results and AI-powered search.](https://raccoon-studio.com.ua/images/blog/seo-2026-google-ai-search.webp)
 
 SEO
@@ -5282,6 +5538,242 @@ Oleksandr Padalko
 Frontend Developer / SEO Engineer
 
 Raccoon SEO Studio
+
+---
+
+## Black Friday 2026: AI Finds, Compares and Buys. Are Consumers Ready?
+
+Language: English
+
+Canonical HTML page: https://raccoon-studio.com.ua/en/blog/black-friday-2026-ai-shopping-agents/
+
+> How AI shopping agents find products, compare prices and complete purchases. Black Friday 2026 results and the rise of agentic commerce.
+
+Artificial Intelligence
+
+A few years ago, preparing for Black Friday meant opening dozens of browser tabs. Shoppers compared prices, read reviews, checked product specifications and tried to determine whether a discount was genuinely worthwhile.
+
+Oleksandr Padalko · 30/11/2026 · 6 min read
+
+![Raccoon and AI agent comparing products during Black Friday 2026.](https://raccoon-studio.com.ua/images/blog/black-friday-2026-agentic-commerce.webp)
+
+In 2026, some of that work can already be delegated to artificial intelligence. The technology is no longer limited to finding information. Some AI agents can now place orders and make purchases on behalf of users.
+
+Black Friday offered an opportunity to see how prepared consumers and retailers are for this emerging form of e-commerce.
+
+### What Black Friday 2026 revealed
+
+US online sales
+
+$13.1 billion
+
+Year-over-year sales growth
+
++11%
+
+Change in AI traffic conversion effectiveness
+
++68%
+
+[According to Adobe Analytics data reported by Reuters on November 28](https://www.reuters.com/business/retail-consumer/black-friday-online-shopping-rises-131-billion-us-adobe-analytics-data-shows-2026-11-28/), US consumers spent $13.1 billion online during Black Friday. This represented an 11% increase compared with the previous year.
+
+The conversion effectiveness of traffic originating from chatbots and AI-enabled browsers improved by 68% year over year.
+
+[In September, Adobe forecast](https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record) that traffic from AI tools to US retail websites would increase by 130% during the holiday season. Its Black Friday forecast was 95%.
+
+These figures represent traffic forecasts, not the number of transactions completed by AI agents.
+
+Consumer attitudes are also changing. [YouGov found](https://yougov.com/en-us/articles/55893-which-ai-tools-will-americans-use-to-navigate-black-friday-and-cyber-monday-in-2026) that 34% of American shoppers planning to participate in Black Friday or Cyber Monday 2026 were likely to use AI tools. In 2025, that figure was 16%.
+
+### What is agentic commerce?
+
+Agentic commerce is a model of electronic commerce in which [AI agents carry out selected shopping activities](https://raccoon-studio.com.ua/en/blog/how-ai-agents-work/) on behalf of users.
+
+Unlike conventional chatbots that primarily provide information, agents can perform a sequence of actions to accomplish a defined objective.
+
+For example, a shopper might ask for a laptop costing no more than PLN 4,000, with 16 GB of RAM, good battery life and support for two external monitors.
+
+An agent can identify suitable models, compare retailer offers, analyse available reviews and assess delivery conditions.
+
+Where supported, it can also prepare a shopping cart and carry out a purchase within the permissions granted by the user.
+
+### How does shopping with an AI agent work?
+
+NeedSearchComparisonOrder preparationPurchase confirmation
+
+The process can be divided into five stages:
+
+1. The user defines their needs, budget and product requirements.
+2. The agent searches for suitable offers.
+3. AI compares prices, specifications, availability and delivery conditions.
+4. The agent presents recommendations or prepares an order.
+5. The user authorises the purchase if the platform and retailer support this workflow.
+
+Not every AI system supports the entire process. In many cases, shoppers receive recommendations and links to retailers, where they complete their orders themselves.
+
+### How AI agents are already making purchases
+
+In November 2026, [IBM published an overview](https://www.ibm.com/think/news/black-friday-ai-agents-online-shopping) of agentic commerce and the different approaches companies are taking towards automated shopping.
+
+#### OpenAI and ChatGPT Wallet
+
+According to IBM, OpenAI introduced ChatGPT Wallet in early November. The feature enables AI agents called dots to make purchases on behalf of users.
+
+At the time of publication, it was available to Pro subscribers in the United States.
+
+Transactions require biometric approval from the user. The system also uses one-time card numbers, limiting the exposure of actual payment credentials.
+
+#### Meta Muse and Amazon
+
+Meta has been developing Muse, its own AI agent, which gained shopping capabilities in September 2026.
+
+Amazon restricted access for Muse, arguing that the agent had not properly identified itself while interacting with its website.
+
+According to IBM's November 25 report, the companies were discussing the possibility of a direct integration.
+
+This illustrates why retailers are concerned not only with automating sales but also with controlling access to their systems and customer data.
+
+#### Walmart
+
+Walmart has taken a different approach.
+
+The company introduced a separate agent profile linked to the customer's account. Shoppers can define a spending limit for the agent.
+
+This helps distinguish actions performed by the customer from those performed by an automated assistant.
+
+#### United Airlines
+
+The travel industry presents additional restrictions.
+
+According to IBM, United Airlines allows AI agents to search for fares but does not permit them to purchase tickets independently.
+
+Being able to find an offer does not necessarily mean an agent is authorised to complete the transaction.
+
+### Reuters tests AI shopping in practice
+
+On November 30, 2026, [Reuters published the results of an experiment involving Meta Muse](https://www.reuters.com/technology/can-an-ai-shopping-assistant-make-santas-job-easier-2026-11-30/).
+
+The agent was asked to find and purchase five gifts within a total budget of $200.
+
+It provided suitable suggestions, completed several purchases and stayed within budget. However, it encountered obstacles involving retailer access, authentication and checkout.
+
+Only two of the five purchased gifts arrived by the required deadline.
+
+The experiment demonstrates that AI agents can already perform real commercial transactions, although the reliability of the complete shopping process remains limited.
+
+### Are consumers ready to trust AI with their money?
+
+Use AI as their primary tool for at least one shopping task
+
+39%
+
+Would allow AI to complete a purchase
+
+16%
+
+[Deloitte's 2026 Holiday Retail Survey](https://s3.amazonaws.com/media.mediapost.com/uploads/DI_2026-Holiday-Retail-Survey.pdf), involving 3,700 respondents, reveals a clear distinction between using AI for research and allowing it to complete a purchase.
+
+Thirty-nine percent of respondents use generative AI as their primary tool for at least one holiday shopping task.
+
+However, only 16% would allow generative AI to complete a purchase with their permission.
+
+Similar patterns are emerging in Europe. [A separate Deloitte study found](https://services.google.com/fh/files/emails/deloitte-the-state-of-agentic-commerce-in-europe.pdf) that more than half of European consumers already use AI for shopping. Poland is among the countries where adoption exceeds 60%.
+
+European consumers are more comfortable delegating information gathering and comparisons than handing over the final purchasing decision.
+
+### What changes for online retailers?
+
+A new participant is entering the shopping process. An AI agent can analyse offers on behalf of a customer before that person ever visits a retailer's website.
+
+To perform these tasks, agents need access to accurate and current information about:
+
+- product specifications;
+
+- prices and availability;
+
+- delivery;
+
+- warranties;
+
+- return policies;
+
+- retailer identity and reputation.
+
+This is where agentic commerce connects with [Answer Engine Optimisation (AEO) and Generative Engine Optimisation (GEO)](https://raccoon-studio.com.ua/en/blog/geo-optimization-europe-ai-search/). Product information must be understandable not only to shoppers but also to the systems helping them discover and compare offers.
+
+Structured data alone, however, does not guarantee that an AI system will recommend a particular product.
+
+### Will traditional online stores disappear?
+
+Current evidence suggests a different outcome. AI is increasingly involved in product discovery, while many consumers continue to complete purchases themselves.
+
+Online stores remain sources of product information, transaction environments and important channels for customer relationships.
+
+What is changing is primarily the route customers take to reach them.
+
+Black Friday 2026 demonstrates that agentic commerce is becoming more than a concept. Product discovery, comparison and selected purchasing operations are becoming tasks that AI agents can perform.
+
+The technical ability to execute a transaction does not necessarily mean consumers are ready to surrender full control over their finances.
+
+As shoppers learn to trust agents, retailers and payment providers are developing the rules that will allow this technology to operate in practice.
+
+### Sources
+
+- [Adobe Analytics. Holiday Shopping Forecast 2026. 28.09.2026.](https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record)
+
+- [Reuters. US online spending on Black Friday. 28.11.2026.](https://www.reuters.com/business/retail-consumer/black-friday-online-shopping-rises-131-billion-us-adobe-analytics-data-shows-2026-11-28/)
+
+- [IBM. This Black Friday, AI agents head to checkout. 25.11.2026.](https://www.ibm.com/think/news/black-friday-ai-agents-online-shopping)
+
+- [YouGov. AI tools during Black Friday and Cyber Monday. 04.11.2026.](https://yougov.com/en-us/articles/55893-which-ai-tools-will-americans-use-to-navigate-black-friday-and-cyber-monday-in-2026)
+
+- [Deloitte. 2026 Holiday Retail Survey, p. 18.](https://s3.amazonaws.com/media.mediapost.com/uploads/DI_2026-Holiday-Retail-Survey.pdf)
+
+- [Deloitte. The Human and the Agent: The State of Agentic Commerce in Europe.](https://services.google.com/fh/files/emails/deloitte-the-state-of-agentic-commerce-in-europe.pdf)
+
+- [Reuters. Practical test of Meta Muse. 30.11.2026.](https://www.reuters.com/technology/can-an-ai-shopping-assistant-make-santas-job-easier-2026-11-30/)
+
+- [CX Network. Agentic commerce and Black Friday. 05.11.2026.](https://www.cxnetwork.com/cx-experience/articles/agentic-commerce-retail-golden-quarter-black-friday)
+
+### About the author
+
+Oleksandr Padalko
+
+Raccoon SEO Studio
+
+Wrocław, 2026
+
+### Related articles
+
+![Raccoon analysing Google search results and AI-powered search.](https://raccoon-studio.com.ua/images/blog/seo-2026-google-ai-search.webp)
+
+SEO
+
+#### [SEO in 2026: How to Attract Customers Through Google and AI Search](https://raccoon-studio.com.ua/en/blog/seo-2026-google-ai-search/)
+
+Why high Google rankings no longer guarantee stable traffic, how AI is changing search behaviour, and what businesses can do about it.
+
+Oleksandr Padalko · 25/11/2026 · 8 min read
+
+![Raccoon SEO Studio mascot explaining AI agent architecture and its connections to digital tools.](https://raccoon-studio.com.ua/images/blog/how-ai-agents-work-cover.webp)
+
+AI and Automation
+
+#### [Anatomy of an AI Agent: How AI Agents Really Work](https://raccoon-studio.com.ua/en/blog/how-ai-agents-work/)
+
+How AI agents perform tasks, use tools and make decisions. Practical n8n automation examples, capabilities and limitations.
+
+Oleksandr Padalko · 24/11/2026 · 16 min read
+
+![Raccoon SEO Studio mascot exploring GEO and business visibility in ChatGPT, Google AI and Perplexity.](https://raccoon-studio.com.ua/images/blog/geo-raccoon-studio.png)
+
+SEO
+
+#### [GEO in Europe: How to Make Your Business Visible in ChatGPT and Google AI](https://raccoon-studio.com.ua/en/blog/geo-optimization-europe-ai-search/)
+
+Learn how European businesses can make accurate, useful information easier for AI-powered search systems to discover and understand.
+
+Raccoon SEO Studio · 21/11/2026 · 12 min read
 
 ---
 
@@ -8398,6 +8890,16 @@ Kanoniczna strona HTML: https://raccoon-studio.com.ua/pl/blog/
 
 SEO, AI, tworzenie stron i automatyzacja. Piszemy o tym, co sprawdzamy w praktyce.
 
+![Szop i agent AI porównują produkty podczas Black Friday 2026.](https://raccoon-studio.com.ua/images/blog/black-friday-2026-agentic-commerce.webp)
+
+Sztuczna inteligencja
+
+### [Black Friday 2026: AI wyszukuje, porównuje i kupuje. Czy konsumenci są na to gotowi?](https://raccoon-studio.com.ua/pl/blog/black-friday-2026-agenci-ai-zakupy/)
+
+Jeszcze kilka lat temu przygotowania do Black Friday zaczynały się od otwierania wielu kart w przeglądarce. Konsumenci porównywali ceny, czytali opinie, sprawdzali parametry produktów i zastanawiali się, czy oferowany rabat rzeczywiście jest atrakcyjny.
+
+Oleksandr Padalko · 30.11.2026 · 5 min czytania
+
 ![Szop analizuje wyniki wyszukiwania Google i wyszukiwania generatywnego AI.](https://raccoon-studio.com.ua/images/blog/seo-2026-google-ai-search.webp)
 
 SEO
@@ -9257,6 +9759,242 @@ Raccoon SEO Studio
 Raccoon SEO Studio pomaga integrować strony internetowe z n8n, automatyzować obsługę zgłoszeń, powiadomienia, raporty i narzędzia AI.
 
 [Porozmawiajmy o projekcie](https://raccoon-studio.com.ua/pl/#contacts)[Usługi studia](https://raccoon-studio.com.ua/pl/#services)
+
+---
+
+## Black Friday 2026: AI wyszukuje, porównuje i kupuje. Czy konsumenci są na to gotowi?
+
+Język: Polski
+
+Kanoniczna strona HTML: https://raccoon-studio.com.ua/pl/blog/black-friday-2026-agenci-ai-zakupy/
+
+> Jak agenci AI wyszukują produkty, porównują ceny i realizują zakupy? Wyniki Black Friday 2026 oraz rozwój Agentic Commerce.
+
+Sztuczna inteligencja
+
+Jeszcze kilka lat temu przygotowania do Black Friday zaczynały się od otwierania wielu kart w przeglądarce. Konsumenci porównywali ceny, czytali opinie, sprawdzali parametry produktów i zastanawiali się, czy oferowany rabat rzeczywiście jest atrakcyjny.
+
+Oleksandr Padalko · 30.11.2026 · 5 min czytania
+
+![Szop i agent AI porównują produkty podczas Black Friday 2026.](https://raccoon-studio.com.ua/images/blog/black-friday-2026-agentic-commerce.webp)
+
+W 2026 roku część tych czynności można już powierzyć sztucznej inteligencji. Nie chodzi wyłącznie o wyszukiwanie informacji. Niektórzy agenci AI potrafią także składać zamówienia i dokonywać zakupów w imieniu użytkownika.
+
+Black Friday stał się okazją do sprawdzenia, w jakim stopniu konsumenci i sprzedawcy są gotowi na taki model handlu elektronicznego.
+
+### Co pokazał Black Friday 2026?
+
+Sprzedaż online w USA
+
+13,1 mld USD
+
+Wzrost sprzedaży rok do roku
+
++11%
+
+Zmiana skuteczności konwersji ruchu z AI
+
++68%
+
+[Według danych Adobe Analytics opublikowanych 28 listopada przez Reuters](https://www.reuters.com/business/retail-consumer/black-friday-online-shopping-rises-131-billion-us-adobe-analytics-data-shows-2026-11-28/) amerykańscy konsumenci wydali w sklepach internetowych 13,1 mld dolarów. To wzrost o 11% w porównaniu z poprzednim rokiem.
+
+Skuteczność konwersji ruchu pochodzącego z chatbotów i przeglądarek wyposażonych w funkcje AI wzrosła o 68% rok do roku.
+
+[We wrześniu Adobe prognozowało](https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record) wzrost ruchu z narzędzi AI na stronach amerykańskich sprzedawców o 130% w całym sezonie świątecznym. Prognoza dla samego Black Friday wynosiła 95%.
+
+Są to prognozy dotyczące ruchu, a nie liczby zakupów zrealizowanych przez agentów.
+
+Zmienia się również podejście konsumentów. [Badanie YouGov wykazało](https://yougov.com/en-us/articles/55893-which-ai-tools-will-americans-use-to-navigate-black-friday-and-cyber-monday-in-2026), że 34% amerykańskich klientów planujących zakupy podczas Black Friday lub Cyber Monday 2026 rozważało skorzystanie z AI. Rok wcześniej odsetek ten wynosił 16%.
+
+### Czym jest Agentic Commerce?
+
+Agentic Commerce, czyli handel z wykorzystaniem autonomicznych agentów AI, to model e-commerce, w którym [agent wykonuje wybrane etapy zakupu](https://raccoon-studio.com.ua/pl/blog/jak-dzialaja-agenci-ai/) w imieniu użytkownika.
+
+W przeciwieństwie do tradycyjnego chatbota, który przede wszystkim przekazuje informacje, agent może wykonywać kolejne działania prowadzące do określonego celu.
+
+Klient może na przykład poprosić o znalezienie laptopa do 4000 PLN, wyposażonego w 16 GB pamięci RAM, dobrą baterię i możliwość podłączenia dwóch monitorów.
+
+Agent wyszukuje odpowiednie modele, porównuje oferty sklepów, analizuje dostępne opinie oraz warunki dostawy.
+
+Jeżeli platforma obsługuje składanie zamówień, agent może również przygotować koszyk i przeprowadzić zakup w granicach uprawnień nadanych przez użytkownika.
+
+### Jak przebiegają zakupy z pomocą agenta AI?
+
+PotrzebaWyszukiwaniePorównaniePrzygotowanie zamówieniaPotwierdzenie zakupu
+
+Proces można podzielić na pięć etapów:
+
+1. Użytkownik określa potrzeby, budżet i wymagania dotyczące produktu.
+2. Agent wyszukuje odpowiednie oferty.
+3. AI porównuje ceny, parametry, dostępność i warunki dostawy.
+4. Agent przedstawia propozycje lub przygotowuje zamówienie.
+5. Użytkownik zatwierdza zakup, jeżeli platforma i sprzedawca obsługują taki scenariusz.
+
+Nie wszystkie systemy AI obsługują cały proces. W wielu przypadkach klient otrzymuje rekomendację oraz link do sklepu, w którym samodzielnie finalizuje zamówienie.
+
+### Jak agenci AI już dokonują zakupów?
+
+W listopadzie 2026 roku [IBM opublikował materiał](https://www.ibm.com/think/news/black-friday-ai-agents-online-shopping) dotyczący rozwoju Agentic Commerce oraz różnych sposobów wdrażania automatyzacji zakupów.
+
+#### OpenAI i ChatGPT Wallet
+
+Według IBM na początku listopada OpenAI zaprezentowało ChatGPT Wallet. Funkcja umożliwia agentom AI o nazwie dots dokonywanie zakupów w imieniu użytkownika.
+
+W momencie publikacji rozwiązanie było dostępne dla użytkowników planu Pro w Stanach Zjednoczonych.
+
+Transakcje wymagają potwierdzenia biometrycznego przez człowieka. Wykorzystywane są również jednorazowe numery kart, ograniczające udostępnianie właściwych danych płatniczych.
+
+#### Meta Muse i Amazon
+
+Meta rozwija własnego agenta AI Muse, który uzyskał funkcje zakupowe we wrześniu 2026 roku.
+
+Amazon ograniczył jego dostęp, argumentując, że agent nie identyfikował się prawidłowo podczas korzystania z serwisu.
+
+Według informacji IBM z 25 listopada obie firmy prowadziły rozmowy dotyczące możliwości bezpośredniej integracji.
+
+Dla sprzedawców istotna jest zatem nie tylko automatyzacja sprzedaży, ale także kontrola dostępu do systemów oraz danych klientów.
+
+#### Walmart
+
+Walmart zastosował inne podejście.
+
+Firma przewidziała osobny profil agenta powiązany z kontem klienta. Użytkownik może ustawić limit wydatków.
+
+Pozwala to rozróżnić działania człowieka od operacji wykonywanych przez automatycznego asystenta.
+
+#### United Airlines
+
+W branży turystycznej automatyzacja napotyka dodatkowe ograniczenia.
+
+Według IBM United Airlines pozwala agentom AI wyszukiwać taryfy, ale nie zezwala na samodzielny zakup biletów.
+
+Możliwość znalezienia oferty nie oznacza więc automatycznie możliwości dokonania transakcji.
+
+### Praktyczny eksperyment Reuters
+
+30 listopada 2026 roku [Reuters opublikował wyniki testu agenta Meta Muse](https://www.reuters.com/technology/can-an-ai-shopping-assistant-make-santas-job-easier-2026-11-30/).
+
+Agent otrzymał zadanie znalezienia i kupienia pięciu prezentów przy łącznym budżecie 200 dolarów.
+
+Zaproponował odpowiednie produkty, zrealizował kilka zakupów i nie przekroczył budżetu. Pojawiły się jednak problemy z dostępem do sklepów, logowaniem i finalizacją zamówień.
+
+Tylko dwa z pięciu zakupionych prezentów dotarły w wyznaczonym terminie.
+
+Eksperyment pokazuje, że agenci mogą już wykonywać rzeczywiste operacje handlowe, ale niezawodność całego procesu zakupowego nadal pozostaje ograniczona.
+
+### Czy konsumenci są gotowi powierzyć AI swoje pieniądze?
+
+Używa AI jako głównego narzędzia do co najmniej jednego zadania
+
+39%
+
+Zgodziłoby się, by AI dokończyła zakup
+
+16%
+
+[Badanie Deloitte Holiday Retail Survey 2026](https://s3.amazonaws.com/media.mediapost.com/uploads/DI_2026-Holiday-Retail-Survey.pdf), obejmujące 3700 respondentów, pokazuje wyraźną różnicę między wyszukiwaniem produktów a finalizacją zakupów.
+
+39% respondentów korzysta z generatywnej AI jako głównego narzędzia przynajmniej przy jednym zadaniu związanym z zakupami świątecznymi.
+
+Jednocześnie jedynie 16% pozwoliłoby sztucznej inteligencji sfinalizować zakup po udzieleniu odpowiedniej zgody.
+
+Podobne zjawisko obserwujemy w Europie. [Według odrębnego badania Deloitte](https://services.google.com/fh/files/emails/deloitte-the-state-of-agentic-commerce-in-europe.pdf) ponad połowa europejskich konsumentów korzysta już z AI podczas zakupów. Polska należy do grupy krajów, w których odsetek ten przekracza 60%.
+
+Europejscy konsumenci chętniej delegują wyszukiwanie i porównywanie informacji niż podjęcie ostatecznej decyzji zakupowej.
+
+### Co zmienia się dla sklepów internetowych?
+
+W handlu elektronicznym pojawia się nowy uczestnik procesu zakupowego. Między klientem a sprzedawcą może działać agent AI, który analizuje oferty jeszcze przed wejściem człowieka na stronę sklepu.
+
+Do jego pracy potrzebne są dostępne i aktualne informacje dotyczące:
+
+- parametrów produktów;
+
+- cen i dostępności;
+
+- dostawy;
+
+- gwarancji;
+
+- zasad zwrotów;
+
+- sprzedawcy i jego reputacji.
+
+W tym miejscu Agentic Commerce łączy się z [AEO i GEO](https://raccoon-studio.com.ua/pl/blog/pozycjonowanie-geo-w-polsce/). Informacje o produktach powinny być zrozumiałe zarówno dla ludzi, jak i systemów wspierających ich decyzje zakupowe.
+
+Same dane strukturalne nie gwarantują jednak, że dany produkt zostanie polecony przez AI.
+
+### Czy tradycyjne sklepy internetowe znikną?
+
+Na razie dostępne dane wskazują na inny scenariusz. AI coraz częściej uczestniczy w wyszukiwaniu produktów, ale wielu klientów nadal samodzielnie składa zamówienia.
+
+Sklepy internetowe pozostają źródłem informacji, miejscem realizacji transakcji oraz kanałem kontaktu z klientami.
+
+Zmienia się przede wszystkim droga prowadząca do sklepu.
+
+Black Friday 2026 pokazuje, że Agentic Commerce przestaje być wyłącznie koncepcją. Wyszukiwanie, porównywanie i wybrane operacje zakupowe stają się zadaniami agentów AI.
+
+Techniczna możliwość przeprowadzenia transakcji nie oznacza jednak, że konsumenci są już gotowi oddać pełną kontrolę nad swoimi finansami.
+
+Podczas gdy klienci uczą się ufać agentom, sprzedawcy i operatorzy płatności opracowują zasady umożliwiające wykorzystanie tej technologii w praktyce.
+
+### Źródła
+
+- [Adobe Analytics. Holiday Shopping Forecast 2026. 28.09.2026.](https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record)
+
+- [Reuters. US online spending on Black Friday. 28.11.2026.](https://www.reuters.com/business/retail-consumer/black-friday-online-shopping-rises-131-billion-us-adobe-analytics-data-shows-2026-11-28/)
+
+- [IBM. This Black Friday, AI agents head to checkout. 25.11.2026.](https://www.ibm.com/think/news/black-friday-ai-agents-online-shopping)
+
+- [YouGov. AI tools during Black Friday and Cyber Monday. 04.11.2026.](https://yougov.com/en-us/articles/55893-which-ai-tools-will-americans-use-to-navigate-black-friday-and-cyber-monday-in-2026)
+
+- [Deloitte. 2026 Holiday Retail Survey, p. 18.](https://s3.amazonaws.com/media.mediapost.com/uploads/DI_2026-Holiday-Retail-Survey.pdf)
+
+- [Deloitte. The Human and the Agent: The State of Agentic Commerce in Europe.](https://services.google.com/fh/files/emails/deloitte-the-state-of-agentic-commerce-in-europe.pdf)
+
+- [Reuters. Practical test of Meta Muse. 30.11.2026.](https://www.reuters.com/technology/can-an-ai-shopping-assistant-make-santas-job-easier-2026-11-30/)
+
+- [CX Network. Agentic commerce and Black Friday. 05.11.2026.](https://www.cxnetwork.com/cx-experience/articles/agentic-commerce-retail-golden-quarter-black-friday)
+
+### O autorze
+
+Oleksandr Padalko
+
+Raccoon SEO Studio
+
+Wrocław, 2026
+
+### Powiązane artykuły
+
+![Szop analizuje wyniki wyszukiwania Google i wyszukiwania generatywnego AI.](https://raccoon-studio.com.ua/images/blog/seo-2026-google-ai-search.webp)
+
+SEO
+
+#### [SEO w 2026 roku: jak pozyskiwać klientów z Google i sztucznej inteligencji](https://raccoon-studio.com.ua/pl/blog/seo-2026-google-ai-search/)
+
+Dlaczego wysokie pozycje w Google nie gwarantują już stabilnego ruchu, jak AI zmienia wyszukiwanie i co mogą zrobić właściciele firm.
+
+Oleksandr Padalko · 25.11.2026 · 7 min czytania
+
+![Szop Raccoon SEO Studio przedstawia architekturę agentów AI i ich współpracę z narzędziami cyfrowymi.](https://raccoon-studio.com.ua/images/blog/how-ai-agents-work-cover.webp)
+
+AI i automatyzacja
+
+#### [Anatomia agenta AI: jak naprawdę działają agenci sztucznej inteligencji](https://raccoon-studio.com.ua/pl/blog/jak-dzialaja-agenci-ai/)
+
+Jak agenci AI wykonują zadania, korzystają z narzędzi i podejmują decyzje. Praktyczne przykłady automatyzacji w n8n oraz możliwości i ograniczenia AI.
+
+Oleksandr Padalko · 24.11.2026 · 13 min czytania
+
+![Maskotka Raccoon SEO Studio omawia GEO i widoczność firmy w ChatGPT, Google AI oraz Perplexity.](https://raccoon-studio.com.ua/images/blog/geo-raccoon-studio.png)
+
+SEO
+
+#### [GEO w Polsce. Jak sprawić, żeby ChatGPT i Google AI zauważyły Twoją firmę?](https://raccoon-studio.com.ua/pl/blog/pozycjonowanie-geo-w-polsce/)
+
+Jak zwiększać widoczność firmy w ChatGPT, Google AI i Perplexity? Praktyczny przewodnik po GEO dla polskiego rynku.
+
+Raccoon SEO Studio · 21.11.2026 · 12 min czytania
 
 ---
 

@@ -63,6 +63,9 @@ for article in [None]+b.ARTICLES:
     assert p.cells==expected_cells,(route,'table changed')
     expected=[block for block in expected if not block.startswith('| ')]
    expected=[re.sub(r'^#{2,3} ','',block).replace('`','') if article.get('inlineCode') else re.sub(r'^#{2,3} ','',block) for block in expected]
+   if article.get('signatureAsAuthorBox'):
+    assert '<aside class="blog-author"><h2>' in text and all(f'<p>{line}</p>' in text for line in expected[-3:]), route
+    expected=expected[:-3]
    if article.get('inlineStrong'): expected=[re.sub(r'\*\*(.+?)\*\*',r'\1',block) for block in expected]
    if article.get('inlineEmphasis'): expected=[re.sub(r'\*(.+?)\*',r'\1',block) for block in expected]
    if article.get('orderedLists'):

@@ -1,5 +1,334 @@
 [
   {
+    "id": "black-friday-2026-agentic-commerce",
+    "category": "ai",
+    "published": "2026-11-30",
+    "modified": "2026-11-30",
+    "image": "/images/blog/black-friday-2026-agentic-commerce.webp",
+    "socialImage": "/images/blog/black-friday-2026-agentic-commerce.webp",
+    "imageWidth": 1672,
+    "imageHeight": 941,
+    "orderedLists": true,
+    "unorderedLists": true,
+    "showCta": false,
+    "signatureAsAuthorBox": true,
+    "commerceInsights": true,
+    "relatedIds": [
+      "ai-agents-work",
+      "geo-optimization-europe",
+      "seo-2026-google-ai-search"
+    ],
+    "sources": [
+      "https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record",
+      "https://www.reuters.com/business/retail-consumer/black-friday-online-shopping-rises-131-billion-us-adobe-analytics-data-shows-2026-11-28/",
+      "https://www.ibm.com/think/news/black-friday-ai-agents-online-shopping",
+      "https://yougov.com/en-us/articles/55893-which-ai-tools-will-americans-use-to-navigate-black-friday-and-cyber-monday-in-2026",
+      "https://s3.amazonaws.com/media.mediapost.com/uploads/DI_2026-Holiday-Retail-Survey.pdf",
+      "https://services.google.com/fh/files/emails/deloitte-the-state-of-agentic-commerce-in-europe.pdf",
+      "https://www.reuters.com/technology/can-an-ai-shopping-assistant-make-santas-job-easier-2026-11-30/",
+      "https://www.cxnetwork.com/cx-experience/articles/agentic-commerce-retail-golden-quarter-black-friday"
+    ],
+    "translations": {
+      "uk": {
+        "slug": "black-friday-2026-ai-agenty-pokupky",
+        "title": "Black Friday 2026: AI знаходить, порівнює та купує. Але чи готова до цього людина?",
+        "seoTitle": "Black Friday 2026: AI-агенти та онлайн-покупки",
+        "description": "Як AI-агенти шукають товари, порівнюють ціни та оформлюють покупки. Результати Black Friday 2026 і розвиток Agentic Commerce.",
+        "excerpt": "Ще кілька років тому підготовка до Black Friday починалася з відкриття десятків вкладок у браузері. Люди порівнювали ціни, читали відгуки, перевіряли характеристики товарів та намагалися зрозуміти, чи справді магазин пропонує знижку.",
+        "source": "black-friday-2026-agentic-commerce-uk.md",
+        "imageAlt": "Єнот та AI-агент порівнюють товари під час Black Friday 2026.",
+        "sourcesHeading": "Джерела",
+        "sourceLabels": [
+          "Adobe Analytics. Holiday Shopping Forecast 2026. 28.09.2026.",
+          "Reuters. US online spending on Black Friday. 28.11.2026.",
+          "IBM. This Black Friday, AI agents head to checkout. 25.11.2026.",
+          "YouGov. AI tools during Black Friday and Cyber Monday. 04.11.2026.",
+          "Deloitte. 2026 Holiday Retail Survey, p. 18.",
+          "Deloitte. The Human and the Agent: The State of Agentic Commerce in Europe.",
+          "Reuters. Practical test of Meta Muse. 30.11.2026.",
+          "CX Network. Agentic commerce and Black Friday. 05.11.2026."
+        ],
+        "inlineLinks": [
+          {
+            "text": "За даними Adobe Analytics, які 28 листопада опублікував Reuters",
+            "href": "https://www.reuters.com/business/retail-consumer/black-friday-online-shopping-rises-131-billion-us-adobe-analytics-data-shows-2026-11-28/"
+          },
+          {
+            "text": "Ще у вересні Adobe прогнозувала",
+            "href": "https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record"
+          },
+          {
+            "text": "За результатами опитування YouGov",
+            "href": "https://yougov.com/en-us/articles/55893-which-ai-tools-will-americans-use-to-navigate-black-friday-and-cyber-monday-in-2026"
+          },
+          {
+            "text": "IBM опублікувала матеріал",
+            "href": "https://www.ibm.com/think/news/black-friday-ai-agents-online-shopping"
+          },
+          {
+            "text": "Reuters опублікував результати тестування Meta Muse",
+            "href": "https://www.reuters.com/technology/can-an-ai-shopping-assistant-make-santas-job-easier-2026-11-30/"
+          },
+          {
+            "text": "Дослідження Deloitte Holiday Retail Survey 2026",
+            "href": "https://s3.amazonaws.com/media.mediapost.com/uploads/DI_2026-Holiday-Retail-Survey.pdf"
+          },
+          {
+            "text": "За даними окремого дослідження Deloitte",
+            "href": "https://services.google.com/fh/files/emails/deloitte-the-state-of-agentic-commerce-in-europe.pdf"
+          },
+          {
+            "text": "AI-агент виконує окремі етапи покупки",
+            "href": "/blog/yak-pratsiuiut-ai-ahenty/"
+          },
+          {
+            "text": "AEO та GEO",
+            "href": "/blog/geo-prosuvannia-chatgpt-google-ai/"
+          }
+        ],
+        "commerceInsights": {
+          "headings": [
+            "Що показав Black Friday 2026",
+            "Як відбувається покупка через AI-агента",
+            "Чи готові люди довірити AI свої гроші?"
+          ],
+          "salesTitle": "Black Friday 2026: показники Adobe Analytics",
+          "sales": [
+            [
+              "$13,1 млрд",
+              "Онлайн-продажі у США"
+            ],
+            [
+              "+11%",
+              "Зростання продажів за рік"
+            ],
+            [
+              "+68%",
+              "Зміна ефективності конверсії AI-трафіку"
+            ]
+          ],
+          "trustTitle": "Deloitte: окремі відповіді респондентів",
+          "trust": [
+            [
+              "39%",
+              "Використовують AI як основний інструмент хоча б для одного завдання"
+            ],
+            [
+              "16%",
+              "Готові дозволити AI завершити покупку"
+            ]
+          ],
+          "stepsTitle": "Етапи покупки з AI-агентом",
+          "steps": [
+            "Потреба",
+            "Пошук",
+            "Порівняння",
+            "Підготовка замовлення",
+            "Підтвердження покупки"
+          ]
+        }
+      },
+      "pl": {
+        "slug": "black-friday-2026-agenci-ai-zakupy",
+        "title": "Black Friday 2026: AI wyszukuje, porównuje i kupuje. Czy konsumenci są na to gotowi?",
+        "seoTitle": "Black Friday 2026: agenci AI i zakupy online",
+        "description": "Jak agenci AI wyszukują produkty, porównują ceny i realizują zakupy? Wyniki Black Friday 2026 oraz rozwój Agentic Commerce.",
+        "excerpt": "Jeszcze kilka lat temu przygotowania do Black Friday zaczynały się od otwierania wielu kart w przeglądarce. Konsumenci porównywali ceny, czytali opinie, sprawdzali parametry produktów i zastanawiali się, czy oferowany rabat rzeczywiście jest atrakcyjny.",
+        "source": "black-friday-2026-agentic-commerce-pl.md",
+        "imageAlt": "Szop i agent AI porównują produkty podczas Black Friday 2026.",
+        "sourcesHeading": "Źródła",
+        "sourceLabels": [
+          "Adobe Analytics. Holiday Shopping Forecast 2026. 28.09.2026.",
+          "Reuters. US online spending on Black Friday. 28.11.2026.",
+          "IBM. This Black Friday, AI agents head to checkout. 25.11.2026.",
+          "YouGov. AI tools during Black Friday and Cyber Monday. 04.11.2026.",
+          "Deloitte. 2026 Holiday Retail Survey, p. 18.",
+          "Deloitte. The Human and the Agent: The State of Agentic Commerce in Europe.",
+          "Reuters. Practical test of Meta Muse. 30.11.2026.",
+          "CX Network. Agentic commerce and Black Friday. 05.11.2026."
+        ],
+        "inlineLinks": [
+          {
+            "text": "Według danych Adobe Analytics opublikowanych 28 listopada przez Reuters",
+            "href": "https://www.reuters.com/business/retail-consumer/black-friday-online-shopping-rises-131-billion-us-adobe-analytics-data-shows-2026-11-28/"
+          },
+          {
+            "text": "We wrześniu Adobe prognozowało",
+            "href": "https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record"
+          },
+          {
+            "text": "Badanie YouGov wykazało",
+            "href": "https://yougov.com/en-us/articles/55893-which-ai-tools-will-americans-use-to-navigate-black-friday-and-cyber-monday-in-2026"
+          },
+          {
+            "text": "IBM opublikował materiał",
+            "href": "https://www.ibm.com/think/news/black-friday-ai-agents-online-shopping"
+          },
+          {
+            "text": "Reuters opublikował wyniki testu agenta Meta Muse",
+            "href": "https://www.reuters.com/technology/can-an-ai-shopping-assistant-make-santas-job-easier-2026-11-30/"
+          },
+          {
+            "text": "Badanie Deloitte Holiday Retail Survey 2026",
+            "href": "https://s3.amazonaws.com/media.mediapost.com/uploads/DI_2026-Holiday-Retail-Survey.pdf"
+          },
+          {
+            "text": "Według odrębnego badania Deloitte",
+            "href": "https://services.google.com/fh/files/emails/deloitte-the-state-of-agentic-commerce-in-europe.pdf"
+          },
+          {
+            "text": "agent wykonuje wybrane etapy zakupu",
+            "href": "/pl/blog/jak-dzialaja-agenci-ai/"
+          },
+          {
+            "text": "AEO i GEO",
+            "href": "/pl/blog/pozycjonowanie-geo-w-polsce/"
+          }
+        ],
+        "commerceInsights": {
+          "headings": [
+            "Co pokazał Black Friday 2026?",
+            "Jak przebiegają zakupy z pomocą agenta AI?",
+            "Czy konsumenci są gotowi powierzyć AI swoje pieniądze?"
+          ],
+          "salesTitle": "Black Friday 2026: wskaźniki Adobe Analytics",
+          "sales": [
+            [
+              "13,1 mld USD",
+              "Sprzedaż online w USA"
+            ],
+            [
+              "+11%",
+              "Wzrost sprzedaży rok do roku"
+            ],
+            [
+              "+68%",
+              "Zmiana skuteczności konwersji ruchu z AI"
+            ]
+          ],
+          "trustTitle": "Deloitte: odrębne odpowiedzi respondentów",
+          "trust": [
+            [
+              "39%",
+              "Używa AI jako głównego narzędzia do co najmniej jednego zadania"
+            ],
+            [
+              "16%",
+              "Zgodziłoby się, by AI dokończyła zakup"
+            ]
+          ],
+          "stepsTitle": "Etapy zakupów z agentem AI",
+          "steps": [
+            "Potrzeba",
+            "Wyszukiwanie",
+            "Porównanie",
+            "Przygotowanie zamówienia",
+            "Potwierdzenie zakupu"
+          ]
+        }
+      },
+      "en": {
+        "slug": "black-friday-2026-ai-shopping-agents",
+        "title": "Black Friday 2026: AI Finds, Compares and Buys. Are Consumers Ready?",
+        "seoTitle": "Black Friday 2026: AI Agents and Online Shopping",
+        "description": "How AI shopping agents find products, compare prices and complete purchases. Black Friday 2026 results and the rise of agentic commerce.",
+        "excerpt": "A few years ago, preparing for Black Friday meant opening dozens of browser tabs. Shoppers compared prices, read reviews, checked product specifications and tried to determine whether a discount was genuinely worthwhile.",
+        "source": "black-friday-2026-agentic-commerce-en.md",
+        "imageAlt": "Raccoon and AI agent comparing products during Black Friday 2026.",
+        "sourcesHeading": "Sources",
+        "sourceLabels": [
+          "Adobe Analytics. Holiday Shopping Forecast 2026. 28.09.2026.",
+          "Reuters. US online spending on Black Friday. 28.11.2026.",
+          "IBM. This Black Friday, AI agents head to checkout. 25.11.2026.",
+          "YouGov. AI tools during Black Friday and Cyber Monday. 04.11.2026.",
+          "Deloitte. 2026 Holiday Retail Survey, p. 18.",
+          "Deloitte. The Human and the Agent: The State of Agentic Commerce in Europe.",
+          "Reuters. Practical test of Meta Muse. 30.11.2026.",
+          "CX Network. Agentic commerce and Black Friday. 05.11.2026."
+        ],
+        "inlineLinks": [
+          {
+            "text": "According to Adobe Analytics data reported by Reuters on November 28",
+            "href": "https://www.reuters.com/business/retail-consumer/black-friday-online-shopping-rises-131-billion-us-adobe-analytics-data-shows-2026-11-28/"
+          },
+          {
+            "text": "In September, Adobe forecast",
+            "href": "https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record"
+          },
+          {
+            "text": "YouGov found",
+            "href": "https://yougov.com/en-us/articles/55893-which-ai-tools-will-americans-use-to-navigate-black-friday-and-cyber-monday-in-2026"
+          },
+          {
+            "text": "IBM published an overview",
+            "href": "https://www.ibm.com/think/news/black-friday-ai-agents-online-shopping"
+          },
+          {
+            "text": "Reuters published the results of an experiment involving Meta Muse",
+            "href": "https://www.reuters.com/technology/can-an-ai-shopping-assistant-make-santas-job-easier-2026-11-30/"
+          },
+          {
+            "text": "Deloitte's 2026 Holiday Retail Survey",
+            "href": "https://s3.amazonaws.com/media.mediapost.com/uploads/DI_2026-Holiday-Retail-Survey.pdf"
+          },
+          {
+            "text": "A separate Deloitte study found",
+            "href": "https://services.google.com/fh/files/emails/deloitte-the-state-of-agentic-commerce-in-europe.pdf"
+          },
+          {
+            "text": "AI agents carry out selected shopping activities",
+            "href": "/en/blog/how-ai-agents-work/"
+          },
+          {
+            "text": "Answer Engine Optimisation (AEO) and Generative Engine Optimisation (GEO)",
+            "href": "/en/blog/geo-optimization-europe-ai-search/"
+          }
+        ],
+        "commerceInsights": {
+          "headings": [
+            "What Black Friday 2026 revealed",
+            "How does shopping with an AI agent work?",
+            "Are consumers ready to trust AI with their money?"
+          ],
+          "salesTitle": "Black Friday 2026: Adobe Analytics metrics",
+          "sales": [
+            [
+              "$13.1 billion",
+              "US online sales"
+            ],
+            [
+              "+11%",
+              "Year-over-year sales growth"
+            ],
+            [
+              "+68%",
+              "Change in AI traffic conversion effectiveness"
+            ]
+          ],
+          "trustTitle": "Deloitte: separate survey responses",
+          "trust": [
+            [
+              "39%",
+              "Use AI as their primary tool for at least one shopping task"
+            ],
+            [
+              "16%",
+              "Would allow AI to complete a purchase"
+            ]
+          ],
+          "stepsTitle": "AI-assisted shopping stages",
+          "steps": [
+            "Need",
+            "Search",
+            "Comparison",
+            "Order preparation",
+            "Purchase confirmation"
+          ]
+        }
+      }
+    }
+  },
+  {
     "id": "seo-2026-google-ai-search",
     "category": "seo",
     "published": "2026-11-25",

@@ -8,6 +8,16 @@ Kanoniczna strona HTML: https://raccoon-studio.com.ua/pl/blog/
 
 SEO, AI, tworzenie stron i automatyzacja. Piszemy o tym, co sprawdzamy w praktyce.
 
+![Szop i agent AI porównują produkty podczas Black Friday 2026.](https://raccoon-studio.com.ua/images/blog/black-friday-2026-agentic-commerce.webp)
+
+Sztuczna inteligencja
+
+## [Black Friday 2026: AI wyszukuje, porównuje i kupuje. Czy konsumenci są na to gotowi?](https://raccoon-studio.com.ua/pl/blog/black-friday-2026-agenci-ai-zakupy/)
+
+Jeszcze kilka lat temu przygotowania do Black Friday zaczynały się od otwierania wielu kart w przeglądarce. Konsumenci porównywali ceny, czytali opinie, sprawdzali parametry produktów i zastanawiali się, czy oferowany rabat rzeczywiście jest atrakcyjny.
+
+Oleksandr Padalko · 30.11.2026 · 5 min czytania
+
 ![Szop analizuje wyniki wyszukiwania Google i wyszukiwania generatywnego AI.](https://raccoon-studio.com.ua/images/blog/seo-2026-google-ai-search.webp)
 
 SEO
