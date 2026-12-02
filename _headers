@@ -71,6 +71,11 @@
   Link: <https://raccoon-studio.com.ua/blog/nakrutka-seo-trafiku/>; rel="canonical"
   X-Robots-Tag: noindex
 
+/blog/semantychne-seo-sutnosti-topical-authority/index.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://raccoon-studio.com.ua/blog/semantychne-seo-sutnosti-topical-authority/>; rel="canonical"
+  X-Robots-Tag: noindex
+
 /blog/seo-2026-google-ai-search/index.md
   Content-Type: text/markdown; charset=utf-8
   Link: <https://raccoon-studio.com.ua/blog/seo-2026-google-ai-search/>; rel="canonical"
@@ -186,6 +191,11 @@
   Link: <https://raccoon-studio.com.ua/en/blog/new-website-seo-launch/>; rel="canonical"
   X-Robots-Tag: noindex
 
+/en/blog/semantic-seo-entities-topical-authority/index.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://raccoon-studio.com.ua/en/blog/semantic-seo-entities-topical-authority/>; rel="canonical"
+  X-Robots-Tag: noindex
+
 /en/blog/seo-2026-google-ai-search/index.md
   Content-Type: text/markdown; charset=utf-8
   Link: <https://raccoon-studio.com.ua/en/blog/seo-2026-google-ai-search/>; rel="canonical"
@@ -264,6 +274,11 @@
 /pl/blog/seo-2026-google-ai-search/index.md
   Content-Type: text/markdown; charset=utf-8
   Link: <https://raccoon-studio.com.ua/pl/blog/seo-2026-google-ai-search/>; rel="canonical"
+  X-Robots-Tag: noindex
+
+/pl/blog/seo-semantyczne-encje-topical-authority/index.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://raccoon-studio.com.ua/pl/blog/seo-semantyczne-encje-topical-authority/>; rel="canonical"
   X-Robots-Tag: noindex
 
 /pl/blog/seo-wieloregionalne/index.md

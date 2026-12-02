@@ -8,6 +8,16 @@
 
 SEO, AI, розробка сайтів та автоматизація. Пишемо про те, що перевіряємо на практиці.
 
+![Фірмовий єнот Raccoon SEO Studio аналізує семантичний граф, сутності та тематичні зв'язки сайту.](https://raccoon-studio.com.ua/images/blog/semantic-seo-entities-topical-authority.webp)
+
+SEO · Штучний інтелект · Автоматизація
+
+## [Семантичне SEO у 2026–2027 роках: чому ключових слів більше недостатньо для просування бізнесу](https://raccoon-studio.com.ua/blog/semantychne-seo-sutnosti-topical-authority/)
+
+Чому оптимізації під ключові слова вже недостатньо, як побудувати семантичну структуру сайту та підготувати бізнес до пошуку в Google і системах штучного інтелекту.
+
+Олександр Падалко · 02.12.2026 · 19 хв читання
+
 ![Єнот та AI-агент порівнюють товари під час Black Friday 2026.](https://raccoon-studio.com.ua/images/blog/black-friday-2026-agentic-commerce.webp)
 
 Штучний інтелект

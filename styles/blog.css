@@ -97,3 +97,129 @@
 .blog-insight--steps { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
 .blog-insight--steps span { display: inline-block; padding: 8px 12px; border-radius: 6px; background: var(--white); color: var(--heading-color); font-size: 14px; line-height: 1.4; }
 .blog-insight--steps span + span::before { content: '→'; margin-right: 12px; color: var(--primary-hover); }
+
+.blog-semantic-toc, .blog-semantic-figure {
+  margin: 0 0 26px;
+  padding: clamp(14px, 3vw, 24px);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  background: var(--cloud);
+  font-size: 16px;
+  line-height: 1.55;
+}
+.blog-semantic-toc summary { cursor: pointer; color: var(--heading-color); font-weight: 600; }
+.blog-semantic-toc ol { margin: 16px 0 0; }
+.blog-prose:has(.blog-semantic-toc) h2[id] { scroll-margin-top: var(--header-offset, 88px); }
+.blog-prose:has(.blog-semantic-toc) > ul, .blog-semantic-download > ul {
+  list-style: disc;
+  padding-inline-start: 1.5em;
+  margin-bottom: 22px;
+}
+.blog-semantic-figure figcaption { margin-bottom: 16px; color: var(--heading-color); font-weight: 600; }
+.blog-semantic-figure :is(ul, ol) { margin: 0; }
+.blog-semantic-figure li + li { margin-top: 0; }
+.blog-semantic-graph-grid p, .blog-semantic-root, .blog-semantic-graph-grid li,
+.blog-semantic-branch, .blog-semantic-authority li, .blog-semantic-workflow li {
+  padding: 10px 12px;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  background: var(--white);
+  overflow-wrap: anywhere;
+}
+.blog-semantic-graph-grid p, .blog-semantic-figure .blog-semantic-root {
+  margin: 0;
+  color: var(--primary-hover);
+  font-weight: 600;
+  text-align: center;
+}
+.blog-semantic-graph-grid ul, .blog-semantic-branches, .blog-semantic-authority ul {
+  display: grid;
+  gap: 8px;
+}
+.blog-semantic-graph-grid svg { display: none; }
+.blog-semantic-graph-grid p + ul, .blog-semantic-root + ul {
+  padding: 12px 0 0 12px;
+  margin-left: 12px;
+  border-left: 2px solid var(--hero-accent);
+}
+.blog-semantic-branch ul { margin-top: 6px; padding-left: 10px; border-left: 2px solid var(--hero-accent); }
+.blog-semantic-branch li + li { margin-top: 5px; }
+.blog-semantic-authority ul { grid-auto-rows: 1fr; }
+.blog-semantic-workflow ol { display: grid; gap: 16px; list-style: decimal inside; padding: 0; }
+.blog-semantic-workflow li { position: relative; }
+.blog-semantic-workflow li + li::before {
+  content: '';
+  position: absolute;
+  height: 16px;
+  width: 2px;
+  left: 18px;
+  bottom: 100%;
+  background: var(--hero-accent);
+}
+.blog-semantic-similarity ul { display: grid; gap: 8px; }
+.blog-semantic-similarity li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(54px, 35%) auto;
+  align-items: center;
+  gap: 8px;
+}
+.blog-semantic-similarity meter { width: 100%; }
+.blog-semantic-similarity meter::-webkit-meter-optimum-value { background: var(--primary-color); }
+.blog-semantic-similarity meter::-moz-meter-bar { background: var(--primary-color); }
+.blog-semantic-download { margin-block: 32px; }
+.blog-semantic-download h3 { margin-top: 0; }
+.blog-semantic-download .blog-semantic-download-name { display: flex; align-items: center; gap: 10px; margin-bottom: 4px; }
+.blog-semantic-download-name svg { width: 24px; flex: 0 0 24px; color: var(--primary-hover); }
+.blog-semantic-download .nav-cta { display: inline-flex; align-items: center; justify-content: center; color: var(--white); text-align: center; }
+
+@media (min-width: 700px) {
+  .blog-semantic-graph-grid {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-rows: repeat(3, minmax(54px, 1fr));
+    align-items: center;
+    gap: 10px;
+    text-align: center;
+  }
+  .blog-semantic-graph-grid svg { display: block; position: absolute; inset: 0; width: 100%; height: 100%; }
+  .blog-semantic-graph-grid line { stroke: var(--hero-accent); stroke-width: 2; vector-effect: non-scaling-stroke; }
+  .blog-semantic-graph-grid p { grid-area: 2 / 2; z-index: 1; }
+  .blog-semantic-graph-grid ul { display: contents; }
+  .blog-semantic-graph-grid li { z-index: 1; }
+  .blog-semantic-graph-grid li:nth-child(1) { grid-area: 1 / 2; }
+  .blog-semantic-graph-grid li:nth-child(2) { grid-area: 1 / 3; }
+  .blog-semantic-graph-grid li:nth-child(3) { grid-area: 2 / 3; }
+  .blog-semantic-graph-grid li:nth-child(4) { grid-area: 3 / 2; }
+  .blog-semantic-graph-grid li:nth-child(5) { grid-area: 3 / 1; }
+  .blog-semantic-graph-grid li:nth-child(6) { grid-area: 2 / 1; }
+  .blog-semantic-root + ul {
+    grid-auto-columns: minmax(0, 1fr);
+    grid-auto-flow: column;
+    padding: 16px 0 0;
+    margin-left: 0;
+    border-left: 0;
+    background: linear-gradient(var(--hero-accent), var(--hero-accent)) center top / 2px 16px no-repeat;
+  }
+  .blog-semantic-branch { position: relative; }
+  .blog-semantic-branch::before {
+    content: '';
+    position: absolute;
+    inset: -8px -5px auto;
+    border-top: 2px solid var(--hero-accent);
+  }
+  .blog-semantic-branch:first-child::before { left: 50%; }
+  .blog-semantic-branch:last-child::before { right: 50%; }
+  .blog-semantic-branch::after {
+    content: '';
+    position: absolute;
+    top: -8px;
+    left: 50%;
+    height: 8px;
+    border-left: 2px solid var(--hero-accent);
+  }
+  .blog-semantic-authority ul { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 699px) {
+  .blog-semantic-download .nav-cta { width: 100%; }
+}

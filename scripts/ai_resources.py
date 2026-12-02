@@ -118,6 +118,11 @@ def render(node, page, images=None):
     if node.tag=='br': return '\n'
     if node.tag=='li':
         if re.search(r'^#{2,6} ', body, re.M): return '\n\n'+body.strip()+'\n\n'
+        if node.has('blog-semantic-branch'):
+            label = next(c for c in node.children if c.tag == 'strong')
+            children = next((c for c in node.children if c.tag == 'ul'), None)
+            nested = clean(render(children, page, images)) if children else ''
+            return '\n- '+render(label, page, images)+'\n'+''.join('  '+line+'\n' for line in nested.splitlines() if line)
         return '\n- '+body.strip()+'\n'
     if node.tag=='ol':
         items=[clean(render(c,page,images)).removeprefix('- ') for c in node.children if c.tag=='li']
@@ -129,7 +134,7 @@ def render(node, page, images=None):
 
 def clean(text):
     text=re.sub(r'[ \t]+\n','\n',text)
-    text=re.sub(r'\n[ \t]+','\n',text)
+    text=re.sub(r'\n[ \t]+(?![ \t]|- )','\n',text)
     return re.sub(r'\n{3,}','\n\n',text).strip()
 
 

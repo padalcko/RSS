@@ -1,5 +1,496 @@
 [
   {
+    "id": "semantic-seo-entities-topical-authority",
+    "category": "seo",
+    "categories": [
+      "seo",
+      "ai",
+      "automation"
+    ],
+    "published": "2026-12-02",
+    "modified": "2026-12-02",
+    "image": "/images/blog/semantic-seo-entities-topical-authority.webp",
+    "socialImage": "/images/blog/semantic-seo-entities-topical-authority.webp",
+    "imageWidth": 1672,
+    "imageHeight": 941,
+    "orderedLists": true,
+    "unorderedLists": true,
+    "inlineStrong": true,
+    "inlineEmphasis": true,
+    "tables": true,
+    "semanticGuide": true,
+    "showCta": true,
+    "signatureAsAuthorBox": true,
+    "relatedIds": [
+      "seo-future-2027",
+      "geo-optimization-europe",
+      "n8n-ai-agent-guide",
+      "seo-2026-google-ai-search"
+    ],
+    "translations": {
+      "uk": {
+        "slug": "semantychne-seo-sutnosti-topical-authority",
+        "title": "Семантичне SEO у 2026–2027 роках: чому ключових слів більше недостатньо для просування бізнесу",
+        "seoTitle": "Семантичне SEO 2027: сутності, GEO, AEO та Topical Authority",
+        "description": "Як працює семантичне SEO у 2027 році: сутності, тематичні кластери, Topical Authority, GEO, AEO та AI-агенти для розвитку бізнесу.",
+        "excerpt": "Чому оптимізації під ключові слова вже недостатньо, як побудувати семантичну структуру сайту та підготувати бізнес до пошуку в Google і системах штучного інтелекту.",
+        "source": "semantic-seo-entities-topical-authority-uk.md",
+        "imageAlt": "Фірмовий єнот Raccoon SEO Studio аналізує семантичний граф, сутності та тематичні зв'язки сайту.",
+        "keywords": [
+          "семантичне SEO",
+          "сутності",
+          "Topical Authority",
+          "GEO",
+          "AEO",
+          "AI-агенти",
+          "n8n"
+        ],
+        "ctaTitle": "Ваш сайт готовий до семантичного та AI-пошуку?",
+        "cta": "Допоможемо побудувати тематичну структуру сайту, покращити технічне SEO та підготувати інформацію про ваш бізнес до сучасних пошукових систем.",
+        "button": "Обговорити проєкт",
+        "inlineLinks": [
+          {
+            "text": "Для GEO додаткового значення",
+            "href": "/blog/geo-prosuvannia-chatgpt-google-ai/"
+          },
+          {
+            "text": "У 2026 році мене цікавить",
+            "href": "/blog/maibutnie-seo-2027/"
+          },
+          {
+            "text": "на платформі n8n",
+            "href": "/blog/yak-stvoryty-ai-agenta-n8n/"
+          },
+          {
+            "text": "багатомовних сайтів",
+            "href": "/blog/multirehionalne-seo/"
+          },
+          {
+            "text": "технічного SEO",
+            "href": "/#services"
+          },
+          {
+            "text": "автоматизація бізнес-процесів",
+            "href": "/#automation"
+          },
+          {
+            "text": "Laser Tech Service",
+            "href": "https://lasertechservice.pl/"
+          },
+          {
+            "text": "LTS Market",
+            "href": "https://ltsmarket.pl/"
+          },
+          {
+            "text": "Expres Polish",
+            "href": "https://expres-polish.pl/"
+          }
+        ],
+        "guide": {
+          "toc": "Зміст статті",
+          "taxonomyBefore": "Тепер додамо онтологічні зв'язки.",
+          "diagrams": [
+            [
+              "Семантичний граф бізнесу",
+              "Діодні лазери",
+              "Польща",
+              "Діагностика",
+              "Калібрування",
+              "Охолодження",
+              "Реалізації"
+            ],
+            [
+              "Таксономія обладнання",
+              "Косметологічне обладнання",
+              "Діодні лазери",
+              "CO₂-лазери",
+              "IPL-системи"
+            ],
+            [
+              "Стратегія ялинки",
+              [
+                "Веброзробка",
+                "Лендінги",
+                "Сайти для бізнесу",
+                "Інтернет-магазини"
+              ],
+              [
+                "SEO / GEO / AEO",
+                "SEO-аудит",
+                "Семантичне SEO",
+                "Видимість в AI"
+              ],
+              [
+                "AI та автоматизація",
+                "n8n",
+                "AI-агенти",
+                "Інтеграції"
+              ],
+              [
+                "Швидкодія та підтримка",
+                "Швидкодія",
+                "Аналітика",
+                "Супровід"
+              ]
+            ],
+            [
+              "Тематичний кластер ремонту лазерів",
+              "Ремонт діодних лазерів",
+              [
+                "Комерційні сторінки",
+                "Ремонт маніпул",
+                "Заміна діодних модулів"
+              ],
+              [
+                "Інформаційні матеріали",
+                "Система охолодження",
+                "Причини перегрівання"
+              ],
+              [
+                "Реалізації",
+                "Реальні приклади ремонту"
+              ]
+            ],
+            "Складові Topical Authority",
+            [
+              "Концепція автоматизації в n8n. Схема показує етапи роботи агента.",
+              "Вхідні дані (тема, країна, мова, аудиторія)",
+              "Аналіз пошукової видачі",
+              "Витягування контенту",
+              "Виділення сутностей",
+              "Аналіз ембеддингів",
+              "Аналіз намірів",
+              "Технічне завдання",
+              "Перевірка людиною"
+            ],
+            [
+              "Умовні демонстраційні значення семантичної близькості. Усі оцінки наведено для ілюстрації.",
+              "Потужність лазера",
+              "Система охолодження",
+              "Довжина хвилі",
+              "Сервісне обслуговування",
+              "Лізинг обладнання",
+              "Дизайн салону"
+            ]
+          ],
+          "download": {
+            "heading": "Спробуйте власного AI-агента для семантичного SEO",
+            "label": "Завантажити AI-агента безкоштовно",
+            "caption": "ZIP · Workflow n8n · Версія 1.0 · UA / PL / EN",
+            "description": "Raccoon Semantic SEO Agent аналізує пошукову видачу, матеріали конкурентів, тематичні сутності та наміри користувачів. На основі отриманих даних він формує рекомендації для підготовки контенту з урахуванням SEO, GEO та AEO."
+          }
+        }
+      },
+      "pl": {
+        "slug": "seo-semantyczne-encje-topical-authority",
+        "title": "SEO semantyczne w latach 2026–2027: dlaczego same słowa kluczowe nie wystarczą do skutecznego pozycjonowania firmy",
+        "seoTitle": "SEO semantyczne 2027: encje, GEO, AEO i Topical Authority",
+        "description": "Jak działa SEO semantyczne w 2027 roku? Encje, klastry tematyczne, Topical Authority, GEO, AEO i agenci AI w pozycjonowaniu firm.",
+        "excerpt": "Dlaczego optymalizacja słów kluczowych już nie wystarcza, jak zbudować strukturę semantyczną strony i przygotować firmę do wyszukiwania w Google oraz systemach AI.",
+        "source": "semantic-seo-entities-topical-authority-pl.md",
+        "imageAlt": "Szop Raccoon SEO Studio analizuje graf semantyczny, encje i powiązania tematyczne strony internetowej.",
+        "keywords": [
+          "SEO semantyczne",
+          "encje",
+          "Topical Authority",
+          "GEO",
+          "AEO",
+          "agenci AI",
+          "n8n"
+        ],
+        "ctaTitle": "Czy Twoja strona jest gotowa na wyszukiwanie semantyczne i AI?",
+        "cta": "Pomożemy uporządkować strukturę tematyczną serwisu, poprawić techniczne SEO i przygotować informacje o Twojej firmie do współczesnych systemów wyszukiwania.",
+        "button": "Porozmawiajmy o projekcie",
+        "inlineLinks": [
+          {
+            "text": "W GEO dodatkowego znaczenia",
+            "href": "/pl/blog/pozycjonowanie-geo-w-polsce/"
+          },
+          {
+            "text": "W 2026 roku interesuje mnie",
+            "href": "/pl/blog/przyszlosc-seo-2027/"
+          },
+          {
+            "text": "w n8n",
+            "href": "/pl/blog/jak-stworzyc-agenta-ai-n8n/"
+          },
+          {
+            "text": "każdą wersję językową",
+            "href": "/pl/blog/seo-wieloregionalne/"
+          },
+          {
+            "text": "technicznego SEO",
+            "href": "/pl/#services"
+          },
+          {
+            "text": "automatyzacja procesów biznesowych",
+            "href": "/pl/#automation"
+          },
+          {
+            "text": "Laser Tech Service",
+            "href": "https://lasertechservice.pl/"
+          },
+          {
+            "text": "LTS Market",
+            "href": "https://ltsmarket.pl/"
+          },
+          {
+            "text": "Expres Polish",
+            "href": "https://expres-polish.pl/"
+          }
+        ],
+        "guide": {
+          "toc": "Spis treści",
+          "taxonomyBefore": "Dodajmy teraz relacje ontologiczne.",
+          "diagrams": [
+            [
+              "Graf semantyczny firmy",
+              "Lasery diodowe",
+              "Polska",
+              "Diagnostyka",
+              "Kalibracja",
+              "Chłodzenie",
+              "Realizacje"
+            ],
+            [
+              "Taksonomia urządzeń",
+              "Urządzenia kosmetologiczne",
+              "Lasery diodowe",
+              "Lasery CO₂",
+              "Urządzenia IPL"
+            ],
+            [
+              "Strategia choinki",
+              [
+                "Tworzenie stron",
+                "Strony docelowe",
+                "Strony firmowe",
+                "Sklepy internetowe"
+              ],
+              [
+                "SEO / GEO / AEO",
+                "Audyt SEO",
+                "SEO semantyczne",
+                "Widoczność w AI"
+              ],
+              [
+                "AI i automatyzacja",
+                "n8n",
+                "Agenci AI",
+                "Integracje"
+              ],
+              [
+                "Wydajność i wsparcie",
+                "Wydajność",
+                "Analityka",
+                "Utrzymanie"
+              ]
+            ],
+            [
+              "Klaster tematyczny naprawy laserów",
+              "Naprawa laserów diodowych",
+              [
+                "Strony usługowe",
+                "Naprawa głowic",
+                "Wymiana modułów diodowych"
+              ],
+              [
+                "Materiały informacyjne",
+                "System chłodzenia",
+                "Przyczyny przegrzewania"
+              ],
+              [
+                "Realizacje",
+                "Przykłady rzeczywistych napraw"
+              ]
+            ],
+            "Elementy Topical Authority",
+            [
+              "Koncepcja automatyzacji w n8n. Schemat przedstawia etapy pracy agenta.",
+              "Dane wejściowe (temat, kraj, język, odbiorcy)",
+              "Analiza wyników wyszukiwania",
+              "Pobranie treści",
+              "Identyfikacja encji",
+              "Analiza embeddingów",
+              "Analiza intencji",
+              "Brief treści",
+              "Weryfikacja przez człowieka"
+            ],
+            [
+              "Umowne wartości podobieństwa semantycznego podane w celach ilustracyjnych.",
+              "Moc lasera",
+              "System chłodzenia",
+              "Długość fali",
+              "Obsługa serwisowa",
+              "Leasing urządzeń",
+              "Projekt salonu"
+            ]
+          ],
+          "download": {
+            "heading": "Wypróbuj własnego agenta AI do SEO semantycznego",
+            "label": "Pobierz bezpłatnego agenta AI",
+            "caption": "ZIP · Workflow n8n · Wersja 1.0 · PL / UA / EN",
+            "description": "Raccoon Semantic SEO Agent analizuje wyniki wyszukiwania, treści konkurencji, encje tematyczne oraz intencje użytkowników. Na podstawie zebranych danych przygotowuje rekomendacje dotyczące tworzenia treści z uwzględnieniem SEO, GEO i AEO."
+          }
+        }
+      },
+      "en": {
+        "slug": "semantic-seo-entities-topical-authority",
+        "title": "Semantic SEO in 2026–2027: Why Keywords Alone Are No Longer Enough for Business Visibility",
+        "seoTitle": "Semantic SEO 2027: Entities, GEO, AEO and Topical Authority",
+        "description": "Explore semantic SEO in 2027, including entities, topical clusters, Topical Authority, GEO, AEO and AI agents for business visibility.",
+        "excerpt": "Why keyword optimisation alone is no longer enough, how to build a semantic website structure and prepare a business for traditional and AI-powered search.",
+        "source": "semantic-seo-entities-topical-authority-en.md",
+        "imageAlt": "Raccoon SEO Studio mascot analysing a semantic graph, entities and topical relationships within a website.",
+        "keywords": [
+          "semantic SEO",
+          "entities",
+          "topical authority",
+          "GEO",
+          "AEO",
+          "AI agents",
+          "n8n"
+        ],
+        "ctaTitle": "Is your website ready for semantic and AI-powered search?",
+        "cta": "We can help develop your website's topical structure, improve technical SEO and prepare your business information for modern search systems.",
+        "button": "Discuss your project",
+        "inlineLinks": [
+          {
+            "text": "For GEO, original facts",
+            "href": "/en/blog/geo-optimization-europe-ai-search/"
+          },
+          {
+            "text": "In 2026, I am interested",
+            "href": "/en/blog/future-of-seo-2027/"
+          },
+          {
+            "text": "a platform like n8n",
+            "href": "/en/blog/how-to-build-ai-agent-n8n/"
+          },
+          {
+            "text": "multilingual websites",
+            "href": "/en/blog/multi-regional-seo/"
+          },
+          {
+            "text": "technical SEO",
+            "href": "/en/#services"
+          },
+          {
+            "text": "business process automation",
+            "href": "/en/#automation"
+          },
+          {
+            "text": "Laser Tech Service",
+            "href": "https://lasertechservice.pl/"
+          },
+          {
+            "text": "LTS Market",
+            "href": "https://ltsmarket.pl/"
+          },
+          {
+            "text": "Expres Polish",
+            "href": "https://expres-polish.pl/"
+          }
+        ],
+        "guide": {
+          "toc": "Table of contents",
+          "taxonomyBefore": "Now consider the relationships between those entities.",
+          "diagrams": [
+            [
+              "Business semantic graph",
+              "Diode lasers",
+              "Poland",
+              "Diagnostics",
+              "Calibration",
+              "Cooling",
+              "Case studies"
+            ],
+            [
+              "Equipment taxonomy",
+              "Aesthetic equipment",
+              "Diode lasers",
+              "CO₂ lasers",
+              "IPL systems"
+            ],
+            [
+              "The Christmas tree strategy",
+              [
+                "Web Development",
+                "Landing pages",
+                "Business websites",
+                "E-commerce"
+              ],
+              [
+                "SEO / GEO / AEO",
+                "SEO audit",
+                "Semantic SEO",
+                "AI visibility"
+              ],
+              [
+                "AI & Automation",
+                "n8n",
+                "AI agents",
+                "Integrations"
+              ],
+              [
+                "Performance & Support",
+                "Performance",
+                "Analytics",
+                "Maintenance"
+              ]
+            ],
+            [
+              "Laser repair topical cluster",
+              "Diode laser repair",
+              [
+                "Commercial pages",
+                "Handpiece repair",
+                "Diode module replacement"
+              ],
+              [
+                "Informational content",
+                "Cooling system",
+                "Causes of overheating"
+              ],
+              [
+                "Case studies",
+                "Real repair examples"
+              ]
+            ],
+            "Components of topical authority",
+            [
+              "Automation concept for n8n. The diagram shows the stages of the agent workflow.",
+              "Input (topic, country, language, audience)",
+              "SERP analysis",
+              "Content extraction",
+              "Entity extraction",
+              "Embeddings analysis",
+              "Intent analysis",
+              "Content brief",
+              "Human review"
+            ],
+            [
+              "Hypothetical semantic similarity scores for illustration.",
+              "Laser power",
+              "Cooling system",
+              "Wavelength",
+              "Equipment servicing",
+              "Equipment leasing",
+              "Salon design"
+            ]
+          ],
+          "download": {
+            "heading": "Try your own AI agent for semantic SEO",
+            "label": "Download the free AI agent",
+            "caption": "ZIP · n8n workflow · Version 1.0 · EN / PL / UA",
+            "description": "Raccoon Semantic SEO Agent analyzes search results, competitor content, topical entities and user search intent. Based on the collected data, it generates content recommendations covering SEO, GEO and AEO."
+          }
+        }
+      }
+    },
+    "downloadPath": "/assets/downloads/raccoon-semantic-seo-agent-v1.zip"
+  },
+  {
     "id": "black-friday-2026-agentic-commerce",
     "category": "ai",
     "published": "2026-11-30",

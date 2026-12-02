@@ -75,9 +75,14 @@ def article_body(article,lang):
  intro=re.sub(r"^#\s+", "", intro)
  signature=None
  if article.get('signatureAsAuthorBox'):
-  signature=blocks[-3:]
-  assert signature==[c['author'],'Raccoon SEO Studio','Wrocław, 2026'], (article['id'],lang,signature)
-  blocks=blocks[:-3]
+  if article.get('semanticGuide'):
+   signature=[blocks[-2].removeprefix('**').removesuffix('**'), blocks[-1].strip('*')]
+   assert signature[0]==c['author'], (article['id'],lang,signature)
+   blocks=blocks[:-2]
+  else:
+   signature=blocks[-3:]
+   assert signature==[c['author'],'Raccoon SEO Studio','Wrocław, 2026'], (article['id'],lang,signature)
+   blocks=blocks[:-3]
  body='\n'.join(table_html(b) if article.get('tables') and b.startswith('| ') else f'<h3>{e(b[4:])}</h3>' if b.startswith('### ') else f'<h2>{e(b[3:])}</h2>' if b.startswith('## ') else f'<p>{e(b)}</p>' for b in blocks)
  if article.get('inlineFigures'):
   figures={'N8N_WORKFLOW':('n8n-email-assistant-workflow.webp',2172,724,'blog-figure'), 'TELEGRAM_REPORT':('ai-email-assistant-telegram-report.webp',1192,1320,'blog-figure blog-figure--telegram')}
@@ -86,6 +91,9 @@ def article_body(article,lang):
    return f'<figure class="{cls}"><img src="/images/blog/{filename}" alt="{m[2]}" width="{width}" height="{height}" loading="lazy" decoding="async"><figcaption>{m[3]}</figcaption></figure>'
   body=re.sub(r'<p>\[INSERT_IMAGE_(N8N_WORKFLOW|TELEGRAM_REPORT)\]</p>\n<p>Alt: (.*?)</p>\n<p>Figcaption: (.*?)</p>',figure,body)
  related=[a for a in ARTICLES if a['id']!=article['id'] and lang in a['translations'] and (a['id'] in article['relatedIds'] if 'relatedIds' in article else a['category']==article['category'])][:3]
+ if article.get('semanticGuide'):
+  by_id={a['id']:a for a in ARTICLES}
+  related=[by_id[key] for key in article['relatedIds']]
  if article.get('orderedLists'):
   body=re.sub(r'<p>(1\. .*?)</p>', lambda m: '<ol>'+''.join('<li>'+re.sub(r'^\d+\. ', '', line)+'</li>' for line in m[1].splitlines())+'</ol>', body, flags=re.S)
  if article.get('unorderedLists'):
@@ -112,6 +120,10 @@ def article_body(article,lang):
   label=e(link['text'])
   assert label in body, (article['id'],lang,label)
   body=body.replace(label,f'<a href="{link["href"]}">{label}</a>',1)
+ if article.get('semanticGuide'):
+  from semantic_blog import enhance_body
+  path=article['downloadPath']
+  body=enhance_body(body,t['guide'],path,(ROOT/path.lstrip('/')).stat().st_size)
  cta_button=(f"<a class=\"nav-cta\" style=\"color: var(--white)\" href=\"{home(lang)}#contacts\">{e(t.get('button',c['button']))}</a>" if article.get('contactLink') else f"<button type=\"button\" class=\"nav-cta js-open-modal\">{e(t.get('button',c['button']))}</button>")
  cta_heading=f"<h2>{e(t['ctaTitle'])}</h2>" if t.get('ctaTitle') else ''
  cta_html=f'<aside class="blog-cta">{cta_heading}<p>{e(t.get("cta",c["cta"]))}</p><div>{cta_button}<a href="{home(lang)}#services">{c["services"]}</a></div></aside>' if article.get('showCta',True) else ''
@@ -170,6 +182,12 @@ def build_page(lang,article=None):
  if article and t.get('audio'):
   audio=t['audio']
   schema['associatedMedia']={'@type':'AudioObject','name':audio['name'],'description':audio['description'],'encodingFormat':'audio/mp4','inLanguage':lang,'contentUrl':BASE+audio['src'],**({'duration':audio['duration']} if audio.get('duration') else {})}
+ graph=[publisher,bc,schema]
+ if article and article.get('semanticGuide'):
+  from semantic_blog import guide_schema
+  extra=guide_schema(source(article,lang),t['guide'],url,BASE,article['downloadPath'])
+  schema['mentions']={'@id':extra[1]['@id']}
+  graph.extend(extra)
  x_default=article.get('xDefaultLang','uk') if article else 'uk'
  alternates='\n'.join(f'<link rel="alternate" hreflang="{language_tag(l,article)}" href="{BASE+route(l,article)}">' for l in COPY)+f'\n<link rel="alternate" hreflang="x-default" href="{BASE+route(x_default,article)}">'
  locale={'uk':'uk_UA','pl':'pl_PL','en':'en_GB'}
@@ -185,7 +203,7 @@ def build_page(lang,article=None):
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{e(title,quote=True)}"><meta name="twitter:description" content="{e(description,quote=True)}"><meta name="twitter:image" content="{social}"><meta name="twitter:image:alt" content="{e(image_alt)}">
 {common}
 <link rel="stylesheet" href="/styles/blog.css"><meta name="theme-color" content="#4D5AE5">
-<script type="application/ld+json">{json.dumps({'@context':'https://schema.org','@graph':[publisher,bc,schema]},ensure_ascii=False)}</script>
+<script type="application/ld+json">{json.dumps({'@context':'https://schema.org','@graph':graph},ensure_ascii=False)}</script>
 </head><body class="studio-v5 blog-page">
 {skip}
 {header}

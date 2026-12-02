@@ -8,6 +8,16 @@ Canonical HTML page: https://raccoon-studio.com.ua/en/blog/
 
 SEO, AI, web development and automation. We write about what we actually test.
 
+![Raccoon SEO Studio mascot analysing a semantic graph, entities and topical relationships within a website.](https://raccoon-studio.com.ua/images/blog/semantic-seo-entities-topical-authority.webp)
+
+SEO · Artificial Intelligence · Automation
+
+## [Semantic SEO in 2026–2027: Why Keywords Alone Are No Longer Enough for Business Visibility](https://raccoon-studio.com.ua/en/blog/semantic-seo-entities-topical-authority/)
+
+Why keyword optimisation alone is no longer enough, how to build a semantic website structure and prepare a business for traditional and AI-powered search.
+
+Oleksandr Padalko · 02/12/2026 · 21 min read
+
 ![Raccoon and AI agent comparing products during Black Friday 2026.](https://raccoon-studio.com.ua/images/blog/black-friday-2026-agentic-commerce.webp)
 
 Artificial Intelligence
