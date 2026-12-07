@@ -16,7 +16,7 @@ Market Poland
 
 Industry Aesthetic equipment sales
 
-Scope of work [Web Development](https://raccoon-studio.com.ua/en/#web-development) · B2B Commerce · [Technical SEO](https://raccoon-studio.com.ua/en/#technical-seo) · GEO · AEO · Content Marketing · [Performance & Support](https://raccoon-studio.com.ua/en/#performance-support)
+Scope of work [Web Development](https://raccoon-studio.com.ua/en/#web-development) · B2B Commerce · [Technical SEO](https://raccoon-studio.com.ua/en/#technical-seo) · GEO · AEO · Content Marketing · [Performance & Support](https://raccoon-studio.com.ua/en/#website-support)
 
 Status Launched, ongoing support
 

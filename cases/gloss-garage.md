@@ -16,7 +16,7 @@
 
 Галузь Автомобільний PDR-сервіс
 
-Напрями робіт [Web Development](https://raccoon-studio.com.ua/#web-development) · [Local SEO](https://raccoon-studio.com.ua/#technical-seo) · GEO · AEO · Content Marketing · [Performance & Support](https://raccoon-studio.com.ua/#performance-support)
+Напрями робіт [Web Development](https://raccoon-studio.com.ua/#web-development) · [Local SEO](https://raccoon-studio.com.ua/#technical-seo) · GEO · AEO · Content Marketing · [Performance & Support](https://raccoon-studio.com.ua/#website-support)
 
 Статус Запущено, супровід триває
 

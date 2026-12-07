@@ -16,7 +16,7 @@ Market Wrocław
 
 Industry Laser hair removal
 
-Scope of work [Web Development](https://raccoon-studio.com.ua/en/#web-development) · [Local SEO](https://raccoon-studio.com.ua/en/#technical-seo) · GEO · AEO · [AI & Automation](https://raccoon-studio.com.ua/en/#ai-automation) · Content Marketing · [Performance & Support](https://raccoon-studio.com.ua/en/#performance-support)
+Scope of work [Web Development](https://raccoon-studio.com.ua/en/#web-development) · [Local SEO](https://raccoon-studio.com.ua/en/#technical-seo) · GEO · AEO · [AI & Automation](https://raccoon-studio.com.ua/en/#ai-automation) · Content Marketing · [Performance & Support](https://raccoon-studio.com.ua/en/#website-support)
 
 Status Launched, ongoing support
 

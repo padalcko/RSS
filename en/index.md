@@ -1,32 +1,38 @@
-# Websites that work for your business
+# Web Development, SEO and AI Automation for Business
 
 Language: English
 
 Canonical HTML page: https://raccoon-studio.com.ua/en/
 
-> Raccoon SEO Studio — Website development, technical SEO, AI automation, n8n and CRM integrations for your business.
+Meta title: Web Development, SEO & AI in Europe | Raccoon SEO Studio
 
-Web development, technical SEO and AI automation to help your company grow.
+> Web development, technical SEO, GEO, AEO and AI automation for businesses in Poland and Europe. Explore our projects, transparent pricing and ongoing support.
+
+We build and develop digital solutions for businesses in Poland and across Europe, from professional websites to search engine optimisation and business process automation.
 
 [Our work](https://raccoon-studio.com.ua/en/#work)
 
-## Web Development
+## Web Development, SEO and Automation Services
 
-Modern, fast and responsive websites with a thoughtful structure and an intuitive interface.
+Raccoon SEO Studio develops websites and digital solutions for small and medium-sized businesses in Wrocław, Poland, Ukraine and other European countries. We combine web development, search engine optimisation, expert content creation and business process automation. We work on new projects and the ongoing development of existing websites.
 
-## Technical SEO
+### Professional Web Development
 
-Technical optimisation, indexing, page structure and metadata to improve search visibility.
+We develop responsive websites, from corporate websites and landing pages to multilingual platforms, product catalogues and educational projects. Technical SEO, performance and future scalability are built into the website from the development stage.
 
-## AI & Automation
+### Technical SEO, GEO and AEO
 
-AI assistant integration and automation of business processes, enquiry forms and customer communications.
+We optimise websites for search engines and AI-powered search systems. Our work covers indexing, semantic structure, local SEO, structured data, internal linking and expert content. We prepare websites for Google Search, AI Overviews, AI Mode and other AI systems without guaranteeing rankings or citations.
 
-## Performance & Support
+### AI Agents and Automation
 
-Performance optimisation, ongoing support and improvements to existing web projects.
+We build AI agents and automations using n8n, APIs and language models. We integrate websites with Telegram, Google Sheets, email and other business tools. We automate lead collection, data transfers, notifications, reporting and repetitive operations.
 
-## The Raccoon SEO Studio team
+### Website Maintenance and Development
+
+We provide ongoing website support after launch, including new functionality, additional pages, blog and catalogue content, performance improvements, SEO and automation. Monthly maintenance costs depend on project complexity and the scope of work.
+
+## Raccoon SEO Studio Team
 
 We combine SEO, frontend development, content and automation to create solutions that work together as one system.
 
@@ -56,8 +62,6 @@ Content Manager
 
 ## What we do
 
-We bring disciplines together to build digital infrastructure that helps businesses attract customers and spend less time on manual processes.
-
 ![Search visibility for businesses](https://raccoon-studio.com.ua/images/optimized/seo-800.webp)
 
 ### SEO and search visibility
@@ -84,9 +88,9 @@ Content structure, SEO copy, visuals, social media and digital solutions that su
 
 OUR WORK
 
-## From a business need to a working solution
+## Our Projects
 
-[Explore our work →](https://raccoon-studio.com.ua/en/#work)
+[Explore our work →](https://raccoon-studio.com.ua/en/portfolio/)
 
 Our work covers website structure, design and development, SEO, analytics, content and ongoing improvements. Explore the projects we support across these disciplines.
 
@@ -194,7 +198,7 @@ First three months free
 
 [View case study →](https://raccoon-studio.com.ua/en/cases/gloss-garage.html)
 
-## Technologies and expertise
+## Technologies and Tools
 
 We combine digital marketing with development, analytics and business process automation.
 
@@ -250,40 +254,56 @@ We improve processes so your team spends less time on routine tasks and keeps tr
 
 YOUR QUESTIONS ANSWERED
 
-## Questions about SEO, websites and AI
+## Frequently Asked Questions About Websites, SEO and AI
 
-### What services does Raccoon SEO Studio offer?
+### How much does website development cost in Poland?
 
-We work on SEO and search visibility, website development, AI and n8n automation, CRM integrations, analytics and digital content.
+The cost depends on website structure, functionality, language versions and required integrations. For example, the [VELORA Studio](https://raccoon-studio.com.ua/en/cases/velora-studio.html) and [Gloss Garage](https://raccoon-studio.com.ua/en/cases/gloss-garage.html) websites each cost PLN 4,000. More complex digital platforms require larger budgets. Final pricing is determined after discussing the project requirements.
 
-### Do you work with AI and automation?
+### How much does a multilingual website cost?
 
-Yes. We create AI solutions and n8n workflows and integrate them with CRM platforms and other business systems.
+Pricing depends on the number of pages, language versions, functionality and SEO architecture. [Laser Tech Service](https://raccoon-studio.com.ua/en/cases/laser-tech-service.html) is an example of a comprehensive multilingual project with an initial cost of PLN 25,000. It includes a service catalogue, repair case studies, a technical blog and an AI assistant.
 
-### Where can I see your work?
+### How much does a product catalogue or B2B platform cost?
 
-Our published [projects and their descriptions](https://raccoon-studio.com.ua/en/#work) are available in our portfolio.
+The initial cost of our [LTS Market](https://raccoon-studio.com.ua/en/cases/lts-market.html) project was PLN 20,000. The platform includes new and used equipment catalogues, leasing information, an expert blog and connections to a service ecosystem. Other projects are priced individually.
 
-### How can I contact Raccoon SEO Studio?
+### How much does monthly website maintenance cost?
 
-Contact us using [the website form](https://raccoon-studio.com.ua/en/#lead), by email at [seoraccoonstudio@gmail.com](mailto:seoraccoonstudio@gmail.com) or by phone at [+48 793-121-665](tel:+48793121665).
+Monthly support for our featured projects ranges from PLN 500 to PLN 3,000. [Maintenance](https://raccoon-studio.com.ua/en/#website-support) may include technical updates, blog content, SEO, functionality development and automation improvements. The scope of work is agreed individually.
 
-### What does SEO involve?
+### Do you work with businesses in Wrocław and Poland?
 
-We start by analysing the website, its technical condition and search demand. We then set priorities for structure, content and technical improvements.
+Yes. Raccoon SEO Studio works with businesses in Wrocław, other Polish cities and across Europe. [Our projects](https://raccoon-studio.com.ua/en/portfolio/) include [VELORA Studio](https://raccoon-studio.com.ua/en/cases/velora-studio.html), [Gloss Garage](https://raccoon-studio.com.ua/en/cases/gloss-garage.html), [Laser Tech Service](https://raccoon-studio.com.ua/en/cases/laser-tech-service.html), [LTS Market](https://raccoon-studio.com.ua/en/cases/lts-market.html) and the [Expres Polish](https://raccoon-studio.com.ua/en/cases/expres-polish.html) language school.
 
-### Do you build complete websites?
+### What is the difference between SEO, GEO and AEO?
 
-Yes. We build websites around business needs, usability, technical SEO and future development.
+[SEO](https://raccoon-studio.com.ua/en/#technical-seo) focuses on improving visibility in search engines. [GEO](https://raccoon-studio.com.ua/en/blog/geo-optimization-europe-ai-search/) helps adapt content for generative search systems. AEO focuses on providing structured, understandable answers to specific user questions. These approaches complement one another.
 
-### Which business processes can be automated?
+### Can a website be optimised for ChatGPT and Google AI Overviews?
 
-Depending on the process, n8n and AI can automate enquiry handling, data transfer between services, CRM workflows and routine operations.
+Yes. Websites can be made more accessible and understandable to [AI-powered search systems](https://raccoon-studio.com.ua/en/blog/geo-optimization-europe-ai-search/) through expert content, semantic structure, structured data, internal linking and [technical optimisation](https://raccoon-studio.com.ua/en/blog/seo-2026-google-ai-search/). However, inclusion in AI-generated answers cannot be guaranteed.
 
-### How do we get started?
+### Do you develop AI agents for businesses?
 
-Describe your project using [the form](https://raccoon-studio.com.ua/en/#lead) or contact us directly. Together we will clarify your needs, set priorities and discuss a suitable way of working.
+Yes. We develop AI agents and automations using [n8n](https://raccoon-studio.com.ua/en/#ai-automation), APIs and language models. These solutions can support information processing, communication, reporting and repetitive business processes. Lazar on the [Laser Tech Service](https://raccoon-studio.com.ua/en/cases/laser-tech-service.html) website is an example of an AI assistant.
 
-## Have an idea or a project?
+### Can website lead collection be automated?
 
-Let’s talk about turning your idea into an effective online solution.
+Yes. Website enquiries can be automatically forwarded to Telegram, Google Sheets or another lead management system. This helps businesses receive notifications faster and keep enquiry information in one place. This approach was implemented for [VELORA Studio](https://raccoon-studio.com.ua/en/cases/velora-studio.html).
+
+### Can Google Sheets be used as a simple CRM?
+
+Yes. For a small business, [Google Sheets](https://raccoon-studio.com.ua/en/cases/velora-studio.html) can serve as an initial lead management system. [Automations](https://raccoon-studio.com.ua/en/#ai-automation) can record contact information, lead sources, enquiry dates and processing statuses. Access to personal data should be restricted according to business needs and applicable legislation.
+
+### Do you provide content development after a website launches?
+
+Yes. We create articles, service pages, case studies, product descriptions and other website content. [Laser Tech Service](https://raccoon-studio.com.ua/en/cases/laser-tech-service.html), [LTS Market](https://raccoon-studio.com.ua/en/cases/lts-market.html) and [Expres Polish](https://raccoon-studio.com.ua/en/cases/expres-polish.html) are examples of projects under ongoing development.
+
+### Can I order a website in multiple languages?
+
+Yes. We develop [multilingual websites](https://raccoon-studio.com.ua/en/#web-development) with separate language URLs, localised metadata, hreflang and structured data. Our multilingual projects include [Laser Tech Service](https://raccoon-studio.com.ua/en/cases/laser-tech-service.html), [LTS Market](https://raccoon-studio.com.ua/en/cases/lts-market.html) and [Expres Polish](https://raccoon-studio.com.ua/en/cases/expres-polish.html).
+
+## Let's Discuss Your Project
+
+Need a new website, search engine optimisation or business process automation? Tell us about your project. We will propose a solution, define the scope of work and prepare an individual cost estimate.

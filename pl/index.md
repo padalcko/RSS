@@ -1,30 +1,36 @@
-# Tworzymy strony, które wspierają Twój biznes
+# Tworzenie stron internetowych, SEO i automatyzacja AI
 
 Język: Polski
 
 Kanoniczna strona HTML: https://raccoon-studio.com.ua/pl/
 
-> Raccoon SEO Studio — SEO, tworzenie stron internetowych, automatyzacje AI, n8n, integracje CRM i rozwiązania digital dla firm.
+Meta tytuł: Tworzenie stron, SEO i AI Wrocław | Raccoon SEO Studio
 
-Tworzenie stron, techniczne SEO i automatyzacja z AI, które pomagają rozwijać Twoją firmę.
+> Tworzymy strony internetowe, rozwijamy SEO, GEO i AEO oraz automatyzujemy procesy biznesowe. Wrocław i cała Polska. Poznaj realizacje i wyceń projekt.
+
+Projektujemy i rozwijamy rozwiązania cyfrowe dla firm we Wrocławiu, w całej Polsce i Europie. Od profesjonalnej strony internetowej po pozycjonowanie i automatyzację procesów biznesowych.
 
 [Nasze realizacje](https://raccoon-studio.com.ua/pl/#work)
 
-## Web Development
+## Usługi tworzenia stron, SEO i automatyzacji
 
-Tworzenie nowoczesnych, szybkich i responsywnych stron z przemyślaną strukturą oraz wygodnym interfejsem.
+Raccoon SEO Studio tworzy strony internetowe i rozwiązania cyfrowe dla małych i średnich firm we Wrocławiu, w Polsce, Ukrainie oraz innych krajach Europy. Łączymy tworzenie stron, pozycjonowanie, przygotowywanie eksperckich treści i automatyzację procesów biznesowych. Realizujemy nowe projekty oraz rozwijamy istniejące serwisy internetowe.
 
-## Technical SEO
+### Tworzenie stron internetowych
 
-Optymalizacja techniczna, indeksowanie, struktura stron i metadane wspierające widoczność w wyszukiwarkach.
+Tworzymy responsywne strony internetowe: od stron firmowych i landing page po wielojęzyczne platformy, katalogi produktów i serwisy edukacyjne. Już na etapie projektowania dbamy o techniczne SEO, wydajność oraz możliwość dalszej rozbudowy.
 
-## AI & Automation
+### SEO techniczne, GEO i AEO
 
-Integracja asystentów AI oraz automatyzacja procesów biznesowych, formularzy i komunikacji z klientami.
+Optymalizujemy strony internetowe pod kątem wyszukiwarek oraz systemów wyszukiwania wykorzystujących sztuczną inteligencję. Pracujemy nad indeksacją, semantyką, lokalnym SEO, danymi strukturalnymi, linkowaniem wewnętrznym i eksperckimi treściami. Przygotowujemy serwisy do wyszukiwania Google, AI Overviews, AI Mode oraz innych systemów AI, bez gwarantowania pozycji lub cytowania.
 
-## Performance & Support
+### Agenci AI i automatyzacja
 
-Optymalizacja wydajności, wsparcie i dalszy rozwój istniejących projektów internetowych.
+Tworzymy agentów AI i automatyzacje z wykorzystaniem n8n, API oraz modeli językowych. Integrujemy strony internetowe z Telegramem, Google Sheets, pocztą elektroniczną i innymi narzędziami biznesowymi. Automatyzujemy zbieranie zgłoszeń, przekazywanie danych, powiadomienia, raportowanie i powtarzalne zadania.
+
+### Opieka i rozwój stron internetowych
+
+Zapewniamy opiekę nad stronami po ich uruchomieniu. Rozwijamy funkcjonalności, tworzymy nowe podstrony, uzupełniamy blogi i katalogi, poprawiamy wydajność, SEO oraz automatyzacje. Koszt miesięcznej obsługi zależy od skali projektu i zakresu prac.
 
 ## Zespół Raccoon SEO Studio
 
@@ -56,8 +62,6 @@ Content Manager
 
 ## Czym się zajmujemy
 
-Nie ograniczamy się do jednej usługi. Budujemy cyfrową infrastrukturę, która pomaga firmom pozyskiwać klientów i ograniczać ręczną pracę.
-
 ![SEO i pozycjonowanie stron](https://raccoon-studio.com.ua/images/optimized/seo-800.webp)
 
 ### SEO i pozycjonowanie
@@ -84,9 +88,9 @@ Struktura treści, teksty SEO, materiały wizualne, social media i rozwiązania 
 
 NASZE REALIZACJE
 
-## Od zadania do działającego rozwiązania
+## Nasze realizacje
 
-[Wszystkie realizacje →](https://raccoon-studio.com.ua/pl/clients.html)
+[Wszystkie realizacje →](https://raccoon-studio.com.ua/pl/portfolio/)
 
 Tworzymy nie tylko strony internetowe, ale kompletne rozwiązania digital dla biznesu — od struktury, projektu i wdrożenia po SEO, analitykę, content oraz dalszy rozwój. Poniżej prezentujemy projekty, nad którymi Raccoon SEO Studio pracuje kompleksowo.
 
@@ -194,7 +198,7 @@ Pierwsze trzy miesiące bezpłatnie
 
 [Zobacz realizację →](https://raccoon-studio.com.ua/pl/cases/gloss-garage.html)
 
-## Technologie i kierunki pracy
+## Technologie i narzędzia
 
 Łączymy klasyczny digital marketing z developmentem, analityką i automatyzacją procesów biznesowych.
 
@@ -250,40 +254,56 @@ Optymalizujemy procesy, aby zespół poświęcał mniej czasu na rutynowe dział
 
 NAJCZĘSTSZE PYTANIA
 
-## Pytania o SEO, strony i AI
+## Pytania o strony internetowe, SEO i AI
 
-### Jakie usługi oferuje Raccoon SEO Studio?
+### Ile kosztuje stworzenie strony internetowej w Polsce?
 
-Studio zajmuje się SEO i widocznością w wyszukiwarkach, tworzeniem stron internetowych, automatyzacją AI i n8n, integracjami CRM, analityką oraz contentem digital.
+Koszt zależy od struktury, funkcjonalności, liczby wersji językowych oraz potrzebnych integracji. Przykładowo stworzenie stron [VELORA Studio](https://raccoon-studio.com.ua/pl/cases/velora-studio.html) i [Gloss Garage](https://raccoon-studio.com.ua/pl/cases/gloss-garage.html) kosztowało po 4 000 PLN. Bardziej rozbudowane platformy cyfrowe wymagają większego budżetu. Ostateczną wycenę przygotowujemy po omówieniu projektu.
 
-### Czy zajmujecie się AI i automatyzacją?
+### Ile kosztuje stworzenie wielojęzycznej strony internetowej?
 
-Tak. Studio tworzy rozwiązania AI i automatyzacje n8n oraz integruje je z CRM i innymi systemami biznesowymi.
+Cena zależy od liczby podstron, wersji językowych, funkcjonalności i architektury SEO. Przykładem kompleksowego projektu wielojęzycznego jest [Laser Tech Service](https://raccoon-studio.com.ua/pl/cases/laser-tech-service.html), którego początkowy koszt wyniósł 25 000 PLN. Serwis obejmuje katalog usług, bazę realizacji, blog techniczny oraz asystenta AI.
 
-### Gdzie można zobaczyć przykłady realizacji?
+### Ile kosztuje stworzenie katalogu produktów lub platformy B2B?
 
-Opublikowane [projekty i ich opisy](https://raccoon-studio.com.ua/pl/clients.html) są dostępne na stronie realizacji Raccoon SEO Studio.
+Początkowy koszt zrealizowanego przez nas projektu [LTS Market](https://raccoon-studio.com.ua/pl/cases/lts-market.html) wyniósł 20 000 PLN. Platforma obejmuje katalogi nowych i używanych urządzeń, informacje o leasingu, ekspercki blog oraz powiązania z zapleczem serwisowym. Pozostałe projekty wyceniamy indywidualnie.
 
-### Jak skontaktować się z Raccoon SEO Studio?
+### Ile kosztuje miesięczna opieka nad stroną internetową?
 
-Ze studiem można skontaktować się przez [formularz na stronie](https://raccoon-studio.com.ua/pl/#lead), e-mail [seoraccoonstudio@gmail.com](mailto:seoraccoonstudio@gmail.com) lub telefonicznie pod numerem [+48 793-121-665](tel:+48793121665).
+W prezentowanych realizacjach koszt miesięcznej obsługi wynosi od 500 do 3 000 PLN. [Opieka](https://raccoon-studio.com.ua/pl/#website-support) może obejmować aktualizacje techniczne, prowadzenie bloga, SEO, rozwój funkcjonalności oraz automatyzacji. Zakres prac ustalamy indywidualnie.
 
-### Co obejmuje pozycjonowanie SEO?
+### Czy współpracujecie z firmami we Wrocławiu i w Polsce?
 
-Pracę rozpoczynamy od analizy strony, jej stanu technicznego i popytu w wyszukiwarce. Następnie ustalamy priorytety dotyczące struktury, treści i ulepszeń technicznych.
+Tak. Raccoon SEO Studio współpracuje z firmami we Wrocławiu, innych miastach Polski oraz Europy. Wśród [naszych projektów](https://raccoon-studio.com.ua/pl/portfolio/) znajdują się [VELORA Studio](https://raccoon-studio.com.ua/pl/cases/velora-studio.html), [Gloss Garage](https://raccoon-studio.com.ua/pl/cases/gloss-garage.html), [Laser Tech Service](https://raccoon-studio.com.ua/pl/cases/laser-tech-service.html), [LTS Market](https://raccoon-studio.com.ua/pl/cases/lts-market.html) oraz szkoła języka polskiego [Expres Polish](https://raccoon-studio.com.ua/pl/cases/expres-polish.html).
 
-### Czy tworzycie strony internetowe od podstaw?
+### Czym różnią się SEO, GEO i AEO?
 
-Tak. Studio tworzy strony dopasowane do celów firmy, wygody użytkowników, technicznego SEO i możliwości dalszego rozwoju.
+[SEO](https://raccoon-studio.com.ua/pl/#technical-seo) koncentruje się na poprawie widoczności strony w wyszukiwarkach. [GEO](https://raccoon-studio.com.ua/pl/blog/pozycjonowanie-geo-w-polsce/) pomaga dostosować treści do generatywnych systemów wyszukiwania. AEO skupia się na przygotowywaniu uporządkowanych i zrozumiałych odpowiedzi na konkretne pytania użytkowników. Te działania wzajemnie się uzupełniają.
 
-### Jakie procesy biznesowe można zautomatyzować?
+### Czy można zoptymalizować stronę pod ChatGPT i Google AI Overviews?
 
-W zależności od procesu można zautomatyzować obsługę zapytań, przekazywanie danych między usługami, pracę z CRM i rutynowe zadania za pomocą n8n oraz AI.
+Tak, można poprawić dostępność, strukturę i czytelność informacji dla [systemów wyszukiwania wykorzystujących AI](https://raccoon-studio.com.ua/pl/blog/pozycjonowanie-geo-w-polsce/). Wykorzystujemy eksperckie treści, semantyczną strukturę, dane strukturalne, linkowanie wewnętrzne oraz [optymalizację techniczną](https://raccoon-studio.com.ua/pl/blog/seo-2026-google-ai-search/). Nie można jednak zagwarantować obecności strony w odpowiedziach AI.
 
-### Jak rozpoczyna się współpraca?
+### Czy tworzycie agentów AI dla firm?
 
-Opisz zadanie w [formularzu](https://raccoon-studio.com.ua/pl/#lead) lub skontaktuj się bezpośrednio ze studiem. Ustalimy potrzeby, priorytety i omówimy odpowiedni zakres prac.
+Tak. Tworzymy agentów AI oraz automatyzacje z wykorzystaniem [n8n](https://raccoon-studio.com.ua/pl/#ai-automation), API i modeli językowych. Mogą wspierać przetwarzanie informacji, komunikację, raportowanie oraz powtarzalne procesy biznesowe. Przykładem asystenta AI jest Lazar na stronie [Laser Tech Service](https://raccoon-studio.com.ua/pl/cases/laser-tech-service.html).
 
-## Masz pomysł lub projekt?
+### Czy można zautomatyzować zbieranie zgłoszeń ze strony internetowej?
 
-Porozmawiajmy o tym, jak zamienić Twój pomysł w skuteczne rozwiązanie online.
+Tak. Zgłoszenia można automatycznie przekazywać do Telegrama, Google Sheets lub innego systemu ewidencji. Pozwala to szybciej otrzymywać informacje o nowych klientach i przechowywać dane w jednym miejscu. Takie rozwiązanie zastosowano w projekcie [VELORA Studio](https://raccoon-studio.com.ua/pl/cases/velora-studio.html).
+
+### Czy Google Sheets może pełnić funkcję prostego CRM?
+
+Tak. W małej firmie [Google Sheets](https://raccoon-studio.com.ua/pl/cases/velora-studio.html) może służyć jako podstawowy system ewidencji zgłoszeń. [Automatyzacje](https://raccoon-studio.com.ua/pl/#ai-automation) pozwalają zapisywać dane kontaktowe, źródło zgłoszenia, datę kontaktu oraz status obsługi. Dostęp do danych osobowych powinien być ograniczony zgodnie z potrzebami firmy i obowiązującymi przepisami.
+
+### Czy zajmujecie się rozwojem treści po uruchomieniu strony?
+
+Tak. Przygotowujemy artykuły, podstrony usług, opisy realizacji, karty produktów oraz inne materiały. Przykładami stale rozwijanych projektów są [Laser Tech Service](https://raccoon-studio.com.ua/pl/cases/laser-tech-service.html), [LTS Market](https://raccoon-studio.com.ua/pl/cases/lts-market.html) i [Expres Polish](https://raccoon-studio.com.ua/pl/cases/expres-polish.html).
+
+### Czy można zamówić stronę internetową w kilku językach?
+
+Tak. Tworzymy [wielojęzyczne strony internetowe](https://raccoon-studio.com.ua/pl/#web-development) z osobnymi adresami URL, lokalnymi metadanymi, hreflang oraz danymi strukturalnymi. Przykładami naszych wielojęzycznych projektów są [Laser Tech Service](https://raccoon-studio.com.ua/pl/cases/laser-tech-service.html), [LTS Market](https://raccoon-studio.com.ua/pl/cases/lts-market.html) i [Expres Polish](https://raccoon-studio.com.ua/pl/cases/expres-polish.html).
+
+## Porozmawiajmy o Twoim projekcie
+
+Potrzebujesz nowej strony internetowej, pozycjonowania lub automatyzacji procesów biznesowych? Opowiedz nam o swoim projekcie. Zaproponujemy rozwiązanie, ustalimy zakres prac i przygotujemy indywidualną wycenę.

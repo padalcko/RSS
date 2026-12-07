@@ -140,7 +140,9 @@ llms_text = (ROOT / 'llms.txt').read_text()
 llms_urls = re.findall(r'\]\((https://raccoon-studio\.com\.ua/[^)]*)\)', llms_text)
 check(len(llms_urls) == len(set(llms_urls)), 'Duplicate llms.txt page links')
 expected_md = {u + 'index.md' if u.endswith('/') else u.removesuffix('.html') + '.md' for u in locations}
-check(set(llms_urls) == set(locations) | expected_md | {BASE + 'llms-full.txt', BASE + 'ai-catalog.json'}, 'llms.txt canonical/Markdown/resource links mismatch')
+section_links = {BASE + prefix + '#' + section for prefix in ('', 'pl/', 'en/') for section in ('services', 'contacts')}
+check(set(llms_urls) == set(locations) | expected_md | section_links |
+      {BASE + 'llms-full.txt', BASE + 'ai-catalog.json'}, 'llms.txt canonical/Markdown/resource links mismatch')
 manifest = json.loads((ROOT / 'site.webmanifest').read_text())
 for icon in manifest['icons']:
     check((ROOT / icon['src'].lstrip('/')).is_file(), 'Missing manifest icon')
@@ -172,11 +174,12 @@ for file in indexable:
         continue
     path = '/' + file
     check(redirects.get(path[:-5]) == path, f'Missing clean URL redirect: {path}')
-for file in ['index.html', 'pl/index.html', 'clients.html', 'pl/clients.html']:
+for file in ['index.html', 'pl/index.html', 'en/index.html',
+             'portfolio/index.html', 'pl/portfolio/index.html', 'en/portfolio/index.html']:
     page = pages[file]
-    prefix = '/pl' if file.startswith('pl/') else ''
-    for slug in ['gloss-garage', 'expres-polish', 'laser-tech-service', 'lts-market']:
+    prefix = '/' + file.split('/')[0] if file.startswith(('pl/', 'en/')) else ''
+    for slug in ['gloss-garage', 'expres-polish', 'laser-tech-service', 'lts-market', 'velora-studio']:
         check(bool(page.select('a', href=f'{prefix}/cases/{slug}.html')), f'{file}: missing case {slug}')
-        check(any(slug + '-1200.webp' in a.get('src', '') for a in page.select('img')), f'{file}: missing screenshot {slug}')
+        check(any(slug + '-portfolio.webp' in a.get('src', '') for a in page.select('img')), f'{file}: missing cover {slug}')
 print(json.dumps({'pages': len(pages), 'indexable': len(indexable), 'images': image_count, 'sitemap_urls': len(locations), 'errors': errors}, ensure_ascii=False, indent=2))
 raise SystemExit(bool(errors))

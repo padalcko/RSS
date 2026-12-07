@@ -14,6 +14,7 @@ from urllib.parse import urljoin, urlsplit, unquote
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = 'https://raccoon-studio.com.ua'
+HOME_URLS = (BASE+'/', BASE+'/pl/', BASE+'/en/')
 LANGUAGES = {'uk': 'Українська', 'pl': 'Polski', 'en': 'English'}
 VOID = set('area base br col embed hr img input link meta param source track wbr'.split())
 SKIP = set('script style nav footer noscript form input select textarea button svg iframe'.split())
@@ -162,7 +163,8 @@ def discover():
         assert lang in LANGUAGES, url
         h1 = list(tree.all('h1')); main = list(tree.all('main'))
         assert len(h1) == len(main) == 1, url
-        assert meta.get('description') and next(tree.all('title')).text(), url
+        meta_title = next(tree.all('title')).text()
+        assert meta.get('description') and meta_title, url
         for key in ('og:title', 'og:description', 'og:url', 'og:image', 'og:type', 'twitter:card', 'twitter:title', 'twitter:description', 'twitter:image'):
             if key in ('og:image', 'twitter:image') and meta.get('twitter:card') == 'summary': continue
             assert meta.get(key), (url, key)
@@ -181,9 +183,9 @@ def discover():
             assert types.count('Organization') == 1, url
         alts = {n.attrs['hreflang'].split('-')[0] if n.attrs['hreflang'] != 'x-default' else 'x-default': n.attrs['href'] for n in tree.all('link') if 'hreflang' in n.attrs}
         assert {'uk', 'pl', 'x-default'} <= alts.keys(), url
-        if '/blog/' in url or url in (BASE+'/', BASE+'/pl/', BASE+'/en/'):
+        if '/blog/' in url or 'CollectionPage' in types or url in HOME_URLS:
             assert 'en' in alts, url
-        pages.append(dict(path=path, tree=tree, main=main[0], meta=meta, lang=lang,
+        pages.append(dict(path=path, tree=tree, main=main[0], meta=meta, meta_title=meta_title, lang=lang,
                           canonical=url, title=h1[0].text(), md=markdown_url(url),
                           article=article, schemas=schemas, alternates=alts))
     lookup = {p['canonical']: p for p in pages}
@@ -209,8 +211,12 @@ def discover():
 
 def markdown(page):
     labels = {'uk': ('Мова', 'Канонічна HTML-сторінка'), 'pl': ('Język', 'Kanoniczna strona HTML'), 'en': ('Language', 'Canonical HTML page')}[page['lang']]
+    title = ''
+    if page['canonical'] in HOME_URLS or any(n.get('@type') == 'CollectionPage' for n in page['schemas']):
+        title_label = {'uk': 'Метазаголовок', 'pl': 'Meta tytuł', 'en': 'Meta title'}[page['lang']]
+        title = f'{title_label}: {page["meta_title"]}\n\n'
     return (f'# {page["title"]}\n\n{labels[0]}: {LANGUAGES[page["lang"]]}\n\n'
-            f'{labels[1]}: {page["canonical"]}\n\n> {page["meta"]["description"]}\n\n'
+            f'{labels[1]}: {page["canonical"]}\n\n{title}> {page["meta"]["description"]}\n\n'
             + clean(render(page['main'], page)) + '\n')
 
 
@@ -257,28 +263,19 @@ def case_details(page):
 
 def outputs(pages):
     generated = {p['path'].with_suffix('.md'): markdown(p) for p in pages}
-    llms = '''# Raccoon SEO Studio
-
-Raccoon SEO Studio — вебстудія, що спеціалізується на розробці сайтів, технічному SEO, AI-автоматизації та інтеграції цифрових інструментів для бізнесу.
-
-Website: https://raccoon-studio.com.ua/
-
-Languages: Ukrainian, Polish, English.
-
-Основні напрямки:
-
-- Website Development
-- Technical SEO
-- SEO Optimization
-- AI Automation
-- Business Process Automation
-- n8n Integrations
-- Website Performance Optimization
-- Analytics Integration
-
-## Pages / Сторінки / Strony
-
-'''
+    homepage = next(p for p in pages if p['canonical'] == BASE+'/')
+    organization = next(n for n in homepage['schemas'] if n.get('@type') == 'Organization')
+    areas = ', '.join(area['name'] for area in organization['areaServed'])
+    topics = '\n'.join(f'- {topic}' for topic in organization['knowsAbout'])
+    pages_by_url = {p['canonical']: p for p in pages}
+    localized_homes = [pages_by_url[url] for url in HOME_URLS]
+    section_links = '\n'.join(
+        f'- {LANGUAGES[p["lang"]]} · [Services]({p["canonical"]}#services) · [Contact]({p["canonical"]}#contacts)'
+        for p in localized_homes)
+    llms = (f'# {organization["name"]}\n\n{organization["description"]}\n\n'
+            f'Website: {BASE}/\n\nLanguages: {", ".join(LANGUAGES.values())}.\n\n'
+            f'Service area: {areas}.\n\n{topics}\n\n'
+            f'## Services and contact\n\n{section_links}\n\n## Pages / Сторінки / Strony\n\n')
     pricing_sections = {
         p['canonical']: node
         for p in pages for node in p['main'].all('section')
@@ -299,28 +296,40 @@ Languages: Ukrainian, Polish, English.
         llms += '\n'
     llms += f'\n## AI resources\n\n- [Full text]({BASE}/llms-full.txt)\n- [Catalogue]({BASE}/ai-catalog.json)\n'
     generated[ROOT/'llms.txt'] = llms
-    generated[ROOT/'llms-full.txt'] = '# Raccoon SEO Studio\n\n' + '\n---\n\n'.join(
+    contact = f'## Contact\n\n- {organization["email"]}\n- {organization["telephone"]}\n'
+    generated[ROOT/'llms-full.txt'] = '# Raccoon SEO Studio\n\n' + contact + '\n---\n\n' + '\n---\n\n'.join(
         re.sub(r'^(#{1,6}) ', lambda m: '#' * min(len(m[1])+1, 6) + ' ', markdown(p), flags=re.M) for p in pages)
     catalog = dict(name='Raccoon SEO Studio', url=BASE+'/', type='Web Development and SEO Studio',
                    languages=list(LANGUAGES), services=[], articles=[], pages=[], contact={})
+    catalog['organization'] = {key: organization[key] for key in
+                               ('@id', 'name', 'url', 'description', 'logo', 'areaServed', 'knowsAbout')}
+    catalog['contact'] = {key: organization[key] for key in ('email', 'telephone', 'address', 'contactPoint', 'sameAs')
+                          if key in organization}
     for p in pages:
         entry = dict(name=p['title'], description=p['meta']['description'], language=p['lang'], url=p['canonical'], markdown=p['md'])
         pricing = pricing_sections.get(p['canonical'])
         if pricing:
             entry['pricing'] = ' '.join(paragraph.text() for paragraph in pricing.all('p'))
-        if p['article']: catalog['articles'].append(entry.copy())
+        if p['article']:
+            article = next(n for n in p['schemas'] if n.get('@type') in ('BlogPosting', 'Article'))
+            article_entry = {**entry, **{key: article[key] for key in ('author', 'image') if key in article}}
+            author = article_entry.get('author')
+            if isinstance(author, dict) and '@id' in author:
+                article_entry['author'] = next((n for n in p['schemas'] if n.get('@id') == author['@id']), author)
+            catalog['articles'].append(article_entry)
         if pricing and any(node.attrs.get('data-case-field') == 'initialCost' for node in pricing.all('data')):
             entry['caseStudy'] = case_details(p)
+        for node in p['schemas']:
+            if node.get('@type') == 'Service':
+                catalog['services'].append(dict(name=node['name'], description=node['description'],
+                                                language=p['lang'], url=node['url']))
+            if node.get('@type') == 'FAQPage' and p['canonical'] in HOME_URLS:
+                entry['faq'] = [dict(question=q['name'], answer=q['acceptedAnswer']['text'])
+                                for q in node['mainEntity']]
+            if node.get('@type') == 'CollectionPage':
+                items = next(n for n in p['schemas'] if n.get('@id') == node['mainEntity']['@id'])
+                entry['projects'] = [item['item'] for item in items['itemListElement']]
         catalog['pages'].append(entry)
-        services = next((n for n in p['main'].all() if n.attrs.get('id') == 'services'), None)
-        if services:
-            for item in services.all('li'):
-                heading = next(item.all('h2'), None)
-                if heading:
-                    catalog['services'].append(dict(name=heading.text(), description=' '.join(n.text() for n in item.all('p')), language=p['lang'], url=p['canonical']+'#services'))
-        if p['canonical'] == BASE+'/':
-            org = next(n for n in p['schemas'] if n.get('@type') == 'Organization')
-            catalog['contact'] = {key: org[key] for key in ('email', 'telephone', 'address', 'contactPoint', 'sameAs') if key in org}
     generated[ROOT/'ai-catalog.json'] = json.dumps(catalog, ensure_ascii=False, indent=2) + '\n'
     begin, end = '# BEGIN GENERATED AI HEADERS', '# END GENERATED AI HEADERS'
     headers = begin + '\n# Generated by scripts/ai_resources.py; HTML remains canonical.\n'

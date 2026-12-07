@@ -54,7 +54,7 @@ def build():
   footer=re.search(r'<footer\b.*?</footer>',source,re.S)[0].replace('href="#', f'href="{home}#')
   modal=source[source.index('  <div class="js-backdrop'):source.index('  <!-- JS -->')]
   skip=re.search(r'<a[^>]*class="skip-link".*?</a>',source,re.S)[0]
-  work=home+'clients.html' if lang!='en' else '/en/#work'
+  work=home+'portfolio/'
   lines='\n'.join(f'<li style="--line-delay: {700+i*350}ms"><span aria-hidden="true">›</span> {escape(t)}</li>' for i,t in enumerate(c['lines']))
   page=f'''<!DOCTYPE html>
 <html lang="{lang}">

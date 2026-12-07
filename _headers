@@ -126,11 +126,6 @@
   Link: <https://raccoon-studio.com.ua/cases/velora-studio.html>; rel="canonical"
   X-Robots-Tag: noindex
 
-/clients.md
-  Content-Type: text/markdown; charset=utf-8
-  Link: <https://raccoon-studio.com.ua/clients.html>; rel="canonical"
-  X-Robots-Tag: noindex
-
 /en/index.md
   Content-Type: text/markdown; charset=utf-8
   Link: <https://raccoon-studio.com.ua/en/>; rel="canonical"
@@ -239,6 +234,11 @@
 /en/cases/velora-studio.md
   Content-Type: text/markdown; charset=utf-8
   Link: <https://raccoon-studio.com.ua/en/cases/velora-studio.html>; rel="canonical"
+  X-Robots-Tag: noindex
+
+/en/portfolio/index.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://raccoon-studio.com.ua/en/portfolio/>; rel="canonical"
   X-Robots-Tag: noindex
 
 /pl/index.md
@@ -351,9 +351,14 @@
   Link: <https://raccoon-studio.com.ua/pl/cases/velora-studio.html>; rel="canonical"
   X-Robots-Tag: noindex
 
-/pl/clients.md
+/pl/portfolio/index.md
   Content-Type: text/markdown; charset=utf-8
-  Link: <https://raccoon-studio.com.ua/pl/clients.html>; rel="canonical"
+  Link: <https://raccoon-studio.com.ua/pl/portfolio/>; rel="canonical"
+  X-Robots-Tag: noindex
+
+/portfolio/index.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://raccoon-studio.com.ua/portfolio/>; rel="canonical"
   X-Robots-Tag: noindex
 
 /llms.txt

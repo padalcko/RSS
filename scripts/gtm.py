@@ -29,7 +29,7 @@ def inject_gtm(html):
 if __name__ == "__main__":
     root = Path(__file__).resolve().parents[1]
     pages = list(root.glob("*.html"))
-    for directory in ("blog", "cases", "pl", "en"):
+    for directory in ("blog", "cases", "portfolio", "pl", "en"):
         pages.extend((root / directory).rglob("*.html"))
     for path in pages:
         original = path.read_text()

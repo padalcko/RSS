@@ -1,14 +1,16 @@
-# Projekty, które zamieniamy w działające rozwiązania digital
+# Realizacje Raccoon SEO Studio
 
 Język: Polski
 
-Kanoniczna strona HTML: https://raccoon-studio.com.ua/pl/clients.html
+Kanoniczna strona HTML: https://raccoon-studio.com.ua/pl/portfolio/
 
-> Realizacje Raccoon SEO Studio: Gloss Garage, Expres Polish i Laser Tech Service. Strony internetowe, SEO, local SEO, analityka oraz automatyzacja AI.
+Meta tytuł: Realizacje stron, SEO i AI | Raccoon SEO Studio
+
+> Poznaj realizacje Raccoon SEO Studio w Polsce: strony firmowe, platformy B2B, SEO, agenci AI i automatyzacje. Zakres prac i koszty projektów.
 
 RACCOON SEO STUDIO • REALIZACJE
 
-Pokazujemy nie tylko gotową stronę, ale cały proces: od struktury i designu przez SEO i analitykę po automatyzację i rozwój projektu. Wszystkie te strony stworzyła nasza agencja Raccoon SEO Studio. Prowadzimy również ich blogi i tworzymy treści na strony.
+Nasze portfolio przedstawia rzeczywiste projekty cyfrowe dla firm w Polsce. Od stron lokalnych przedsiębiorstw po wielojęzyczne platformy serwisowe, katalogi produktów i projekty edukacyjne. Opisujemy wykonane prace, zastosowane technologie, początkowe koszty oraz warunki dalszej współpracy.
 
 ![Prezentacja projektu strony Laser Tech Service na komputerze i urządzeniu mobilnym.](https://raccoon-studio.com.ua/images/cases/laser-tech-service-portfolio.webp)
 

@@ -1,25 +1,35 @@
 # Raccoon SEO Studio
 
-Raccoon SEO Studio — вебстудія, що спеціалізується на розробці сайтів, технічному SEO, AI-автоматизації та інтеграції цифрових інструментів для бізнесу.
+Створення сайтів під ключ, SEO, GEO, AEO та AI-автоматизація для бізнесу в Польщі та Європі. Реальні кейси, прозорі ціни. Обговорімо ваш проєкт.
 
 Website: https://raccoon-studio.com.ua/
 
-Languages: Ukrainian, Polish, English.
+Languages: Українська, Polski, English.
 
-Основні напрямки:
+Service area: Wrocław, Poland, Ukraine, European Union.
 
-- Website Development
+- Web Development
 - Technical SEO
-- SEO Optimization
+- Local SEO
+- Generative Engine Optimization (GEO)
+- Answer Engine Optimization (AEO)
 - AI Automation
-- Business Process Automation
-- n8n Integrations
-- Website Performance Optimization
-- Analytics Integration
+- AI Agents
+- n8n Automation
+- Content Marketing
+- Website Maintenance
+- B2B Commerce
+- Lead Generation Automation
+
+## Services and contact
+
+- Українська · [Services](https://raccoon-studio.com.ua/#services) · [Contact](https://raccoon-studio.com.ua/#contacts)
+- Polski · [Services](https://raccoon-studio.com.ua/pl/#services) · [Contact](https://raccoon-studio.com.ua/pl/#contacts)
+- English · [Services](https://raccoon-studio.com.ua/en/#services) · [Contact](https://raccoon-studio.com.ua/en/#contacts)
 
 ## Pages / Сторінки / Strony
 
-- [uk — Створюємо сайти, які працюють на ваш бізнес](https://raccoon-studio.com.ua/) — [Markdown](https://raccoon-studio.com.ua/index.md)
+- [uk — Розробка сайтів, SEO та AI-автоматизація для бізнесу](https://raccoon-studio.com.ua/) — [Markdown](https://raccoon-studio.com.ua/index.md)
 - [uk — Блог SEO-Єнота](https://raccoon-studio.com.ua/blog/) — [Markdown](https://raccoon-studio.com.ua/blog/index.md)
 - [uk — 3 помилки SEO, через які сайт втрачає клієнтів із Google](https://raccoon-studio.com.ua/blog/3-pomylky-seo/) — [Markdown](https://raccoon-studio.com.ua/blog/3-pomylky-seo/index.md)
 - [uk — 5 лінивих SEO-методів, які реально можуть принести трафік](https://raccoon-studio.com.ua/blog/5-lazy-seo-techniques/) — [Markdown](https://raccoon-studio.com.ua/blog/5-lazy-seo-techniques/index.md)
@@ -41,8 +51,7 @@ Languages: Ukrainian, Polish, English.
 - [uk — Laser Tech Service: цифрова платформа технічного сервісу та експертна база знань](https://raccoon-studio.com.ua/cases/laser-tech-service.html) — [Markdown](https://raccoon-studio.com.ua/cases/laser-tech-service.md) — 25 000 PLN · 3 000 PLN/міс.
 - [uk — LTS Market: B2B-платформа продажу професійного обладнання](https://raccoon-studio.com.ua/cases/lts-market.html) — [Markdown](https://raccoon-studio.com.ua/cases/lts-market.md) — 20 000 PLN · 2 000 PLN/міс.
 - [uk — VELORA Studio: від сайту-візитки до автоматизованої системи залучення клієнтів](https://raccoon-studio.com.ua/cases/velora-studio.html) — [Markdown](https://raccoon-studio.com.ua/cases/velora-studio.md) — 4 000 PLN · 500 PLN/міс. · Перші три місяці супроводу надаються безкоштовно.
-- [uk — Проєкти, які ми перетворюємо на працюючі digital-рішення](https://raccoon-studio.com.ua/clients.html) — [Markdown](https://raccoon-studio.com.ua/clients.md)
-- [en — Websites that work for your business](https://raccoon-studio.com.ua/en/) — [Markdown](https://raccoon-studio.com.ua/en/index.md)
+- [en — Web Development, SEO and AI Automation for Business](https://raccoon-studio.com.ua/en/) — [Markdown](https://raccoon-studio.com.ua/en/index.md)
 - [en — SEO Raccoon's Blog](https://raccoon-studio.com.ua/en/blog/) — [Markdown](https://raccoon-studio.com.ua/en/blog/index.md)
 - [en — 3 SEO Mistakes That Cost Your Website Google Traffic and Customers](https://raccoon-studio.com.ua/en/blog/3-seo-mistakes/) — [Markdown](https://raccoon-studio.com.ua/en/blog/3-seo-mistakes/index.md)
 - [en — 5 Lazy SEO Techniques That Can Actually Bring More Traffic](https://raccoon-studio.com.ua/en/blog/5-lazy-seo-techniques/) — [Markdown](https://raccoon-studio.com.ua/en/blog/5-lazy-seo-techniques/index.md)
@@ -64,7 +73,8 @@ Languages: Ukrainian, Polish, English.
 - [en — Laser Tech Service: a digital service platform and expert knowledge base](https://raccoon-studio.com.ua/en/cases/laser-tech-service.html) — [Markdown](https://raccoon-studio.com.ua/en/cases/laser-tech-service.md) — PLN 25,000 · PLN 3,000/month
 - [en — LTS Market: a B2B platform for professional equipment sales](https://raccoon-studio.com.ua/en/cases/lts-market.html) — [Markdown](https://raccoon-studio.com.ua/en/cases/lts-market.md) — PLN 20,000 · PLN 2,000/month
 - [en — VELORA Studio: from a business website to an automated lead management system](https://raccoon-studio.com.ua/en/cases/velora-studio.html) — [Markdown](https://raccoon-studio.com.ua/en/cases/velora-studio.md) — PLN 4,000 · PLN 500/month · The first three months of support are free of charge.
-- [pl — Tworzymy strony, które wspierają Twój biznes](https://raccoon-studio.com.ua/pl/) — [Markdown](https://raccoon-studio.com.ua/pl/index.md)
+- [en — Raccoon SEO Studio Portfolio](https://raccoon-studio.com.ua/en/portfolio/) — [Markdown](https://raccoon-studio.com.ua/en/portfolio/index.md)
+- [pl — Tworzenie stron internetowych, SEO i automatyzacja AI](https://raccoon-studio.com.ua/pl/) — [Markdown](https://raccoon-studio.com.ua/pl/index.md)
 - [pl — Blog SEO Szopa](https://raccoon-studio.com.ua/pl/blog/) — [Markdown](https://raccoon-studio.com.ua/pl/blog/index.md)
 - [pl — 3 błędy SEO, przez które Twoja strona traci klientów z Google](https://raccoon-studio.com.ua/pl/blog/3-bledy-seo/) — [Markdown](https://raccoon-studio.com.ua/pl/blog/3-bledy-seo/index.md)
 - [pl — 5 leniwych sposobów na SEO, które naprawdę mogą zwiększyć ruch](https://raccoon-studio.com.ua/pl/blog/5-lazy-seo-techniques/) — [Markdown](https://raccoon-studio.com.ua/pl/blog/5-lazy-seo-techniques/index.md)
@@ -86,7 +96,8 @@ Languages: Ukrainian, Polish, English.
 - [pl — Laser Tech Service: cyfrowa platforma serwisowa i ekspercka baza wiedzy](https://raccoon-studio.com.ua/pl/cases/laser-tech-service.html) — [Markdown](https://raccoon-studio.com.ua/pl/cases/laser-tech-service.md) — 25 000 PLN · 3 000 PLN/mies.
 - [pl — LTS Market: platforma B2B sprzedaży profesjonalnych urządzeń](https://raccoon-studio.com.ua/pl/cases/lts-market.html) — [Markdown](https://raccoon-studio.com.ua/pl/cases/lts-market.md) — 20 000 PLN · 2 000 PLN/mies.
 - [pl — VELORA Studio: od strony wizytówki do zautomatyzowanego systemu pozyskiwania klientów](https://raccoon-studio.com.ua/pl/cases/velora-studio.html) — [Markdown](https://raccoon-studio.com.ua/pl/cases/velora-studio.md) — 4 000 PLN · 500 PLN/mies. · Pierwsze trzy miesiące obsługi są bezpłatne.
-- [pl — Projekty, które zamieniamy w działające rozwiązania digital](https://raccoon-studio.com.ua/pl/clients.html) — [Markdown](https://raccoon-studio.com.ua/pl/clients.md)
+- [pl — Realizacje Raccoon SEO Studio](https://raccoon-studio.com.ua/pl/portfolio/) — [Markdown](https://raccoon-studio.com.ua/pl/portfolio/index.md)
+- [uk — Реалізовані проєкти Raccoon SEO Studio](https://raccoon-studio.com.ua/portfolio/) — [Markdown](https://raccoon-studio.com.ua/portfolio/index.md)
 
 ## AI resources
 

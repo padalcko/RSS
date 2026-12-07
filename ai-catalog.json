@@ -9,76 +9,76 @@
   ],
   "services": [
     {
-      "name": "Web Development",
-      "description": "Розробка сучасних, швидких, адаптивних сайтів із продуманою структурою та зручним інтерфейсом.",
+      "name": "Розробка сайтів під ключ",
+      "description": "Розробляємо адаптивні сайти під ключ: від корпоративних сайтів і посадкових сторінок до багатомовних платформ, каталогів товарів та освітніх проєктів. Закладаємо технічну SEO-архітектуру, швидкодію та можливість подальшого розвитку вже на етапі створення сайту.",
       "language": "uk",
-      "url": "https://raccoon-studio.com.ua/#services"
+      "url": "https://raccoon-studio.com.ua/#web-development"
     },
     {
-      "name": "Technical SEO",
-      "description": "Технічна оптимізація, індексація, структура сторінок, метадані та покращення видимості у пошукових системах.",
+      "name": "Технічне SEO, GEO та AEO",
+      "description": "Оптимізуємо сайти для пошукових систем і пошукових сервісів на основі штучного інтелекту. Працюємо з індексацією, семантикою, локальним SEO, структурованими даними, внутрішньою перелінковкою та експертним контентом. Готуємо сайти до пошуку Google, AI Overviews, AI Mode та інших AI-систем без обіцянок гарантованих позицій або цитування.",
       "language": "uk",
-      "url": "https://raccoon-studio.com.ua/#services"
+      "url": "https://raccoon-studio.com.ua/#technical-seo"
     },
     {
-      "name": "AI & Automation",
-      "description": "Інтеграція AI-асистентів, автоматизація бізнес-процесів, форм заявок і комунікації з клієнтами.",
+      "name": "AI-агенти та автоматизація",
+      "description": "Створюємо AI-агентів та автоматизації на базі n8n, API й мовних моделей. Інтегруємо сайти з Telegram, Google Sheets, електронною поштою та іншими бізнес-інструментами. Автоматизуємо збір заявок, передавання даних, сповіщення, звітність і повторювані операції.",
       "language": "uk",
-      "url": "https://raccoon-studio.com.ua/#services"
+      "url": "https://raccoon-studio.com.ua/#ai-automation"
     },
     {
-      "name": "Performance & Support",
-      "description": "Оптимізація продуктивності, підтримка, розвиток та вдосконалення існуючих вебпроєктів.",
+      "name": "Супровід та розвиток сайтів",
+      "description": "Супроводжуємо сайти після запуску: розширюємо функціональність, створюємо нові сторінки, наповнюємо блоги та каталоги, покращуємо швидкодію, SEO й автоматизації. Вартість щомісячного супроводу залежить від масштабу проєкту та обсягу робіт.",
       "language": "uk",
-      "url": "https://raccoon-studio.com.ua/#services"
+      "url": "https://raccoon-studio.com.ua/#website-support"
     },
     {
-      "name": "Web Development",
-      "description": "Modern, fast and responsive websites with a thoughtful structure and an intuitive interface.",
+      "name": "Professional Web Development",
+      "description": "We develop responsive websites, from corporate websites and landing pages to multilingual platforms, product catalogues and educational projects. Technical SEO, performance and future scalability are built into the website from the development stage.",
       "language": "en",
-      "url": "https://raccoon-studio.com.ua/en/#services"
+      "url": "https://raccoon-studio.com.ua/en/#web-development"
     },
     {
-      "name": "Technical SEO",
-      "description": "Technical optimisation, indexing, page structure and metadata to improve search visibility.",
+      "name": "Technical SEO, GEO and AEO",
+      "description": "We optimise websites for search engines and AI-powered search systems. Our work covers indexing, semantic structure, local SEO, structured data, internal linking and expert content. We prepare websites for Google Search, AI Overviews, AI Mode and other AI systems without guaranteeing rankings or citations.",
       "language": "en",
-      "url": "https://raccoon-studio.com.ua/en/#services"
+      "url": "https://raccoon-studio.com.ua/en/#technical-seo"
     },
     {
-      "name": "AI & Automation",
-      "description": "AI assistant integration and automation of business processes, enquiry forms and customer communications.",
+      "name": "AI Agents and Automation",
+      "description": "We build AI agents and automations using n8n, APIs and language models. We integrate websites with Telegram, Google Sheets, email and other business tools. We automate lead collection, data transfers, notifications, reporting and repetitive operations.",
       "language": "en",
-      "url": "https://raccoon-studio.com.ua/en/#services"
+      "url": "https://raccoon-studio.com.ua/en/#ai-automation"
     },
     {
-      "name": "Performance & Support",
-      "description": "Performance optimisation, ongoing support and improvements to existing web projects.",
+      "name": "Website Maintenance and Development",
+      "description": "We provide ongoing website support after launch, including new functionality, additional pages, blog and catalogue content, performance improvements, SEO and automation. Monthly maintenance costs depend on project complexity and the scope of work.",
       "language": "en",
-      "url": "https://raccoon-studio.com.ua/en/#services"
+      "url": "https://raccoon-studio.com.ua/en/#website-support"
     },
     {
-      "name": "Web Development",
-      "description": "Tworzenie nowoczesnych, szybkich i responsywnych stron z przemyślaną strukturą oraz wygodnym interfejsem.",
+      "name": "Tworzenie stron internetowych",
+      "description": "Tworzymy responsywne strony internetowe: od stron firmowych i landing page po wielojęzyczne platformy, katalogi produktów i serwisy edukacyjne. Już na etapie projektowania dbamy o techniczne SEO, wydajność oraz możliwość dalszej rozbudowy.",
       "language": "pl",
-      "url": "https://raccoon-studio.com.ua/pl/#services"
+      "url": "https://raccoon-studio.com.ua/pl/#web-development"
     },
     {
-      "name": "Technical SEO",
-      "description": "Optymalizacja techniczna, indeksowanie, struktura stron i metadane wspierające widoczność w wyszukiwarkach.",
+      "name": "SEO techniczne, GEO i AEO",
+      "description": "Optymalizujemy strony internetowe pod kątem wyszukiwarek oraz systemów wyszukiwania wykorzystujących sztuczną inteligencję. Pracujemy nad indeksacją, semantyką, lokalnym SEO, danymi strukturalnymi, linkowaniem wewnętrznym i eksperckimi treściami. Przygotowujemy serwisy do wyszukiwania Google, AI Overviews, AI Mode oraz innych systemów AI, bez gwarantowania pozycji lub cytowania.",
       "language": "pl",
-      "url": "https://raccoon-studio.com.ua/pl/#services"
+      "url": "https://raccoon-studio.com.ua/pl/#technical-seo"
     },
     {
-      "name": "AI & Automation",
-      "description": "Integracja asystentów AI oraz automatyzacja procesów biznesowych, formularzy i komunikacji z klientami.",
+      "name": "Agenci AI i automatyzacja",
+      "description": "Tworzymy agentów AI i automatyzacje z wykorzystaniem n8n, API oraz modeli językowych. Integrujemy strony internetowe z Telegramem, Google Sheets, pocztą elektroniczną i innymi narzędziami biznesowymi. Automatyzujemy zbieranie zgłoszeń, przekazywanie danych, powiadomienia, raportowanie i powtarzalne zadania.",
       "language": "pl",
-      "url": "https://raccoon-studio.com.ua/pl/#services"
+      "url": "https://raccoon-studio.com.ua/pl/#ai-automation"
     },
     {
-      "name": "Performance & Support",
-      "description": "Optymalizacja wydajności, wsparcie i dalszy rozwój istniejących projektów internetowych.",
+      "name": "Opieka i rozwój stron internetowych",
+      "description": "Zapewniamy opiekę nad stronami po ich uruchomieniu. Rozwijamy funkcjonalności, tworzymy nowe podstrony, uzupełniamy blogi i katalogi, poprawiamy wydajność, SEO oraz automatyzacje. Koszt miesięcznej obsługi zależy od skali projektu i zakresu prac.",
       "language": "pl",
-      "url": "https://raccoon-studio.com.ua/pl/#services"
+      "url": "https://raccoon-studio.com.ua/pl/#website-support"
     }
   ],
   "articles": [
@@ -87,105 +87,242 @@
       "description": "Чому сайт не отримує клієнтів із Google? Розбираємо три поширені SEO-помилки: неправильні ключові слова, конкуренцію сторінок і проблеми зі структурою.",
       "language": "uk",
       "url": "https://raccoon-studio.com.ua/blog/3-pomylky-seo/",
-      "markdown": "https://raccoon-studio.com.ua/blog/3-pomylky-seo/index.md"
+      "markdown": "https://raccoon-studio.com.ua/blog/3-pomylky-seo/index.md",
+      "author": {
+        "@type": "Person",
+        "name": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer / SEO Engineer",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/three-seo-mistakes-raccoon-studio.webp"
     },
     {
       "name": "5 лінивих SEO-методів, які реально можуть принести трафік",
       "description": "П'ять практичних SEO-методів, які допоможуть знайти можливості зростання трафіку без зайвих витрат. Пояснюємо просто, з прикладами.",
       "language": "uk",
       "url": "https://raccoon-studio.com.ua/blog/5-lazy-seo-techniques/",
-      "markdown": "https://raccoon-studio.com.ua/blog/5-lazy-seo-techniques/index.md"
+      "markdown": "https://raccoon-studio.com.ua/blog/5-lazy-seo-techniques/index.md",
+      "author": {
+        "@type": "Person",
+        "name": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer / SEO Engineer",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/5-lazy-seo-techniques-uk.webp"
     },
     {
       "name": "Black Friday 2026: AI знаходить, порівнює та купує. Але чи готова до цього людина?",
       "description": "Як AI-агенти шукають товари, порівнюють ціни та оформлюють покупки. Результати Black Friday 2026 і розвиток Agentic Commerce.",
       "language": "uk",
       "url": "https://raccoon-studio.com.ua/blog/black-friday-2026-ai-agenty-pokupky/",
-      "markdown": "https://raccoon-studio.com.ua/blog/black-friday-2026-ai-agenty-pokupky/index.md"
+      "markdown": "https://raccoon-studio.com.ua/blog/black-friday-2026-ai-agenty-pokupky/index.md",
+      "author": {
+        "@type": "Person",
+        "name": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer / SEO Engineer",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/black-friday-2026-agentic-commerce.webp"
     },
     {
       "name": "GEO-просування у 2026 році. Як зробити так, щоб ChatGPT і Google AI помітили ваш бізнес?",
       "description": "Як працює GEO-просування у 2026 році? Дізнайтеся, як підвищувати видимість бізнесу в ChatGPT, Google AI та Perplexity в Україні та Європі.",
       "language": "uk",
       "url": "https://raccoon-studio.com.ua/blog/geo-prosuvannia-chatgpt-google-ai/",
-      "markdown": "https://raccoon-studio.com.ua/blog/geo-prosuvannia-chatgpt-google-ai/index.md"
+      "markdown": "https://raccoon-studio.com.ua/blog/geo-prosuvannia-chatgpt-google-ai/index.md",
+      "author": {
+        "@type": "Organization",
+        "@id": "https://raccoon-studio.com.ua/#organization",
+        "name": "Raccoon SEO Studio",
+        "url": "https://raccoon-studio.com.ua/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://raccoon-studio.com.ua/images/brand/raccoon-icon-512.png"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/geo-raccoon-studio.png"
     },
     {
       "name": "Куди рухається SEO у 2027 році і чи є майбутнє у звичайних сайтів?",
       "description": "Авторські роздуми про майбутнє SEO у 2027 році, автоматизацію контенту в n8n, розвиток штучного інтелекту та перспективи сайтів малого бізнесу.",
       "language": "uk",
       "url": "https://raccoon-studio.com.ua/blog/maibutnie-seo-2027/",
-      "markdown": "https://raccoon-studio.com.ua/blog/maibutnie-seo-2027/index.md"
+      "markdown": "https://raccoon-studio.com.ua/blog/maibutnie-seo-2027/index.md",
+      "author": {
+        "@type": "Person",
+        "name": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer / SEO Engineer",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/seo-future-2027.webp"
     },
     {
       "name": "Мультирегіональне SEO: як просувати сайт в Україні, Польщі та Європі",
       "description": "Як просувати сайт у кількох містах і країнах? Розбираємо локальне SEO, структуру регіональних сторінок, Google Business Profile та hreflang.",
       "language": "uk",
       "url": "https://raccoon-studio.com.ua/blog/multirehionalne-seo/",
-      "markdown": "https://raccoon-studio.com.ua/blog/multirehionalne-seo/index.md"
+      "markdown": "https://raccoon-studio.com.ua/blog/multirehionalne-seo/index.md",
+      "author": {
+        "@type": "Person",
+        "name": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer / SEO Engineer",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/multi-regional-seo-raccoon-studio.webp"
     },
     {
       "name": "n8n: як автоматизувати бізнес-процеси без зайвої рутини",
       "description": "Що таке n8n і як автоматизувати заявки, Telegram, Google Sheets, SEO-звіти та AI-агентів. Практичний погляд на автоматизацію малого бізнесу.",
       "language": "uk",
       "url": "https://raccoon-studio.com.ua/blog/n8n-avtomatyzatsiia-biznesu/",
-      "markdown": "https://raccoon-studio.com.ua/blog/n8n-avtomatyzatsiia-biznesu/index.md"
+      "markdown": "https://raccoon-studio.com.ua/blog/n8n-avtomatyzatsiia-biznesu/index.md",
+      "author": {
+        "@type": "Person",
+        "name": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer / SEO Engineer",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/n8n-business-automation-raccoon-studio.webp"
     },
     {
       "name": "Накрутка факторів поведінки користувача: як бізнес платить за ботів замість реальних клієнтів",
       "description": "Як накрутка факторів поведінки користувача спотворює аналітику, створює ризики для SEO та дозволяє підрядникам обманювати бізнес.",
       "language": "uk",
       "url": "https://raccoon-studio.com.ua/blog/nakrutka-faktoriv-povedinky-korystuvacha/",
-      "markdown": "https://raccoon-studio.com.ua/blog/nakrutka-faktoriv-povedinky-korystuvacha/index.md"
+      "markdown": "https://raccoon-studio.com.ua/blog/nakrutka-faktoriv-povedinky-korystuvacha/index.md",
+      "author": {
+        "@type": "Person",
+        "name": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer / SEO Engineer",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/user-behavior-manipulation.webp"
     },
     {
       "name": "Накрутка SEO-трафіку: як недобросовісні підрядники створюють ілюзію успіху",
       "description": "Як розпізнати фальшивий SEO-трафік, підроблені заявки та маніпуляції зі статистикою. Практична перевірка через GA4 і Google Search Console.",
       "language": "uk",
       "url": "https://raccoon-studio.com.ua/blog/nakrutka-seo-trafiku/",
-      "markdown": "https://raccoon-studio.com.ua/blog/nakrutka-seo-trafiku/index.md"
+      "markdown": "https://raccoon-studio.com.ua/blog/nakrutka-seo-trafiku/index.md",
+      "author": {
+        "@type": "Person",
+        "name": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer / SEO Engineer",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/raccoon-seo-fake-traffic-detection.webp"
     },
     {
       "name": "Семантичне SEO у 2026–2027 роках: чому ключових слів більше недостатньо для просування бізнесу",
       "description": "Як працює семантичне SEO у 2027 році: сутності, тематичні кластери, Topical Authority, GEO, AEO та AI-агенти для розвитку бізнесу.",
       "language": "uk",
       "url": "https://raccoon-studio.com.ua/blog/semantychne-seo-sutnosti-topical-authority/",
-      "markdown": "https://raccoon-studio.com.ua/blog/semantychne-seo-sutnosti-topical-authority/index.md"
+      "markdown": "https://raccoon-studio.com.ua/blog/semantychne-seo-sutnosti-topical-authority/index.md",
+      "author": {
+        "@type": "Person",
+        "name": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer / SEO Engineer",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/semantic-seo-entities-topical-authority.webp"
     },
     {
       "name": "SEO у 2026 році: як залучати клієнтів із Google та штучного інтелекту",
       "description": "Як SEO змінюється у 2026 році. Дослідження AI Overviews, генеративний пошук, GEO, тематичні кластери та практичні рекомендації для бізнесу.",
       "language": "uk",
       "url": "https://raccoon-studio.com.ua/blog/seo-2026-google-ai-search/",
-      "markdown": "https://raccoon-studio.com.ua/blog/seo-2026-google-ai-search/index.md"
+      "markdown": "https://raccoon-studio.com.ua/blog/seo-2026-google-ai-search/index.md",
+      "author": {
+        "@type": "Person",
+        "name": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer / SEO Engineer",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/seo-2026-google-ai-search.webp"
     },
     {
       "name": "Три правила SEO, які я не раджу порушувати",
       "description": "Чому не варто бездумно змінювати URL, переробляти успішні сторінки та копіювати конкурентів. Три практичні правила технічного SEO.",
       "language": "uk",
       "url": "https://raccoon-studio.com.ua/blog/try-pravyla-seo/",
-      "markdown": "https://raccoon-studio.com.ua/blog/try-pravyla-seo/index.md"
+      "markdown": "https://raccoon-studio.com.ua/blog/try-pravyla-seo/index.md",
+      "author": {
+        "@type": "Person",
+        "name": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer / SEO Engineer",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/three-seo-rules-raccoon-studio.png"
     },
     {
       "name": "Анатомія AI-агента: як насправді працюють агенти штучного інтелекту",
       "description": "Як працюють AI-агенти, з чого вони складаються, чому помиляються та як автоматизують бізнес. Пояснення від розробника простими словами.",
       "language": "uk",
       "url": "https://raccoon-studio.com.ua/blog/yak-pratsiuiut-ai-ahenty/",
-      "markdown": "https://raccoon-studio.com.ua/blog/yak-pratsiuiut-ai-ahenty/index.md"
+      "markdown": "https://raccoon-studio.com.ua/blog/yak-pratsiuiut-ai-ahenty/index.md",
+      "author": {
+        "@type": "Person",
+        "name": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer / SEO Engineer",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/how-ai-agents-work-cover.webp"
     },
     {
       "name": "Як створити власного AI-агента на n8n і позбутися щоденної рутини",
       "description": "Дізнайтеся, як створити AI-агента в n8n без складного програмування. Покрокова інструкція, приклади автоматизації та поради для початківців.",
       "language": "uk",
       "url": "https://raccoon-studio.com.ua/blog/yak-stvoryty-ai-agenta-n8n/",
-      "markdown": "https://raccoon-studio.com.ua/blog/yak-stvoryty-ai-agenta-n8n/index.md"
+      "markdown": "https://raccoon-studio.com.ua/blog/yak-stvoryty-ai-agenta-n8n/index.md",
+      "author": {
+        "@type": "Person",
+        "name": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer / SEO Engineer",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/n8n-ai-agent-automation-2026.webp"
     },
     {
       "name": "Запуск нового сайту: чому SEO потрібно продумати ще до публікації",
       "description": "Чому новий сайт може місяцями не отримувати трафіку з Google? Розбираємо технічні помилки, індексацію, контент і правильний старт SEO.",
       "language": "uk",
       "url": "https://raccoon-studio.com.ua/blog/zapusk-novoho-saitu-seo/",
-      "markdown": "https://raccoon-studio.com.ua/blog/zapusk-novoho-saitu-seo/index.md"
+      "markdown": "https://raccoon-studio.com.ua/blog/zapusk-novoho-saitu-seo/index.md",
+      "author": {
+        "@type": "Person",
+        "name": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer / SEO Engineer",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/website-launch.png"
     },
     {
       "name": "Expres Polish: від сайту мовної школи до цифрової освітньої платформи",
@@ -193,7 +330,18 @@
       "language": "uk",
       "url": "https://raccoon-studio.com.ua/cases/expres-polish.html",
       "markdown": "https://raccoon-studio.com.ua/cases/expres-polish.md",
-      "pricing": "Початкова вартість проєкту становила 10 000 PLN. Постійний супровід коштує 1 500 PLN на місяць і включає розвиток освітньої платформи, створення контенту, SEO, GEO, AEO, підтримку AI-агентів, автоматизацій n8n та системи збору заявок."
+      "pricing": "Початкова вартість проєкту становила 10 000 PLN. Постійний супровід коштує 1 500 PLN на місяць і включає розвиток освітньої платформи, створення контенту, SEO, GEO, AEO, підтримку AI-агентів, автоматизацій n8n та системи збору заявок.",
+      "author": {
+        "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
+        "name": "Олександр Падалко",
+        "alternateName": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer & AI Automator",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/cases/expres-polish-portfolio.webp"
     },
     {
       "name": "Gloss Garage: цифрове портфоліо та локальне просування PDR-сервісу",
@@ -201,7 +349,18 @@
       "language": "uk",
       "url": "https://raccoon-studio.com.ua/cases/gloss-garage.html",
       "markdown": "https://raccoon-studio.com.ua/cases/gloss-garage.md",
-      "pricing": "Початкова вартість проєкту становила 4 000 PLN. Перші три місяці супроводу надаються безкоштовно. Починаючи з четвертого місяця, вартість супроводу становить 500 PLN на місяць. Супровід включає технічну підтримку, наповнення портфоліо, розвиток контенту та пошукову оптимізацію."
+      "pricing": "Початкова вартість проєкту становила 4 000 PLN. Перші три місяці супроводу надаються безкоштовно. Починаючи з четвертого місяця, вартість супроводу становить 500 PLN на місяць. Супровід включає технічну підтримку, наповнення портфоліо, розвиток контенту та пошукову оптимізацію.",
+      "author": {
+        "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
+        "name": "Олександр Падалко",
+        "alternateName": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer & AI Automator",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/cases/gloss-garage-portfolio.webp"
     },
     {
       "name": "Laser Tech Service: цифрова платформа технічного сервісу та експертна база знань",
@@ -209,7 +368,18 @@
       "language": "uk",
       "url": "https://raccoon-studio.com.ua/cases/laser-tech-service.html",
       "markdown": "https://raccoon-studio.com.ua/cases/laser-tech-service.md",
-      "pricing": "Початкова вартість реалізації проєкту становила 25 000 PLN. Постійний супровід коштує 3 000 PLN на місяць та охоплює створення контенту, ведення блогу, публікацію ремонтів, SEO, GEO, AEO, технічну підтримку й розширення функціональності сайту."
+      "pricing": "Початкова вартість реалізації проєкту становила 25 000 PLN. Постійний супровід коштує 3 000 PLN на місяць та охоплює створення контенту, ведення блогу, публікацію ремонтів, SEO, GEO, AEO, технічну підтримку й розширення функціональності сайту.",
+      "author": {
+        "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
+        "name": "Олександр Падалко",
+        "alternateName": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer & AI Automator",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/cases/laser-tech-service-portfolio.webp"
     },
     {
       "name": "LTS Market: B2B-платформа продажу професійного обладнання",
@@ -217,7 +387,18 @@
       "language": "uk",
       "url": "https://raccoon-studio.com.ua/cases/lts-market.html",
       "markdown": "https://raccoon-studio.com.ua/cases/lts-market.md",
-      "pricing": "Початкова вартість проєкту становила 20 000 PLN. Постійний супровід коштує 2 000 PLN на місяць. Він включає наповнення товарного каталогу та блогу, SEO, GEO, AEO, технічний розвиток платформи й супровід сайтів клієнтів у межах партнерської співпраці."
+      "pricing": "Початкова вартість проєкту становила 20 000 PLN. Постійний супровід коштує 2 000 PLN на місяць. Він включає наповнення товарного каталогу та блогу, SEO, GEO, AEO, технічний розвиток платформи й супровід сайтів клієнтів у межах партнерської співпраці.",
+      "author": {
+        "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
+        "name": "Олександр Падалко",
+        "alternateName": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer & AI Automator",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/cases/lts-market-portfolio.webp"
     },
     {
       "name": "VELORA Studio: від сайту-візитки до автоматизованої системи залучення клієнтів",
@@ -225,112 +406,260 @@
       "language": "uk",
       "url": "https://raccoon-studio.com.ua/cases/velora-studio.html",
       "markdown": "https://raccoon-studio.com.ua/cases/velora-studio.md",
-      "pricing": "Початкова вартість проєкту становила 4 000 PLN. Перші три місяці супроводу надаються безкоштовно. Починаючи з четвертого місяця, вартість супроводу становить 500 PLN на місяць. Подальша співпраця включає технічну підтримку, розвиток експертного блогу, SEO, GEO, AEO та підтримку впроваджених автоматизацій."
+      "pricing": "Початкова вартість проєкту становила 4 000 PLN. Перші три місяці супроводу надаються безкоштовно. Починаючи з четвертого місяця, вартість супроводу становить 500 PLN на місяць. Подальша співпраця включає технічну підтримку, розвиток експертного блогу, SEO, GEO, AEO та підтримку впроваджених автоматизацій.",
+      "author": {
+        "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
+        "name": "Олександр Падалко",
+        "alternateName": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer & AI Automator",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/cases/velora-studio-portfolio.webp"
     },
     {
       "name": "3 SEO Mistakes That Cost Your Website Google Traffic and Customers",
       "description": "Your website is indexed but not attracting customers? Discover three common SEO mistakes involving keywords, competing pages, and unclear content.",
       "language": "en",
       "url": "https://raccoon-studio.com.ua/en/blog/3-seo-mistakes/",
-      "markdown": "https://raccoon-studio.com.ua/en/blog/3-seo-mistakes/index.md"
+      "markdown": "https://raccoon-studio.com.ua/en/blog/3-seo-mistakes/index.md",
+      "author": {
+        "@type": "Person",
+        "name": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer / SEO Engineer",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/three-seo-mistakes-raccoon-studio.webp"
     },
     {
       "name": "5 Lazy SEO Techniques That Can Actually Bring More Traffic",
       "description": "Before spending more on SEO, check what your website already has. Five practical ways to improve search visibility without unnecessary work.",
       "language": "en",
       "url": "https://raccoon-studio.com.ua/en/blog/5-lazy-seo-techniques/",
-      "markdown": "https://raccoon-studio.com.ua/en/blog/5-lazy-seo-techniques/index.md"
+      "markdown": "https://raccoon-studio.com.ua/en/blog/5-lazy-seo-techniques/index.md",
+      "author": {
+        "@type": "Person",
+        "name": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer / SEO Engineer",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/5-lazy-seo-techniques-uk.webp"
     },
     {
       "name": "Black Friday 2026: AI Finds, Compares and Buys. Are Consumers Ready?",
       "description": "How AI shopping agents find products, compare prices and complete purchases. Black Friday 2026 results and the rise of agentic commerce.",
       "language": "en",
       "url": "https://raccoon-studio.com.ua/en/blog/black-friday-2026-ai-shopping-agents/",
-      "markdown": "https://raccoon-studio.com.ua/en/blog/black-friday-2026-ai-shopping-agents/index.md"
+      "markdown": "https://raccoon-studio.com.ua/en/blog/black-friday-2026-ai-shopping-agents/index.md",
+      "author": {
+        "@type": "Person",
+        "name": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer / SEO Engineer",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/black-friday-2026-agentic-commerce.webp"
     },
     {
       "name": "Fake SEO Traffic: How Dishonest Agencies Create the Illusion of Success",
       "description": "Learn how fake SEO traffic and fabricated leads can mislead business owners, and how to investigate suspicious results using GA4 and Search Console.",
       "language": "en",
       "url": "https://raccoon-studio.com.ua/en/blog/fake-seo-traffic/",
-      "markdown": "https://raccoon-studio.com.ua/en/blog/fake-seo-traffic/index.md"
+      "markdown": "https://raccoon-studio.com.ua/en/blog/fake-seo-traffic/index.md",
+      "author": {
+        "@type": "Person",
+        "name": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer / SEO Engineer",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/raccoon-seo-fake-traffic-detection.webp"
     },
     {
       "name": "Where is SEO heading in 2027, and do ordinary websites have a future?",
       "description": "Personal reflections on the future of SEO in 2027, content automation with n8n, artificial intelligence and the prospects for small business websites.",
       "language": "en",
       "url": "https://raccoon-studio.com.ua/en/blog/future-of-seo-2027/",
-      "markdown": "https://raccoon-studio.com.ua/en/blog/future-of-seo-2027/index.md"
+      "markdown": "https://raccoon-studio.com.ua/en/blog/future-of-seo-2027/index.md",
+      "author": {
+        "@type": "Person",
+        "name": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer / SEO Engineer",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/seo-future-2027.webp"
     },
     {
       "name": "GEO in Europe: How to Make Your Business Visible in ChatGPT and Google AI",
       "description": "Learn how GEO optimization works in Europe in 2026. Improve your business visibility in ChatGPT, Google AI and Perplexity with practical SEO strategies.",
       "language": "en",
       "url": "https://raccoon-studio.com.ua/en/blog/geo-optimization-europe-ai-search/",
-      "markdown": "https://raccoon-studio.com.ua/en/blog/geo-optimization-europe-ai-search/index.md"
+      "markdown": "https://raccoon-studio.com.ua/en/blog/geo-optimization-europe-ai-search/index.md",
+      "author": {
+        "@type": "Organization",
+        "@id": "https://raccoon-studio.com.ua/#organization",
+        "name": "Raccoon SEO Studio",
+        "url": "https://raccoon-studio.com.ua/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://raccoon-studio.com.ua/images/brand/raccoon-icon-512.png"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/geo-raccoon-studio.png"
     },
     {
       "name": "Anatomy of an AI Agent: How AI Agents Really Work",
       "description": "Learn how AI agents work, what they are made of, why they make mistakes and how they automate business tasks. Explained by a developer in plain language.",
       "language": "en",
       "url": "https://raccoon-studio.com.ua/en/blog/how-ai-agents-work/",
-      "markdown": "https://raccoon-studio.com.ua/en/blog/how-ai-agents-work/index.md"
+      "markdown": "https://raccoon-studio.com.ua/en/blog/how-ai-agents-work/index.md",
+      "author": {
+        "@type": "Person",
+        "name": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer / SEO Engineer",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/how-ai-agents-work-cover.webp"
     },
     {
       "name": "How to Build Your Own AI Agent with n8n and Automate Everyday Tasks",
       "description": "Learn how to build an AI agent with n8n. Follow a beginner-friendly tutorial with practical automation examples and setup instructions.",
       "language": "en",
       "url": "https://raccoon-studio.com.ua/en/blog/how-to-build-ai-agent-n8n/",
-      "markdown": "https://raccoon-studio.com.ua/en/blog/how-to-build-ai-agent-n8n/index.md"
+      "markdown": "https://raccoon-studio.com.ua/en/blog/how-to-build-ai-agent-n8n/index.md",
+      "author": {
+        "@type": "Person",
+        "name": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer / SEO Engineer",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/n8n-ai-agent-automation-2026.webp"
     },
     {
       "name": "Multi-Regional SEO: How to Grow Across European Markets",
       "description": "Learn how to expand SEO across European cities and countries using regional landing pages, Google Business Profile, hreflang and a practical site structure.",
       "language": "en",
       "url": "https://raccoon-studio.com.ua/en/blog/multi-regional-seo/",
-      "markdown": "https://raccoon-studio.com.ua/en/blog/multi-regional-seo/index.md"
+      "markdown": "https://raccoon-studio.com.ua/en/blog/multi-regional-seo/index.md",
+      "author": {
+        "@type": "Person",
+        "name": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer / SEO Engineer",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/multi-regional-seo-raccoon-studio.webp"
     },
     {
       "name": "n8n: How to Automate Business Workflows and Reduce Repetitive Work",
       "description": "Learn how n8n connects website forms, Telegram, Google Sheets, SEO reporting, AI agents and monitoring into practical business workflows.",
       "language": "en",
       "url": "https://raccoon-studio.com.ua/en/blog/n8n-business-automation/",
-      "markdown": "https://raccoon-studio.com.ua/en/blog/n8n-business-automation/index.md"
+      "markdown": "https://raccoon-studio.com.ua/en/blog/n8n-business-automation/index.md",
+      "author": {
+        "@type": "Person",
+        "name": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer / SEO Engineer",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/n8n-business-automation-raccoon-studio.webp"
     },
     {
       "name": "Launching a New Website: Why SEO Should Start Before Publication",
       "description": "Why do some new websites struggle to attract Google traffic? Learn how technical SEO, indexing, content and site structure affect a new launch.",
       "language": "en",
       "url": "https://raccoon-studio.com.ua/en/blog/new-website-seo-launch/",
-      "markdown": "https://raccoon-studio.com.ua/en/blog/new-website-seo-launch/index.md"
+      "markdown": "https://raccoon-studio.com.ua/en/blog/new-website-seo-launch/index.md",
+      "author": {
+        "@type": "Person",
+        "name": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer / SEO Engineer",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/website-launch.png"
     },
     {
       "name": "Semantic SEO in 2026–2027: Why Keywords Alone Are No Longer Enough for Business Visibility",
       "description": "Explore semantic SEO in 2027, including entities, topical clusters, Topical Authority, GEO, AEO and AI agents for business visibility.",
       "language": "en",
       "url": "https://raccoon-studio.com.ua/en/blog/semantic-seo-entities-topical-authority/",
-      "markdown": "https://raccoon-studio.com.ua/en/blog/semantic-seo-entities-topical-authority/index.md"
+      "markdown": "https://raccoon-studio.com.ua/en/blog/semantic-seo-entities-topical-authority/index.md",
+      "author": {
+        "@type": "Person",
+        "name": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer / SEO Engineer",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/semantic-seo-entities-topical-authority.webp"
     },
     {
       "name": "SEO in 2026: How to Attract Customers Through Google and AI Search",
       "description": "Explore how SEO is changing in 2026, including AI Overviews research, generative search, GEO, topic clusters and practical strategies for businesses.",
       "language": "en",
       "url": "https://raccoon-studio.com.ua/en/blog/seo-2026-google-ai-search/",
-      "markdown": "https://raccoon-studio.com.ua/en/blog/seo-2026-google-ai-search/index.md"
+      "markdown": "https://raccoon-studio.com.ua/en/blog/seo-2026-google-ai-search/index.md",
+      "author": {
+        "@type": "Person",
+        "name": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer / SEO Engineer",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/seo-2026-google-ai-search.webp"
     },
     {
       "name": "Three SEO Rules I Would Not Ignore",
       "description": "Changing URLs, rewriting successful pages and copying competitors can damage organic visibility. Three practical rules for safer SEO decisions.",
       "language": "en",
       "url": "https://raccoon-studio.com.ua/en/blog/three-seo-rules/",
-      "markdown": "https://raccoon-studio.com.ua/en/blog/three-seo-rules/index.md"
+      "markdown": "https://raccoon-studio.com.ua/en/blog/three-seo-rules/index.md",
+      "author": {
+        "@type": "Person",
+        "name": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer / SEO Engineer",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/three-seo-rules-raccoon-studio.png"
     },
     {
       "name": "User Behavior Manipulation in SEO: Why Businesses Pay for Bots Instead of Real Customers",
       "description": "Learn how artificial traffic and user behavior manipulation distort analytics, create SEO risks and mislead business owners.",
       "language": "en",
       "url": "https://raccoon-studio.com.ua/en/blog/user-behavior-manipulation/",
-      "markdown": "https://raccoon-studio.com.ua/en/blog/user-behavior-manipulation/index.md"
+      "markdown": "https://raccoon-studio.com.ua/en/blog/user-behavior-manipulation/index.md",
+      "author": {
+        "@type": "Person",
+        "name": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer / SEO Engineer",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/user-behavior-manipulation.webp"
     },
     {
       "name": "Expres Polish: from a language school website to a digital education platform",
@@ -338,7 +667,18 @@
       "language": "en",
       "url": "https://raccoon-studio.com.ua/en/cases/expres-polish.html",
       "markdown": "https://raccoon-studio.com.ua/en/cases/expres-polish.md",
-      "pricing": "The initial project cost was PLN 10,000. Ongoing support costs PLN 1,500 per month and includes education platform development, content creation, SEO, GEO, AEO, AI agent maintenance, n8n automations and lead collection systems."
+      "pricing": "The initial project cost was PLN 10,000. Ongoing support costs PLN 1,500 per month and includes education platform development, content creation, SEO, GEO, AEO, AI agent maintenance, n8n automations and lead collection systems.",
+      "author": {
+        "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
+        "name": "Олександр Падалко",
+        "alternateName": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer & AI Automator",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/cases/expres-polish-portfolio.webp"
     },
     {
       "name": "Gloss Garage: a digital portfolio and local SEO for a PDR service",
@@ -346,7 +686,18 @@
       "language": "en",
       "url": "https://raccoon-studio.com.ua/en/cases/gloss-garage.html",
       "markdown": "https://raccoon-studio.com.ua/en/cases/gloss-garage.md",
-      "pricing": "The initial project cost was PLN 4,000. The first three months of support are free of charge. From the fourth month, ongoing support costs PLN 500 per month. Support includes technical maintenance, portfolio updates, content development and search optimisation."
+      "pricing": "The initial project cost was PLN 4,000. The first three months of support are free of charge. From the fourth month, ongoing support costs PLN 500 per month. Support includes technical maintenance, portfolio updates, content development and search optimisation.",
+      "author": {
+        "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
+        "name": "Олександр Падалко",
+        "alternateName": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer & AI Automator",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/cases/gloss-garage-portfolio.webp"
     },
     {
       "name": "Laser Tech Service: a digital service platform and expert knowledge base",
@@ -354,7 +705,18 @@
       "language": "en",
       "url": "https://raccoon-studio.com.ua/en/cases/laser-tech-service.html",
       "markdown": "https://raccoon-studio.com.ua/en/cases/laser-tech-service.md",
-      "pricing": "The initial project cost was PLN 25,000. Ongoing support costs PLN 3,000 per month and includes content creation, blog management, repair case studies, SEO, GEO, AEO, technical maintenance and website expansion."
+      "pricing": "The initial project cost was PLN 25,000. Ongoing support costs PLN 3,000 per month and includes content creation, blog management, repair case studies, SEO, GEO, AEO, technical maintenance and website expansion.",
+      "author": {
+        "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
+        "name": "Олександр Падалко",
+        "alternateName": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer & AI Automator",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/cases/laser-tech-service-portfolio.webp"
     },
     {
       "name": "LTS Market: a B2B platform for professional equipment sales",
@@ -362,7 +724,18 @@
       "language": "en",
       "url": "https://raccoon-studio.com.ua/en/cases/lts-market.html",
       "markdown": "https://raccoon-studio.com.ua/en/cases/lts-market.md",
-      "pricing": "The initial project cost was PLN 20,000. Ongoing support costs PLN 2,000 per month and includes product catalogue management, blog content, SEO, GEO, AEO, technical development and website support for customers within the partner cooperation framework."
+      "pricing": "The initial project cost was PLN 20,000. Ongoing support costs PLN 2,000 per month and includes product catalogue management, blog content, SEO, GEO, AEO, technical development and website support for customers within the partner cooperation framework.",
+      "author": {
+        "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
+        "name": "Олександр Падалко",
+        "alternateName": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer & AI Automator",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/cases/lts-market-portfolio.webp"
     },
     {
       "name": "VELORA Studio: from a business website to an automated lead management system",
@@ -370,112 +743,260 @@
       "language": "en",
       "url": "https://raccoon-studio.com.ua/en/cases/velora-studio.html",
       "markdown": "https://raccoon-studio.com.ua/en/cases/velora-studio.md",
-      "pricing": "The initial project cost was PLN 4,000. The first three months of support are free of charge. From the fourth month, ongoing support costs PLN 500 per month. Continued cooperation includes technical maintenance, expert blog development, SEO, GEO, AEO and maintenance of the implemented automations."
+      "pricing": "The initial project cost was PLN 4,000. The first three months of support are free of charge. From the fourth month, ongoing support costs PLN 500 per month. Continued cooperation includes technical maintenance, expert blog development, SEO, GEO, AEO and maintenance of the implemented automations.",
+      "author": {
+        "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
+        "name": "Олександр Падалко",
+        "alternateName": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer & AI Automator",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/cases/velora-studio-portfolio.webp"
     },
     {
       "name": "3 błędy SEO, przez które Twoja strona traci klientów z Google",
       "description": "Twoja strona jest w Google, ale nie zdobywa klientów? Poznaj 3 częste błędy SEO dotyczące słów kluczowych, konkurujących podstron i treści.",
       "language": "pl",
       "url": "https://raccoon-studio.com.ua/pl/blog/3-bledy-seo/",
-      "markdown": "https://raccoon-studio.com.ua/pl/blog/3-bledy-seo/index.md"
+      "markdown": "https://raccoon-studio.com.ua/pl/blog/3-bledy-seo/index.md",
+      "author": {
+        "@type": "Person",
+        "name": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer / SEO Engineer",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/three-seo-mistakes-raccoon-studio.webp"
     },
     {
       "name": "5 leniwych sposobów na SEO, które naprawdę mogą zwiększyć ruch",
       "description": "Nie zawsze trzeba inwestować w nowe treści i kosztowne kampanie. Poznaj 5 praktycznych sposobów na poprawę widoczności strony w Google.",
       "language": "pl",
       "url": "https://raccoon-studio.com.ua/pl/blog/5-lazy-seo-techniques/",
-      "markdown": "https://raccoon-studio.com.ua/pl/blog/5-lazy-seo-techniques/index.md"
+      "markdown": "https://raccoon-studio.com.ua/pl/blog/5-lazy-seo-techniques/index.md",
+      "author": {
+        "@type": "Person",
+        "name": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer / SEO Engineer",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/5-lazy-seo-techniques-uk.webp"
     },
     {
       "name": "n8n: jak automatyzować procesy biznesowe i ograniczyć rutynę",
       "description": "Jak wykorzystać n8n do automatyzacji formularzy, Telegrama, Google Sheets, raportów SEO i agentów AI? Praktyczny poradnik dla firm.",
       "language": "pl",
       "url": "https://raccoon-studio.com.ua/pl/blog/automatyzacja-biznesu-n8n/",
-      "markdown": "https://raccoon-studio.com.ua/pl/blog/automatyzacja-biznesu-n8n/index.md"
+      "markdown": "https://raccoon-studio.com.ua/pl/blog/automatyzacja-biznesu-n8n/index.md",
+      "author": {
+        "@type": "Person",
+        "name": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer / SEO Engineer",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/n8n-business-automation-raccoon-studio.webp"
     },
     {
       "name": "Black Friday 2026: AI wyszukuje, porównuje i kupuje. Czy konsumenci są na to gotowi?",
       "description": "Jak agenci AI wyszukują produkty, porównują ceny i realizują zakupy? Wyniki Black Friday 2026 oraz rozwój Agentic Commerce.",
       "language": "pl",
       "url": "https://raccoon-studio.com.ua/pl/blog/black-friday-2026-agenci-ai-zakupy/",
-      "markdown": "https://raccoon-studio.com.ua/pl/blog/black-friday-2026-agenci-ai-zakupy/index.md"
+      "markdown": "https://raccoon-studio.com.ua/pl/blog/black-friday-2026-agenci-ai-zakupy/index.md",
+      "author": {
+        "@type": "Person",
+        "name": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer / SEO Engineer",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/black-friday-2026-agentic-commerce.webp"
     },
     {
       "name": "Fałszywy ruch SEO: jak nieuczciwe agencje tworzą pozory sukcesu",
       "description": "Jak rozpoznać sztuczny ruch SEO, fałszywe zapytania i manipulacje statystykami? Sprawdź dane GA4, Google Search Console i realną sprzedaż.",
       "language": "pl",
       "url": "https://raccoon-studio.com.ua/pl/blog/falszywy-ruch-seo/",
-      "markdown": "https://raccoon-studio.com.ua/pl/blog/falszywy-ruch-seo/index.md"
+      "markdown": "https://raccoon-studio.com.ua/pl/blog/falszywy-ruch-seo/index.md",
+      "author": {
+        "@type": "Person",
+        "name": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer / SEO Engineer",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/raccoon-seo-fake-traffic-detection.webp"
     },
     {
       "name": "Anatomia agenta AI: jak naprawdę działają agenci sztucznej inteligencji",
       "description": "Jak działają agenci AI, z czego się składają, dlaczego popełniają błędy i jak automatyzują pracę. Wyjaśnienie programisty prostym językiem.",
       "language": "pl",
       "url": "https://raccoon-studio.com.ua/pl/blog/jak-dzialaja-agenci-ai/",
-      "markdown": "https://raccoon-studio.com.ua/pl/blog/jak-dzialaja-agenci-ai/index.md"
+      "markdown": "https://raccoon-studio.com.ua/pl/blog/jak-dzialaja-agenci-ai/index.md",
+      "author": {
+        "@type": "Person",
+        "name": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer / SEO Engineer",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/how-ai-agents-work-cover.webp"
     },
     {
       "name": "Jak zbudować własnego agenta AI w n8n i ograniczyć codzienne obowiązki",
       "description": "Sprawdź, jak zbudować agenta AI w n8n. Praktyczny poradnik dla początkujących, konfiguracja krok po kroku i przykłady automatyzacji.",
       "language": "pl",
       "url": "https://raccoon-studio.com.ua/pl/blog/jak-stworzyc-agenta-ai-n8n/",
-      "markdown": "https://raccoon-studio.com.ua/pl/blog/jak-stworzyc-agenta-ai-n8n/index.md"
+      "markdown": "https://raccoon-studio.com.ua/pl/blog/jak-stworzyc-agenta-ai-n8n/index.md",
+      "author": {
+        "@type": "Person",
+        "name": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer / SEO Engineer",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/n8n-ai-agent-automation-2026.webp"
     },
     {
       "name": "Manipulacja czynnikami behawioralnymi: dlaczego firmy płacą za boty zamiast prawdziwych klientów",
       "description": "Jak sztuczny ruch i manipulacja zachowaniem użytkowników zniekształcają analitykę, wpływają na SEO i narażają firmy na straty.",
       "language": "pl",
       "url": "https://raccoon-studio.com.ua/pl/blog/manipulacja-czynnikami-behawioralnymi/",
-      "markdown": "https://raccoon-studio.com.ua/pl/blog/manipulacja-czynnikami-behawioralnymi/index.md"
+      "markdown": "https://raccoon-studio.com.ua/pl/blog/manipulacja-czynnikami-behawioralnymi/index.md",
+      "author": {
+        "@type": "Person",
+        "name": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer / SEO Engineer",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/user-behavior-manipulation.webp"
     },
     {
       "name": "GEO w Polsce. Jak sprawić, żeby ChatGPT i Google AI zauważyły Twoją firmę?",
       "description": "Dowiedz się, czym jest pozycjonowanie GEO w Polsce i jak zwiększać widoczność firmy w ChatGPT, Google AI i Perplexity. Praktyczny poradnik.",
       "language": "pl",
       "url": "https://raccoon-studio.com.ua/pl/blog/pozycjonowanie-geo-w-polsce/",
-      "markdown": "https://raccoon-studio.com.ua/pl/blog/pozycjonowanie-geo-w-polsce/index.md"
+      "markdown": "https://raccoon-studio.com.ua/pl/blog/pozycjonowanie-geo-w-polsce/index.md",
+      "author": {
+        "@type": "Organization",
+        "@id": "https://raccoon-studio.com.ua/#organization",
+        "name": "Raccoon SEO Studio",
+        "url": "https://raccoon-studio.com.ua/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://raccoon-studio.com.ua/images/brand/raccoon-icon-512.png"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/geo-raccoon-studio.png"
     },
     {
       "name": "Dokąd zmierza SEO w 2027 roku i czy zwykłe strony internetowe mają przyszłość?",
       "description": "Autorskie przemyślenia o przyszłości SEO w 2027 roku, automatyzacji treści w n8n, sztucznej inteligencji i perspektywach stron małych firm.",
       "language": "pl",
       "url": "https://raccoon-studio.com.ua/pl/blog/przyszlosc-seo-2027/",
-      "markdown": "https://raccoon-studio.com.ua/pl/blog/przyszlosc-seo-2027/index.md"
+      "markdown": "https://raccoon-studio.com.ua/pl/blog/przyszlosc-seo-2027/index.md",
+      "author": {
+        "@type": "Person",
+        "name": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer / SEO Engineer",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/seo-future-2027.webp"
     },
     {
       "name": "SEO w 2026 roku: jak pozyskiwać klientów z Google i sztucznej inteligencji",
       "description": "Jak zmienia się SEO w 2026 roku? Badania AI Overviews, wyszukiwanie generatywne, GEO, klastry tematyczne i praktyczne wskazówki dla firm.",
       "language": "pl",
       "url": "https://raccoon-studio.com.ua/pl/blog/seo-2026-google-ai-search/",
-      "markdown": "https://raccoon-studio.com.ua/pl/blog/seo-2026-google-ai-search/index.md"
+      "markdown": "https://raccoon-studio.com.ua/pl/blog/seo-2026-google-ai-search/index.md",
+      "author": {
+        "@type": "Person",
+        "name": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer / SEO Engineer",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/seo-2026-google-ai-search.webp"
     },
     {
       "name": "SEO semantyczne w latach 2026–2027: dlaczego same słowa kluczowe nie wystarczą do skutecznego pozycjonowania firmy",
       "description": "Jak działa SEO semantyczne w 2027 roku? Encje, klastry tematyczne, Topical Authority, GEO, AEO i agenci AI w pozycjonowaniu firm.",
       "language": "pl",
       "url": "https://raccoon-studio.com.ua/pl/blog/seo-semantyczne-encje-topical-authority/",
-      "markdown": "https://raccoon-studio.com.ua/pl/blog/seo-semantyczne-encje-topical-authority/index.md"
+      "markdown": "https://raccoon-studio.com.ua/pl/blog/seo-semantyczne-encje-topical-authority/index.md",
+      "author": {
+        "@type": "Person",
+        "name": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer / SEO Engineer",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/semantic-seo-entities-topical-authority.webp"
     },
     {
       "name": "SEO wieloregionalne: jak rozwijać widoczność w Polsce i Europie",
       "description": "Jak pozycjonować stronę w kilku miastach i krajach? Poznaj strategie lokalnego SEO, strukturę stron regionalnych, hreflang i Profil Firmy w Google.",
       "language": "pl",
       "url": "https://raccoon-studio.com.ua/pl/blog/seo-wieloregionalne/",
-      "markdown": "https://raccoon-studio.com.ua/pl/blog/seo-wieloregionalne/index.md"
+      "markdown": "https://raccoon-studio.com.ua/pl/blog/seo-wieloregionalne/index.md",
+      "author": {
+        "@type": "Person",
+        "name": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer / SEO Engineer",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/multi-regional-seo-raccoon-studio.webp"
     },
     {
       "name": "Start nowej strony internetowej. Dlaczego SEO warto zaplanować przed publikacją?",
       "description": "Nowa strona nie zdobywa ruchu z Google? Sprawdź, jakie błędy techniczne i problemy z treścią mogą utrudniać jej rozwój.",
       "language": "pl",
       "url": "https://raccoon-studio.com.ua/pl/blog/start-nowej-strony-seo/",
-      "markdown": "https://raccoon-studio.com.ua/pl/blog/start-nowej-strony-seo/index.md"
+      "markdown": "https://raccoon-studio.com.ua/pl/blog/start-nowej-strony-seo/index.md",
+      "author": {
+        "@type": "Person",
+        "name": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer / SEO Engineer",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/website-launch.png"
     },
     {
       "name": "Trzy zasady SEO, których nie warto łamać",
       "description": "Zmiana adresów URL, przebudowa działających stron i kopiowanie konkurencji mogą zaszkodzić SEO. Poznaj trzy praktyczne zasady.",
       "language": "pl",
       "url": "https://raccoon-studio.com.ua/pl/blog/trzy-zasady-seo/",
-      "markdown": "https://raccoon-studio.com.ua/pl/blog/trzy-zasady-seo/index.md"
+      "markdown": "https://raccoon-studio.com.ua/pl/blog/trzy-zasady-seo/index.md",
+      "author": {
+        "@type": "Person",
+        "name": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer / SEO Engineer",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/three-seo-rules-raccoon-studio.png"
     },
     {
       "name": "Expres Polish: od strony szkoły językowej do cyfrowej platformy edukacyjnej",
@@ -483,7 +1004,18 @@
       "language": "pl",
       "url": "https://raccoon-studio.com.ua/pl/cases/expres-polish.html",
       "markdown": "https://raccoon-studio.com.ua/pl/cases/expres-polish.md",
-      "pricing": "Początkowy koszt projektu wyniósł 10 000 PLN. Stała obsługa kosztuje 1 500 PLN miesięcznie i obejmuje rozwój platformy edukacyjnej, tworzenie treści, SEO, GEO, AEO, utrzymanie agentów AI, automatyzacji n8n oraz systemu pozyskiwania zgłoszeń."
+      "pricing": "Początkowy koszt projektu wyniósł 10 000 PLN. Stała obsługa kosztuje 1 500 PLN miesięcznie i obejmuje rozwój platformy edukacyjnej, tworzenie treści, SEO, GEO, AEO, utrzymanie agentów AI, automatyzacji n8n oraz systemu pozyskiwania zgłoszeń.",
+      "author": {
+        "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
+        "name": "Олександр Падалко",
+        "alternateName": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer & AI Automator",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/cases/expres-polish-portfolio.webp"
     },
     {
       "name": "Gloss Garage: cyfrowe portfolio i lokalna promocja serwisu PDR",
@@ -491,7 +1023,18 @@
       "language": "pl",
       "url": "https://raccoon-studio.com.ua/pl/cases/gloss-garage.html",
       "markdown": "https://raccoon-studio.com.ua/pl/cases/gloss-garage.md",
-      "pricing": "Początkowy koszt projektu wyniósł 4 000 PLN. Pierwsze trzy miesiące obsługi są bezpłatne. Od czwartego miesiąca koszt obsługi wynosi 500 PLN miesięcznie. Obsługa obejmuje wsparcie techniczne, uzupełnianie portfolio, rozwój treści oraz optymalizację SEO."
+      "pricing": "Początkowy koszt projektu wyniósł 4 000 PLN. Pierwsze trzy miesiące obsługi są bezpłatne. Od czwartego miesiąca koszt obsługi wynosi 500 PLN miesięcznie. Obsługa obejmuje wsparcie techniczne, uzupełnianie portfolio, rozwój treści oraz optymalizację SEO.",
+      "author": {
+        "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
+        "name": "Олександр Падалко",
+        "alternateName": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer & AI Automator",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/cases/gloss-garage-portfolio.webp"
     },
     {
       "name": "Laser Tech Service: cyfrowa platforma serwisowa i ekspercka baza wiedzy",
@@ -499,7 +1042,18 @@
       "language": "pl",
       "url": "https://raccoon-studio.com.ua/pl/cases/laser-tech-service.html",
       "markdown": "https://raccoon-studio.com.ua/pl/cases/laser-tech-service.md",
-      "pricing": "Początkowy koszt realizacji projektu wyniósł 25 000 PLN. Stała obsługa kosztuje 3 000 PLN miesięcznie i obejmuje tworzenie treści, prowadzenie bloga, publikowanie realizacji, SEO, GEO, AEO, wsparcie techniczne oraz rozbudowę funkcjonalności strony."
+      "pricing": "Początkowy koszt realizacji projektu wyniósł 25 000 PLN. Stała obsługa kosztuje 3 000 PLN miesięcznie i obejmuje tworzenie treści, prowadzenie bloga, publikowanie realizacji, SEO, GEO, AEO, wsparcie techniczne oraz rozbudowę funkcjonalności strony.",
+      "author": {
+        "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
+        "name": "Олександр Падалко",
+        "alternateName": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer & AI Automator",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/cases/laser-tech-service-portfolio.webp"
     },
     {
       "name": "LTS Market: platforma B2B sprzedaży profesjonalnych urządzeń",
@@ -507,7 +1061,18 @@
       "language": "pl",
       "url": "https://raccoon-studio.com.ua/pl/cases/lts-market.html",
       "markdown": "https://raccoon-studio.com.ua/pl/cases/lts-market.md",
-      "pricing": "Początkowy koszt projektu wyniósł 20 000 PLN. Stała obsługa kosztuje 2 000 PLN miesięcznie i obejmuje uzupełnianie katalogu produktów i bloga, SEO, GEO, AEO, rozwój techniczny platformy oraz wsparcie stron klientów w ramach współpracy partnerskiej."
+      "pricing": "Początkowy koszt projektu wyniósł 20 000 PLN. Stała obsługa kosztuje 2 000 PLN miesięcznie i obejmuje uzupełnianie katalogu produktów i bloga, SEO, GEO, AEO, rozwój techniczny platformy oraz wsparcie stron klientów w ramach współpracy partnerskiej.",
+      "author": {
+        "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
+        "name": "Олександр Падалко",
+        "alternateName": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer & AI Automator",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/cases/lts-market-portfolio.webp"
     },
     {
       "name": "VELORA Studio: od strony wizytówki do zautomatyzowanego systemu pozyskiwania klientów",
@@ -515,16 +1080,77 @@
       "language": "pl",
       "url": "https://raccoon-studio.com.ua/pl/cases/velora-studio.html",
       "markdown": "https://raccoon-studio.com.ua/pl/cases/velora-studio.md",
-      "pricing": "Początkowy koszt projektu wyniósł 4 000 PLN. Pierwsze trzy miesiące obsługi są bezpłatne. Od czwartego miesiąca koszt obsługi wynosi 500 PLN miesięcznie. Dalsza współpraca obejmuje wsparcie techniczne, rozwój bloga eksperckiego, SEO, GEO, AEO oraz utrzymanie wdrożonych automatyzacji."
+      "pricing": "Początkowy koszt projektu wyniósł 4 000 PLN. Pierwsze trzy miesiące obsługi są bezpłatne. Od czwartego miesiąca koszt obsługi wynosi 500 PLN miesięcznie. Dalsza współpraca obejmuje wsparcie techniczne, rozwój bloga eksperckiego, SEO, GEO, AEO oraz utrzymanie wdrożonych automatyzacji.",
+      "author": {
+        "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
+        "name": "Олександр Падалко",
+        "alternateName": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer & AI Automator",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/cases/velora-studio-portfolio.webp"
     }
   ],
   "pages": [
     {
-      "name": "Створюємо сайти, які працюють на ваш бізнес",
-      "description": "Raccoon SEO Studio — SEO-просування, створення сайтів, AI-автоматизація, n8n, CRM-інтеграції та digital-рішення для бізнесу.",
+      "name": "Розробка сайтів, SEO та AI-автоматизація для бізнесу",
+      "description": "Створення сайтів під ключ, SEO, GEO, AEO та AI-автоматизація для бізнесу в Польщі та Європі. Реальні кейси, прозорі ціни. Обговорімо ваш проєкт.",
       "language": "uk",
       "url": "https://raccoon-studio.com.ua/",
-      "markdown": "https://raccoon-studio.com.ua/index.md"
+      "markdown": "https://raccoon-studio.com.ua/index.md",
+      "faq": [
+        {
+          "question": "Скільки коштує створення сайту в Польщі?",
+          "answer": "Вартість залежить від структури, функціональності, кількості мов та необхідних інтеграцій. Наприклад, розробка сайтів VELORA Studio та Gloss Garage коштувала по 4 000 PLN. Складніші цифрові платформи потребують більшого бюджету. Остаточну вартість визначаємо після обговорення завдання."
+        },
+        {
+          "question": "Скільки коштує розробка багатомовного сайту?",
+          "answer": "Ціна залежить від кількості сторінок, мовних версій, функціональності та SEO-архітектури. Прикладом комплексного багатомовного проєкту є Laser Tech Service із початковою вартістю 25 000 PLN. До нього входять каталог послуг, база ремонтів, технічний блог та AI-помічник."
+        },
+        {
+          "question": "Скільки коштує створення товарного каталогу або B2B-платформи?",
+          "answer": "Початкова вартість реалізованого нами проєкту LTS Market становила 20 000 PLN. Платформа містить каталоги нового та вживаного обладнання, інформацію про лізинг, експертний блог і зв'язки з сервісною екосистемою. Вартість інших проєктів визначається індивідуально."
+        },
+        {
+          "question": "Скільки коштує щомісячний супровід сайту?",
+          "answer": "У представлених проєктах вартість щомісячного супроводу становить від 500 до 3 000 PLN. Супровід може включати технічні оновлення, наповнення блогу, SEO, розширення функціональності та розвиток автоматизацій. Обсяг робіт погоджується окремо."
+        },
+        {
+          "question": "Чи працюєте ви з компаніями у Вроцлаві та Польщі?",
+          "answer": "Так. Raccoon SEO Studio працює з бізнесом у Вроцлаві, інших містах Польщі та Європи. Серед наших проєктів є VELORA Studio, Gloss Garage, Laser Tech Service, LTS Market та школа польської мови Expres Polish."
+        },
+        {
+          "question": "Чим відрізняються SEO, GEO та AEO?",
+          "answer": "SEO спрямоване на покращення видимості сайту в пошукових системах. GEO допомагає адаптувати контент для генеративних пошукових систем. AEO зосереджується на структурованих і зрозумілих відповідях на конкретні запитання користувачів. Ці напрями доповнюють один одного."
+        },
+        {
+          "question": "Чи можна оптимізувати сайт для ChatGPT та Google AI Overviews?",
+          "answer": "Так, можна покращити доступність, структуру та зрозумілість інформації для пошукових AI-систем. Для цього використовуємо експертний контент, семантичну розмітку, структуровані дані, внутрішню перелінковку та технічну оптимізацію. Поява сайту в AI-відповідях не може бути гарантована."
+        },
+        {
+          "question": "Чи створюєте ви AI-агентів для бізнесу?",
+          "answer": "Так. Розробляємо AI-агентів та автоматизації з використанням n8n, API й мовних моделей. Вони можуть допомагати з обробкою інформації, комунікацією, звітністю та повторюваними бізнес-процесами. Прикладом AI-помічника є Lazar на сайті Laser Tech Service."
+        },
+        {
+          "question": "Чи можна автоматизувати збір заявок із сайту?",
+          "answer": "Так. Заявки можна автоматично передавати до Telegram, Google Sheets або іншої системи обліку. Це допомагає швидше отримувати повідомлення про нових клієнтів та централізовано зберігати інформацію. Такий підхід використано у проєкті VELORA Studio."
+        },
+        {
+          "question": "Чи можна використовувати Google Sheets як просту CRM?",
+          "answer": "Так. Для невеликого бізнесу Google Sheets може бути початковою системою обліку заявок. За допомогою автоматизацій можна зберігати контактні дані, джерело заявки, дату звернення та статус опрацювання. Доступ до персональних даних повинен бути обмежений відповідно до потреб бізнесу та вимог законодавства."
+        },
+        {
+          "question": "Чи займаєтеся ви наповненням сайту після запуску?",
+          "answer": "Так. Ми створюємо статті, сторінки послуг, описи реалізованих проєктів, товарні картки та інші матеріали. Прикладами постійного розвитку є Laser Tech Service, LTS Market та Expres Polish."
+        },
+        {
+          "question": "Чи можна замовити сайт кількома мовами?",
+          "answer": "Так. Розробляємо багатомовні сайти з окремими мовними URL, локалізованими метаданими, hreflang та структурованими даними. Серед наших багатомовних проєктів є Laser Tech Service, LTS Market та Expres Polish."
+        }
+      ]
     },
     {
       "name": "Блог SEO-Єнота",
@@ -972,18 +1598,61 @@
       }
     },
     {
-      "name": "Проєкти, які ми перетворюємо на працюючі digital-рішення",
-      "description": "Кейси Raccoon SEO Studio: Gloss Garage, Expres Polish та Laser Tech Service. Створення сайтів, SEO, локальне просування, аналітика та AI-автоматизація.",
-      "language": "uk",
-      "url": "https://raccoon-studio.com.ua/clients.html",
-      "markdown": "https://raccoon-studio.com.ua/clients.md"
-    },
-    {
-      "name": "Websites that work for your business",
-      "description": "Raccoon SEO Studio — Website development, technical SEO, AI automation, n8n and CRM integrations for your business.",
+      "name": "Web Development, SEO and AI Automation for Business",
+      "description": "Web development, technical SEO, GEO, AEO and AI automation for businesses in Poland and Europe. Explore our projects, transparent pricing and ongoing support.",
       "language": "en",
       "url": "https://raccoon-studio.com.ua/en/",
-      "markdown": "https://raccoon-studio.com.ua/en/index.md"
+      "markdown": "https://raccoon-studio.com.ua/en/index.md",
+      "faq": [
+        {
+          "question": "How much does website development cost in Poland?",
+          "answer": "The cost depends on website structure, functionality, language versions and required integrations. For example, the VELORA Studio and Gloss Garage websites each cost PLN 4,000. More complex digital platforms require larger budgets. Final pricing is determined after discussing the project requirements."
+        },
+        {
+          "question": "How much does a multilingual website cost?",
+          "answer": "Pricing depends on the number of pages, language versions, functionality and SEO architecture. Laser Tech Service is an example of a comprehensive multilingual project with an initial cost of PLN 25,000. It includes a service catalogue, repair case studies, a technical blog and an AI assistant."
+        },
+        {
+          "question": "How much does a product catalogue or B2B platform cost?",
+          "answer": "The initial cost of our LTS Market project was PLN 20,000. The platform includes new and used equipment catalogues, leasing information, an expert blog and connections to a service ecosystem. Other projects are priced individually."
+        },
+        {
+          "question": "How much does monthly website maintenance cost?",
+          "answer": "Monthly support for our featured projects ranges from PLN 500 to PLN 3,000. Maintenance may include technical updates, blog content, SEO, functionality development and automation improvements. The scope of work is agreed individually."
+        },
+        {
+          "question": "Do you work with businesses in Wrocław and Poland?",
+          "answer": "Yes. Raccoon SEO Studio works with businesses in Wrocław, other Polish cities and across Europe. Our projects include VELORA Studio, Gloss Garage, Laser Tech Service, LTS Market and the Expres Polish language school."
+        },
+        {
+          "question": "What is the difference between SEO, GEO and AEO?",
+          "answer": "SEO focuses on improving visibility in search engines. GEO helps adapt content for generative search systems. AEO focuses on providing structured, understandable answers to specific user questions. These approaches complement one another."
+        },
+        {
+          "question": "Can a website be optimised for ChatGPT and Google AI Overviews?",
+          "answer": "Yes. Websites can be made more accessible and understandable to AI-powered search systems through expert content, semantic structure, structured data, internal linking and technical optimisation. However, inclusion in AI-generated answers cannot be guaranteed."
+        },
+        {
+          "question": "Do you develop AI agents for businesses?",
+          "answer": "Yes. We develop AI agents and automations using n8n, APIs and language models. These solutions can support information processing, communication, reporting and repetitive business processes. Lazar on the Laser Tech Service website is an example of an AI assistant."
+        },
+        {
+          "question": "Can website lead collection be automated?",
+          "answer": "Yes. Website enquiries can be automatically forwarded to Telegram, Google Sheets or another lead management system. This helps businesses receive notifications faster and keep enquiry information in one place. This approach was implemented for VELORA Studio."
+        },
+        {
+          "question": "Can Google Sheets be used as a simple CRM?",
+          "answer": "Yes. For a small business, Google Sheets can serve as an initial lead management system. Automations can record contact information, lead sources, enquiry dates and processing statuses. Access to personal data should be restricted according to business needs and applicable legislation."
+        },
+        {
+          "question": "Do you provide content development after a website launches?",
+          "answer": "Yes. We create articles, service pages, case studies, product descriptions and other website content. Laser Tech Service, LTS Market and Expres Polish are examples of projects under ongoing development."
+        },
+        {
+          "question": "Can I order a website in multiple languages?",
+          "answer": "Yes. We develop multilingual websites with separate language URLs, localised metadata, hreflang and structured data. Our multilingual projects include Laser Tech Service, LTS Market and Expres Polish."
+        }
+      ]
     },
     {
       "name": "SEO Raccoon's Blog",
@@ -1431,11 +2100,75 @@
       }
     },
     {
-      "name": "Tworzymy strony, które wspierają Twój biznes",
-      "description": "Raccoon SEO Studio — SEO, tworzenie stron internetowych, automatyzacje AI, n8n, integracje CRM i rozwiązania digital dla firm.",
+      "name": "Raccoon SEO Studio Portfolio",
+      "description": "Explore real Raccoon SEO Studio projects in Poland, including business websites, B2B platforms, SEO, AI agents and automation. Project scope and pricing.",
+      "language": "en",
+      "url": "https://raccoon-studio.com.ua/en/portfolio/",
+      "markdown": "https://raccoon-studio.com.ua/en/portfolio/index.md",
+      "projects": [
+        "https://raccoon-studio.com.ua/en/cases/velora-studio.html",
+        "https://raccoon-studio.com.ua/en/cases/laser-tech-service.html",
+        "https://raccoon-studio.com.ua/en/cases/lts-market.html",
+        "https://raccoon-studio.com.ua/en/cases/expres-polish.html",
+        "https://raccoon-studio.com.ua/en/cases/gloss-garage.html"
+      ]
+    },
+    {
+      "name": "Tworzenie stron internetowych, SEO i automatyzacja AI",
+      "description": "Tworzymy strony internetowe, rozwijamy SEO, GEO i AEO oraz automatyzujemy procesy biznesowe. Wrocław i cała Polska. Poznaj realizacje i wyceń projekt.",
       "language": "pl",
       "url": "https://raccoon-studio.com.ua/pl/",
-      "markdown": "https://raccoon-studio.com.ua/pl/index.md"
+      "markdown": "https://raccoon-studio.com.ua/pl/index.md",
+      "faq": [
+        {
+          "question": "Ile kosztuje stworzenie strony internetowej w Polsce?",
+          "answer": "Koszt zależy od struktury, funkcjonalności, liczby wersji językowych oraz potrzebnych integracji. Przykładowo stworzenie stron VELORA Studio i Gloss Garage kosztowało po 4 000 PLN. Bardziej rozbudowane platformy cyfrowe wymagają większego budżetu. Ostateczną wycenę przygotowujemy po omówieniu projektu."
+        },
+        {
+          "question": "Ile kosztuje stworzenie wielojęzycznej strony internetowej?",
+          "answer": "Cena zależy od liczby podstron, wersji językowych, funkcjonalności i architektury SEO. Przykładem kompleksowego projektu wielojęzycznego jest Laser Tech Service, którego początkowy koszt wyniósł 25 000 PLN. Serwis obejmuje katalog usług, bazę realizacji, blog techniczny oraz asystenta AI."
+        },
+        {
+          "question": "Ile kosztuje stworzenie katalogu produktów lub platformy B2B?",
+          "answer": "Początkowy koszt zrealizowanego przez nas projektu LTS Market wyniósł 20 000 PLN. Platforma obejmuje katalogi nowych i używanych urządzeń, informacje o leasingu, ekspercki blog oraz powiązania z zapleczem serwisowym. Pozostałe projekty wyceniamy indywidualnie."
+        },
+        {
+          "question": "Ile kosztuje miesięczna opieka nad stroną internetową?",
+          "answer": "W prezentowanych realizacjach koszt miesięcznej obsługi wynosi od 500 do 3 000 PLN. Opieka może obejmować aktualizacje techniczne, prowadzenie bloga, SEO, rozwój funkcjonalności oraz automatyzacji. Zakres prac ustalamy indywidualnie."
+        },
+        {
+          "question": "Czy współpracujecie z firmami we Wrocławiu i w Polsce?",
+          "answer": "Tak. Raccoon SEO Studio współpracuje z firmami we Wrocławiu, innych miastach Polski oraz Europy. Wśród naszych projektów znajdują się VELORA Studio, Gloss Garage, Laser Tech Service, LTS Market oraz szkoła języka polskiego Expres Polish."
+        },
+        {
+          "question": "Czym różnią się SEO, GEO i AEO?",
+          "answer": "SEO koncentruje się na poprawie widoczności strony w wyszukiwarkach. GEO pomaga dostosować treści do generatywnych systemów wyszukiwania. AEO skupia się na przygotowywaniu uporządkowanych i zrozumiałych odpowiedzi na konkretne pytania użytkowników. Te działania wzajemnie się uzupełniają."
+        },
+        {
+          "question": "Czy można zoptymalizować stronę pod ChatGPT i Google AI Overviews?",
+          "answer": "Tak, można poprawić dostępność, strukturę i czytelność informacji dla systemów wyszukiwania wykorzystujących AI. Wykorzystujemy eksperckie treści, semantyczną strukturę, dane strukturalne, linkowanie wewnętrzne oraz optymalizację techniczną. Nie można jednak zagwarantować obecności strony w odpowiedziach AI."
+        },
+        {
+          "question": "Czy tworzycie agentów AI dla firm?",
+          "answer": "Tak. Tworzymy agentów AI oraz automatyzacje z wykorzystaniem n8n, API i modeli językowych. Mogą wspierać przetwarzanie informacji, komunikację, raportowanie oraz powtarzalne procesy biznesowe. Przykładem asystenta AI jest Lazar na stronie Laser Tech Service."
+        },
+        {
+          "question": "Czy można zautomatyzować zbieranie zgłoszeń ze strony internetowej?",
+          "answer": "Tak. Zgłoszenia można automatycznie przekazywać do Telegrama, Google Sheets lub innego systemu ewidencji. Pozwala to szybciej otrzymywać informacje o nowych klientach i przechowywać dane w jednym miejscu. Takie rozwiązanie zastosowano w projekcie VELORA Studio."
+        },
+        {
+          "question": "Czy Google Sheets może pełnić funkcję prostego CRM?",
+          "answer": "Tak. W małej firmie Google Sheets może służyć jako podstawowy system ewidencji zgłoszeń. Automatyzacje pozwalają zapisywać dane kontaktowe, źródło zgłoszenia, datę kontaktu oraz status obsługi. Dostęp do danych osobowych powinien być ograniczony zgodnie z potrzebami firmy i obowiązującymi przepisami."
+        },
+        {
+          "question": "Czy zajmujecie się rozwojem treści po uruchomieniu strony?",
+          "answer": "Tak. Przygotowujemy artykuły, podstrony usług, opisy realizacji, karty produktów oraz inne materiały. Przykładami stale rozwijanych projektów są Laser Tech Service, LTS Market i Expres Polish."
+        },
+        {
+          "question": "Czy można zamówić stronę internetową w kilku językach?",
+          "answer": "Tak. Tworzymy wielojęzyczne strony internetowe z osobnymi adresami URL, lokalnymi metadanymi, hreflang oraz danymi strukturalnymi. Przykładami naszych wielojęzycznych projektów są Laser Tech Service, LTS Market i Expres Polish."
+        }
+      ]
     },
     {
       "name": "Blog SEO Szopa",
@@ -1883,11 +2616,32 @@
       }
     },
     {
-      "name": "Projekty, które zamieniamy w działające rozwiązania digital",
-      "description": "Realizacje Raccoon SEO Studio: Gloss Garage, Expres Polish i Laser Tech Service. Strony internetowe, SEO, local SEO, analityka oraz automatyzacja AI.",
+      "name": "Realizacje Raccoon SEO Studio",
+      "description": "Poznaj realizacje Raccoon SEO Studio w Polsce: strony firmowe, platformy B2B, SEO, agenci AI i automatyzacje. Zakres prac i koszty projektów.",
       "language": "pl",
-      "url": "https://raccoon-studio.com.ua/pl/clients.html",
-      "markdown": "https://raccoon-studio.com.ua/pl/clients.md"
+      "url": "https://raccoon-studio.com.ua/pl/portfolio/",
+      "markdown": "https://raccoon-studio.com.ua/pl/portfolio/index.md",
+      "projects": [
+        "https://raccoon-studio.com.ua/pl/cases/laser-tech-service.html",
+        "https://raccoon-studio.com.ua/pl/cases/lts-market.html",
+        "https://raccoon-studio.com.ua/pl/cases/expres-polish.html",
+        "https://raccoon-studio.com.ua/pl/cases/gloss-garage.html",
+        "https://raccoon-studio.com.ua/pl/cases/velora-studio.html"
+      ]
+    },
+    {
+      "name": "Реалізовані проєкти Raccoon SEO Studio",
+      "description": "Реальні проєкти Raccoon SEO Studio у Польщі: корпоративні сайти, B2B-платформи, SEO, AI-агенти та автоматизація. Виконані роботи й вартість.",
+      "language": "uk",
+      "url": "https://raccoon-studio.com.ua/portfolio/",
+      "markdown": "https://raccoon-studio.com.ua/portfolio/index.md",
+      "projects": [
+        "https://raccoon-studio.com.ua/cases/laser-tech-service.html",
+        "https://raccoon-studio.com.ua/cases/lts-market.html",
+        "https://raccoon-studio.com.ua/cases/expres-polish.html",
+        "https://raccoon-studio.com.ua/cases/gloss-garage.html",
+        "https://raccoon-studio.com.ua/cases/velora-studio.html"
+      ]
     }
   ],
   "contact": {
@@ -1903,5 +2657,47 @@
         "Polish"
       ]
     }
+  },
+  "organization": {
+    "@id": "https://raccoon-studio.com.ua/#organization",
+    "name": "Raccoon SEO Studio",
+    "url": "https://raccoon-studio.com.ua/",
+    "description": "Створення сайтів під ключ, SEO, GEO, AEO та AI-автоматизація для бізнесу в Польщі та Європі. Реальні кейси, прозорі ціни. Обговорімо ваш проєкт.",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://raccoon-studio.com.ua/images/brand/raccoon-icon-512.png"
+    },
+    "areaServed": [
+      {
+        "@type": "City",
+        "name": "Wrocław"
+      },
+      {
+        "@type": "Country",
+        "name": "Poland"
+      },
+      {
+        "@type": "Country",
+        "name": "Ukraine"
+      },
+      {
+        "@type": "Place",
+        "name": "European Union"
+      }
+    ],
+    "knowsAbout": [
+      "Web Development",
+      "Technical SEO",
+      "Local SEO",
+      "Generative Engine Optimization (GEO)",
+      "Answer Engine Optimization (AEO)",
+      "AI Automation",
+      "AI Agents",
+      "n8n Automation",
+      "Content Marketing",
+      "Website Maintenance",
+      "B2B Commerce",
+      "Lead Generation Automation"
+    ]
   }
 }

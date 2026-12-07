@@ -16,7 +16,7 @@ Rynek Wrocław i online
 
 Branża Edukacja językowa
 
-Zakres prac [Web Development](https://raccoon-studio.com.ua/pl/#web-development) · EdTech · [SEO](https://raccoon-studio.com.ua/pl/#technical-seo) · GEO · AEO · [AI & Automation](https://raccoon-studio.com.ua/pl/#ai-automation) · Content Marketing · [Performance & Support](https://raccoon-studio.com.ua/pl/#performance-support)
+Zakres prac [Web Development](https://raccoon-studio.com.ua/pl/#web-development) · EdTech · [SEO](https://raccoon-studio.com.ua/pl/#technical-seo) · GEO · AEO · [AI & Automation](https://raccoon-studio.com.ua/pl/#ai-automation) · Content Marketing · [Performance & Support](https://raccoon-studio.com.ua/pl/#website-support)
 
 Status Strona działa, obsługa trwa
 
