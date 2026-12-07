@@ -68,6 +68,58 @@ The first three months of support are free of charge. From the fourth month, ong
 
 Support includes technical maintenance, portfolio updates, content development and search optimisation.
 
+RACCOON SEO STUDIO / CASE STUDY
+
+## Results in Numbers
+
+Three months of comprehensive development of an existing automotive service website in Wrocław, Poland. Local SEO, technical optimization, AEO, GEO and expansion of the Paintless Dent Repair (PDR) case study catalog.
+
+Growth in Google search visibility
+
++61%
+
+Growth in Google generative AI feature impressions
+
++1100%
+
+Growth in organic search clicks
+
++83%
+
+Google search impressions in 90 days
+
+840
+
+Language versions
+
+2
+
+Of active project development
+
+3 months
+
+Sources: Google Search Console and Google Search Generative AI Features. Data as of December 7, 2026. Growth was calculated by comparing two equal 30-day periods: August 8–September 6, 2026, and November 6–December 5, 2026.
+
+### Project Constraints and Further Growth Potential
+
+Raccoon SEO Studio has been actively developing the Gloss Garage PDR website for three months. One of the factors limiting the pace of development is the irregular availability of source materials supplied by the client.
+
+For an automotive repair business, consistently documenting completed repairs, photographing vehicles before and after restoration, and describing the damage, repair complexity and achieved results are particularly important. These materials make it possible to create original expert content, expand the website's topical coverage and strengthen its presence in local and generative search.
+
+Despite the limited availability of new materials, the project demonstrates positive growth in search visibility and organic search clicks.
+
+Further growth potential depends on regularly expanding the repair case study catalog, developing expert content and involving the business in its preparation.
+
+Gloss Garage PDR is an automotive repair service in Wrocław, Poland, specializing in Paintless Dent Repair (PDR).
+
+Raccoon SEO Studio has been actively developing the existing project website for three months. The main areas of work include local SEO, technical SEO, AEO, GEO and expansion of the completed repair case study catalog.
+
+As of December 7, 2026, the project recorded a 61% increase in Google search visibility, an 1100% increase in Google generative AI feature impressions and an 83% increase in organic search clicks. During the analyzed 90-day period, the website received 840 Google search impressions. The website has two language versions: Polish and Russian.
+
+One of the factors limiting the pace of development is the irregular availability of original source materials supplied by the client. Further growth potential depends on consistent repair documentation, publication of original photography, expansion of the repair case study catalog and development of expert content.
+
+Growth metrics were calculated by comparing two equal 30-day periods: August 8–September 6, 2026, and November 6–December 5, 2026. Data sources: Google Search Console and Google Search Generative AI Features.
+
 ## Need a similar solution for your business?
 
 We develop websites, implement search optimisation and automate business processes based on the actual needs of your company.

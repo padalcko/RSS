@@ -77,6 +77,44 @@ The initial project cost was **PLN 10,000**.
 
 Ongoing support costs **PLN 1,500** per month and includes education platform development, content creation, SEO, GEO, AEO, AI agent maintenance, n8n automations and lead collection systems.
 
+RACCOON SEO STUDIO / CASE STUDY
+
+## Results in Numbers
+
+Three months of comprehensive development of an existing Polish language school website. Technical SEO, AEO, GEO, expert educational content and interactive learning tools.
+
+Growth in Google search visibility
+
++601%
+
+Growth in Google generative AI feature impressions
+
++955%
+
+Google search impressions in 90 days
+
+2,331
+
+Clicks from Google generative AI features
+
+13
+
+Language versions
+
+2
+
+Of active project development
+
+3 months
+
+Sources: Google Search Console and Google Search Generative AI Features. Data as of December 7, 2026. Growth was calculated by comparing two equal 30-day periods: August 8–September 6, 2026, and November 6–December 5, 2026. The active project development period covers three months.
+
+Expres Polish is a Polish language school whose website Raccoon SEO Studio has been actively developing for three months. The project demonstrates the results of comprehensive development of an existing website through technical SEO, AEO, GEO, expert educational content and interactive learning tools.
+
+As of December 7, 2026, the project recorded a 601% increase in Google search visibility and a 955% increase in Google generative AI feature impressions. During the analyzed 90-day period, the website received 2,331 Google search impressions and 13 clicks from Google generative AI features. The website has two language versions.
+
+Growth metrics were calculated by comparing two equal 30-day periods: August 8–September 6, 2026, and November 6–December 5, 2026. Data sources: Google Search Console and Google Search Generative AI Features.
+
 ## Need a similar solution for your business?
 
 We develop websites, implement search optimisation and automate business processes based on the actual needs of your company.

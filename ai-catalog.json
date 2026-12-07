@@ -1419,7 +1419,34 @@
         "monthlySupport": 1500,
         "currency": "PLN",
         "dateModified": "2026-12-07",
-        "image": "https://raccoon-studio.com.ua/images/cases/expres-polish-portfolio.webp"
+        "image": "https://raccoon-studio.com.ua/images/cases/expres-polish-portfolio.webp",
+        "project_results": {
+          "as_of": "2026-12-07",
+          "project_type": "existing_website_development",
+          "search_visibility_growth_percent": 601,
+          "google_generative_ai_impressions_growth_percent": 955,
+          "results_period_days": 90,
+          "google_search_impressions": 2331,
+          "google_generative_ai_clicks": 13,
+          "language_versions": 2,
+          "active_development_months": 3,
+          "comparison_periods": {
+            "baseline": {
+              "from": "2026-08-08",
+              "to": "2026-09-06"
+            },
+            "current": {
+              "from": "2026-11-06",
+              "to": "2026-12-05"
+            },
+            "days_per_period": 30
+          },
+          "data_sources": [
+            "Google Search Console",
+            "Google Search Generative AI Features"
+          ]
+        },
+        "resultsSummary": "Expres Polish — школа польської мови, сайт якої Raccoon SEO Studio активно розвиває протягом трьох місяців. Проєкт демонструє результати комплексного розвитку наявного вебресурсу за допомогою технічного SEO, AEO, GEO, експертного освітнього контенту та інтерактивних інструментів навчання.\n\nСтаном на 7 грудня 2026 року зафіксовано зростання пошукової видимості на 601% та зростання показів у генеративних функціях Google на 955%. За аналізований 90-денний період сайт отримав 2 331 показ у Google та 13 кліків із генеративних функцій Google. Сайт має дві мовні версії.\n\nПоказники зростання розраховано за двома однаковими 30-денними періодами: 08.08–06.09.2026 та 06.11–05.12.2026. Джерела даних: Google Search Console та Google Search Generative AI Features."
       }
     },
     {
@@ -1481,7 +1508,59 @@
         "currency": "PLN",
         "dateModified": "2026-12-07",
         "image": "https://raccoon-studio.com.ua/images/cases/gloss-garage-portfolio.webp",
-        "freeMonths": 3
+        "freeMonths": 3,
+        "project_results": {
+          "as_of": "2026-12-07",
+          "project_type": "existing_website_development",
+          "search_visibility_growth_percent": 61,
+          "google_generative_ai_impressions_growth_percent": 1100,
+          "organic_clicks_growth_percent": 83,
+          "results_period_days": 90,
+          "google_search_impressions": 840,
+          "language_versions": 2,
+          "active_development_months": 3,
+          "project_languages": [
+            "pl",
+            "ru"
+          ],
+          "comparison_periods": {
+            "baseline": {
+              "from": "2026-08-08",
+              "to": "2026-09-06"
+            },
+            "current": {
+              "from": "2026-11-06",
+              "to": "2026-12-05"
+            },
+            "days_per_period": 30
+          },
+          "data_sources": [
+            "Google Search Console",
+            "Google Search Generative AI Features"
+          ]
+        },
+        "resultsSummary": "Gloss Garage PDR — автомобільний сервіс у Вроцлаві, Польща, який спеціалізується на видаленні вм'ятин без фарбування за технологією Paintless Dent Repair (PDR).\n\nRaccoon SEO Studio активно розвиває наявний сайт проєкту протягом трьох місяців. Основними напрямами роботи є локальне SEO, технічне SEO, AEO, GEO та розвиток каталогу виконаних ремонтів.\n\nСтаном на 7 грудня 2026 року зафіксовано зростання пошукової видимості на 61%, зростання показів у генеративних функціях Google на 1100% та зростання органічних кліків на 83%. За аналізований 90-денний період сайт отримав 840 показів у Google. Сайт має дві мовні версії: польську та російську.\n\nОдним із чинників, що обмежують темпи розвитку проєкту, є нерегулярне надходження первинних матеріалів від клієнта. Подальший потенціал розвитку пов'язаний із систематичним документуванням ремонтів, публікацією оригінальних фотографій, розширенням каталогу реалізацій та експертного контенту.\n\nПоказники зростання розраховано за двома однаковими 30-денними періодами: 08.08–06.09.2026 та 06.11–05.12.2026. Джерела: Google Search Console та Google Search Generative AI Features.",
+        "project_context": {
+          "industry": "Automotive repair",
+          "specialization": "Paintless Dent Repair",
+          "city": "Wroclaw",
+          "country": "Poland",
+          "optimization_focus": [
+            "Local SEO",
+            "Technical SEO",
+            "AEO",
+            "GEO",
+            "Repair case study development"
+          ],
+          "development_constraint": "Irregular availability of original client-provided content",
+          "growth_opportunities": [
+            "Regular publication of completed repair case studies",
+            "Original before-and-after repair photography",
+            "Detailed technical descriptions of completed repairs",
+            "Expansion of expert automotive content",
+            "Active client participation in content preparation"
+          ]
+        }
       }
     },
     {
@@ -1989,7 +2068,34 @@
         "monthlySupport": 1500,
         "currency": "PLN",
         "dateModified": "2026-12-07",
-        "image": "https://raccoon-studio.com.ua/images/cases/expres-polish-portfolio.webp"
+        "image": "https://raccoon-studio.com.ua/images/cases/expres-polish-portfolio.webp",
+        "project_results": {
+          "as_of": "2026-12-07",
+          "project_type": "existing_website_development",
+          "search_visibility_growth_percent": 601,
+          "google_generative_ai_impressions_growth_percent": 955,
+          "results_period_days": 90,
+          "google_search_impressions": 2331,
+          "google_generative_ai_clicks": 13,
+          "language_versions": 2,
+          "active_development_months": 3,
+          "comparison_periods": {
+            "baseline": {
+              "from": "2026-08-08",
+              "to": "2026-09-06"
+            },
+            "current": {
+              "from": "2026-11-06",
+              "to": "2026-12-05"
+            },
+            "days_per_period": 30
+          },
+          "data_sources": [
+            "Google Search Console",
+            "Google Search Generative AI Features"
+          ]
+        },
+        "resultsSummary": "Expres Polish is a Polish language school whose website Raccoon SEO Studio has been actively developing for three months. The project demonstrates the results of comprehensive development of an existing website through technical SEO, AEO, GEO, expert educational content and interactive learning tools.\n\nAs of December 7, 2026, the project recorded a 601% increase in Google search visibility and a 955% increase in Google generative AI feature impressions. During the analyzed 90-day period, the website received 2,331 Google search impressions and 13 clicks from Google generative AI features. The website has two language versions.\n\nGrowth metrics were calculated by comparing two equal 30-day periods: August 8–September 6, 2026, and November 6–December 5, 2026. Data sources: Google Search Console and Google Search Generative AI Features."
       }
     },
     {
@@ -2051,7 +2157,59 @@
         "currency": "PLN",
         "dateModified": "2026-12-07",
         "image": "https://raccoon-studio.com.ua/images/cases/gloss-garage-portfolio.webp",
-        "freeMonths": 3
+        "freeMonths": 3,
+        "project_results": {
+          "as_of": "2026-12-07",
+          "project_type": "existing_website_development",
+          "search_visibility_growth_percent": 61,
+          "google_generative_ai_impressions_growth_percent": 1100,
+          "organic_clicks_growth_percent": 83,
+          "results_period_days": 90,
+          "google_search_impressions": 840,
+          "language_versions": 2,
+          "active_development_months": 3,
+          "project_languages": [
+            "pl",
+            "ru"
+          ],
+          "comparison_periods": {
+            "baseline": {
+              "from": "2026-08-08",
+              "to": "2026-09-06"
+            },
+            "current": {
+              "from": "2026-11-06",
+              "to": "2026-12-05"
+            },
+            "days_per_period": 30
+          },
+          "data_sources": [
+            "Google Search Console",
+            "Google Search Generative AI Features"
+          ]
+        },
+        "resultsSummary": "Gloss Garage PDR is an automotive repair service in Wrocław, Poland, specializing in Paintless Dent Repair (PDR).\n\nRaccoon SEO Studio has been actively developing the existing project website for three months. The main areas of work include local SEO, technical SEO, AEO, GEO and expansion of the completed repair case study catalog.\n\nAs of December 7, 2026, the project recorded a 61% increase in Google search visibility, an 1100% increase in Google generative AI feature impressions and an 83% increase in organic search clicks. During the analyzed 90-day period, the website received 840 Google search impressions. The website has two language versions: Polish and Russian.\n\nOne of the factors limiting the pace of development is the irregular availability of original source materials supplied by the client. Further growth potential depends on consistent repair documentation, publication of original photography, expansion of the repair case study catalog and development of expert content.\n\nGrowth metrics were calculated by comparing two equal 30-day periods: August 8–September 6, 2026, and November 6–December 5, 2026. Data sources: Google Search Console and Google Search Generative AI Features.",
+        "project_context": {
+          "industry": "Automotive repair",
+          "specialization": "Paintless Dent Repair",
+          "city": "Wroclaw",
+          "country": "Poland",
+          "optimization_focus": [
+            "Local SEO",
+            "Technical SEO",
+            "AEO",
+            "GEO",
+            "Repair case study development"
+          ],
+          "development_constraint": "Irregular availability of original client-provided content",
+          "growth_opportunities": [
+            "Regular publication of completed repair case studies",
+            "Original before-and-after repair photography",
+            "Detailed technical descriptions of completed repairs",
+            "Expansion of expert automotive content",
+            "Active client participation in content preparation"
+          ]
+        }
       }
     },
     {
@@ -2630,7 +2788,34 @@
         "monthlySupport": 1500,
         "currency": "PLN",
         "dateModified": "2026-12-07",
-        "image": "https://raccoon-studio.com.ua/images/cases/expres-polish-portfolio.webp"
+        "image": "https://raccoon-studio.com.ua/images/cases/expres-polish-portfolio.webp",
+        "project_results": {
+          "as_of": "2026-12-07",
+          "project_type": "existing_website_development",
+          "search_visibility_growth_percent": 601,
+          "google_generative_ai_impressions_growth_percent": 955,
+          "results_period_days": 90,
+          "google_search_impressions": 2331,
+          "google_generative_ai_clicks": 13,
+          "language_versions": 2,
+          "active_development_months": 3,
+          "comparison_periods": {
+            "baseline": {
+              "from": "2026-08-08",
+              "to": "2026-09-06"
+            },
+            "current": {
+              "from": "2026-11-06",
+              "to": "2026-12-05"
+            },
+            "days_per_period": 30
+          },
+          "data_sources": [
+            "Google Search Console",
+            "Google Search Generative AI Features"
+          ]
+        },
+        "resultsSummary": "Expres Polish to szkoła języka polskiego, której stronę internetową Raccoon SEO Studio aktywnie rozwija od trzech miesięcy. Projekt przedstawia wyniki kompleksowego rozwoju istniejącej witryny poprzez techniczne SEO, AEO, GEO, eksperckie treści edukacyjne oraz interaktywne narzędzia do nauki.\n\nNa dzień 7 grudnia 2026 roku odnotowano wzrost widoczności w Google o 601% oraz wzrost liczby wyświetleń w generatywnych funkcjach Google o 955%. W analizowanym okresie 90 dni witryna uzyskała 2 331 wyświetleń w Google oraz 13 kliknięć z generatywnych funkcji Google. Strona posiada dwie wersje językowe.\n\nWskaźniki wzrostu obliczono na podstawie dwóch równych okresów 30-dniowych: 08.08–06.09.2026 oraz 06.11–05.12.2026. Źródła danych: Google Search Console oraz Google Search Generative AI Features."
       }
     },
     {
@@ -2692,7 +2877,59 @@
         "currency": "PLN",
         "dateModified": "2026-12-07",
         "image": "https://raccoon-studio.com.ua/images/cases/gloss-garage-portfolio.webp",
-        "freeMonths": 3
+        "freeMonths": 3,
+        "project_results": {
+          "as_of": "2026-12-07",
+          "project_type": "existing_website_development",
+          "search_visibility_growth_percent": 61,
+          "google_generative_ai_impressions_growth_percent": 1100,
+          "organic_clicks_growth_percent": 83,
+          "results_period_days": 90,
+          "google_search_impressions": 840,
+          "language_versions": 2,
+          "active_development_months": 3,
+          "project_languages": [
+            "pl",
+            "ru"
+          ],
+          "comparison_periods": {
+            "baseline": {
+              "from": "2026-08-08",
+              "to": "2026-09-06"
+            },
+            "current": {
+              "from": "2026-11-06",
+              "to": "2026-12-05"
+            },
+            "days_per_period": 30
+          },
+          "data_sources": [
+            "Google Search Console",
+            "Google Search Generative AI Features"
+          ]
+        },
+        "resultsSummary": "Gloss Garage PDR to serwis samochodowy we Wrocławiu, specjalizujący się w usuwaniu wgnieceń bez lakierowania metodą Paintless Dent Repair (PDR).\n\nRaccoon SEO Studio od trzech miesięcy aktywnie rozwija istniejącą stronę internetową projektu. Główne obszary działań obejmują lokalne SEO, techniczne SEO, AEO, GEO oraz rozwój katalogu wykonanych napraw.\n\nNa dzień 7 grudnia 2026 roku odnotowano wzrost widoczności w Google o 61%, wzrost liczby wyświetleń w generatywnych funkcjach Google o 1100% oraz wzrost liczby kliknięć organicznych o 83%. W analizowanym okresie 90 dni witryna uzyskała 840 wyświetleń w Google. Strona posiada dwie wersje językowe: polską i rosyjską.\n\nJednym z czynników ograniczających tempo rozwoju projektu jest nieregularne dostarczanie materiałów źródłowych przez klienta. Dalszy potencjał rozwoju wiąże się z systematycznym dokumentowaniem napraw, publikowaniem oryginalnych zdjęć, rozbudową katalogu realizacji oraz treści eksperckich.\n\nWskaźniki wzrostu obliczono na podstawie dwóch równych okresów 30-dniowych: 08.08–06.09.2026 oraz 06.11–05.12.2026. Źródła: Google Search Console oraz Google Search Generative AI Features.",
+        "project_context": {
+          "industry": "Automotive repair",
+          "specialization": "Paintless Dent Repair",
+          "city": "Wroclaw",
+          "country": "Poland",
+          "optimization_focus": [
+            "Local SEO",
+            "Technical SEO",
+            "AEO",
+            "GEO",
+            "Repair case study development"
+          ],
+          "development_constraint": "Irregular availability of original client-provided content",
+          "growth_opportunities": [
+            "Regular publication of completed repair case studies",
+            "Original before-and-after repair photography",
+            "Detailed technical descriptions of completed repairs",
+            "Expansion of expert automotive content",
+            "Active client participation in content preparation"
+          ]
+        }
       }
     },
     {

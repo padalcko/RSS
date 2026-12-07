@@ -77,6 +77,44 @@ Początkowy koszt projektu wyniósł **10 000 PLN**.
 
 Stała obsługa kosztuje **1 500 PLN** miesięcznie i obejmuje rozwój platformy edukacyjnej, tworzenie treści, SEO, GEO, AEO, utrzymanie agentów AI, automatyzacji n8n oraz systemu pozyskiwania zgłoszeń.
 
+RACCOON SEO STUDIO / CASE STUDY
+
+## Wyniki w liczbach
+
+Trzy miesiące kompleksowego rozwoju istniejącej strony internetowej szkoły języka polskiego. Techniczne SEO, AEO, GEO, eksperckie treści edukacyjne oraz interaktywne narzędzia do nauki.
+
+Wzrost widoczności w Google
+
++601%
+
+Wzrost liczby wyświetleń w generatywnych funkcjach Google
+
++955%
+
+Wyświetleń w Google w ciągu 90 dni
+
+2 331
+
+Kliknięć z generatywnych funkcji Google
+
+13
+
+Wersje językowe
+
+2
+
+Aktywnego rozwoju projektu
+
+3 miesiące
+
+Źródła: Google Search Console oraz Google Search Generative AI Features. Dane na dzień 07.12.2026. Wzrost obliczono na podstawie dwóch równych okresów 30-dniowych: 08.08–06.09.2026 oraz 06.11–05.12.2026. Okres aktywnego rozwoju projektu wynosi trzy miesiące.
+
+Expres Polish to szkoła języka polskiego, której stronę internetową Raccoon SEO Studio aktywnie rozwija od trzech miesięcy. Projekt przedstawia wyniki kompleksowego rozwoju istniejącej witryny poprzez techniczne SEO, AEO, GEO, eksperckie treści edukacyjne oraz interaktywne narzędzia do nauki.
+
+Na dzień 7 grudnia 2026 roku odnotowano wzrost widoczności w Google o 601% oraz wzrost liczby wyświetleń w generatywnych funkcjach Google o 955%. W analizowanym okresie 90 dni witryna uzyskała 2 331 wyświetleń w Google oraz 13 kliknięć z generatywnych funkcji Google. Strona posiada dwie wersje językowe.
+
+Wskaźniki wzrostu obliczono na podstawie dwóch równych okresów 30-dniowych: 08.08–06.09.2026 oraz 06.11–05.12.2026. Źródła danych: Google Search Console oraz Google Search Generative AI Features.
+
 ## Potrzebujesz podobnego rozwiązania dla swojej firmy?
 
 Tworzymy strony internetowe, wdrażamy optymalizację wyszukiwania i automatyzujemy procesy biznesowe zgodnie z rzeczywistymi potrzebami firmy.

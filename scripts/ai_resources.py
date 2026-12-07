@@ -281,6 +281,8 @@ def case_details(page):
 
 def case_results(section):
     results = {'as_of': next(t for t in section.all('time') if 'data-result-as-of' in t.attrs).attrs['datetime']}
+    if project_type := section.attrs.get('data-result-project-type'):
+        results['project_type'] = project_type
     results.update({node.attrs['data-result-key']: int(node.attrs['value'])
                     for node in section.all('data') if 'data-result-key' in node.attrs})
     for node in section.all('data'):
@@ -370,7 +372,7 @@ def outputs(pages):
             if 'freeMonths' in amounts:
                 llms += f' · {amounts["freeMonths"]}'
         if section := results_sections.get(p['canonical']):
-            summary = case_results_summary(p) or ' · '.join(
+            summary = ' '.join(case_results_summary(p).split()) or ' · '.join(
                 f'{term.text()}: {value.text()}'
                 for term, value in zip(section.all('dt'), section.all('dd'), strict=True))
             heading = next(section.all('h2')).text()
@@ -413,6 +415,10 @@ def outputs(pages):
                 entry['caseStudy']['project_results'] = case_results(section)
                 if summary := case_results_summary(p):
                     entry['caseStudy']['resultsSummary'] = summary
+                context = next((node.attrs['data-project-context'] for node in section.all('div')
+                                if 'data-project-context' in node.attrs), None)
+                if context:
+                    entry['caseStudy']['project_context'] = json.loads(context)
         for node in p['schemas']:
             if node.get('@type') == 'Service':
                 catalog['services'].append(dict(name=node['name'], description=node['description'],
