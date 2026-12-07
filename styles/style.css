@@ -137,7 +137,7 @@ ol {
   height: 32px;
   flex: 0 0 32px;
   margin-right: 10px;
-  background: url("/images/brand/raccoon-logo-128.webp") center / contain no-repeat;
+  background: url("/images/brand/raccoon-logo.webp") center / contain no-repeat;
 }
 
 .logo-dark {
@@ -4490,26 +4490,27 @@ a:focus-visible, .burger:focus-visible {
   display: grid;
   grid-template-columns: auto minmax(0, 1fr) auto;
   align-items: center;
-  gap: 16px;
+  gap: 20px;
+  min-height: 90px;
   padding: 16px 20px;
-  border: 1px solid var(--border-color);
-  border-inline-start: 3px solid #0057b7;
-  border-radius: 8px;
-  background: var(--cloud);
+  border: 1px solid #DDDDF0;
+  border-radius: 12px;
+  background: #F7F7FC;
+  overflow-wrap: anywhere;
 }
 
 .volunteer-support-flag {
-  width: 30px;
-  height: 20px;
-  border-bottom: 10px solid #ffd700;
-  border-radius: 2px;
-  background: #0057b7;
+  width: 48px;
+  height: 36px;
+  border-radius: 4px;
+  background: linear-gradient(to bottom, #0057b7 50%, #ffd700 50%);
 }
 
 .volunteer-support h2 {
   margin-bottom: 4px;
   color: var(--heading-color);
   font-size: 18px;
+  font-weight: 600;
   line-height: 1.3;
 }
 
@@ -4523,10 +4524,23 @@ a:focus-visible, .burger:focus-visible {
   align-items: center;
   gap: 8px;
   min-height: 44px;
+  padding: 8px 12px;
+  border: 1px solid var(--primary-color);
+  border-radius: 8px;
   color: var(--primary-hover);
   font-size: 14px;
   font-weight: 600;
-  text-underline-offset: 3px;
+  text-decoration: none;
+}
+
+.volunteer-support-link:hover {
+  background: var(--cloud);
+  border-color: var(--primary-hover);
+}
+
+.volunteer-support-link:focus-visible {
+  outline: 2px solid var(--primary-color);
+  outline-offset: 3px;
 }
 
 .volunteer-support-link svg {
@@ -4537,11 +4551,13 @@ a:focus-visible, .burger:focus-visible {
   .volunteer-support-panel {
     grid-template-columns: auto minmax(0, 1fr);
     align-items: start;
-    gap: 4px 12px;
-    padding: 14px;
+    gap: 12px;
+    padding: 16px;
   }
 
   .volunteer-support-flag {
+    width: 32px;
+    height: 24px;
     margin-top: 2px;
   }
 
@@ -4654,7 +4670,7 @@ a:focus-visible, .burger:focus-visible {
 
 /* Final component refinement: supplied branding, Precision Line and compact controls. */
 .logo::before { width: 44px; height: 48px; flex-basis: 44px; margin-right: 10px; }
-.logo-footer::before { width: 58px; height: 64px; flex-basis: 58px; background-image: url('/images/brand/raccoon-logo.webp'); }
+.logo-footer::before { width: 58px; height: 64px; flex-basis: 58px; }
 .error-logo { width: 64px; height: 72px; object-fit: contain; }
 .language-switch { position: relative; padding: 0; gap: 0; border: 0; border-radius: 11px; background: transparent; flex-shrink: 0; }
 .language-toggle { display: inline-flex; align-items: center; justify-content: center; gap: 7px; height: 44px; min-width: 92px; padding: 0 10px; border: 1px solid var(--border-color); border-radius: 11px; background: var(--white); color: var(--heading-color); font-size: 13px; font-weight: 600; line-height: 1; }
