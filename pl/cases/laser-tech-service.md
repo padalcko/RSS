@@ -77,6 +77,38 @@ Początkowy koszt realizacji projektu wyniósł **25 000 PLN**.
 
 Stała obsługa kosztuje **3 000 PLN** miesięcznie i obejmuje tworzenie treści, prowadzenie bloga, publikowanie realizacji, SEO, GEO, AEO, wsparcie techniczne oraz rozbudowę funkcjonalności strony.
 
+RACCOON SEO STUDIO / CASE STUDY
+
+## Wyniki w liczbach
+
+SEO, AEO, GEO oraz rozwój cyfrowy firmy B2B na polskim rynku.
+
+Wzrost widoczności w Google
+
++317%
+
+Wzrost liczby kliknięć organicznych
+
++249%
+
+Sesji z kanału AI Assistant
+
+50
+
+Wyświetleń stron
+
+7 377
+
+Wersje językowe
+
+3
+
+Dni zbierania danych analitycznych
+
+111
+
+Źródła: Google Search Console i Google Analytics 4. Dane na dzień 07.12.2026. Wzrost widoczności i liczby kliknięć organicznych obliczono na podstawie dwóch równych okresów 30-dniowych: 18.08–16.09.2026 oraz 06.11–05.12.2026.
+
 ## Potrzebujesz podobnego rozwiązania dla swojej firmy?
 
 Tworzymy strony internetowe, wdrażamy optymalizację wyszukiwania i automatyzujemy procesy biznesowe zgodnie z rzeczywistymi potrzebami firmy.

@@ -68,6 +68,40 @@ Początkowy koszt projektu wyniósł **20 000 PLN**.
 
 Stała obsługa kosztuje **2 000 PLN** miesięcznie i obejmuje uzupełnianie katalogu produktów i bloga, SEO, GEO, AEO, rozwój techniczny platformy oraz wsparcie stron klientów w ramach współpracy partnerskiej.
 
+RACCOON SEO STUDIO / CASE STUDY
+
+## Wyniki w liczbach
+
+Stworzenie i kompleksowa promocja SEO, AEO oraz GEO wielojęzycznego katalogu B2B profesjonalnych urządzeń kosmetologicznych na polskim rynku.
+
+Wzrost widoczności w Google
+
++859%
+
+Wzrost liczby wyświetleń w generatywnych funkcjach Google
+
++1775%
+
+Użytkowników pozyskanych przez ChatGPT
+
+40
+
+Wyświetleń stron
+
+2 133
+
+Wersje językowe
+
+3
+
+Dni zbierania danych analitycznych
+
+89
+
+Źródła: Google Search Console, Google Search Generative AI Features oraz Google Analytics 4. Dane na dzień 07.12.2026. Wzrost obliczono na podstawie dwóch równych okresów 30-dniowych: 08.09–07.10.2026 oraz 06.11–05.12.2026.
+
+LTS Market to wielojęzyczny katalog B2B profesjonalnych urządzeń kosmetologicznych na polskim rynku. Raccoon SEO Studio odpowiada za rozwój projektu oraz kompleksowe działania SEO, AEO i GEO. Na dzień 7 grudnia 2026 roku odnotowano wzrost widoczności w Google o 859% oraz wzrost liczby wyświetleń w generatywnych funkcjach Google o 1775%. Google Analytics 4 zarejestrował 40 aktywnych użytkowników, których pierwszym źródłem pozyskania był ChatGPT, oraz 2 133 wyświetlenia stron. Witryna posiada trzy wersje językowe. Okres analityczny obejmuje 89 dni od rozpoczęcia zbierania danych. Wskaźniki wzrostu obliczono na podstawie dwóch równych okresów 30-dniowych: 08.09–07.10.2026 oraz 06.11–05.12.2026.
+
 ## Potrzebujesz podobnego rozwiązania dla swojej firmy?
 
 Tworzymy strony internetowe, wdrażamy optymalizację wyszukiwania i automatyzujemy procesy biznesowe zgodnie z rzeczywistymi potrzebami firmy.

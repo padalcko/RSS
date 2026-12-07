@@ -135,6 +135,9 @@ def render(node, page, images=None):
     if node.tag=='ol':
         items=[clean(render(c,page,images)).removeprefix('- ') for c in node.children if c.tag=='li']
         return '\n\n'+'\n'.join(f'{i}. {item}' for i,item in enumerate(items,1))+'\n\n'
+    if node.tag == 'section' and node.attrs.get('id') == 'project-results':
+        if summary := case_results_summary(page):
+            body += '\n\n' + summary
     if node.tag in ['p','div','section','header','main','article','aside','figure','figcaption','address','details','ul','dl','dt','dd']:
         return '\n\n'+body.strip()+'\n\n' if body.strip() else ''
     return body
@@ -276,6 +279,33 @@ def case_details(page):
     return details
 
 
+def case_results(section):
+    results = {'as_of': next(t for t in section.all('time') if 'data-result-as-of' in t.attrs).attrs['datetime']}
+    results.update({node.attrs['data-result-key']: int(node.attrs['value'])
+                    for node in section.all('data') if 'data-result-key' in node.attrs})
+    for node in section.all('data'):
+        if languages := node.attrs.get('data-result-project-languages'):
+            results['project_languages'] = languages.split()
+    periods = {}
+    for node in section.all('span'):
+        if 'data-result-period' in node.attrs:
+            dates = (date.attrs['datetime'] for date in node.all('time'))
+            periods[node.attrs['data-result-period']] = dict(zip(('from', 'to'), dates, strict=True))
+    periods['days_per_period'] = int(next(node for node in section.all('data')
+                                          if 'data-result-days-per-period' in node.attrs).attrs['value'])
+    results['comparison_periods'] = periods
+    results['data_sources'] = [node.text() for node in section.all('span') if 'data-result-source' in node.attrs]
+    return results
+
+
+def case_results_summary(page):
+    """Read the optional results paragraph appended to the Article description."""
+    for node in page['schemas']:
+        if node.get('@type') == 'Article':
+            return node.get('description', '').partition('\n\n')[2]
+    return ''
+
+
 def outputs(pages):
     generated = {p['path'].with_suffix('.md'): markdown(p) for p in pages}
     homepage = next(p for p in pages if p['canonical'] == BASE+'/')
@@ -322,6 +352,11 @@ def outputs(pages):
         for p in pages for node in p['main'].all('section')
         if node.attrs.get('id') == 'project-pricing'
     }
+    results_sections = {
+        p['canonical']: node
+        for p in pages for node in p['main'].all('section')
+        if node.attrs.get('id') == 'project-results'
+    }
     for p in pages:
         pricing = pricing_sections.get(p['canonical'])
         llms += f'- [{p["lang"]} — {p["title"]}]({p["canonical"]}) — [Markdown]({p["md"]})'
@@ -334,6 +369,12 @@ def outputs(pages):
                 llms += f' · {amounts["monthlySupport"]}{per_month}'
             if 'freeMonths' in amounts:
                 llms += f' · {amounts["freeMonths"]}'
+        if section := results_sections.get(p['canonical']):
+            summary = case_results_summary(p) or ' · '.join(
+                f'{term.text()}: {value.text()}'
+                for term, value in zip(section.all('dt'), section.all('dd'), strict=True))
+            heading = next(section.all('h2')).text()
+            llms += f' — [{heading}]({p["canonical"]}#project-results) — {summary}'
         llms += '\n'
     llms += f'\n## AI resources\n\n- [Full text]({BASE}/llms-full.txt)\n- [Catalogue]({BASE}/ai-catalog.json)\n'
     generated[ROOT/'llms.txt'] = llms
@@ -368,6 +409,10 @@ def outputs(pages):
             catalog['articles'].append(article_entry)
         if pricing and any(node.attrs.get('data-case-field') == 'initialCost' for node in pricing.all('data')):
             entry['caseStudy'] = case_details(p)
+            if section := results_sections.get(p['canonical']):
+                entry['caseStudy']['project_results'] = case_results(section)
+                if summary := case_results_summary(p):
+                    entry['caseStudy']['resultsSummary'] = summary
         for node in p['schemas']:
             if node.get('@type') == 'Service':
                 catalog['services'].append(dict(name=node['name'], description=node['description'],

@@ -1551,7 +1551,31 @@
         "monthlySupport": 3000,
         "currency": "PLN",
         "dateModified": "2026-12-07",
-        "image": "https://raccoon-studio.com.ua/images/cases/laser-tech-service-portfolio.webp"
+        "image": "https://raccoon-studio.com.ua/images/cases/laser-tech-service-portfolio.webp",
+        "project_results": {
+          "as_of": "2026-12-07",
+          "search_visibility_growth_percent": 317,
+          "organic_clicks_growth_percent": 249,
+          "ai_assistant_sessions": 50,
+          "page_views": 7377,
+          "language_versions": 3,
+          "analytics_collection_days": 111,
+          "comparison_periods": {
+            "baseline": {
+              "from": "2026-08-18",
+              "to": "2026-09-16"
+            },
+            "current": {
+              "from": "2026-11-06",
+              "to": "2026-12-05"
+            },
+            "days_per_period": 30
+          },
+          "data_sources": [
+            "Google Search Console",
+            "Google Analytics 4"
+          ]
+        }
       }
     },
     {
@@ -1612,7 +1636,38 @@
         "monthlySupport": 2000,
         "currency": "PLN",
         "dateModified": "2026-12-07",
-        "image": "https://raccoon-studio.com.ua/images/cases/lts-market-portfolio.webp"
+        "image": "https://raccoon-studio.com.ua/images/cases/lts-market-portfolio.webp",
+        "project_results": {
+          "as_of": "2026-12-07",
+          "search_visibility_growth_percent": 859,
+          "google_generative_ai_impressions_growth_percent": 1775,
+          "chatgpt_acquired_active_users": 40,
+          "page_views": 2133,
+          "language_versions": 3,
+          "analytics_collection_days": 89,
+          "project_languages": [
+            "pl",
+            "ru",
+            "en"
+          ],
+          "comparison_periods": {
+            "baseline": {
+              "from": "2026-09-08",
+              "to": "2026-10-07"
+            },
+            "current": {
+              "from": "2026-11-06",
+              "to": "2026-12-05"
+            },
+            "days_per_period": 30
+          },
+          "data_sources": [
+            "Google Search Console",
+            "Google Search Generative AI Features",
+            "Google Analytics 4"
+          ]
+        },
+        "resultsSummary": "LTS Market — багатомовний B2B-каталог професійного косметологічного обладнання на польському ринку. Raccoon SEO Studio забезпечує розробку та комплексне SEO, AEO і GEO-просування проєкту. Станом на 7 грудня 2026 року зафіксовано зростання пошукової видимості на 859% та зростання показів у генеративних функціях Google на 1775%. Google Analytics 4 зафіксував 40 активних користувачів, уперше залучених через ChatGPT, та 2 133 перегляди сторінок. Сайт має три мовні версії. Аналітичний період становить 89 днів від початку збору даних. Показники зростання розраховано за двома однаковими 30-денними періодами: 08.09–07.10.2026 та 06.11–05.12.2026."
       }
     },
     {
@@ -2066,7 +2121,31 @@
         "monthlySupport": 3000,
         "currency": "PLN",
         "dateModified": "2026-12-07",
-        "image": "https://raccoon-studio.com.ua/images/cases/laser-tech-service-portfolio.webp"
+        "image": "https://raccoon-studio.com.ua/images/cases/laser-tech-service-portfolio.webp",
+        "project_results": {
+          "as_of": "2026-12-07",
+          "search_visibility_growth_percent": 317,
+          "organic_clicks_growth_percent": 249,
+          "ai_assistant_sessions": 50,
+          "page_views": 7377,
+          "language_versions": 3,
+          "analytics_collection_days": 111,
+          "comparison_periods": {
+            "baseline": {
+              "from": "2026-08-18",
+              "to": "2026-09-16"
+            },
+            "current": {
+              "from": "2026-11-06",
+              "to": "2026-12-05"
+            },
+            "days_per_period": 30
+          },
+          "data_sources": [
+            "Google Search Console",
+            "Google Analytics 4"
+          ]
+        }
       }
     },
     {
@@ -2127,7 +2206,38 @@
         "monthlySupport": 2000,
         "currency": "PLN",
         "dateModified": "2026-12-07",
-        "image": "https://raccoon-studio.com.ua/images/cases/lts-market-portfolio.webp"
+        "image": "https://raccoon-studio.com.ua/images/cases/lts-market-portfolio.webp",
+        "project_results": {
+          "as_of": "2026-12-07",
+          "search_visibility_growth_percent": 859,
+          "google_generative_ai_impressions_growth_percent": 1775,
+          "chatgpt_acquired_active_users": 40,
+          "page_views": 2133,
+          "language_versions": 3,
+          "analytics_collection_days": 89,
+          "project_languages": [
+            "pl",
+            "ru",
+            "en"
+          ],
+          "comparison_periods": {
+            "baseline": {
+              "from": "2026-09-08",
+              "to": "2026-10-07"
+            },
+            "current": {
+              "from": "2026-11-06",
+              "to": "2026-12-05"
+            },
+            "days_per_period": 30
+          },
+          "data_sources": [
+            "Google Search Console",
+            "Google Search Generative AI Features",
+            "Google Analytics 4"
+          ]
+        },
+        "resultsSummary": "LTS Market is a multilingual B2B catalog of professional aesthetic equipment for the Polish market. Raccoon SEO Studio provides website development and comprehensive SEO, AEO and GEO optimization. As of December 7, 2026, the project recorded an 859% increase in Google search visibility and a 1775% increase in Google generative AI feature impressions. Google Analytics 4 recorded 40 active users first acquired through ChatGPT and 2,133 page views. The website has three language versions. The analytics period covers 89 days since data collection began. Growth metrics were calculated by comparing two equal 30-day periods: September 8–October 7, 2026, and November 6–December 5, 2026."
       }
     },
     {
@@ -2652,7 +2762,31 @@
         "monthlySupport": 3000,
         "currency": "PLN",
         "dateModified": "2026-12-07",
-        "image": "https://raccoon-studio.com.ua/images/cases/laser-tech-service-portfolio.webp"
+        "image": "https://raccoon-studio.com.ua/images/cases/laser-tech-service-portfolio.webp",
+        "project_results": {
+          "as_of": "2026-12-07",
+          "search_visibility_growth_percent": 317,
+          "organic_clicks_growth_percent": 249,
+          "ai_assistant_sessions": 50,
+          "page_views": 7377,
+          "language_versions": 3,
+          "analytics_collection_days": 111,
+          "comparison_periods": {
+            "baseline": {
+              "from": "2026-08-18",
+              "to": "2026-09-16"
+            },
+            "current": {
+              "from": "2026-11-06",
+              "to": "2026-12-05"
+            },
+            "days_per_period": 30
+          },
+          "data_sources": [
+            "Google Search Console",
+            "Google Analytics 4"
+          ]
+        }
       }
     },
     {
@@ -2713,7 +2847,38 @@
         "monthlySupport": 2000,
         "currency": "PLN",
         "dateModified": "2026-12-07",
-        "image": "https://raccoon-studio.com.ua/images/cases/lts-market-portfolio.webp"
+        "image": "https://raccoon-studio.com.ua/images/cases/lts-market-portfolio.webp",
+        "project_results": {
+          "as_of": "2026-12-07",
+          "search_visibility_growth_percent": 859,
+          "google_generative_ai_impressions_growth_percent": 1775,
+          "chatgpt_acquired_active_users": 40,
+          "page_views": 2133,
+          "language_versions": 3,
+          "analytics_collection_days": 89,
+          "project_languages": [
+            "pl",
+            "ru",
+            "en"
+          ],
+          "comparison_periods": {
+            "baseline": {
+              "from": "2026-09-08",
+              "to": "2026-10-07"
+            },
+            "current": {
+              "from": "2026-11-06",
+              "to": "2026-12-05"
+            },
+            "days_per_period": 30
+          },
+          "data_sources": [
+            "Google Search Console",
+            "Google Search Generative AI Features",
+            "Google Analytics 4"
+          ]
+        },
+        "resultsSummary": "LTS Market to wielojęzyczny katalog B2B profesjonalnych urządzeń kosmetologicznych na polskim rynku. Raccoon SEO Studio odpowiada za rozwój projektu oraz kompleksowe działania SEO, AEO i GEO. Na dzień 7 grudnia 2026 roku odnotowano wzrost widoczności w Google o 859% oraz wzrost liczby wyświetleń w generatywnych funkcjach Google o 1775%. Google Analytics 4 zarejestrował 40 aktywnych użytkowników, których pierwszym źródłem pozyskania był ChatGPT, oraz 2 133 wyświetlenia stron. Witryna posiada trzy wersje językowe. Okres analityczny obejmuje 89 dni od rozpoczęcia zbierania danych. Wskaźniki wzrostu obliczono na podstawie dwóch równych okresów 30-dniowych: 08.09–07.10.2026 oraz 06.11–05.12.2026."
       }
     },
     {

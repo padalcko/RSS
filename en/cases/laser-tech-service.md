@@ -77,6 +77,38 @@ The initial project cost was **PLN 25,000**.
 
 Ongoing support costs **PLN 3,000** per month and includes content creation, blog management, repair case studies, SEO, GEO, AEO, technical maintenance and website expansion.
 
+RACCOON SEO STUDIO / CASE STUDY
+
+## Results in Numbers
+
+SEO, AEO, GEO and digital growth for a B2B company in the Polish market.
+
+Growth in Google search visibility
+
++317%
+
+Growth in organic clicks
+
++249%
+
+Sessions from the AI Assistant channel
+
+50
+
+Page views
+
+7,377
+
+Language versions
+
+3
+
+Days of analytics data collection
+
+111
+
+Sources: Google Search Console and Google Analytics 4. Data as of December 7, 2026. Search visibility and organic click growth were calculated by comparing two equal 30-day periods: August 18–September 16, 2026, and November 6–December 5, 2026.
+
 ## Need a similar solution for your business?
 
 We develop websites, implement search optimisation and automate business processes based on the actual needs of your company.
