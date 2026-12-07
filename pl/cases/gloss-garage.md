@@ -1,195 +1,79 @@
-# Cyfrowa obecność dla serwisu PDR we Wrocławiu
+# Gloss Garage: cyfrowe portfolio i lokalna promocja serwisu PDR
 
 Język: Polski
 
 Kanoniczna strona HTML: https://raccoon-studio.com.ua/pl/cases/gloss-garage.html
 
-> Case study Gloss Garage: projekt strony internetowej dla serwisu PDR we Wrocławiu. Web development, local SEO, UX, analityka i przygotowanie strony do pozyskiwania klientów z Google.
+> Strona serwisu PDR we Wrocławiu, portfolio napraw, lokalne SEO oraz stałe wsparcie techniczne i rozwój treści.
 
-[← Wszystkie realizacje](https://raccoon-studio.com.ua/pl/clients.html)
+Realizacja
 
-CASE STUDY • WEB DEVELOPMENT • LOCAL SEO
+Responsywna strona serwisu PDR we Wrocławiu z katalogiem realizacji, zdjęciami efektów napraw, przejrzystymi informacjami o kosztach i lokalnym SEO.
 
-GLOSS GARAGE
+Klient [Gloss Garage](https://gg-pdr.pl/)
 
-Stworzenie strony internetowej dla firmy zajmującej się usuwaniem wgnieceń bez lakierowania, z naciskiem na lokalne SEO, szybki kontakt i pozyskiwanie klientów z Wrocławia oraz okolic.
+Rynek Wrocław i okolice
 
-Nasza agencja Raccoon SEO Studio stworzyła tę stronę, prowadzi jej blog i tworzy treści na stronę.
+Branża Samochodowy serwis PDR
 
-[Zobacz stronę ↗](https://gg-pdr.pl/) [Zobacz case study](https://raccoon-studio.com.ua/pl/cases/gloss-garage.html#case-details)
+Zakres prac [Web Development](https://raccoon-studio.com.ua/pl/#web-development) · [Local SEO](https://raccoon-studio.com.ua/pl/#technical-seo) · GEO · AEO · Content Marketing · [Performance & Support](https://raccoon-studio.com.ua/pl/#performance-support)
 
-![Strona główna Gloss Garage](https://raccoon-studio.com.ua/images/cases/gloss-garage-1200.webp)
+Status Strona działa, obsługa trwa
 
-Klient  **Gloss Garage**
+Aktualizacja 07.12.2026
 
-Branża  **Automotive / PDR**
+![Prezentacja czerwono-czarnego projektu strony serwisu PDR Gloss Garage.](https://raccoon-studio.com.ua/images/cases/gloss-garage-portfolio.webp)
 
-Rynek  **Wrocław i okolice**
+## Klient i założenia projektu
 
-Zakres  **Web • SEO • Analytics**
+Gloss Garage specjalizuje się w usuwaniu wgnieceń bez lakierowania samochodów we Wrocławiu i okolicach.
 
-01
+Projektując stronę, chciałem zaprezentować umiejętności specjalisty poprzez rzeczywiste efekty napraw, a nie wyłącznie deklaracje reklamowe.
 
-## Projekt
+## Projekt i realizacja
 
-Gloss Garage świadczy usługę PDR — Paintless Dent Repair, czyli usuwanie wgnieceń bez konieczności lakierowania elementu.
+Stworzyliśmy responsywną stronę w języku polskim i rosyjskim. Koncepcja wizualna opiera się na kontrastowym połączeniu czerni, bieli i czerwieni.
 
-Firma działa na lokalnym rynku, dlatego strona nie mogła pełnić wyłącznie funkcji wizytówki. Jej zadaniem było również odpowiadanie na konkretne potrzeby użytkowników szukających naprawy wgnieceń we Wrocławiu.
+Wdrożyliśmy katalog realizacji, osobne strony napraw, informacje kontaktowe oraz szybki kontakt telefoniczny i przez WhatsApp.
 
-Projekt został przygotowany tak, aby użytkownik szybko zrozumiał usługę, zobaczył jej najważniejsze zalety i mógł bez zbędnych kroków skontaktować się z serwisem.
+### Jak działa projekt
 
-02
+1. Wyszukiwanie lokalne
+2. Strona serwisu
+3. Portfolio napraw
+4. Telefon / WhatsApp
+5. Zapytanie klienta
 
-## Wyzwanie
+## Portfolio napraw
 
-Zbudować prostą stronę lokalnego serwisu, która jednocześnie sprzedaje usługę, buduje zaufanie i tworzy fundament pod widoczność w Google.
+Każda realizacja pozwala zaprezentować konkretny samochód, rodzaj uszkodzenia, wykonane prace i rezultat.
 
-01
+Do realizacji dodawane są zdjęcia, informacje o czasie naprawy oraz rzeczywistych kosztach, jeśli dane zostały przekazane przez specjalistę.
 
-### Jasne przedstawienie PDR
+Takie podejście pomaga potencjalnym klientom lepiej zrozumieć charakter usługi jeszcze przed pierwszym kontaktem.
 
-Użytkownik powinien szybko zrozumieć, czym jest usuwanie wgnieceń bez lakierowania i kiedy warto skorzystać z tej technologii.
+## Lokalne SEO i rozwój treści
 
-02
+Działania SEO koncentrują się na Wrocławiu i okolicznych miejscowościach.
 
-### Lokalna widoczność
+Struktura strony, lokalizowane metadane, linkowanie wewnętrzne oraz rzeczywiste przykłady napraw tworzą podstawę dalszego rozwoju widoczności organicznej.
 
-Struktura strony powinna wspierać zapytania związane z usługą PDR we Wrocławiu i okolicach.
+Regularnie rozbudowujemy portfolio i udoskonalamy prezentację usług.
 
-03
+## Koszt i dalsza obsługa
 
-### Szybki kontakt
+Początkowy koszt projektu wyniósł **4 000 PLN**.
 
-W tej branży użytkownik często chce przede wszystkim pokazać uszkodzenie i szybko poznać możliwość naprawy.
+Pierwsze trzy miesiące obsługi są bezpłatne. Od czwartego miesiąca koszt obsługi wynosi **500 PLN** miesięcznie.
 
-04
+Obsługa obejmuje wsparcie techniczne, uzupełnianie portfolio, rozwój treści oraz optymalizację SEO.
 
-### Mobile first
+## Potrzebujesz podobnego rozwiązania dla swojej firmy?
 
-Duża część potencjalnych klientów trafia na stronę z telefonu, dlatego kontakt mobilny musiał być szczególnie prosty.
+Tworzymy strony internetowe, wdrażamy optymalizację wyszukiwania i automatyzujemy procesy biznesowe zgodnie z rzeczywistymi potrzebami firmy.
 
-03
-
-## Rozwiązanie
-
-Zbudowaliśmy stronę wokół jednej konkretnej ścieżki użytkownika: znaleźć usługę → zrozumieć PDR → zobaczyć korzyści → skontaktować się.
-
-01
-
-### Struktura strony
-
-Informacje zostały uporządkowane od głównej propozycji wartości przez wyjaśnienie technologii aż do sekcji kontaktowych i wezwania do działania.
-
-02
-
-### Lokalizacja
-
-Treści zostały dostosowane do polskiego rynku i lokalnego charakteru usługi we Wrocławiu.
-
-03
-
-### Kontakt przez WhatsApp
-
-Ścieżkę kontaktową dostosowaliśmy do zachowania klientów, którzy chcą szybko wysłać zdjęcie wgniecenia i rozpocząć rozmowę z serwisem.
-
-04
-
-### Mobilna nawigacja
-
-Interfejs mobilny został przygotowany tak, aby najważniejsze działania były łatwo dostępne również na małych ekranach.
-
-04
-
-LOCAL SEO
-
-## Strona została przygotowana nie tylko dla użytkownika, ale również dla wyszukiwarki.
-
-### Semantyka
-
-Treści skupiają się wokół usług związanych z usuwaniem wgnieceń bez lakierowania oraz lokalnego rynku.
-
-### Metadane
-
-Przygotowaliśmy title, description oraz strukturę nagłówków wspierającą tematykę strony.
-
-### Techniczne SEO
-
-Strona została przygotowana pod indeksowanie, urządzenia mobilne i dalszą rozbudowę SEO.
-
-### Lokalny intent
-
-W strukturze i treści wykorzystujemy połączenie konkretnej usługi z lokalizacją Wrocław.
-
-05
-
-## UX i konwersja
-
-Dobra strona lokalnego serwisu nie powinna komplikować kontaktu. Powinna skracać drogę od problemu klienta do rozmowy z firmą.
-
-- Wyraźna informacja, czym zajmuje się firma
-
-- Widoczne wezwania do działania
-
-- Możliwość szybkiego kontaktu z urządzenia mobilnego
-
-- Komunikacja nastawiona na konkretny problem klienta
-
-- Responsywny layout dostosowany do telefonu
-
-- Ograniczenie zbędnych kroków przed kontaktem
-
-06
-
-## Analityka
-
-Projekt przygotowaliśmy tak, aby jego rozwój można było opierać na danych, a nie wyłącznie na subiektywnych ocenach.
-
-**GA4**  Google Analytics
-
-**GTM**  Google Tag Manager
-
-**GSC**  Search Console
-
-**SEO**  Search visibility
-
-07
-
-## Technologie
-
-Projekt został zbudowany jako lekka strona statyczna, bez niepotrzebnego obciążenia dodatkowym systemem CMS.
-
-HTML5   CSS3   JavaScript   Netlify   GitHub   GA4   GTM   Search Console   Local SEO
-
-08
-
-REZULTAT
-
-## Powstała kompletna cyfrowa baza dla lokalnego serwisu PDR.
-
-Strona łączy prezentację usługi, lokalne SEO, kontakt mobilny i analitykę w jednym spójnym systemie. Jest jednocześnie narzędziem sprzedażowym i fundamentem do dalszego rozwoju widoczności Gloss Garage w Google.
-
-**WEB**  Responsywna strona firmowa
-
-**SEO**  Fundament local SEO
-
-**UX**  Szybka ścieżka kontaktu
-
-**DATA**  Analityka i dalszy rozwój
-
-GOTOWY PROJEKT
-
-## Zobacz Gloss Garage w wersji produkcyjnej
-
-Projekt działa pod własną domeną i jest rozwijany jako lokalna platforma usług PDR.
-
-[gg-pdr.pl ↗](https://gg-pdr.pl/)
+[Omów projekt](https://raccoon-studio.com.ua/pl/#lead)
 
 NASTĘPNA REALIZACJA
 
 [Expres Polish **→**](https://raccoon-studio.com.ua/pl/cases/expres-polish.html)
-
-## Potrzebujesz podobnego rozwiązania dla swojej firmy?
-
-Możemy połączyć stronę internetową, SEO, analitykę i automatyzację w jednym projekcie.
-
-[Porozmawiajmy o projekcie](https://raccoon-studio.com.ua/pl/#lead)

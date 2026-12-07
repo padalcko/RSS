@@ -1,281 +1,88 @@
-# Cyfrowy ekosystem dla specjalistycznego serwisu technologicznego
+# Laser Tech Service: cyfrowa platforma serwisowa i ekspercka baza wiedzy
 
 Język: Polski
 
 Kanoniczna strona HTML: https://raccoon-studio.com.ua/pl/cases/laser-tech-service.html
 
-> Case study Laser Tech Service: strona internetowa i SEO dla profesjonalnego serwisu laserów kosmetycznych. Multilingual SEO, analityka, Google Ads i rozwój widoczności w całej Polsce.
+> Realizacja Laser Tech Service: wielojęzyczna strona, baza napraw, 107 kodów błędów, blog techniczny, asystent Lazar i stała obsługa SEO.
 
-[← Wszystkie realizacje](https://raccoon-studio.com.ua/pl/clients.html)
+Realizacja
 
-CASE STUDY • WEB DEVELOPMENT • SEO • ANALYTICS
+Wielojęzyczna platforma serwisowa z katalogiem usług, bazą realizacji, blogiem technicznym, asystentem AI Lazar oraz uporządkowaną bazą wiedzy dla wyszukiwarek i systemów sztucznej inteligencji.
 
-LASER TECH SERVICE
+Klient [Laser Tech Service](https://lasertechservice.pl/)
 
-Projekt strony internetowej dla profesjonalnego serwisu urządzeń laserowych i kosmetycznych: architektura usług, SEO, dwie wersje językowe, analityka oraz przygotowanie infrastruktury pod rozwój widoczności w całej Polsce.
+Rynek Polska
 
-Nasza agencja Raccoon SEO Studio stworzyła tę stronę, prowadzi jej blog i tworzy treści na stronę.
+Branża Serwis urządzeń kosmetologicznych
 
-[Zobacz stronę ↗](https://lasertechservice.pl/) [Zobacz case study](https://raccoon-studio.com.ua/pl/cases/laser-tech-service.html#case-details)
+Zakres prac [Web Development](https://raccoon-studio.com.ua/pl/#web-development) · [Technical SEO](https://raccoon-studio.com.ua/pl/#technical-seo) · GEO · AEO · [AI & Automation](https://raccoon-studio.com.ua/pl/#ai-automation) · Content Marketing · [Performance & Support](https://raccoon-studio.com.ua/pl/#performance-support)
 
-![Strona główna Laser Tech Service](https://raccoon-studio.com.ua/images/cases/laser-tech-service-1200.webp)
+Status Strona działa, obsługa trwa
 
-Klient  **Laser Tech Service**
+Aktualizacja 07.12.2026
 
-Branża  **Beauty Tech / Service**
+![Prezentacja projektu strony Laser Tech Service na komputerze i urządzeniu mobilnym.](https://raccoon-studio.com.ua/images/cases/laser-tech-service-portfolio.webp)
 
-Rynek  **Wrocław / cała Polska**
+## Klient i założenia projektu
 
-Zakres  **Web • SEO • Analytics**
+Laser Tech Service specjalizuje się w naprawie i konserwacji profesjonalnych urządzeń kosmetologicznych na terenie Polski.
 
-01
+Przystępując do realizacji projektu, chciałem stworzyć coś więcej niż standardową stronę firmy serwisowej. Potrzebna była platforma gromadząca wiedzę techniczną, prezentująca kompetencje specjalistów i pomagająca klientom znaleźć odpowiedzi na konkretne pytania dotyczące usterek urządzeń.
 
-## Projekt
+## Projekt i architektura
 
-Laser Tech Service zajmuje się profesjonalnym serwisem i naprawą urządzeń laserowych oraz sprzętu wykorzystywanego w branży beauty.
+Stworzyliśmy responsywną stronę w języku polskim, rosyjskim i angielskim. Opracowaliśmy katalog usług, dedykowane strony ofertowe, katalog realizacji serwisowych, blog techniczny oraz sekcję partnerów.
 
-Głównym kierunkiem działalności jest serwis laserów diodowych do depilacji, ale oferta obejmuje również inne technologie stosowane w gabinetach kosmetycznych.
+Każda naprawa może być prezentowana na osobnej stronie zawierającej opis usterki, zakres wykonanych prac, rezultat oraz dokumentację fotograficzną.
 
-Firma działa we Wrocławiu i obsługuje klientów z całej Polski, dlatego strona musiała komunikować zarówno specjalistyczny charakter usług, jak i szeroki obszar działania.
+Osobnym elementem projektu jest baza 107 kodów błędów urządzeń kosmetologicznych, dostępna w trzech językach.
 
-02
+### Jak działa projekt
 
-## Wyzwanie
+1. Strona serwisu
+2. Usługi / Realizacje serwisowe / Blog techniczny / Kody błędów
+3. Uporządkowana baza wiedzy
+4. Wyszukiwarki / Systemy AI / Lazar
 
-Przełożyć techniczną i specjalistyczną ofertę serwisu na czytelną strukturę, zrozumiałą dla właścicieli salonów i gabinetów kosmetycznych.
+## SEO, GEO i AEO
 
-01
+Optymalizacja wyszukiwania została uwzględniona już na poziomie architektury. Wdrożyliśmy semantyczną strukturę stron, lokalizowane metadane, canonical, hreflang, dane strukturalne oraz linkowanie wewnętrzne.
 
-### Specjalistyczna branża
+Przygotowaliśmy wersje Markdown materiałów oraz pliki llms.txt, llms-full.txt i ai-catalog.json.
 
-Oferta obejmuje różne typy urządzeń, komponentów i problemów technicznych, które trzeba było uporządkować.
+Dane dotyczące napraw uporządkowano według miejsca realizacji, rodzaju usterki, wykonanych prac oraz rezultatu.
 
-02
+## AI i funkcjonalność
 
-### Rynek ogólnopolski
+Na stronie zintegrowano wielojęzycznego asystenta AI Lazar, który pomaga użytkownikom odnaleźć informacje o usługach serwisowych i odpowiednie materiały.
 
-Strona powinna docierać nie tylko do klientów z Wrocławia, ale również z innych regionów Polski.
+Dla użytkowników mobilnych wdrożono panel szybkiego kontaktu przez telefon, WhatsApp, Instagram i asystenta AI.
 
-03
+Wdrożono analitykę internetową umożliwiającą ocenę zachowań użytkowników i interakcji z elementami kontaktowymi.
 
-### Zaufanie
+## Stały rozwój
 
-Naprawa profesjonalnego urządzenia wymaga wysokiego poziomu zaufania do serwisu.
+Regularnie przygotowujemy artykuły techniczne, publikujemy realizacje, opracowujemy zdjęcia, rozbudowujemy katalog usług i aktualizujemy bazę wiedzy.
 
-04
+Dla mnie ten projekt pokazuje, jak praktyczne doświadczenie firmy można przekształcić w uporządkowany zasób cyfrowy rozwijający się razem z biznesem.
 
-### SEO techniczne
+### Powiązane projekty
 
-Architektura strony musiała umożliwiać dalsze rozwijanie widoczności dla różnych kategorii usług.
+[LTS Market](https://raccoon-studio.com.ua/pl/cases/lts-market.html) · [VELORA Studio](https://raccoon-studio.com.ua/pl/cases/velora-studio.html)
 
-03
+## Koszt i dalsza obsługa
 
-## Rozwiązanie
+Początkowy koszt realizacji projektu wyniósł **25 000 PLN**.
 
-Zbudowaliśmy stronę wokół konkretnych problemów klientów i usług wykonywanych przez serwis.
+Stała obsługa kosztuje **3 000 PLN** miesięcznie i obejmuje tworzenie treści, prowadzenie bloga, publikowanie realizacji, SEO, GEO, AEO, wsparcie techniczne oraz rozbudowę funkcjonalności strony.
 
-01
+## Potrzebujesz podobnego rozwiązania dla swojej firmy?
 
-### Architektura informacji
+Tworzymy strony internetowe, wdrażamy optymalizację wyszukiwania i automatyzujemy procesy biznesowe zgodnie z rzeczywistymi potrzebami firmy.
 
-Oferta została podzielona w sposób pozwalający użytkownikowi szybko znaleźć informacje dotyczące konkretnego typu urządzenia lub naprawy.
-
-02
-
-### Komunikacja techniczna
-
-Specjalistyczne usługi zostały przedstawione w sposób zrozumiały dla właścicieli urządzeń i gabinetów.
-
-03
-
-### Ścieżka kontaktu
-
-Kluczowe elementy strony prowadzą użytkownika do szybkiego kontaktu z serwisem.
-
-04
-
-### Responsywność
-
-Strona została dostosowana do komputerów, tabletów i urządzeń mobilnych.
-
-04
-
-SERVICE ARCHITECTURE
-
-## Jeden serwis. Wiele technologii i kategorii urządzeń.
-
-### Lasery diodowe
-
-Naprawa urządzeń do depilacji laserowej, diagnostyka i serwis kluczowych podzespołów.
-
-### Głowice i manipulatory
-
-Regeneracja manipulatorów, wymiana elementów i przywracanie prawidłowego działania urządzeń.
-
-### Elektronika
-
-Diagnostyka i naprawa układów elektronicznych odpowiedzialnych za działanie sprzętu.
-
-### Systemy chłodzenia
-
-Diagnostyka problemów z chłodzeniem oraz elementami wpływającymi na stabilną pracę urządzenia.
-
-05
-
-## SEO
-
-SEO zostało potraktowane jako część architektury projektu, a nie dodatek wdrażany po stworzeniu strony.
-
-01
-
-### Metadane
-
-Przygotowano title, meta description, canonical oraz dane do prezentacji strony w social media.
-
-02
-
-### Semantyka
-
-Struktura treści została oparta na rzeczywistych usługach i kategoriach urządzeń obsługiwanych przez serwis.
-
-03
-
-### Dane strukturalne
-
-W projekcie wykorzystano dane Schema.org wspierające interpretację informacji o firmie i zawartości strony.
-
-04
-
-### Indeksowanie
-
-Przygotowano elementy techniczne wspierające indeksowanie strony i jej dalszy rozwój.
-
-06
-
-## Multilingual SEO
-
-Serwis został przygotowany w dwóch wersjach językowych: polskiej i rosyjskiej.
-
-Polska wersja pozostaje główną wersją serwisu, natomiast druga wersja językowa posiada własne adresy URL.
-
-PL
-
-### Polska wersja
-
-Główna wersja strony skierowana do klientów działających na rynku polskim.
-
-RU
-
-### Rosyjska wersja
-
-Osobna wersja treści dla rosyjskojęzycznych użytkowników serwisu.
-
-HREF
-
-### hreflang
-
-Powiązanie wersji językowych pomaga wyszukiwarkom rozpoznawać odpowiednie warianty strony.
-
-URL
-
-### Osobne adresy
-
-Wersje językowe posiadają własne adresy, zamiast dynamicznego zastępowania tekstu.
-
-07
-
-TECHNICAL SEO
-
-## Techniczna warstwa strony została przygotowana z myślą o wyszukiwarkach.
-
-### LocalBusiness
-
-Dane strukturalne opisują podstawowe informacje dotyczące firmy i jej działalności.
-
-### FAQPage
-
-Sekcja FAQ posiada strukturę, która pomaga wyszukiwarkom interpretować pytania i odpowiedzi.
-
-### Canonical
-
-Adresy kanoniczne wskazują właściwe wersje indeksowanych stron.
-
-### Open Graph
-
-Strona posiada metadane pozwalające kontrolować sposób prezentacji linków w mediach społecznościowych.
-
-08
-
-## Analityka
-
-Strona została połączona z narzędziami pozwalającymi analizować ruch, zachowanie użytkowników i efektywność działań marketingowych.
-
-**GA4**  Google Analytics
-
-**GTM**  Google Tag Manager
-
-**GSC**  Search Console
-
-**ADS**  Google Ads
-
-09
-
-## UX i kontakt
-
-W przypadku awarii urządzenia klient nie chce długo szukać sposobu kontaktu z serwisem.
-
-Dlatego kontakt jest obecny w kluczowych miejscach strony, a użytkownik może wybrać wygodny kanał komunikacji.
-
-- Widoczne CTA w najważniejszych sekcjach
-
-- Kontakt telefoniczny
-
-- WhatsApp
-
-- Telegram
-
-- Formularz kontaktowy
-
-- Responsywna wersja mobilna
-
-10
-
-## Technologie
-
-Lekka architektura frontendowa pozwala utrzymać kontrolę nad kodem, wydajnością i techniczną warstwą SEO.
-
-HTML5   CSS3   JavaScript   Schema.org   hreflang   GA4   GTM   Google Ads   Search Console   Technical SEO   Multilingual SEO
-
-11
-
-REZULTAT
-
-## Powstała kompletna platforma cyfrowa dla specjalistycznego serwisu technicznego.
-
-Projekt łączy stronę internetową, strukturę usług, dwie wersje językowe, techniczne SEO, analitykę i infrastrukturę marketingową. Dzięki temu strona może być dalej rozwijana wraz z ofertą i widocznością Laser Tech Service na rynku polskim.
-
-**WEB**  Strona serwisu
-
-**SEO**  Techniczny fundament
-
-**PL / RU**  Dwie wersje językowe
-
-**DATA**  Analityka i marketing
-
-GOTOWY PROJEKT
-
-## Zobacz Laser Tech Service w wersji produkcyjnej
-
-Strona działa pod własną domeną i obsługuje klientów z Wrocławia oraz całej Polski.
-
-[lasertechservice.pl ↗](https://lasertechservice.pl/)
+[Omów projekt](https://raccoon-studio.com.ua/pl/#lead)
 
 NASTĘPNA REALIZACJA
 
 [LTS Market](https://raccoon-studio.com.ua/pl/cases/lts-market.html)
-
-## Masz specjalistyczną usługę, którą trzeba skutecznie pokazać w internecie?
-
-Możemy połączyć stronę internetową, SEO, analitykę i automatyzację w jednym projekcie.
-
-[Porozmawiajmy o projekcie](https://raccoon-studio.com.ua/pl/#lead)

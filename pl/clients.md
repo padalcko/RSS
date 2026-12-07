@@ -10,45 +10,65 @@ RACCOON SEO STUDIO • REALIZACJE
 
 Pokazujemy nie tylko gotową stronę, ale cały proces: od struktury i designu przez SEO i analitykę po automatyzację i rozwój projektu. Wszystkie te strony stworzyła nasza agencja Raccoon SEO Studio. Prowadzimy również ich blogi i tworzymy treści na strony.
 
-![Strona główna Gloss Garage](https://raccoon-studio.com.ua/images/cases/gloss-garage-1200.webp)
+![Prezentacja projektu strony Laser Tech Service na komputerze i urządzeniu mobilnym.](https://raccoon-studio.com.ua/images/cases/laser-tech-service-portfolio.webp)
 
-Web Development   Local SEO   Analytics
-
-## Gloss Garage
-
-Projekt dla serwisu usuwania wgnieceń bez lakierowania we Wrocławiu. Pracowaliśmy nad strukturą strony, polską wersją, local SEO, mobilnym UX, analityką i ścieżką użytkownika prowadzącą do szybkiej wyceny uszkodzenia.
-
-[Zobacz realizację](https://raccoon-studio.com.ua/pl/cases/gloss-garage.html) [Otwórz stronę ↗](https://gg-pdr.pl/)
-
-![Strona główna Expres Polish](https://raccoon-studio.com.ua/images/cases/expres-polish-1200.webp)
-
-Web Development   RACCOON   n8n   AI
-
-## Expres Polish
-
-Strona szkoły języka polskiego działającej we Wrocławiu i online. Projekt łączy strukturę kursów, SEO, formularze zgłoszeniowe, integracje webhook, automatyzację n8n i przygotowanie konsultanta AI.
-
-[Zobacz realizację](https://raccoon-studio.com.ua/pl/cases/expres-polish.html) [Otwórz stronę ↗](https://expres-polish.pl/)
-
-![Strona główna Laser Tech Service](https://raccoon-studio.com.ua/images/cases/laser-tech-service-1200.webp)
-
-Technical SEO   Multilingual   Analytics   Google Ads
+Web DevelopmentTechnical SEOGEOAEOAI & AutomationContent MarketingPerformance & Support
 
 ## Laser Tech Service
 
-Firmowa strona serwisu urządzeń laserowych i kosmetologicznych. Projekt obejmuje wersje PL/RU, technical SEO, dane strukturalne, Google Analytics, Google Tag Manager i przygotowanie strony do dalszego pozycjonowania.
+Wielojęzyczna platforma serwisowa z katalogiem usług, bazą realizacji, blogiem technicznym, asystentem AI Lazar oraz uporządkowaną bazą wiedzy dla wyszukiwarek i systemów sztucznej inteligencji.
 
-[Zobacz realizację](https://raccoon-studio.com.ua/pl/cases/laser-tech-service.html) [Otwórz stronę ↗](https://lasertechservice.pl/)
+Strona działa, obsługa trwa
 
-![Strona główna LTS Market — katalog urządzeń](https://raccoon-studio.com.ua/images/cases/lts-market-1200.webp)
+[Zobacz realizację](https://raccoon-studio.com.ua/pl/cases/laser-tech-service.html)
 
-Web DevelopmentMultilingual SEO
+![Prezentacja platformy B2B LTS Market do sprzedaży urządzeń kosmetologicznych.](https://raccoon-studio.com.ua/images/cases/lts-market-portfolio.webp)
+
+Web DevelopmentB2B CommerceTechnical SEOGEOAEOContent MarketingPerformance & Support
 
 ## LTS Market
 
-Katalog nowych i używanych urządzeń z kartami produktów, trzema wersjami językowymi i strukturą SEO.
+Wielojęzyczna platforma B2B sprzedaży nowych i używanych urządzeń kosmetologicznych z katalogiem produktów, leasingiem, blogiem eksperckim i ekosystemem partnerskim.
 
-[Zobacz case study](https://raccoon-studio.com.ua/pl/cases/lts-market.html)[Zobacz stronę ↗](https://ltsmarket.pl/)
+Strona działa, obsługa trwa
+
+[Zobacz realizację](https://raccoon-studio.com.ua/pl/cases/lts-market.html)
+
+![Prezentacja platformy edukacyjnej Expres Polish na komputerze i smartfonie.](https://raccoon-studio.com.ua/images/cases/expres-polish-portfolio.webp)
+
+Web DevelopmentEdTechSEOGEOAEOAI & AutomationContent MarketingPerformance & Support
+
+## Expres Polish
+
+Cyfrowa platforma edukacyjna z programami nauczania, interaktywnymi testami, przygotowaniem do TELC B1, materiałami audio, agentem AI Agnieszka i automatyzacją pozyskiwania zgłoszeń w n8n.
+
+Strona działa, obsługa trwa
+
+[Zobacz realizację](https://raccoon-studio.com.ua/pl/cases/expres-polish.html)
+
+![Prezentacja czerwono-czarnego projektu strony serwisu PDR Gloss Garage.](https://raccoon-studio.com.ua/images/cases/gloss-garage-portfolio.webp)
+
+Web DevelopmentLocal SEOGEOAEOContent MarketingPerformance & Support
+
+## Gloss Garage PDR
+
+Responsywna strona serwisu PDR we Wrocławiu z katalogiem realizacji, zdjęciami efektów napraw, przejrzystymi informacjami o kosztach i lokalnym SEO.
+
+Strona działa, obsługa trwa
+
+[Zobacz realizację](https://raccoon-studio.com.ua/pl/cases/gloss-garage.html)
+
+![Responsywna strona internetowa VELORA Studio na laptopie i smartfonie, stworzona przez Raccoon SEO Studio.](https://raccoon-studio.com.ua/images/cases/velora-studio-portfolio.webp)
+
+Web DevelopmentLocal SEOGEOAEOAI & AutomationContent MarketingPerformance & Support
+
+## VELORA Studio
+
+Strona premium studia depilacji laserowej we Wrocławiu z interaktywnym cennikiem, blogiem eksperckim, lokalnym SEO i automatyzacją zgłoszeń przez Telegram oraz Google Sheets.
+
+Strona działa, obsługa trwa
+
+[Zobacz realizację](https://raccoon-studio.com.ua/pl/cases/velora-studio.html)
 
 ## Potrzebujesz strony, SEO lub automatyzacji dla swojej firmy?
 

@@ -214,6 +214,47 @@ def markdown(page):
             + clean(render(page['main'], page)) + '\n')
 
 
+def case_details(page):
+    """Read portfolio facts from the same HTML that supplies the case Markdown."""
+    facts = {node.attrs['data-case-field']: node for node in page['main'].all()
+             if 'data-case-field' in node.attrs}
+    article = next(schema for schema in page['schemas'] if schema.get('@type') == 'Article')
+    client = next(facts['client'].all('a'))
+    details = {
+        'name': facts['name'].text(),
+        'client': client.text(),
+        'clientWebsite': client.attrs['href'],
+        'market': facts['market'].text(),
+        'industry': facts['industry'].text(),
+        'status': facts['status'].text(),
+        'services': facts['services'].text().split(' · '),
+        'objective': [],
+        'work': [],
+        'integrations': [],
+        'initialCost': int(facts['initialCost'].attrs['value']),
+        'monthlySupport': int(facts['monthlySupport'].attrs['value']),
+        'currency': 'PLN',
+        'dateModified': article['dateModified'],
+        'image': article['image'],
+    }
+    if 'freeMonths' in facts:
+        details['freeMonths'] = int(facts['freeMonths'].attrs['value'])
+    for section in page['main'].all('section'):
+        role = section.attrs.get('data-case-section')
+        if not role:
+            continue
+        content = next(node for node in section.all('div') if node.has('case-section-content'))
+        paragraphs = [node.text() for node in content.children if node.tag == 'p']
+        if role == 'objective':
+            details['objective'] = paragraphs
+        else:
+            details['work'].append(dict(heading=next(section.all('h2')).text(), paragraphs=paragraphs))
+            names = section.attrs.get('data-case-integrations')
+            if names:
+                details['integrations'].extend(names.split(' · '))
+    return details
+
+
 def outputs(pages):
     generated = {p['path'].with_suffix('.md'): markdown(p) for p in pages}
     llms = '''# Raccoon SEO Studio
@@ -238,8 +279,24 @@ Languages: Ukrainian, Polish, English.
 ## Pages / Сторінки / Strony
 
 '''
+    pricing_sections = {
+        p['canonical']: node
+        for p in pages for node in p['main'].all('section')
+        if node.attrs.get('id') == 'project-pricing'
+    }
     for p in pages:
-        llms += f'- [{p["lang"]} — {p["title"]}]({p["canonical"]}) — [Markdown]({p["md"]})\n'
+        pricing = pricing_sections.get(p['canonical'])
+        llms += f'- [{p["lang"]} — {p["title"]}]({p["canonical"]}) — [Markdown]({p["md"]})'
+        if pricing:
+            amounts = {node.attrs.get('data-case-field'): node.text() for node in pricing.all('data')}
+            if 'initialCost' in amounts:
+                llms += f' — {amounts["initialCost"]}'
+            if 'monthlySupport' in amounts:
+                per_month = {'uk': '/міс.', 'pl': '/mies.', 'en': '/month'}[p['lang']]
+                llms += f' · {amounts["monthlySupport"]}{per_month}'
+            if 'freeMonths' in amounts:
+                llms += f' · {amounts["freeMonths"]}'
+        llms += '\n'
     llms += f'\n## AI resources\n\n- [Full text]({BASE}/llms-full.txt)\n- [Catalogue]({BASE}/ai-catalog.json)\n'
     generated[ROOT/'llms.txt'] = llms
     generated[ROOT/'llms-full.txt'] = '# Raccoon SEO Studio\n\n' + '\n---\n\n'.join(
@@ -248,8 +305,13 @@ Languages: Ukrainian, Polish, English.
                    languages=list(LANGUAGES), services=[], articles=[], pages=[], contact={})
     for p in pages:
         entry = dict(name=p['title'], description=p['meta']['description'], language=p['lang'], url=p['canonical'], markdown=p['md'])
-        catalog['pages'].append(entry)
+        pricing = pricing_sections.get(p['canonical'])
+        if pricing:
+            entry['pricing'] = ' '.join(paragraph.text() for paragraph in pricing.all('p'))
         if p['article']: catalog['articles'].append(entry.copy())
+        if pricing and any(node.attrs.get('data-case-field') == 'initialCost' for node in pricing.all('data')):
+            entry['caseStudy'] = case_details(p)
+        catalog['pages'].append(entry)
         services = next((n for n in p['main'].all() if n.attrs.get('id') == 'services'), None)
         if services:
             for item in services.all('li'):

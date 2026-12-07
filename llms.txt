@@ -36,10 +36,11 @@ Languages: Ukrainian, Polish, English.
 - [uk — Анатомія AI-агента: як насправді працюють агенти штучного інтелекту](https://raccoon-studio.com.ua/blog/yak-pratsiuiut-ai-ahenty/) — [Markdown](https://raccoon-studio.com.ua/blog/yak-pratsiuiut-ai-ahenty/index.md)
 - [uk — Як створити власного AI-агента на n8n і позбутися щоденної рутини](https://raccoon-studio.com.ua/blog/yak-stvoryty-ai-agenta-n8n/) — [Markdown](https://raccoon-studio.com.ua/blog/yak-stvoryty-ai-agenta-n8n/index.md)
 - [uk — Запуск нового сайту: чому SEO потрібно продумати ще до публікації](https://raccoon-studio.com.ua/blog/zapusk-novoho-saitu-seo/) — [Markdown](https://raccoon-studio.com.ua/blog/zapusk-novoho-saitu-seo/index.md)
-- [uk — Expres Polish](https://raccoon-studio.com.ua/cases/expres-polish.html) — [Markdown](https://raccoon-studio.com.ua/cases/expres-polish.md)
-- [uk — Gloss Garage](https://raccoon-studio.com.ua/cases/gloss-garage.html) — [Markdown](https://raccoon-studio.com.ua/cases/gloss-garage.md)
-- [uk — Laser Tech Service](https://raccoon-studio.com.ua/cases/laser-tech-service.html) — [Markdown](https://raccoon-studio.com.ua/cases/laser-tech-service.md)
-- [uk — Мультимовний каталог обладнання для beauty-бізнесу](https://raccoon-studio.com.ua/cases/lts-market.html) — [Markdown](https://raccoon-studio.com.ua/cases/lts-market.md)
+- [uk — Expres Polish: від сайту мовної школи до цифрової освітньої платформи](https://raccoon-studio.com.ua/cases/expres-polish.html) — [Markdown](https://raccoon-studio.com.ua/cases/expres-polish.md) — 10 000 PLN · 1 500 PLN/міс.
+- [uk — Gloss Garage: цифрове портфоліо та локальне просування PDR-сервісу](https://raccoon-studio.com.ua/cases/gloss-garage.html) — [Markdown](https://raccoon-studio.com.ua/cases/gloss-garage.md) — 4 000 PLN · 500 PLN/міс. · Перші три місяці супроводу надаються безкоштовно.
+- [uk — Laser Tech Service: цифрова платформа технічного сервісу та експертна база знань](https://raccoon-studio.com.ua/cases/laser-tech-service.html) — [Markdown](https://raccoon-studio.com.ua/cases/laser-tech-service.md) — 25 000 PLN · 3 000 PLN/міс.
+- [uk — LTS Market: B2B-платформа продажу професійного обладнання](https://raccoon-studio.com.ua/cases/lts-market.html) — [Markdown](https://raccoon-studio.com.ua/cases/lts-market.md) — 20 000 PLN · 2 000 PLN/міс.
+- [uk — VELORA Studio: від сайту-візитки до автоматизованої системи залучення клієнтів](https://raccoon-studio.com.ua/cases/velora-studio.html) — [Markdown](https://raccoon-studio.com.ua/cases/velora-studio.md) — 4 000 PLN · 500 PLN/міс. · Перші три місяці супроводу надаються безкоштовно.
 - [uk — Проєкти, які ми перетворюємо на працюючі digital-рішення](https://raccoon-studio.com.ua/clients.html) — [Markdown](https://raccoon-studio.com.ua/clients.md)
 - [en — Websites that work for your business](https://raccoon-studio.com.ua/en/) — [Markdown](https://raccoon-studio.com.ua/en/index.md)
 - [en — SEO Raccoon's Blog](https://raccoon-studio.com.ua/en/blog/) — [Markdown](https://raccoon-studio.com.ua/en/blog/index.md)
@@ -58,6 +59,11 @@ Languages: Ukrainian, Polish, English.
 - [en — SEO in 2026: How to Attract Customers Through Google and AI Search](https://raccoon-studio.com.ua/en/blog/seo-2026-google-ai-search/) — [Markdown](https://raccoon-studio.com.ua/en/blog/seo-2026-google-ai-search/index.md)
 - [en — Three SEO Rules I Would Not Ignore](https://raccoon-studio.com.ua/en/blog/three-seo-rules/) — [Markdown](https://raccoon-studio.com.ua/en/blog/three-seo-rules/index.md)
 - [en — User Behavior Manipulation in SEO: Why Businesses Pay for Bots Instead of Real Customers](https://raccoon-studio.com.ua/en/blog/user-behavior-manipulation/) — [Markdown](https://raccoon-studio.com.ua/en/blog/user-behavior-manipulation/index.md)
+- [en — Expres Polish: from a language school website to a digital education platform](https://raccoon-studio.com.ua/en/cases/expres-polish.html) — [Markdown](https://raccoon-studio.com.ua/en/cases/expres-polish.md) — PLN 10,000 · PLN 1,500/month
+- [en — Gloss Garage: a digital portfolio and local SEO for a PDR service](https://raccoon-studio.com.ua/en/cases/gloss-garage.html) — [Markdown](https://raccoon-studio.com.ua/en/cases/gloss-garage.md) — PLN 4,000 · PLN 500/month · The first three months of support are free of charge.
+- [en — Laser Tech Service: a digital service platform and expert knowledge base](https://raccoon-studio.com.ua/en/cases/laser-tech-service.html) — [Markdown](https://raccoon-studio.com.ua/en/cases/laser-tech-service.md) — PLN 25,000 · PLN 3,000/month
+- [en — LTS Market: a B2B platform for professional equipment sales](https://raccoon-studio.com.ua/en/cases/lts-market.html) — [Markdown](https://raccoon-studio.com.ua/en/cases/lts-market.md) — PLN 20,000 · PLN 2,000/month
+- [en — VELORA Studio: from a business website to an automated lead management system](https://raccoon-studio.com.ua/en/cases/velora-studio.html) — [Markdown](https://raccoon-studio.com.ua/en/cases/velora-studio.md) — PLN 4,000 · PLN 500/month · The first three months of support are free of charge.
 - [pl — Tworzymy strony, które wspierają Twój biznes](https://raccoon-studio.com.ua/pl/) — [Markdown](https://raccoon-studio.com.ua/pl/index.md)
 - [pl — Blog SEO Szopa](https://raccoon-studio.com.ua/pl/blog/) — [Markdown](https://raccoon-studio.com.ua/pl/blog/index.md)
 - [pl — 3 błędy SEO, przez które Twoja strona traci klientów z Google](https://raccoon-studio.com.ua/pl/blog/3-bledy-seo/) — [Markdown](https://raccoon-studio.com.ua/pl/blog/3-bledy-seo/index.md)
@@ -75,10 +81,11 @@ Languages: Ukrainian, Polish, English.
 - [pl — SEO wieloregionalne: jak rozwijać widoczność w Polsce i Europie](https://raccoon-studio.com.ua/pl/blog/seo-wieloregionalne/) — [Markdown](https://raccoon-studio.com.ua/pl/blog/seo-wieloregionalne/index.md)
 - [pl — Start nowej strony internetowej. Dlaczego SEO warto zaplanować przed publikacją?](https://raccoon-studio.com.ua/pl/blog/start-nowej-strony-seo/) — [Markdown](https://raccoon-studio.com.ua/pl/blog/start-nowej-strony-seo/index.md)
 - [pl — Trzy zasady SEO, których nie warto łamać](https://raccoon-studio.com.ua/pl/blog/trzy-zasady-seo/) — [Markdown](https://raccoon-studio.com.ua/pl/blog/trzy-zasady-seo/index.md)
-- [pl — Strona szkoły językowej połączona z automatyzacją i rozwiązaniami AI](https://raccoon-studio.com.ua/pl/cases/expres-polish.html) — [Markdown](https://raccoon-studio.com.ua/pl/cases/expres-polish.md)
-- [pl — Cyfrowa obecność dla serwisu PDR we Wrocławiu](https://raccoon-studio.com.ua/pl/cases/gloss-garage.html) — [Markdown](https://raccoon-studio.com.ua/pl/cases/gloss-garage.md)
-- [pl — Cyfrowy ekosystem dla specjalistycznego serwisu technologicznego](https://raccoon-studio.com.ua/pl/cases/laser-tech-service.html) — [Markdown](https://raccoon-studio.com.ua/pl/cases/laser-tech-service.md)
-- [pl — Wielojęzyczny katalog urządzeń dla branży beauty](https://raccoon-studio.com.ua/pl/cases/lts-market.html) — [Markdown](https://raccoon-studio.com.ua/pl/cases/lts-market.md)
+- [pl — Expres Polish: od strony szkoły językowej do cyfrowej platformy edukacyjnej](https://raccoon-studio.com.ua/pl/cases/expres-polish.html) — [Markdown](https://raccoon-studio.com.ua/pl/cases/expres-polish.md) — 10 000 PLN · 1 500 PLN/mies.
+- [pl — Gloss Garage: cyfrowe portfolio i lokalna promocja serwisu PDR](https://raccoon-studio.com.ua/pl/cases/gloss-garage.html) — [Markdown](https://raccoon-studio.com.ua/pl/cases/gloss-garage.md) — 4 000 PLN · 500 PLN/mies. · Pierwsze trzy miesiące obsługi są bezpłatne.
+- [pl — Laser Tech Service: cyfrowa platforma serwisowa i ekspercka baza wiedzy](https://raccoon-studio.com.ua/pl/cases/laser-tech-service.html) — [Markdown](https://raccoon-studio.com.ua/pl/cases/laser-tech-service.md) — 25 000 PLN · 3 000 PLN/mies.
+- [pl — LTS Market: platforma B2B sprzedaży profesjonalnych urządzeń](https://raccoon-studio.com.ua/pl/cases/lts-market.html) — [Markdown](https://raccoon-studio.com.ua/pl/cases/lts-market.md) — 20 000 PLN · 2 000 PLN/mies.
+- [pl — VELORA Studio: od strony wizytówki do zautomatyzowanego systemu pozyskiwania klientów](https://raccoon-studio.com.ua/pl/cases/velora-studio.html) — [Markdown](https://raccoon-studio.com.ua/pl/cases/velora-studio.md) — 4 000 PLN · 500 PLN/mies. · Pierwsze trzy miesiące obsługi są bezpłatne.
 - [pl — Projekty, które zamieniamy w działające rozwiązania digital](https://raccoon-studio.com.ua/pl/clients.html) — [Markdown](https://raccoon-studio.com.ua/pl/clients.md)
 
 ## AI resources

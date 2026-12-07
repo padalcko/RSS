@@ -344,7 +344,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <ul class="features-list">
 
-          <li class="features-item">
+          <li class="features-item" id="web-development">
 
             <div class="features-icon"><svg class="precision-icon" viewBox="0 0 64 64" width="64" height="64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="7" y="10" width="50" height="42" rx="4"/><path d="M7 21h50M14 15h1m5 0h1"/><g class="icon-accent"><path d="m25 30-7 6 7 6m14-12 7 6-7 6m-5-15-4 24"/></g></svg></div>
 
@@ -355,7 +355,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           </li>
 
 
-          <li class="features-item">
+          <li class="features-item" id="technical-seo">
 
             <div class="features-icon"><svg class="precision-icon" viewBox="0 0 64 64" width="64" height="64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="8" y="7" width="20" height="13" rx="3"/><path d="M18 20v10h28v8M18 30v8"/><rect x="8" y="38" width="20" height="13" rx="3"/><g class="icon-accent"><circle cx="46" cy="15" r="8"/><path d="m52 21 5 5M14 44h8"/><circle cx="46" cy="46" r="8"/></g></svg></div>
 
@@ -366,7 +366,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           </li>
 
 
-          <li class="features-item">
+          <li class="features-item" id="ai-automation">
 
             <div class="features-icon"><svg class="precision-icon" viewBox="0 0 64 64" width="64" height="64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="22" y="22" width="20" height="20" rx="4"/><path d="M32 12v10m0 20v10M12 32h10m20 0h10"/><g class="icon-accent"><circle cx="32" cy="8" r="4"/><circle cx="56" cy="32" r="4"/><circle cx="32" cy="56" r="4"/><circle cx="8" cy="32" r="4"/><path d="m28 32 3 3 5-6"/></g></svg></div>
 
@@ -377,7 +377,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           </li>
 
 
-          <li class="features-item">
+          <li class="features-item" id="performance-support">
 
             <div class="features-icon"><svg class="precision-icon" viewBox="0 0 64 64" width="64" height="64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="6" y="10" width="52" height="36" rx="4"/><path d="M25 46v8m14-8v8M20 54h24"/><g class="icon-accent"><path d="M12 33h8l5-10 7 17 7-13 5 6h8"/><circle cx="49" cy="17" r="2"/></g></svg></div>
 
@@ -660,57 +660,124 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <p class="home-cases-description">Ми створюємо не просто сайти, а повноцінні digital-рішення для бізнесу: від структури, дизайну та розробки до SEO, аналітики, контенту й подальшого розвитку. Нижче — проєкти, над якими Raccoon SEO Studio працює комплексно.</p>
 
-        <div class="home-cases-grid content-list">
+        <div class="portfolio-carousel" data-portfolio-carousel>
+          <div class="portfolio-controls" data-portfolio-controls role="group" aria-label="Керування каруселлю" hidden>
+            <button type="button" class="portfolio-control portfolio-toggle" data-portfolio-toggle
+              data-pause-label="Призупинити автопрокрутку" data-play-label="Запустити автопрокрутку" aria-label="Призупинити автопрокрутку">
+              <span class="portfolio-pause-icon" aria-hidden="true">Ⅱ</span>
+              <span class="portfolio-play-icon" aria-hidden="true">▶</span>
+            </button>
+            <button type="button" class="portfolio-control" data-portfolio-previous aria-label="Попередній проєкт" aria-controls="portfolio-projects">
+              <span aria-hidden="true">←</span>
+            </button>
+            <div class="portfolio-indicators" data-portfolio-indicators data-select-label="Показати проєкт" role="group" aria-label="Позиція в каруселі"></div>
+            <button type="button" class="portfolio-control" data-portfolio-next aria-label="Наступний проєкт" aria-controls="portfolio-projects">
+              <span aria-hidden="true">→</span>
+            </button>
+            <span class="portfolio-announcement" data-portfolio-announcement role="status"></span>
+          </div>
+          <div class="portfolio-viewport" id="portfolio-projects" role="group" aria-label="Проєкти портфоліо" tabindex="0">
+            <div class="home-cases-grid">
+            <article class="home-case-card content-item">
+              <div class="home-case-media content-img">
+                <img src="/images/cases/velora-studio-portfolio.webp" width="1448" height="1086" alt="Адаптивний сайт VELORA Studio на ноутбуці та смартфоні, розроблений Raccoon SEO Studio." loading="lazy" decoding="async" />
+              </div>
+              <div class="home-case-content content-info">
+                <h3 class="content-title">VELORA Studio</h3>
+                <p class="content-text">Преміальний сайт студії лазерної епіляції у Вроцлаві з інтерактивним прайс-листом, експертним блогом, локальним SEO та автоматизацією заявок через Telegram і Google Sheets.</p>
+                <p class="content-text">Запущено, супровід триває</p>
+              </div>
+              <p class="case-categories">Web Development · Local SEO · GEO · AEO · AI &amp; Automation · Content Marketing · Performance &amp; Support</p>
+              <div class="home-case-pricing">
+                <dl>
+                  <div><dt>Початкова вартість</dt><dd>4 000 PLN</dd></div>
+                  <div><dt>Щомісячний супровід</dt><dd>500 PLN</dd></div>
+                </dl>
+                <p>Перші три місяці безкоштовно</p>
+              </div>
+              <a class="project-visit" href="/cases/velora-studio.html" aria-label="Детальніше про проєкт — VELORA Studio">Детальніше про проєкт →</a>
+            </article>
 
-          <!-- GLOSS GARAGE -->
+            <article class="home-case-card content-item">
+              <div class="home-case-media content-img">
+                <img src="/images/cases/laser-tech-service-portfolio.webp" width="1448" height="1086" alt="Презентація дизайну сайту Laser Tech Service на комп'ютері та мобільному пристрої." loading="lazy" decoding="async" />
+              </div>
+              <div class="home-case-content content-info">
+                <h3 class="content-title">Laser Tech Service</h3>
+                <p class="content-text">Багатомовна цифрова платформа сервісної компанії з каталогом послуг, базою ремонтів, технічним блогом, AI-помічником Lazar та структурованою базою знань для пошукових систем і штучного інтелекту.</p>
+                <p class="content-text">Запущено, супровід триває</p>
+              </div>
+              <p class="case-categories">Web Development · Technical SEO · GEO · AEO · AI &amp; Automation · Content Marketing · Performance &amp; Support</p>
+              <div class="home-case-pricing">
+                <dl>
+                  <div><dt>Початкова вартість</dt><dd>25 000 PLN</dd></div>
+                  <div><dt>Щомісячний супровід</dt><dd>3 000 PLN</dd></div>
+                </dl>
+              </div>
+              <a class="project-visit" href="/cases/laser-tech-service.html" aria-label="Детальніше про проєкт — Laser Tech Service">Детальніше про проєкт →</a>
+            </article>
 
-          <article class="home-case-card content-item">
-            <div class="home-case-media content-img">
-              <img alt="Головна сторінка сайту Gloss Garage" decoding="async" height="900" loading="lazy" sizes="(max-width: 599px) 100vw, 550px" src="/images/cases/gloss-garage-1200.webp" srcset="/images/cases/gloss-garage-600.webp 600w, /images/cases/gloss-garage-1200.webp 1200w" width="1200"/>
+            <article class="home-case-card content-item">
+              <div class="home-case-media content-img">
+                <img src="/images/cases/lts-market-portfolio.webp" width="1448" height="1086" alt="Презентація B2B-платформи LTS Market для продажу косметологічного обладнання." loading="lazy" decoding="async" />
+              </div>
+              <div class="home-case-content content-info">
+                <h3 class="content-title">LTS Market</h3>
+                <p class="content-text">Багатомовна B2B-платформа продажу нового та вживаного косметологічного обладнання з товарним каталогом, лізингом, експертним блогом і партнерською екосистемою.</p>
+                <p class="content-text">Запущено, супровід триває</p>
+              </div>
+              <p class="case-categories">Web Development · B2B Commerce · Technical SEO · GEO · AEO · Content Marketing · Performance &amp; Support</p>
+              <div class="home-case-pricing">
+                <dl>
+                  <div><dt>Початкова вартість</dt><dd>20 000 PLN</dd></div>
+                  <div><dt>Щомісячний супровід</dt><dd>2 000 PLN</dd></div>
+                </dl>
+              </div>
+              <a class="project-visit" href="/cases/lts-market.html" aria-label="Детальніше про проєкт — LTS Market">Детальніше про проєкт →</a>
+            </article>
+
+            <article class="home-case-card content-item">
+              <div class="home-case-media content-img">
+                <img src="/images/cases/expres-polish-portfolio.webp" width="1448" height="1086" alt="Презентація дизайну освітньої платформи Expres Polish на комп'ютері та смартфоні." loading="lazy" decoding="async" />
+              </div>
+              <div class="home-case-content content-info">
+                <h3 class="content-title">Expres Polish</h3>
+                <p class="content-text">Цифрова освітня платформа з навчальними програмами, інтерактивними тестами, підготовкою до TELC B1, аудіоматеріалами, AI-агентом Agnieszka та автоматизацією збору заявок на базі n8n.</p>
+                <p class="content-text">Запущено, супровід триває</p>
+              </div>
+              <p class="case-categories">Web Development · EdTech · SEO · GEO · AEO · AI &amp; Automation · Content Marketing · Performance &amp; Support</p>
+              <div class="home-case-pricing">
+                <dl>
+                  <div><dt>Початкова вартість</dt><dd>10 000 PLN</dd></div>
+                  <div><dt>Щомісячний супровід</dt><dd>1 500 PLN</dd></div>
+                </dl>
+              </div>
+              <a class="project-visit" href="/cases/expres-polish.html" aria-label="Детальніше про проєкт — Expres Polish">Детальніше про проєкт →</a>
+            </article>
+
+            <article class="home-case-card content-item">
+              <div class="home-case-media content-img">
+                <img src="/images/cases/gloss-garage-portfolio.webp" width="1448" height="1086" alt="Презентація червоно-чорного дизайну сайту автомобільного PDR-сервісу Gloss Garage." loading="lazy" decoding="async" />
+              </div>
+              <div class="home-case-content content-info">
+                <h3 class="content-title">Gloss Garage PDR</h3>
+                <p class="content-text">Адаптивний сайт автомобільного PDR-сервісу у Вроцлаві з каталогом виконаних ремонтів, фотографіями результатів, прозорою інформацією про вартість робіт та локальним SEO.</p>
+                <p class="content-text">Запущено, супровід триває</p>
+              </div>
+              <p class="case-categories">Web Development · Local SEO · GEO · AEO · Content Marketing · Performance &amp; Support</p>
+              <div class="home-case-pricing">
+                <dl>
+                  <div><dt>Початкова вартість</dt><dd>4 000 PLN</dd></div>
+                  <div><dt>Щомісячний супровід</dt><dd>500 PLN</dd></div>
+                </dl>
+                <p>Перші три місяці безкоштовно</p>
+              </div>
+              <a class="project-visit" href="/cases/gloss-garage.html" aria-label="Детальніше про проєкт — Gloss Garage PDR">Детальніше про проєкт →</a>
+            </article>
             </div>
-            <div class="home-case-content content-info">
-              <h3 class="content-title"><a href="/cases/gloss-garage.html" aria-label="Переглянути кейс Gloss Garage">Gloss Garage <span aria-hidden="true">→</span></a></h3>
-              <p class="content-text">Сайт PDR-сервісу у Вроцлаві для просування послуг з видалення вм’ятин без фарбування. Розробили структуру та сайт, налаштували локальне SEO й аналітику. Продовжуємо розвивати контент і органічну видимість проєкту.</p>
-            </div>
-          <p class="case-categories">Web Development · Local SEO</p><a class="project-visit" href="https://gg-pdr.pl/" target="_blank" rel="noopener noreferrer">Відвідати сайт ↗</a></article>
-
-
-          <!-- EXPRES POLISH -->
-
-          <article class="home-case-card content-item">
-            <div class="home-case-media content-img">
-              <img alt="Головна сторінка сайту Expres Polish" decoding="async" height="900" loading="lazy" sizes="(max-width: 599px) 100vw, 550px" src="/images/cases/expres-polish-1200.webp" srcset="/images/cases/expres-polish-600.webp 600w, /images/cases/expres-polish-1200.webp 1200w" width="1200"/>
-            </div>
-            <div class="home-case-content content-info">
-              <h3 class="content-title"><a href="/cases/expres-polish.html" aria-label="Переглянути кейс Expres Polish">Expres Polish <span aria-hidden="true">→</span></a></h3>
-              <p class="content-text">Мультимовний сайт школи польської мови для українців і білорусів у Польщі. Побудували структуру курсів і посадкових сторінок, підготували SEO-основу, аналітику та систему збору заявок. Розвиваємо блог і інформаційний контент школи.</p>
-            </div>
-          <p class="case-categories">Web Development · Content · SEO</p><a class="project-visit" href="https://expres-polish.pl/" target="_blank" rel="noopener noreferrer">Відвідати сайт ↗</a></article>
-
-
-          <!-- LASER TECH SERVICE -->
-
-          <article class="home-case-card content-item">
-            <div class="home-case-media content-img">
-              <img alt="Головна сторінка сайту Laser Tech Service" decoding="async" height="740" loading="lazy" sizes="(max-width: 599px) 100vw, 550px" src="/images/cases/laser-tech-service-1200.webp" srcset="/images/cases/laser-tech-service-600.webp 600w, /images/cases/laser-tech-service-1200.webp 1200w" width="1200"/>
-            </div>
-            <div class="home-case-content content-info">
-              <h3 class="content-title"><a href="/cases/laser-tech-service.html" aria-label="Переглянути кейс Laser Tech Service">Laser Tech Service <span aria-hidden="true">→</span></a></h3>
-              <p class="content-text">Сайт сервісу професійного лазерного та косметологічного обладнання з орієнтацією на клієнтів по всій Польщі. Розробили мультимовну структуру, сторінки послуг і реалізацій, SEO та аналітику. Регулярно розвиваємо блог і публікуємо реальні кейси ремонту обладнання.</p>
-            </div>
-          <p class="case-categories">Web Development · Technical SEO · Support</p><a class="project-visit" href="https://lasertechservice.pl/" target="_blank" rel="noopener noreferrer">Відвідати сайт ↗</a></article>
-          <article class="home-case-card content-item">
-            <div class="home-case-media content-img">
-              <img alt="Головна сторінка сайту LTS Market — каталог обладнання" decoding="async" height="900" loading="lazy" sizes="(max-width: 599px) 100vw, 550px" src="/images/cases/lts-market-1200.webp" srcset="/images/cases/lts-market-600.webp 600w, /images/cases/lts-market-1200.webp 1200w" width="1200"/>
-            </div>
-            <div class="home-case-content content-info">
-              <h3 class="content-title"><a href="/cases/lts-market.html" aria-label="Переглянути кейс LTS Market">LTS Market <span aria-hidden="true">→</span></a></h3>
-              <p class="content-text">Мультимовний каталог професійного обладнання для beauty-індустрії. Створили структуру для нового та вживаного обладнання, окремих товарів, лізингу й заявок. Проєкт розвивається як комерційний майданчик із SEO-контентом і блогом.</p>
-            </div>
-          <p class="case-categories">Web Development · E-commerce · SEO</p><a class="project-visit" href="https://ltsmarket.pl/" target="_blank" rel="noopener noreferrer">Відвідати сайт ↗</a></article>
-
-
+          </div>
         </div>
+        <script src="/script/portfolio.js" defer></script>
 
       </div>
 

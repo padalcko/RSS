@@ -90,45 +90,109 @@ Content Manager
 
 Ми створюємо не просто сайти, а повноцінні digital-рішення для бізнесу: від структури, дизайну та розробки до SEO, аналітики, контенту й подальшого розвитку. Нижче — проєкти, над якими Raccoon SEO Studio працює комплексно.
 
-![Головна сторінка сайту Gloss Garage](https://raccoon-studio.com.ua/images/cases/gloss-garage-1200.webp)
+![Адаптивний сайт VELORA Studio на ноутбуці та смартфоні, розроблений Raccoon SEO Studio.](https://raccoon-studio.com.ua/images/cases/velora-studio-portfolio.webp)
 
-### [Gloss Garage](https://raccoon-studio.com.ua/cases/gloss-garage.html)
+### VELORA Studio
 
-Сайт PDR-сервісу у Вроцлаві для просування послуг з видалення вм’ятин без фарбування. Розробили структуру та сайт, налаштували локальне SEO й аналітику. Продовжуємо розвивати контент і органічну видимість проєкту.
+Преміальний сайт студії лазерної епіляції у Вроцлаві з інтерактивним прайс-листом, експертним блогом, локальним SEO та автоматизацією заявок через Telegram і Google Sheets.
 
-Web Development · Local SEO
+Запущено, супровід триває
 
-[Відвідати сайт ↗](https://gg-pdr.pl/)
+Web Development · Local SEO · GEO · AEO · AI & Automation · Content Marketing · Performance & Support
 
-![Головна сторінка сайту Expres Polish](https://raccoon-studio.com.ua/images/cases/expres-polish-1200.webp)
+Початкова вартість
 
-### [Expres Polish](https://raccoon-studio.com.ua/cases/expres-polish.html)
+4 000 PLN
 
-Мультимовний сайт школи польської мови для українців і білорусів у Польщі. Побудували структуру курсів і посадкових сторінок, підготували SEO-основу, аналітику та систему збору заявок. Розвиваємо блог і інформаційний контент школи.
+Щомісячний супровід
 
-Web Development · Content · SEO
+500 PLN
 
-[Відвідати сайт ↗](https://expres-polish.pl/)
+Перші три місяці безкоштовно
 
-![Головна сторінка сайту Laser Tech Service](https://raccoon-studio.com.ua/images/cases/laser-tech-service-1200.webp)
+[Детальніше про проєкт →](https://raccoon-studio.com.ua/cases/velora-studio.html)
 
-### [Laser Tech Service](https://raccoon-studio.com.ua/cases/laser-tech-service.html)
+![Презентація дизайну сайту Laser Tech Service на комп'ютері та мобільному пристрої.](https://raccoon-studio.com.ua/images/cases/laser-tech-service-portfolio.webp)
 
-Сайт сервісу професійного лазерного та косметологічного обладнання з орієнтацією на клієнтів по всій Польщі. Розробили мультимовну структуру, сторінки послуг і реалізацій, SEO та аналітику. Регулярно розвиваємо блог і публікуємо реальні кейси ремонту обладнання.
+### Laser Tech Service
 
-Web Development · Technical SEO · Support
+Багатомовна цифрова платформа сервісної компанії з каталогом послуг, базою ремонтів, технічним блогом, AI-помічником Lazar та структурованою базою знань для пошукових систем і штучного інтелекту.
 
-[Відвідати сайт ↗](https://lasertechservice.pl/)
+Запущено, супровід триває
 
-![Головна сторінка сайту LTS Market — каталог обладнання](https://raccoon-studio.com.ua/images/cases/lts-market-1200.webp)
+Web Development · Technical SEO · GEO · AEO · AI & Automation · Content Marketing · Performance & Support
 
-### [LTS Market](https://raccoon-studio.com.ua/cases/lts-market.html)
+Початкова вартість
 
-Мультимовний каталог професійного обладнання для beauty-індустрії. Створили структуру для нового та вживаного обладнання, окремих товарів, лізингу й заявок. Проєкт розвивається як комерційний майданчик із SEO-контентом і блогом.
+25 000 PLN
 
-Web Development · E-commerce · SEO
+Щомісячний супровід
 
-[Відвідати сайт ↗](https://ltsmarket.pl/)
+3 000 PLN
+
+[Детальніше про проєкт →](https://raccoon-studio.com.ua/cases/laser-tech-service.html)
+
+![Презентація B2B-платформи LTS Market для продажу косметологічного обладнання.](https://raccoon-studio.com.ua/images/cases/lts-market-portfolio.webp)
+
+### LTS Market
+
+Багатомовна B2B-платформа продажу нового та вживаного косметологічного обладнання з товарним каталогом, лізингом, експертним блогом і партнерською екосистемою.
+
+Запущено, супровід триває
+
+Web Development · B2B Commerce · Technical SEO · GEO · AEO · Content Marketing · Performance & Support
+
+Початкова вартість
+
+20 000 PLN
+
+Щомісячний супровід
+
+2 000 PLN
+
+[Детальніше про проєкт →](https://raccoon-studio.com.ua/cases/lts-market.html)
+
+![Презентація дизайну освітньої платформи Expres Polish на комп'ютері та смартфоні.](https://raccoon-studio.com.ua/images/cases/expres-polish-portfolio.webp)
+
+### Expres Polish
+
+Цифрова освітня платформа з навчальними програмами, інтерактивними тестами, підготовкою до TELC B1, аудіоматеріалами, AI-агентом Agnieszka та автоматизацією збору заявок на базі n8n.
+
+Запущено, супровід триває
+
+Web Development · EdTech · SEO · GEO · AEO · AI & Automation · Content Marketing · Performance & Support
+
+Початкова вартість
+
+10 000 PLN
+
+Щомісячний супровід
+
+1 500 PLN
+
+[Детальніше про проєкт →](https://raccoon-studio.com.ua/cases/expres-polish.html)
+
+![Презентація червоно-чорного дизайну сайту автомобільного PDR-сервісу Gloss Garage.](https://raccoon-studio.com.ua/images/cases/gloss-garage-portfolio.webp)
+
+### Gloss Garage PDR
+
+Адаптивний сайт автомобільного PDR-сервісу у Вроцлаві з каталогом виконаних ремонтів, фотографіями результатів, прозорою інформацією про вартість робіт та локальним SEO.
+
+Запущено, супровід триває
+
+Web Development · Local SEO · GEO · AEO · Content Marketing · Performance & Support
+
+Початкова вартість
+
+4 000 PLN
+
+Щомісячний супровід
+
+500 PLN
+
+Перші три місяці безкоштовно
+
+[Детальніше про проєкт →](https://raccoon-studio.com.ua/cases/gloss-garage.html)
 
 ## Технології та напрямки роботи
 

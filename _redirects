@@ -21,6 +21,20 @@
 /pl/cases/lts-market/ /pl/cases/lts-market.html 301!
 /pl/clients /pl/clients.html 301!
 /pl/clients/ /pl/clients.html 301!
+/cases/velora-studio /cases/velora-studio.html 301!
+/cases/velora-studio/ /cases/velora-studio.html 301!
+/pl/cases/velora-studio /pl/cases/velora-studio.html 301!
+/pl/cases/velora-studio/ /pl/cases/velora-studio.html 301!
+/en/cases/velora-studio /en/cases/velora-studio.html 301!
+/en/cases/velora-studio/ /en/cases/velora-studio.html 301!
+/en/cases/laser-tech-service /en/cases/laser-tech-service.html 301!
+/en/cases/laser-tech-service/ /en/cases/laser-tech-service.html 301!
+/en/cases/lts-market /en/cases/lts-market.html 301!
+/en/cases/lts-market/ /en/cases/lts-market.html 301!
+/en/cases/expres-polish /en/cases/expres-polish.html 301!
+/en/cases/expres-polish/ /en/cases/expres-polish.html 301!
+/en/cases/gloss-garage /en/cases/gloss-garage.html 301!
+/en/cases/gloss-garage/ /en/cases/gloss-garage.html 301!
 # Keep repository and maintenance files out of the public site.
 /.git/* /404.html 404!
 /scripts/* /404.html 404!

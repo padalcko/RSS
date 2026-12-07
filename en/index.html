@@ -344,7 +344,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <ul class="features-list">
 
-          <li class="features-item">
+          <li class="features-item" id="web-development">
 
             <div class="features-icon"><svg class="precision-icon" viewBox="0 0 64 64" width="64" height="64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="7" y="10" width="50" height="42" rx="4"/><path d="M7 21h50M14 15h1m5 0h1"/><g class="icon-accent"><path d="m25 30-7 6 7 6m14-12 7 6-7 6m-5-15-4 24"/></g></svg></div>
 
@@ -355,7 +355,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           </li>
 
 
-          <li class="features-item">
+          <li class="features-item" id="technical-seo">
 
             <div class="features-icon"><svg class="precision-icon" viewBox="0 0 64 64" width="64" height="64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="8" y="7" width="20" height="13" rx="3"/><path d="M18 20v10h28v8M18 30v8"/><rect x="8" y="38" width="20" height="13" rx="3"/><g class="icon-accent"><circle cx="46" cy="15" r="8"/><path d="m52 21 5 5M14 44h8"/><circle cx="46" cy="46" r="8"/></g></svg></div>
 
@@ -366,7 +366,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           </li>
 
 
-          <li class="features-item">
+          <li class="features-item" id="ai-automation">
 
             <div class="features-icon"><svg class="precision-icon" viewBox="0 0 64 64" width="64" height="64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="22" y="22" width="20" height="20" rx="4"/><path d="M32 12v10m0 20v10M12 32h10m20 0h10"/><g class="icon-accent"><circle cx="32" cy="8" r="4"/><circle cx="56" cy="32" r="4"/><circle cx="32" cy="56" r="4"/><circle cx="8" cy="32" r="4"/><path d="m28 32 3 3 5-6"/></g></svg></div>
 
@@ -377,7 +377,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           </li>
 
 
-          <li class="features-item">
+          <li class="features-item" id="performance-support">
 
             <div class="features-icon"><svg class="precision-icon" viewBox="0 0 64 64" width="64" height="64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="6" y="10" width="52" height="36" rx="4"/><path d="M25 46v8m14-8v8M20 54h24"/><g class="icon-accent"><path d="M12 33h8l5-10 7 17 7-13 5 6h8"/><circle cx="49" cy="17" r="2"/></g></svg></div>
 
@@ -647,57 +647,124 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <p class="home-cases-description">Our work covers website structure, design and development, SEO, analytics, content and ongoing improvements. Explore the projects we support across these disciplines.</p>
 
-        <div class="home-cases-grid content-list">
+        <div class="portfolio-carousel" data-portfolio-carousel>
+          <div class="portfolio-controls" data-portfolio-controls role="group" aria-label="Carousel controls" hidden>
+            <button type="button" class="portfolio-control portfolio-toggle" data-portfolio-toggle
+              data-pause-label="Pause autoplay" data-play-label="Resume autoplay" aria-label="Pause autoplay">
+              <span class="portfolio-pause-icon" aria-hidden="true">Ⅱ</span>
+              <span class="portfolio-play-icon" aria-hidden="true">▶</span>
+            </button>
+            <button type="button" class="portfolio-control" data-portfolio-previous aria-label="Previous project" aria-controls="portfolio-projects">
+              <span aria-hidden="true">←</span>
+            </button>
+            <div class="portfolio-indicators" data-portfolio-indicators data-select-label="Show project" role="group" aria-label="Carousel position"></div>
+            <button type="button" class="portfolio-control" data-portfolio-next aria-label="Next project" aria-controls="portfolio-projects">
+              <span aria-hidden="true">→</span>
+            </button>
+            <span class="portfolio-announcement" data-portfolio-announcement role="status"></span>
+          </div>
+          <div class="portfolio-viewport" id="portfolio-projects" role="group" aria-label="Portfolio projects" tabindex="0">
+            <div class="home-cases-grid">
+            <article class="home-case-card content-item">
+              <div class="home-case-media content-img">
+                <img src="/images/cases/velora-studio-portfolio.webp" width="1448" height="1086" alt="Responsive VELORA Studio website displayed on a laptop and smartphone, developed by Raccoon SEO Studio." loading="lazy" decoding="async" />
+              </div>
+              <div class="home-case-content content-info">
+                <h3 class="content-title">VELORA Studio</h3>
+                <p class="content-text">A premium website for a Wrocław laser hair removal studio, featuring interactive pricing, an expert blog, local SEO and lead automation through Telegram and Google Sheets.</p>
+                <p class="content-text">Launched, ongoing support</p>
+              </div>
+              <p class="case-categories">Web Development · Local SEO · GEO · AEO · AI &amp; Automation · Content Marketing · Performance &amp; Support</p>
+              <div class="home-case-pricing">
+                <dl>
+                  <div><dt>Initial project cost</dt><dd>PLN 4,000</dd></div>
+                  <div><dt>Monthly support</dt><dd>PLN 500</dd></div>
+                </dl>
+                <p>First three months free</p>
+              </div>
+              <a class="project-visit" href="/en/cases/velora-studio.html" aria-label="View case study — VELORA Studio">View case study →</a>
+            </article>
 
-          <!-- GLOSS GARAGE -->
+            <article class="home-case-card content-item">
+              <div class="home-case-media content-img">
+                <img src="/images/cases/laser-tech-service-portfolio.webp" width="1448" height="1086" alt="Laser Tech Service website design presentation on desktop and mobile devices." loading="lazy" decoding="async" />
+              </div>
+              <div class="home-case-content content-info">
+                <h3 class="content-title">Laser Tech Service</h3>
+                <p class="content-text">A multilingual service platform featuring service listings, repair case studies, a technical blog, the Lazar AI assistant and a structured knowledge base for search engines and AI systems.</p>
+                <p class="content-text">Launched, ongoing support</p>
+              </div>
+              <p class="case-categories">Web Development · Technical SEO · GEO · AEO · AI &amp; Automation · Content Marketing · Performance &amp; Support</p>
+              <div class="home-case-pricing">
+                <dl>
+                  <div><dt>Initial project cost</dt><dd>PLN 25,000</dd></div>
+                  <div><dt>Monthly support</dt><dd>PLN 3,000</dd></div>
+                </dl>
+              </div>
+              <a class="project-visit" href="/en/cases/laser-tech-service.html" aria-label="View case study — Laser Tech Service">View case study →</a>
+            </article>
 
-          <article class="home-case-card content-item">
-            <div class="home-case-media content-img">
-              <img alt="Website preview: Gloss Garage" decoding="async" height="900" loading="lazy" sizes="(max-width: 599px) 100vw, 550px" src="/images/cases/gloss-garage-1200.webp" srcset="/images/cases/gloss-garage-600.webp 600w, /images/cases/gloss-garage-1200.webp 1200w" width="1200"/>
+            <article class="home-case-card content-item">
+              <div class="home-case-media content-img">
+                <img src="/images/cases/lts-market-portfolio.webp" width="1448" height="1086" alt="LTS Market B2B aesthetic equipment platform design presentation." loading="lazy" decoding="async" />
+              </div>
+              <div class="home-case-content content-info">
+                <h3 class="content-title">LTS Market</h3>
+                <p class="content-text">A multilingual B2B platform for new and used aesthetic equipment, featuring product catalogues, leasing information, an expert blog and a partner ecosystem.</p>
+                <p class="content-text">Launched, ongoing support</p>
+              </div>
+              <p class="case-categories">Web Development · B2B Commerce · Technical SEO · GEO · AEO · Content Marketing · Performance &amp; Support</p>
+              <div class="home-case-pricing">
+                <dl>
+                  <div><dt>Initial project cost</dt><dd>PLN 20,000</dd></div>
+                  <div><dt>Monthly support</dt><dd>PLN 2,000</dd></div>
+                </dl>
+              </div>
+              <a class="project-visit" href="/en/cases/lts-market.html" aria-label="View case study — LTS Market">View case study →</a>
+            </article>
+
+            <article class="home-case-card content-item">
+              <div class="home-case-media content-img">
+                <img src="/images/cases/expres-polish-portfolio.webp" width="1448" height="1086" alt="Expres Polish education platform design presentation on desktop and smartphone." loading="lazy" decoding="async" />
+              </div>
+              <div class="home-case-content content-info">
+                <h3 class="content-title">Expres Polish</h3>
+                <p class="content-text">A digital education platform with course programmes, interactive tests, TELC B1 preparation, audio resources, the Agnieszka AI agent and n8n-based lead automation.</p>
+                <p class="content-text">Launched, ongoing support</p>
+              </div>
+              <p class="case-categories">Web Development · EdTech · SEO · GEO · AEO · AI &amp; Automation · Content Marketing · Performance &amp; Support</p>
+              <div class="home-case-pricing">
+                <dl>
+                  <div><dt>Initial project cost</dt><dd>PLN 10,000</dd></div>
+                  <div><dt>Monthly support</dt><dd>PLN 1,500</dd></div>
+                </dl>
+              </div>
+              <a class="project-visit" href="/en/cases/expres-polish.html" aria-label="View case study — Expres Polish">View case study →</a>
+            </article>
+
+            <article class="home-case-card content-item">
+              <div class="home-case-media content-img">
+                <img src="/images/cases/gloss-garage-portfolio.webp" width="1448" height="1086" alt="Red and black website design presentation for Gloss Garage PDR service." loading="lazy" decoding="async" />
+              </div>
+              <div class="home-case-content content-info">
+                <h3 class="content-title">Gloss Garage PDR</h3>
+                <p class="content-text">A responsive website for a Wrocław PDR service, featuring repair case studies, photographic results, transparent repair information and local SEO.</p>
+                <p class="content-text">Launched, ongoing support</p>
+              </div>
+              <p class="case-categories">Web Development · Local SEO · GEO · AEO · Content Marketing · Performance &amp; Support</p>
+              <div class="home-case-pricing">
+                <dl>
+                  <div><dt>Initial project cost</dt><dd>PLN 4,000</dd></div>
+                  <div><dt>Monthly support</dt><dd>PLN 500</dd></div>
+                </dl>
+                <p>First three months free</p>
+              </div>
+              <a class="project-visit" href="/en/cases/gloss-garage.html" aria-label="View case study — Gloss Garage PDR">View case study →</a>
+            </article>
             </div>
-            <div class="home-case-content content-info">
-              <h3 class="content-title"><a href="https://gg-pdr.pl/" aria-label="View project: Gloss Garage">Gloss Garage <span aria-hidden="true">→</span></a></h3>
-              <p class="content-text">A website for a paintless dent repair service in Wrocław. We developed the site and its structure, set up local SEO and analytics, and continue to develop its content and organic visibility.</p>
-            </div>
-          <p class="case-categories">Web Development · Local SEO</p><a class="project-visit" href="https://gg-pdr.pl/" target="_blank" rel="noopener noreferrer">Visit website ↗</a></article>
-
-
-          <!-- EXPRES POLISH -->
-
-          <article class="home-case-card content-item">
-            <div class="home-case-media content-img">
-              <img alt="Website preview: Expres Polish" decoding="async" height="900" loading="lazy" sizes="(max-width: 599px) 100vw, 550px" src="/images/cases/expres-polish-1200.webp" srcset="/images/cases/expres-polish-600.webp 600w, /images/cases/expres-polish-1200.webp 1200w" width="1200"/>
-            </div>
-            <div class="home-case-content content-info">
-              <h3 class="content-title"><a href="https://expres-polish.pl/" aria-label="View project: Expres Polish">Expres Polish <span aria-hidden="true">→</span></a></h3>
-              <p class="content-text">A multilingual website for a Polish language school serving Ukrainians and Belarusians in Poland. We developed course and landing page structures, SEO foundations, analytics and enquiry collection, and continue to build the school’s blog and educational content.</p>
-            </div>
-          <p class="case-categories">Web Development · Content · SEO</p><a class="project-visit" href="https://expres-polish.pl/" target="_blank" rel="noopener noreferrer">Visit website ↗</a></article>
-
-
-          <!-- LASER TECH SERVICE -->
-
-          <article class="home-case-card content-item">
-            <div class="home-case-media content-img">
-              <img alt="Website preview: Laser Tech Service" decoding="async" height="740" loading="lazy" sizes="(max-width: 599px) 100vw, 550px" src="/images/cases/laser-tech-service-1200.webp" srcset="/images/cases/laser-tech-service-600.webp 600w, /images/cases/laser-tech-service-1200.webp 1200w" width="1200"/>
-            </div>
-            <div class="home-case-content content-info">
-              <h3 class="content-title"><a href="https://lasertechservice.pl/" aria-label="View project: Laser Tech Service">Laser Tech Service <span aria-hidden="true">→</span></a></h3>
-              <p class="content-text">A website for a professional laser and aesthetic equipment repair service serving clients across Poland. We developed multilingual service and case pages, SEO and analytics, and regularly publish blog content and real equipment repair cases.</p>
-            </div>
-          <p class="case-categories">Web Development · Technical SEO · Support</p><a class="project-visit" href="https://lasertechservice.pl/" target="_blank" rel="noopener noreferrer">Visit website ↗</a></article>
-          <article class="home-case-card content-item">
-            <div class="home-case-media content-img">
-              <img alt="Website preview: LTS Market — equipment catalogue" decoding="async" height="900" loading="lazy" sizes="(max-width: 599px) 100vw, 550px" src="/images/cases/lts-market-1200.webp" srcset="/images/cases/lts-market-600.webp 600w, /images/cases/lts-market-1200.webp 1200w" width="1200"/>
-            </div>
-            <div class="home-case-content content-info">
-              <h3 class="content-title"><a href="https://ltsmarket.pl/" aria-label="View project: LTS Market">LTS Market <span aria-hidden="true">→</span></a></h3>
-              <p class="content-text">A multilingual catalogue of professional beauty equipment. We created the structure for new and used equipment, product pages, leasing and enquiries. The project continues to grow with SEO content and a blog.</p>
-            </div>
-          <p class="case-categories">Web Development · E-commerce · SEO</p><a class="project-visit" href="https://ltsmarket.pl/" target="_blank" rel="noopener noreferrer">Visit website ↗</a></article>
-
-
+          </div>
         </div>
+        <script src="/script/portfolio.js" defer></script>
 
       </div>
 

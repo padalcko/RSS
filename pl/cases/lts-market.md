@@ -1,125 +1,79 @@
-# Wielojęzyczny katalog urządzeń dla branży beauty
+# LTS Market: platforma B2B sprzedaży profesjonalnych urządzeń
 
 Język: Polski
 
 Kanoniczna strona HTML: https://raccoon-studio.com.ua/pl/cases/lts-market.html
 
-> Case study LTS Market: katalog nowych i używanych urządzeń kosmetologicznych, strony produktów, trzy wersje językowe i struktura SEO.
+> Wielojęzyczna platforma B2B dla branży beauty, katalog urządzeń, leasing, SEO, blog ekspercki i stała obsługa.
 
-[← Wszystkie realizacje](https://raccoon-studio.com.ua/pl/clients.html)
+Realizacja
 
-CASE STUDY • WEB DEVELOPMENT • SEO
+Wielojęzyczna platforma B2B sprzedaży nowych i używanych urządzeń kosmetologicznych z katalogiem produktów, leasingiem, blogiem eksperckim i ekosystemem partnerskim.
 
-LTS MARKET
+Klient [LTS Market](https://ltsmarket.pl/)
 
-LTS Market łączy nowe i używane urządzenia kosmetologiczne, informacje o leasingu oraz serwisie. Katalog prowadzi użytkownika od wyboru kategorii do konkretnego modelu i zapytania o ofertę.
+Rynek Polska
 
-Nasza agencja Raccoon SEO Studio stworzyła tę stronę, prowadzi jej blog i tworzy treści na stronę.
+Branża Sprzedaż urządzeń kosmetologicznych
 
-[Zobacz stronę ↗](https://ltsmarket.pl/) [Zobacz case study](https://raccoon-studio.com.ua/pl/cases/lts-market.html#case-details)
+Zakres prac [Web Development](https://raccoon-studio.com.ua/pl/#web-development) · B2B Commerce · [Technical SEO](https://raccoon-studio.com.ua/pl/#technical-seo) · GEO · AEO · Content Marketing · [Performance & Support](https://raccoon-studio.com.ua/pl/#performance-support)
 
-![Strona główna LTS Market — katalog urządzeń](https://raccoon-studio.com.ua/images/cases/lts-market-1200.webp)
+Status Strona działa, obsługa trwa
 
-Klient  **LTS Market**
+Aktualizacja 07.12.2026
 
-Branża  **Urządzenia kosmetologiczne**
+![Prezentacja platformy B2B LTS Market do sprzedaży urządzeń kosmetologicznych.](https://raccoon-studio.com.ua/images/cases/lts-market-portfolio.webp)
 
-Języki katalogu  **PL / EN / RU**
+## Klient i założenia projektu
 
-Strona  **ltsmarket.pl**
+LTS Market dostarcza profesjonalne urządzenia kosmetologiczne dla salonów beauty i klinik.
 
-01
+Projektując platformę, chciałem połączyć w jednym miejscu katalog urządzeń oraz informacje dotyczące finansowania, szkoleń, gwarancji i dalszego wsparcia serwisowego.
 
-## Projekt
+## Rozwój platformy
 
-### Katalog łączący kilka obszarów oferty
+Stworzyliśmy wielojęzyczną stronę w języku polskim, rosyjskim i angielskim.
 
-Strona prezentuje nowe i używane urządzenia kosmetologiczne i laserowe. Osobne sekcje dotyczą finansowania, bloga i kontaktu, a obszar serwisowy jest powiązany z Laser Tech Service.
+Wdrożyliśmy oddzielne katalogi nowych i używanych urządzeń, strony produktowe, stronę leasingu, informacje o dostawie i warunkach gwarancji oraz formularze kontaktowe.
 
-### Nowe urządzenia
+Architektura platformy pozwala potencjalnym klientom zapoznać się z urządzeniami, ocenić możliwości finansowania i zwrócić się o indywidualną ofertę.
 
-Osobna sekcja z modelami urządzeń i odnośnikami do szczegółowych informacji.
+### Jak działa projekt
 
-### Urządzenia używane
+1. Strona B2B
+2. Nowe urządzenia / Używane urządzenia / Leasing
+3. Informacje o produktach / Blog ekspercki
+4. Zapytanie klienta
+5. Wsparcie partnerów
 
-Karty konkretnych urządzeń ze zdjęciami, opisami i cenami podanymi w ofertach.
+## SEO, GEO i AEO
 
-02
+Dla stron produktowych przygotowano dane strukturalne, metadane oraz informacje o stanie i dostępności urządzeń.
 
-## Struktura
+Wdrożono wielojęzyczną architekturę SEO, linkowanie wewnętrzne, katalogi czytelne maszynowo oraz pliki AI.
 
-### Od kategorii do konkretnego urządzenia
+Blog ekspercki pomaga przedsiębiorcom w wyborze urządzeń, finansowaniu inwestycji i organizacji działalności w branży beauty.
 
-Strona główna rozdziela urządzenia nowe i używane oraz zapewnia bezpośredni dostęp do obu katalogów. Strony modeli uzupełniają ofertę o informacje dotyczące konkretnego urządzenia.
+## Ekosystem partnerski
 
-### Czytelne obszary
+LTS Market współpracuje z [Laser Tech Service](https://raccoon-studio.com.ua/pl/cases/laser-tech-service.html) w zakresie obsługi technicznej urządzeń.
 
-Nowe, używane, leasing, serwis i blog są dostępne w głównej nawigacji.
+Raccoon SEO Studio uzupełnia tę współpracę usługami cyfrowymi. Przykładem jest [VELORA Studio](https://raccoon-studio.com.ua/pl/cases/velora-studio.html), które trafiło do nas z rekomendacji LTS Market.
 
-### Kontakt przy ofercie
+Nasza praca obejmuje więc zarówno rozwój platformy, jak i cyfrowe wsparcie klientów partnera.
 
-Przy prezentacji oferty znajdują się odnośniki do zapytania oraz dane kontaktowe sprzedawcy.
+## Koszt i dalsza obsługa
 
-03
+Początkowy koszt projektu wyniósł **20 000 PLN**.
 
-## Języki i SEO
+Stała obsługa kosztuje **2 000 PLN** miesięcznie i obejmuje uzupełnianie katalogu produktów i bloga, SEO, GEO, AEO, rozwój techniczny platformy oraz wsparcie stron klientów w ramach współpracy partnerskiej.
 
-### Trzy wersje językowe we wspólnej strukturze
+## Potrzebujesz podobnego rozwiązania dla swojej firmy?
 
-Katalog ma wersje polską, angielską i rosyjską. Kod strony głównej zawiera title, description, canonical, wzajemne odnośniki językowe hreflang oraz dane strukturalne.
+Tworzymy strony internetowe, wdrażamy optymalizację wyszukiwania i automatyzujemy procesy biznesowe zgodnie z rzeczywistymi potrzebami firmy.
 
-### PL / EN / RU
-
-Przełącznik języków otwiera zlokalizowane wersje strony.
-
-### Struktura wyszukiwania
-
-Osobne adresy katalogów i modeli pozwalają opisywać urządzenia na odpowiednich stronach.
-
-04
-
-## Treści
-
-### Urządzenia, finansowanie i wsparcie
-
-Katalog uzupełniają sekcja leasingu i blog. Użytkownik może zapoznać się z urządzeniami, sprawdzić informacje o finansowaniu i przejść do partnera serwisowego.
-
-### Blog
-
-Materiały mają osobną sekcję do rozwoju treści informacyjnych.
-
-### Powiązanie z serwisem
-
-Odnośnik do Laser Tech Service łączy katalog ze wsparciem technicznym.
-
-05
-
-## Rezultat
-
-### Wspólny punkt dostępu do oferty LTS Market
-
-Publiczna strona łączy katalogi, strony urządzeń, wersje językowe, finansowanie i kontakt. Rezultatem projektu jest uporządkowana prezentacja asortymentu z możliwością przejścia do konkretnej oferty.
-
-### Katalog
-
-Nowe i używane urządzenia w osobnych sekcjach.
-
-### Lokalizacja
-
-Trzy wersje językowe dla różnych odbiorców.
-
-## Zobacz LTS Market
-
-Otwórz aktualny katalog, strony urządzeń oraz materiały na stronie.
-
-[ltsmarket.pl ↗](https://ltsmarket.pl/)
+[Omów projekt](https://raccoon-studio.com.ua/pl/#lead)
 
 Następna realizacja
 
 [Gloss Garage](https://raccoon-studio.com.ua/pl/cases/gloss-garage.html)
-
-## Potrzebujesz katalogu dla swojej firmy?
-
-Pomożemy zaplanować strukturę, zaprezentować produkty oraz przygotować wersje językowe i SEO.
-
-[Porozmawiajmy o projekcie](https://raccoon-studio.com.ua/pl/#lead)

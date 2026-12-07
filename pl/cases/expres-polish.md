@@ -1,245 +1,88 @@
-# Strona szkoły językowej połączona z automatyzacją i rozwiązaniami AI
+# Expres Polish: od strony szkoły językowej do cyfrowej platformy edukacyjnej
 
 Język: Polski
 
 Kanoniczna strona HTML: https://raccoon-studio.com.ua/pl/cases/expres-polish.html
 
-> Case study Expres Polish: strona szkoły języka polskiego, SEO, formularze leadowe, webhooki, automatyzacja n8n, Google Sheets, Telegram i konsultant AI.
+> Platforma edukacyjna Expres Polish: interaktywne testy, TELC B1, agent AI Agnieszka, automatyzacje n8n i SEO.
 
-[← Wszystkie realizacje](https://raccoon-studio.com.ua/pl/clients.html)
+Realizacja
 
-CASE STUDY • EDUCATION • AUTOMATION • AI
+Cyfrowa platforma edukacyjna z programami nauczania, interaktywnymi testami, przygotowaniem do TELC B1, materiałami audio, agentem AI Agnieszka i automatyzacją pozyskiwania zgłoszeń w n8n.
 
-EXPRES POLISH
+Klient [Expres Polish](https://expres-polish.pl/)
 
-Projekt dla szkoły języka polskiego działającej we Wrocławiu i online: struktura kursów, SEO, formularze leadowe, webhooki, automatyzacja n8n oraz przygotowanie konsultanta AI.
+Rynek Wrocław i online
 
-Nasza agencja Raccoon SEO Studio stworzyła tę stronę, prowadzi jej blog i tworzy treści na stronę.
+Branża Edukacja językowa
 
-[Zobacz stronę ↗](https://expres-polish.pl/) [Zobacz case study](https://raccoon-studio.com.ua/pl/cases/expres-polish.html#case-details)
+Zakres prac [Web Development](https://raccoon-studio.com.ua/pl/#web-development) · EdTech · [SEO](https://raccoon-studio.com.ua/pl/#technical-seo) · GEO · AEO · [AI & Automation](https://raccoon-studio.com.ua/pl/#ai-automation) · Content Marketing · [Performance & Support](https://raccoon-studio.com.ua/pl/#performance-support)
 
-![Strona główna Expres Polish](https://raccoon-studio.com.ua/images/cases/expres-polish-1200.webp)
+Status Strona działa, obsługa trwa
 
-Klient  **Expres Polish**
+Aktualizacja 07.12.2026
 
-Branża  **Education / Language School**
+![Prezentacja platformy edukacyjnej Expres Polish na komputerze i smartfonie.](https://raccoon-studio.com.ua/images/cases/expres-polish-portfolio.webp)
 
-Rynek  **Wrocław + Online**
+## Klient i założenia projektu
 
-Zakres  **Web • SEO • n8n • AI**
+Expres Polish jest szkołą języka polskiego prowadzącą zajęcia we Wrocławiu oraz online.
 
-01
+Początkowym zadaniem było stworzenie strony prezentującej programy nauczania i wspierającej pozyskiwanie nowych uczniów.
 
-## Projekt
+W trakcie współpracy stopniowo rozszerzyliśmy koncepcję. Chciałem, aby strona była przydatna nie tylko osobom wybierającym szkołę, lecz również tym, które już uczą się języka polskiego.
 
-Expres Polish to szkoła języka polskiego prowadząca zajęcia we Wrocławiu oraz w formule online.
+## Rozwój platformy edukacyjnej
 
-Strona miała nie tylko prezentować ofertę, ale przede wszystkim pomagać użytkownikowi zrozumieć dostępne formaty nauki, wybrać odpowiedni kurs i szybko wysłać zgłoszenie.
+Stworzyliśmy responsywną stronę w języku ukraińskim i rosyjskim, katalog programów nauczania, strony dotyczące przygotowania do egzaminów oraz profile nauczycieli.
 
-Od początku projektowaliśmy ją jako element większego systemu digital, w którym formularz na stronie może uruchamiać dalszą automatyczną obsługę potencjalnego klienta.
+Osobnym kierunkiem rozwoju stały się interaktywne testy, materiały edukacyjne i narzędzia do samodzielnego sprawdzania wiedzy przed egzaminem TELC B1.
 
-02
+Na blogu publikowane są materiały pomagające uczniom korzystać z języka polskiego w życiu codziennym, pracy i podczas przygotowań do egzaminów. Wybrane artykuły uzupełniono nagraniami audio.
 
-## Wyzwanie
+### Jak działa projekt
 
-Połączyć ofertę szkoły, SEO, lead generation i automatyzację w jednym spójnym procesie.
+1. Strona edukacyjna
+2. Kursy / Lektorzy / Blog / Testy
+3. Agent AI Agnieszka / n8n
+4. Zbieranie zgłoszeń
 
-01
+## AI i automatyzacja
 
-### Jasna oferta
+Dla szkoły opracowano i zintegrowano agenta AI Agnieszka.
 
-Użytkownik powinien szybko zrozumieć poziomy, formaty zajęć i sposób nauki.
+Automatyzacje oparte na n8n wspierają pozyskiwanie potencjalnych klientów i obsługę zgłoszeń.
 
-02
+Rozwiązania te łączą funkcje informacyjne strony z procesami komunikacji pomiędzy szkołą a przyszłymi uczniami.
 
-### Lead generation
+[Jak stworzyć agenta AI w n8n](https://raccoon-studio.com.ua/pl/blog/jak-stworzyc-agenta-ai-n8n/)
 
-Strona powinna aktywnie prowadzić użytkownika do pozostawienia zgłoszenia.
+## SEO, GEO i AEO
 
-03
+Uporządkowaliśmy materiały edukacyjne, profile nauczycieli, informacje o programach oraz odpowiedzi na najczęściej zadawane pytania.
 
-### Automatyzacja
+Wdrożyliśmy indywidualne autorstwo nauczycieli, dane strukturalne EducationalOrganization i Person, wielojęzyczne metadane oraz pliki AI.
 
-Dane z formularza nie powinny wymagać ręcznego kopiowania przez managera.
+Celem jest stworzenie przejrzystej struktury informacji dla uczniów, wyszukiwarek i asystentów AI.
 
-04
+## Dalszy rozwój
 
-### AI support
+Projekt stopniowo rozwija się w kierunku szkoły online wyposażonej we własne cyfrowe narzędzia edukacyjne.
 
-Potencjalny student powinien otrzymać pomoc również poza klasycznym formularzem kontaktowym.
+Kontynuujemy rozbudowę funkcjonalności, opracowywanie testów, tworzenie treści i integrację kolejnych automatyzacji.
 
-03
+## Koszt i dalsza obsługa
 
-## Struktura strony
+Początkowy koszt projektu wyniósł **10 000 PLN**.
 
-Struktura została zbudowana wokół decyzji użytkownika: dla kogo jest kurs, jak wygląda nauka, jaki format wybrać i jak się zapisać.
+Stała obsługa kosztuje **1 500 PLN** miesięcznie i obejmuje rozwój platformy edukacyjnej, tworzenie treści, SEO, GEO, AEO, utrzymanie agentów AI, automatyzacji n8n oraz systemu pozyskiwania zgłoszeń.
 
-01
+## Potrzebujesz podobnego rozwiązania dla swojej firmy?
 
-### Hero i pozycjonowanie
+Tworzymy strony internetowe, wdrażamy optymalizację wyszukiwania i automatyzujemy procesy biznesowe zgodnie z rzeczywistymi potrzebami firmy.
 
-Pierwszy ekran jasno komunikuje, że szkoła działa we Wrocławiu i online.
-
-02
-
-### Segmentacja odbiorców
-
-Treść pomaga użytkownikowi rozpoznać swój poziom, cel nauki i odpowiedni sposób uczestnictwa.
-
-03
-
-### Programy i ceny
-
-Formaty nauki przedstawione są w logiczny i czytelny sposób, aby ułatwić porównanie.
-
-04
-
-### CTA i formularze
-
-Użytkownik może przejść do zgłoszenia z kilku kluczowych miejsc na stronie.
-
-04
-
-RACCOON
-
-## Strona została przygotowana jako baza pod dalszy rozwój widoczności szkoły w Google.
-
-### Metadane
-
-Title, description, canonical i Open Graph zostały przygotowane dla głównych stron.
-
-### Struktura nagłówków
-
-H1, H2 i H3 wspierają zarówno czytelność, jak i tematykę SEO.
-
-### robots.txt
-
-Przygotowano podstawową konfigurację indeksowania dla wyszukiwarek.
-
-### sitemap.xml
-
-Sitemap pomaga Google odnajdywać i indeksować najważniejsze adresy.
-
-05
-
-## Automatyzacja leadów
-
-Formularz na stronie został potraktowany jako początek procesu, a nie jego koniec.
-
-Po wysłaniu formularza dane mogą być przekazywane przez webhook do n8n, gdzie uruchamiana jest dalsza logika automatyzacji.
-
-01  **Website**
-
-Użytkownik wysyła zgłoszenie.
-
-→
-
-02  **Webhook**
-
-Dane są wysyłane w formacie JSON.
-
-→
-
-03  **n8n**
-
-Workflow przejmuje obsługę zgłoszenia.
-
-→
-
-04  **Lead**
-
-Dane trafiają do kolejnych narzędzi.
-
-06
-
-## n8n workflow
-
-n8n pozwala rozbudować zwykły formularz w pełny proces obsługi leada.
-
-01
-
-### Google Sheets
-
-Dane kontaktowe mogą być automatycznie zapisywane w tabeli.
-
-02
-
-### Telegram
-
-Manager może otrzymać natychmiastowe powiadomienie o nowym zgłoszeniu.
-
-03
-
-### CRM
-
-Workflow można dalej rozszerzać o automatyczne tworzenie leadów w CRM.
-
-04
-
-### Follow-up
-
-Dane mogą uruchamiać kolejne akcje i komunikację z klientem.
-
-07
-
-AI CONSULTANT
-
-## Kolejnym elementem projektu jest konsultant AI oparty na bazie wiedzy szkoły.
-
-### Poziom języka
-
-AI może zapytać użytkownika o aktualny poziom znajomości polskiego.
-
-### Cel nauki
-
-System może zebrać informacje o celu: praca, życie w Polsce, egzamin lub inny powód.
-
-### Knowledge Base
-
-Odpowiedzi są przygotowywane na podstawie informacji o szkole, kursach i zasadach nauki.
-
-### Lead Qualification
-
-Zebrane informacje mogą wspierać późniejszą pracę managera.
-
-08
-
-## Technologie
-
-Projekt łączy warstwę frontendową, SEO, automatyzację i rozwiązania AI.
-
-HTML5   CSS3   JavaScript   n8n   Webhook   Google Sheets   Telegram   AI Agent   Knowledge Base   GA4   Search Console
-
-09
-
-REZULTAT
-
-## Powstała baza pod kompletny ekosystem digital dla szkoły językowej.
-
-Projekt łączy stronę internetową, SEO, formularze leadowe, automatyczną obsługę danych oraz rozwój w kierunku konsultanta AI.
-
-**WEB**  Strona szkoły
-
-**SEO**  Fundament organiczny
-
-**n8n**  Automatyzacja leadów
-
-**AI**  Konsultant i baza wiedzy
-
-GOTOWY PROJEKT
-
-## Zobacz Expres Polish w wersji produkcyjnej
-
-Strona działa pod własną domeną i jest rozwijana jako główna platforma szkoły w internecie.
-
-[expres-polish.pl ↗](https://expres-polish.pl/)
+[Omów projekt](https://raccoon-studio.com.ua/pl/#lead)
 
 NASTĘPNA REALIZACJA
 
 [Laser Tech Service **→**](https://raccoon-studio.com.ua/pl/cases/laser-tech-service.html)
-
-## Potrzebujesz strony, która potrafi zrobić więcej niż tylko wyświetlić ofertę?
-
-Możemy połączyć stronę, SEO, formularze, n8n, CRM i AI w jeden proces.
-
-[Porozmawiajmy o projekcie](https://raccoon-studio.com.ua/pl/#lead)

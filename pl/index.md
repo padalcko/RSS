@@ -90,45 +90,109 @@ NASZE REALIZACJE
 
 Tworzymy nie tylko strony internetowe, ale kompletne rozwiązania digital dla biznesu — od struktury, projektu i wdrożenia po SEO, analitykę, content oraz dalszy rozwój. Poniżej prezentujemy projekty, nad którymi Raccoon SEO Studio pracuje kompleksowo.
 
-![Strona główna Gloss Garage](https://raccoon-studio.com.ua/images/cases/gloss-garage-1200.webp)
+![Responsywna strona internetowa VELORA Studio na laptopie i smartfonie, stworzona przez Raccoon SEO Studio.](https://raccoon-studio.com.ua/images/cases/velora-studio-portfolio.webp)
 
-### [Gloss Garage](https://raccoon-studio.com.ua/pl/cases/gloss-garage.html)
+### VELORA Studio
 
-Strona serwisu PDR we Wrocławiu, stworzona z myślą o promocji usług usuwania wgnieceń bez lakierowania. Opracowaliśmy strukturę i stronę, wdrożyliśmy lokalne SEO oraz analitykę. Nadal rozwijamy content i widoczność organiczną projektu.
+Strona premium studia depilacji laserowej we Wrocławiu z interaktywnym cennikiem, blogiem eksperckim, lokalnym SEO i automatyzacją zgłoszeń przez Telegram oraz Google Sheets.
 
-Web Development · Local SEO
+Strona działa, obsługa trwa
 
-[Odwiedź stronę ↗](https://gg-pdr.pl/)
+Web Development · Local SEO · GEO · AEO · AI & Automation · Content Marketing · Performance & Support
 
-![Strona główna Expres Polish](https://raccoon-studio.com.ua/images/cases/expres-polish-1200.webp)
+Koszt początkowy
 
-### [Expres Polish](https://raccoon-studio.com.ua/pl/cases/expres-polish.html)
+4 000 PLN
 
-Wielojęzyczna strona szkoły języka polskiego dla Ukraińców i Białorusinów w Polsce. Przygotowaliśmy strukturę kursów i landing pages, podstawy SEO, analitykę oraz system pozyskiwania zgłoszeń. Rozwijamy blog i treści informacyjne szkoły.
+Obsługa miesięczna
 
-Web Development · Content · SEO
+500 PLN
 
-[Odwiedź stronę ↗](https://expres-polish.pl/)
+Pierwsze trzy miesiące bezpłatnie
 
-![Strona główna Laser Tech Service](https://raccoon-studio.com.ua/images/cases/laser-tech-service-1200.webp)
+[Zobacz realizację →](https://raccoon-studio.com.ua/pl/cases/velora-studio.html)
 
-### [Laser Tech Service](https://raccoon-studio.com.ua/pl/cases/laser-tech-service.html)
+![Prezentacja projektu strony Laser Tech Service na komputerze i urządzeniu mobilnym.](https://raccoon-studio.com.ua/images/cases/laser-tech-service-portfolio.webp)
 
-Strona serwisu profesjonalnych urządzeń laserowych i kosmetologicznych obsługującego klientów w całej Polsce. Stworzyliśmy wielojęzyczną strukturę, strony usług i realizacji, SEO oraz analitykę. Regularnie rozwijamy blog i publikujemy rzeczywiste przypadki napraw urządzeń.
+### Laser Tech Service
 
-Web Development · Technical SEO · Support
+Wielojęzyczna platforma serwisowa z katalogiem usług, bazą realizacji, blogiem technicznym, asystentem AI Lazar oraz uporządkowaną bazą wiedzy dla wyszukiwarek i systemów sztucznej inteligencji.
 
-[Odwiedź stronę ↗](https://lasertechservice.pl/)
+Strona działa, obsługa trwa
 
-![Strona główna LTS Market — katalog urządzeń](https://raccoon-studio.com.ua/images/cases/lts-market-1200.webp)
+Web Development · Technical SEO · GEO · AEO · AI & Automation · Content Marketing · Performance & Support
 
-### [LTS Market](https://raccoon-studio.com.ua/pl/cases/lts-market.html)
+Koszt początkowy
 
-Wielojęzyczny katalog profesjonalnych urządzeń dla branży beauty. Stworzyliśmy strukturę dla nowych i używanych urządzeń, podstron produktowych, leasingu oraz zapytań ofertowych. Projekt rozwijamy jako platformę sprzedażową wspieraną przez SEO i content marketing.
+25 000 PLN
 
-Web Development · E-commerce · SEO
+Obsługa miesięczna
 
-[Odwiedź stronę ↗](https://ltsmarket.pl/)
+3 000 PLN
+
+[Zobacz realizację →](https://raccoon-studio.com.ua/pl/cases/laser-tech-service.html)
+
+![Prezentacja platformy B2B LTS Market do sprzedaży urządzeń kosmetologicznych.](https://raccoon-studio.com.ua/images/cases/lts-market-portfolio.webp)
+
+### LTS Market
+
+Wielojęzyczna platforma B2B sprzedaży nowych i używanych urządzeń kosmetologicznych z katalogiem produktów, leasingiem, blogiem eksperckim i ekosystemem partnerskim.
+
+Strona działa, obsługa trwa
+
+Web Development · B2B Commerce · Technical SEO · GEO · AEO · Content Marketing · Performance & Support
+
+Koszt początkowy
+
+20 000 PLN
+
+Obsługa miesięczna
+
+2 000 PLN
+
+[Zobacz realizację →](https://raccoon-studio.com.ua/pl/cases/lts-market.html)
+
+![Prezentacja platformy edukacyjnej Expres Polish na komputerze i smartfonie.](https://raccoon-studio.com.ua/images/cases/expres-polish-portfolio.webp)
+
+### Expres Polish
+
+Cyfrowa platforma edukacyjna z programami nauczania, interaktywnymi testami, przygotowaniem do TELC B1, materiałami audio, agentem AI Agnieszka i automatyzacją pozyskiwania zgłoszeń w n8n.
+
+Strona działa, obsługa trwa
+
+Web Development · EdTech · SEO · GEO · AEO · AI & Automation · Content Marketing · Performance & Support
+
+Koszt początkowy
+
+10 000 PLN
+
+Obsługa miesięczna
+
+1 500 PLN
+
+[Zobacz realizację →](https://raccoon-studio.com.ua/pl/cases/expres-polish.html)
+
+![Prezentacja czerwono-czarnego projektu strony serwisu PDR Gloss Garage.](https://raccoon-studio.com.ua/images/cases/gloss-garage-portfolio.webp)
+
+### Gloss Garage PDR
+
+Responsywna strona serwisu PDR we Wrocławiu z katalogiem realizacji, zdjęciami efektów napraw, przejrzystymi informacjami o kosztach i lokalnym SEO.
+
+Strona działa, obsługa trwa
+
+Web Development · Local SEO · GEO · AEO · Content Marketing · Performance & Support
+
+Koszt początkowy
+
+4 000 PLN
+
+Obsługa miesięczna
+
+500 PLN
+
+Pierwsze trzy miesiące bezpłatnie
+
+[Zobacz realizację →](https://raccoon-studio.com.ua/pl/cases/gloss-garage.html)
 
 ## Technologie i kierunki pracy
 

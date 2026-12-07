@@ -121,6 +121,11 @@
   Link: <https://raccoon-studio.com.ua/cases/lts-market.html>; rel="canonical"
   X-Robots-Tag: noindex
 
+/cases/velora-studio.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://raccoon-studio.com.ua/cases/velora-studio.html>; rel="canonical"
+  X-Robots-Tag: noindex
+
 /clients.md
   Content-Type: text/markdown; charset=utf-8
   Link: <https://raccoon-studio.com.ua/clients.html>; rel="canonical"
@@ -209,6 +214,31 @@
 /en/blog/user-behavior-manipulation/index.md
   Content-Type: text/markdown; charset=utf-8
   Link: <https://raccoon-studio.com.ua/en/blog/user-behavior-manipulation/>; rel="canonical"
+  X-Robots-Tag: noindex
+
+/en/cases/expres-polish.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://raccoon-studio.com.ua/en/cases/expres-polish.html>; rel="canonical"
+  X-Robots-Tag: noindex
+
+/en/cases/gloss-garage.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://raccoon-studio.com.ua/en/cases/gloss-garage.html>; rel="canonical"
+  X-Robots-Tag: noindex
+
+/en/cases/laser-tech-service.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://raccoon-studio.com.ua/en/cases/laser-tech-service.html>; rel="canonical"
+  X-Robots-Tag: noindex
+
+/en/cases/lts-market.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://raccoon-studio.com.ua/en/cases/lts-market.html>; rel="canonical"
+  X-Robots-Tag: noindex
+
+/en/cases/velora-studio.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://raccoon-studio.com.ua/en/cases/velora-studio.html>; rel="canonical"
   X-Robots-Tag: noindex
 
 /pl/index.md
@@ -314,6 +344,11 @@
 /pl/cases/lts-market.md
   Content-Type: text/markdown; charset=utf-8
   Link: <https://raccoon-studio.com.ua/pl/cases/lts-market.html>; rel="canonical"
+  X-Robots-Tag: noindex
+
+/pl/cases/velora-studio.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://raccoon-studio.com.ua/pl/cases/velora-studio.html>; rel="canonical"
   X-Robots-Tag: noindex
 
 /pl/clients.md

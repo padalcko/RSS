@@ -80,7 +80,7 @@ def build():
     <div class="debug-scene">
       <div class="debug-copy"><p class="debug-code" aria-hidden="true">404<span class="debug-code-dot">.</span></p><h1 id="error-title"><span class="visually-hidden">404 — </span>{escape(c['title'])}</h1><p class="debug-description">{escape(c['description'])}</p></div>
       <div class="debug-visual">
-        <div class="debug-mascot"><span class="debug-bracket debug-bracket-start" aria-hidden="true"></span><img src="/images/brand/raccoon-logo.webp" width="463" height="512" alt="Raccoon SEO Studio" fetchpriority="high" decoding="async" /><span class="debug-bracket debug-bracket-end" aria-hidden="true"></span><span class="debug-coordinate" aria-hidden="true">RACCOON / DEV.01</span></div>
+        <div class="debug-mascot"><span class="debug-bracket debug-bracket-start" aria-hidden="true"></span><img src="/images/brand/raccoon-logo.webp" width="442" height="512" alt="Raccoon SEO Studio" fetchpriority="high" decoding="async" /><span class="debug-bracket debug-bracket-end" aria-hidden="true"></span><span class="debug-coordinate" aria-hidden="true">RACCOON / DEV.01</span></div>
         <div class="debug-terminal" aria-hidden="true"><div class="debug-terminal-title"><span class="debug-terminal-dots">● ● ●</span><span>raccoon@studio:~$ diagnose /404</span></div><ol class="debug-lines">{lines}</ol><p class="debug-success"><span>✓</span> {escape(c['success'])}</p></div>
       </div>
       <div class="debug-actions"><a class="debug-primary" href="{home}">{c['home']} <span aria-hidden="true">↗</span></a><a class="debug-secondary" href="{work}">{c['work']}</a><a class="debug-contact" href="{home}#contacts">{c['contact']} <span aria-hidden="true">→</span></a></div>
