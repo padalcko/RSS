@@ -23,9 +23,9 @@ Service area: Wrocław, Poland, Ukraine, European Union.
 
 ## Services and contact
 
-- Українська · [Services](https://raccoon-studio.com.ua/#services) · [Contact](https://raccoon-studio.com.ua/#contacts)
-- Polski · [Services](https://raccoon-studio.com.ua/pl/#services) · [Contact](https://raccoon-studio.com.ua/pl/#contacts)
-- English · [Services](https://raccoon-studio.com.ua/en/#services) · [Contact](https://raccoon-studio.com.ua/en/#contacts)
+- Українська · [Послуги для розвитку вашого бізнесу](https://raccoon-studio.com.ua/services/) — Створення сайтів, SEO, GEO, AEO, ведення блогів, автоматизація n8n та технічна підтримка. Послуги й ціни Raccoon SEO Studio. · [Markdown](https://raccoon-studio.com.ua/services/index.md) · [Contact](https://raccoon-studio.com.ua/#contacts)
+- Polski · [Usługi cyfrowe dla rozwoju Twojej firmy](https://raccoon-studio.com.ua/pl/uslugi/) — Tworzenie stron internetowych, SEO, GEO, AEO, prowadzenie blogów, automatyzacja n8n i opieka techniczna. Poznaj usługi i cennik Raccoon Studio. · [Markdown](https://raccoon-studio.com.ua/pl/uslugi/index.md) · [Contact](https://raccoon-studio.com.ua/pl/#contacts)
+- English · [Digital services for your business growth](https://raccoon-studio.com.ua/en/services/) — Website development, SEO, GEO, AEO, content creation, n8n automation and technical support. Explore Raccoon SEO Studio services and pricing. · [Markdown](https://raccoon-studio.com.ua/en/services/index.md) · [Contact](https://raccoon-studio.com.ua/en/#contacts)
 
 ## Support for Ukrainian volunteers
 
@@ -80,6 +80,7 @@ Service area: Wrocław, Poland, Ukraine, European Union.
 - [en — LTS Market: a B2B platform for professional equipment sales](https://raccoon-studio.com.ua/en/cases/lts-market.html) — [Markdown](https://raccoon-studio.com.ua/en/cases/lts-market.md) — PLN 20,000 · PLN 2,000/month
 - [en — VELORA Studio: from a business website to an automated lead management system](https://raccoon-studio.com.ua/en/cases/velora-studio.html) — [Markdown](https://raccoon-studio.com.ua/en/cases/velora-studio.md) — PLN 4,000 · PLN 500/month · The first three months of support are free of charge.
 - [en — Raccoon SEO Studio Portfolio](https://raccoon-studio.com.ua/en/portfolio/) — [Markdown](https://raccoon-studio.com.ua/en/portfolio/index.md)
+- [en — Digital services for your business growth](https://raccoon-studio.com.ua/en/services/) — [Markdown](https://raccoon-studio.com.ua/en/services/index.md)
 - [pl — Tworzenie stron internetowych, SEO i automatyzacja AI](https://raccoon-studio.com.ua/pl/) — [Markdown](https://raccoon-studio.com.ua/pl/index.md)
 - [pl — Blog SEO Szopa](https://raccoon-studio.com.ua/pl/blog/) — [Markdown](https://raccoon-studio.com.ua/pl/blog/index.md)
 - [pl — 3 błędy SEO, przez które Twoja strona traci klientów z Google](https://raccoon-studio.com.ua/pl/blog/3-bledy-seo/) — [Markdown](https://raccoon-studio.com.ua/pl/blog/3-bledy-seo/index.md)
@@ -103,7 +104,9 @@ Service area: Wrocław, Poland, Ukraine, European Union.
 - [pl — LTS Market: platforma B2B sprzedaży profesjonalnych urządzeń](https://raccoon-studio.com.ua/pl/cases/lts-market.html) — [Markdown](https://raccoon-studio.com.ua/pl/cases/lts-market.md) — 20 000 PLN · 2 000 PLN/mies.
 - [pl — VELORA Studio: od strony wizytówki do zautomatyzowanego systemu pozyskiwania klientów](https://raccoon-studio.com.ua/pl/cases/velora-studio.html) — [Markdown](https://raccoon-studio.com.ua/pl/cases/velora-studio.md) — 4 000 PLN · 500 PLN/mies. · Pierwsze trzy miesiące obsługi są bezpłatne.
 - [pl — Realizacje Raccoon SEO Studio](https://raccoon-studio.com.ua/pl/portfolio/) — [Markdown](https://raccoon-studio.com.ua/pl/portfolio/index.md)
+- [pl — Usługi cyfrowe dla rozwoju Twojej firmy](https://raccoon-studio.com.ua/pl/uslugi/) — [Markdown](https://raccoon-studio.com.ua/pl/uslugi/index.md)
 - [uk — Реалізовані проєкти Raccoon SEO Studio](https://raccoon-studio.com.ua/portfolio/) — [Markdown](https://raccoon-studio.com.ua/portfolio/index.md)
+- [uk — Послуги для розвитку вашого бізнесу](https://raccoon-studio.com.ua/services/) — [Markdown](https://raccoon-studio.com.ua/services/index.md)
 
 ## AI resources
 

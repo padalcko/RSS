@@ -1,0 +1,1934 @@
+{
+  "categories": {
+    "web-development": {
+      "name": "Web Development",
+      "copy": {
+        "uk": {
+          "title": "Створення сайтів та веброзробка",
+          "intro": "Розробляємо сучасні вебсайти для бізнесу з індивідуальним дизайном, адаптивною версткою, швидким завантаженням і технічною підготовкою до пошукового просування."
+        },
+        "pl": {
+          "title": "Tworzenie stron internetowych",
+          "intro": "Projektujemy i tworzymy nowoczesne strony internetowe dla firm. Dbamy o indywidualny design, responsywność, szybkość działania i techniczne przygotowanie do pozycjonowania."
+        },
+        "en": {
+          "title": "Website development",
+          "intro": "We design and develop modern business websites with custom layouts, responsive interfaces, fast loading times and a solid technical foundation for search visibility."
+        }
+      },
+      "summary": {
+        "uk": "Розробка сучасних, швидких та адаптивних сайтів.",
+        "pl": "Tworzenie nowoczesnych, szybkich i responsywnych stron internetowych.",
+        "en": "Development of modern, fast and responsive websites."
+      }
+    },
+    "technical-seo": {
+      "name": "Technical SEO",
+      "copy": {
+        "uk": {
+          "title": "SEO, GEO та AEO",
+          "intro": "Оптимізуємо технічну структуру сайтів, покращуємо індексацію, розвиваємо пошукову видимість і готуємо контент до використання сучасними пошуковими та генеративними AI-системами."
+        },
+        "pl": {
+          "title": "SEO, GEO i AEO",
+          "intro": "Optymalizujemy strukturę techniczną stron, poprawiamy indeksowanie, rozwijamy widoczność organiczną i przygotowujemy treści do wykorzystania przez wyszukiwarki oraz generatywne systemy AI."
+        },
+        "en": {
+          "title": "SEO, GEO and AEO",
+          "intro": "We optimize website architecture, improve indexing, develop organic search visibility and prepare content for modern search engines and generative AI systems."
+        }
+      },
+      "summary": {
+        "uk": "Технічна оптимізація, SEO, GEO, AEO та розвиток контенту.",
+        "pl": "Optymalizacja techniczna, SEO, GEO, AEO i rozwój treści.",
+        "en": "Technical optimization, SEO, GEO, AEO and content development."
+      }
+    },
+    "content-blog": {
+      "name": "Content & Blog",
+      "copy": {
+        "uk": {
+          "title": "Написання статей та ведення блогу",
+          "intro": "Створюємо інформаційний, експертний і комерційний контент для бізнесу. Допомагаємо розвивати тематичну структуру сайту, відповідати на запитання клієнтів та підвищувати пошукову видимість."
+        },
+        "pl": {
+          "title": "Tworzenie treści i prowadzenie bloga",
+          "intro": "Tworzymy treści informacyjne, eksperckie i sprzedażowe dla firm. Rozwijamy strukturę tematyczną serwisu, odpowiadamy na pytania klientów i wspieramy widoczność organiczną."
+        },
+        "en": {
+          "title": "Content creation and blog management",
+          "intro": "We create informative, expert and commercial content for businesses. We develop topical website structures, address customer questions and support organic search visibility."
+        }
+      }
+    },
+    "ai-automation": {
+      "name": "AI & Automation",
+      "copy": {
+        "uk": {
+          "title": "AI та автоматизація бізнес-процесів",
+          "intro": "Створюємо автоматизації, які зменшують кількість ручної роботи, прискорюють обробку інформації та допомагають бізнесу ефективніше використовувати цифрові інструменти."
+        },
+        "pl": {
+          "title": "AI i automatyzacja procesów biznesowych",
+          "intro": "Tworzymy automatyzacje, które ograniczają pracę ręczną, przyspieszają przetwarzanie informacji i pomagają firmom efektywniej wykorzystywać narzędzia cyfrowe."
+        },
+        "en": {
+          "title": "AI and business process automation",
+          "intro": "We build automations that reduce manual work, accelerate information processing and help businesses use digital tools more efficiently."
+        }
+      },
+      "summary": {
+        "uk": "AI-асистенти, n8n та інтеграція бізнес-систем.",
+        "pl": "Asystenci AI, n8n i integracje systemów biznesowych.",
+        "en": "AI assistants, n8n workflows and business system integrations."
+      }
+    },
+    "performance-support": {
+      "name": "Performance & Support",
+      "copy": {
+        "uk": {
+          "title": "Продуктивність та технічна підтримка",
+          "intro": "Допомагаємо підтримувати стабільну роботу сайтів, покращувати швидкість завантаження, усувати технічні помилки та розвивати існуючі вебпроєкти."
+        },
+        "pl": {
+          "title": "Wydajność i wsparcie techniczne",
+          "intro": "Dbamy o stabilne działanie stron, poprawiamy szybkość ładowania, usuwamy błędy techniczne i rozwijamy istniejące projekty internetowe."
+        },
+        "en": {
+          "title": "Website performance and technical support",
+          "intro": "We help maintain reliable website operation, improve loading speed, resolve technical issues and develop existing web projects."
+        }
+      },
+      "summary": {
+        "uk": "Швидкість, аналітика та технічна підтримка сайтів.",
+        "pl": "Wydajność, analityka i wsparcie techniczne stron internetowych.",
+        "en": "Website performance, analytics and technical support."
+      }
+    }
+  },
+  "services": [
+    {
+      "id": "landing-page",
+      "category": "web-development",
+      "name": {
+        "uk": "Landing Page",
+        "pl": "Landing page",
+        "en": "Landing page"
+      },
+      "description": {
+        "uk": "Односторінковий сайт для бізнесу",
+        "pl": "Jednostronicowa witryna dla firmy",
+        "en": "Single-page business website"
+      },
+      "prices": {
+        "UAH": 15000,
+        "PLN": 1800,
+        "EUR": 450
+      },
+      "billing": "one-time",
+      "group": "website"
+    },
+    {
+      "id": "advanced-landing-page",
+      "category": "web-development",
+      "name": {
+        "uk": "Розширений лендінг під ключ",
+        "pl": "Rozbudowany landing page",
+        "en": "Advanced landing page"
+      },
+      "description": {
+        "uk": "Індивідуальний дизайн та інтеграції",
+        "pl": "Indywidualny projekt i integracje",
+        "en": "Custom design and integrations"
+      },
+      "prices": {
+        "UAH": 25000,
+        "PLN": 2900,
+        "EUR": 750
+      },
+      "billing": "one-time",
+      "group": "website"
+    },
+    {
+      "id": "brochure-website",
+      "category": "web-development",
+      "name": {
+        "uk": "Сайт-візитка",
+        "pl": "Strona wizytówka",
+        "en": "Business brochure website"
+      },
+      "description": {
+        "uk": "Презентація компанії та її послуг",
+        "pl": "Prezentacja firmy i jej usług",
+        "en": "Company and service presentation"
+      },
+      "prices": {
+        "UAH": 25000,
+        "PLN": 2900,
+        "EUR": 750
+      },
+      "billing": "one-time",
+      "group": "website"
+    },
+    {
+      "id": "corporate-website",
+      "category": "web-development",
+      "name": {
+        "uk": "Корпоративний сайт",
+        "pl": "Strona firmowa",
+        "en": "Corporate website"
+      },
+      "description": {
+        "uk": "Повноцінний багатосторінковий сайт",
+        "pl": "Rozbudowana witryna wielostronicowa",
+        "en": "Full multi-page website"
+      },
+      "prices": {
+        "UAH": 40000,
+        "PLN": 4900,
+        "EUR": 1250
+      },
+      "billing": "one-time",
+      "group": "website"
+    },
+    {
+      "id": "multilingual-website",
+      "category": "web-development",
+      "name": {
+        "uk": "Мультимовний сайт",
+        "pl": "Strona wielojęzyczna",
+        "en": "Multilingual website"
+      },
+      "description": {
+        "uk": "Розробка для декількох ринків",
+        "pl": "Projekt dla kilku rynków",
+        "en": "Website for multiple markets"
+      },
+      "prices": {
+        "UAH": 50000,
+        "PLN": 5900,
+        "EUR": 1500
+      },
+      "billing": "one-time",
+      "group": "website"
+    },
+    {
+      "id": "product-catalog",
+      "category": "web-development",
+      "name": {
+        "uk": "Сайт-каталог продукції",
+        "pl": "Katalog produktów online",
+        "en": "Product catalog website"
+      },
+      "description": {
+        "uk": "Каталог продукції та послуг",
+        "pl": "Katalog produktów i usług",
+        "en": "Product and service catalog"
+      },
+      "prices": {
+        "UAH": 60000,
+        "PLN": 6900,
+        "EUR": 1750
+      },
+      "billing": "one-time",
+      "group": "website"
+    },
+    {
+      "id": "website-redesign",
+      "category": "web-development",
+      "name": {
+        "uk": "Редизайн сайту",
+        "pl": "Redesign strony",
+        "en": "Website redesign"
+      },
+      "description": {
+        "uk": "Оновлення дизайну існуючого сайту",
+        "pl": "Odświeżenie projektu istniejącej strony",
+        "en": "Visual update for an existing website"
+      },
+      "prices": {
+        "UAH": 15000,
+        "PLN": 1800,
+        "EUR": 450
+      },
+      "billing": "one-time",
+      "group": "website"
+    },
+    {
+      "id": "additional-landing-page",
+      "category": "web-development",
+      "name": {
+        "uk": "Додаткова посадкова сторінка",
+        "pl": "Dodatkowa strona docelowa",
+        "en": "Additional landing page"
+      },
+      "description": {
+        "uk": "Нова сторінка для окремої пропозиції",
+        "pl": "Nowa strona dla konkretnej oferty",
+        "en": "A new page for a specific offer"
+      },
+      "prices": {
+        "UAH": 4000,
+        "PLN": 450,
+        "EUR": 115
+      },
+      "billing": "one-time"
+    },
+    {
+      "id": "additional-language",
+      "category": "web-development",
+      "name": {
+        "uk": "Додаткова мовна версія",
+        "pl": "Dodatkowa wersja językowa",
+        "en": "Additional language version"
+      },
+      "description": {
+        "uk": "Локалізація сайту ще однією мовою",
+        "pl": "Lokalizacja witryny w kolejnym języku",
+        "en": "Website localization into another language"
+      },
+      "prices": {
+        "UAH": 6000,
+        "PLN": 750,
+        "EUR": 190
+      },
+      "billing": "one-time"
+    },
+    {
+      "id": "interactive-calculator",
+      "category": "web-development",
+      "name": {
+        "uk": "Інтерактивний калькулятор",
+        "pl": "Kalkulator interaktywny",
+        "en": "Interactive calculator"
+      },
+      "description": {
+        "uk": "Розрахунки за введеними даними",
+        "pl": "Obliczenia na podstawie wprowadzanych danych",
+        "en": "Calculations based on user input"
+      },
+      "prices": {
+        "UAH": 5000,
+        "PLN": 600,
+        "EUR": 150
+      },
+      "billing": "one-time"
+    },
+    {
+      "id": "express-seo-audit",
+      "category": "technical-seo",
+      "name": {
+        "uk": "Експрес SEO-аудит",
+        "pl": "Szybki audyt SEO",
+        "en": "Express SEO audit"
+      },
+      "description": {
+        "uk": "Огляд основних проблем сайту",
+        "pl": "Przegląd głównych problemów witryny",
+        "en": "Review of the website’s main issues"
+      },
+      "prices": {
+        "UAH": 1500,
+        "PLN": 200,
+        "EUR": 50
+      },
+      "billing": "one-time"
+    },
+    {
+      "id": "technical-seo-audit",
+      "category": "technical-seo",
+      "name": {
+        "uk": "Повний технічний SEO-аудит",
+        "pl": "Pełny audyt techniczny SEO",
+        "en": "Comprehensive technical SEO audit"
+      },
+      "description": {
+        "uk": "Детальна перевірка технічного стану сайту",
+        "pl": "Szczegółowa ocena stanu technicznego witryny",
+        "en": "Detailed review of the website’s technical health"
+      },
+      "prices": {
+        "UAH": 6000,
+        "PLN": 750,
+        "EUR": 190
+      },
+      "billing": "one-time"
+    },
+    {
+      "id": "technical-seo-optimization",
+      "category": "technical-seo",
+      "name": {
+        "uk": "Технічна SEO-оптимізація",
+        "pl": "Techniczna optymalizacja SEO",
+        "en": "Technical SEO optimization"
+      },
+      "description": {
+        "uk": "Виправлення технічних проблем SEO",
+        "pl": "Usuwanie technicznych problemów SEO",
+        "en": "Fixes for technical SEO issues"
+      },
+      "prices": {
+        "UAH": 10000,
+        "PLN": 1200,
+        "EUR": 300
+      },
+      "billing": "one-time"
+    },
+    {
+      "id": "geo-ai-audit",
+      "category": "technical-seo",
+      "name": {
+        "uk": "Аудит GEO та AI-видимості",
+        "pl": "Audyt GEO i widoczności AI",
+        "en": "GEO and AI visibility audit"
+      },
+      "description": {
+        "uk": "Оцінка видимості в генеративних системах",
+        "pl": "Ocena widoczności w systemach generatywnych",
+        "en": "Generative search visibility review"
+      },
+      "prices": {
+        "UAH": 5000,
+        "PLN": 600,
+        "EUR": 150
+      },
+      "billing": "one-time"
+    },
+    {
+      "id": "geo-aeo-optimization",
+      "category": "technical-seo",
+      "name": {
+        "uk": "Підготовка сайту GEO + AEO",
+        "pl": "Optymalizacja GEO + AEO",
+        "en": "GEO and AEO optimization"
+      },
+      "description": {
+        "uk": "Підготовка структури й контенту до генеративного пошуку",
+        "pl": "Przygotowanie struktury i treści do wyszukiwania generatywnego",
+        "en": "Structure and content preparation for generative search"
+      },
+      "prices": {
+        "UAH": 12000,
+        "PLN": 1500,
+        "EUR": 375
+      },
+      "billing": "one-time"
+    },
+    {
+      "id": "keyword-research",
+      "category": "technical-seo",
+      "name": {
+        "uk": "Збір семантичного ядра",
+        "pl": "Analiza słów kluczowych",
+        "en": "Keyword research"
+      },
+      "description": {
+        "uk": "Підбір і групування пошукових запитів",
+        "pl": "Dobór i grupowanie zapytań",
+        "en": "Search query selection and grouping"
+      },
+      "prices": {
+        "UAH": 4000,
+        "PLN": 500,
+        "EUR": 125
+      },
+      "billing": "one-time"
+    },
+    {
+      "id": "competitor-analysis",
+      "category": "technical-seo",
+      "name": {
+        "uk": "Аналіз конкурентів",
+        "pl": "Analiza konkurencji",
+        "en": "Competitor analysis"
+      },
+      "description": {
+        "uk": "Огляд пошукової видимості конкурентів",
+        "pl": "Przegląd widoczności konkurentów",
+        "en": "Review of competitors’ search visibility"
+      },
+      "prices": {
+        "UAH": 4000,
+        "PLN": 500,
+        "EUR": 125
+      },
+      "billing": "one-time"
+    },
+    {
+      "id": "local-seo",
+      "category": "technical-seo",
+      "name": {
+        "uk": "Локальне SEO",
+        "pl": "Lokalne SEO",
+        "en": "Local SEO"
+      },
+      "description": {
+        "uk": "Видимість бізнесу в локальному пошуку",
+        "pl": "Widoczność firmy w wyszukiwaniu lokalnym",
+        "en": "Local business search visibility"
+      },
+      "prices": {
+        "UAH": 9000,
+        "PLN": 1000,
+        "EUR": 250
+      },
+      "billing": "monthly",
+      "group": "seo"
+    },
+    {
+      "id": "comprehensive-seo",
+      "category": "technical-seo",
+      "name": {
+        "uk": "Комплексне SEO",
+        "pl": "Kompleksowe SEO",
+        "en": "Comprehensive SEO"
+      },
+      "description": {
+        "uk": "Технічні роботи та розвиток пошукової видимості",
+        "pl": "Prace techniczne i rozwój widoczności w wyszukiwarkach",
+        "en": "Technical work and organic search visibility"
+      },
+      "prices": {
+        "UAH": 18000,
+        "PLN": 2000,
+        "EUR": 500
+      },
+      "billing": "monthly",
+      "group": "seo"
+    },
+    {
+      "id": "seo-geo-aeo",
+      "category": "technical-seo",
+      "name": {
+        "uk": "SEO + GEO + AEO",
+        "pl": "SEO + GEO + AEO",
+        "en": "SEO + GEO + AEO"
+      },
+      "description": {
+        "uk": "Пошукова видимість і підготовка до AI-пошуку",
+        "pl": "Widoczność organiczna i przygotowanie do wyszukiwania AI",
+        "en": "Organic visibility and AI search preparation"
+      },
+      "prices": {
+        "UAH": 25000,
+        "PLN": 2900,
+        "EUR": 750
+      },
+      "billing": "monthly",
+      "group": "seo"
+    },
+    {
+      "id": "google-business-profile",
+      "category": "technical-seo",
+      "name": {
+        "uk": "Оптимізація Google Business Profile",
+        "pl": "Optymalizacja Profilu Firmy w Google",
+        "en": "Google Business Profile optimization"
+      },
+      "description": {
+        "uk": "Оновлення профілю компанії в Google",
+        "pl": "Aktualizacja profilu firmy w Google",
+        "en": "Google business profile updates"
+      },
+      "prices": {
+        "UAH": 3000,
+        "PLN": 350,
+        "EUR": 90
+      },
+      "billing": "one-time"
+    },
+    {
+      "id": "seo-migration",
+      "category": "technical-seo",
+      "name": {
+        "uk": "SEO-супровід міграції сайту",
+        "pl": "Wsparcie SEO podczas migracji",
+        "en": "Website migration SEO support"
+      },
+      "description": {
+        "uk": "SEO-підготовка до зміни сайту або адрес",
+        "pl": "Przygotowanie SEO do zmiany strony lub adresów",
+        "en": "SEO preparation for site or URL changes"
+      },
+      "prices": {
+        "UAH": 8000,
+        "PLN": 1000,
+        "EUR": 250
+      },
+      "billing": "one-time"
+    },
+    {
+      "id": "seo-article",
+      "category": "content-blog",
+      "name": {
+        "uk": "SEO-стаття",
+        "pl": "Artykuł SEO",
+        "en": "SEO article"
+      },
+      "description": {
+        "uk": "Матеріал для тематичних пошукових запитів",
+        "pl": "Tekst dopasowany do zapytań tematycznych",
+        "en": "Article for relevant search queries"
+      },
+      "prices": {
+        "UAH": 800,
+        "PLN": 100,
+        "EUR": 25
+      },
+      "billing": "one-time"
+    },
+    {
+      "id": "expert-article",
+      "category": "content-blog",
+      "name": {
+        "uk": "Експертна SEO/GEO/AEO стаття",
+        "pl": "Artykuł ekspercki SEO/GEO/AEO",
+        "en": "Expert SEO/GEO/AEO article"
+      },
+      "description": {
+        "uk": "Експертний матеріал із прямими відповідями",
+        "pl": "Artykuł ekspercki z bezpośrednimi odpowiedziami",
+        "en": "Expert article with direct answers"
+      },
+      "prices": {
+        "UAH": 1500,
+        "PLN": 180,
+        "EUR": 45
+      },
+      "billing": "one-time"
+    },
+    {
+      "id": "commercial-copy",
+      "category": "content-blog",
+      "name": {
+        "uk": "Комерційний текст",
+        "pl": "Tekst sprzedażowy",
+        "en": "Commercial copy"
+      },
+      "description": {
+        "uk": "Текст для сторінки послуги або пропозиції",
+        "pl": "Tekst na stronę usługi lub oferty",
+        "en": "Copy for a service or offer page"
+      },
+      "prices": {
+        "UAH": 1800,
+        "PLN": 220,
+        "EUR": 55
+      },
+      "billing": "one-time"
+    },
+    {
+      "id": "seo-localization",
+      "category": "content-blog",
+      "name": {
+        "uk": "Переклад та SEO-адаптація",
+        "pl": "Tłumaczenie i adaptacja SEO",
+        "en": "Translation and SEO localization"
+      },
+      "description": {
+        "uk": "Адаптація матеріалу до іншої мови та пошуку",
+        "pl": "Dostosowanie tekstu do innego języka i wyszukiwarek",
+        "en": "Language and search adaptation"
+      },
+      "prices": {
+        "UAH": 600,
+        "PLN": 80,
+        "EUR": 20
+      },
+      "billing": "one-time"
+    },
+    {
+      "id": "content-plan",
+      "category": "content-blog",
+      "name": {
+        "uk": "Контент-план на місяць",
+        "pl": "Miesięczny plan treści",
+        "en": "Monthly content plan"
+      },
+      "description": {
+        "uk": "Разова підготовка тем на один місяць",
+        "pl": "Jednorazowy dobór tematów na miesiąc",
+        "en": "One-off topic planning for one month"
+      },
+      "prices": {
+        "UAH": 2500,
+        "PLN": 300,
+        "EUR": 75
+      },
+      "billing": "one-time"
+    },
+    {
+      "id": "article-publishing",
+      "category": "content-blog",
+      "name": {
+        "uk": "Публікація готової статті",
+        "pl": "Publikacja gotowego artykułu",
+        "en": "Article publishing"
+      },
+      "description": {
+        "uk": "Розміщення готового матеріалу на сайті",
+        "pl": "Publikacja gotowego materiału w witrynie",
+        "en": "Publishing a supplied article on the site"
+      },
+      "prices": {
+        "UAH": 300,
+        "PLN": 40,
+        "EUR": 10
+      },
+      "billing": "one-time"
+    },
+    {
+      "id": "blog-4",
+      "category": "content-blog",
+      "name": {
+        "uk": "Ведення блогу: 4 статті",
+        "pl": "Prowadzenie bloga: 4 artykuły",
+        "en": "Blog management: 4 articles"
+      },
+      "description": {
+        "uk": "Щомісячна підготовка та публікація 4 статей",
+        "pl": "Comiesięczne przygotowanie i publikacja 4 artykułów",
+        "en": "Preparation and publishing of 4 articles per month"
+      },
+      "prices": {
+        "UAH": 6000,
+        "PLN": 750,
+        "EUR": 190
+      },
+      "billing": "monthly",
+      "group": "blog"
+    },
+    {
+      "id": "blog-8",
+      "category": "content-blog",
+      "name": {
+        "uk": "Ведення блогу: 8 статей",
+        "pl": "Prowadzenie bloga: 8 artykułów",
+        "en": "Blog management: 8 articles"
+      },
+      "description": {
+        "uk": "Щомісячна підготовка та публікація 8 статей",
+        "pl": "Comiesięczne przygotowanie i publikacja 8 artykułów",
+        "en": "Preparation and publishing of 8 articles per month"
+      },
+      "prices": {
+        "UAH": 11000,
+        "PLN": 1350,
+        "EUR": 340
+      },
+      "billing": "monthly",
+      "group": "blog"
+    },
+    {
+      "id": "blog-12",
+      "category": "content-blog",
+      "name": {
+        "uk": "Ведення блогу: 12 статей",
+        "pl": "Prowadzenie bloga: 12 artykułów",
+        "en": "Blog management: 12 articles"
+      },
+      "description": {
+        "uk": "Щомісячна підготовка та публікація 12 статей",
+        "pl": "Comiesięczne przygotowanie i publikacja 12 artykułów",
+        "en": "Preparation and publishing of 12 articles per month"
+      },
+      "prices": {
+        "UAH": 15000,
+        "PLN": 1900,
+        "EUR": 475
+      },
+      "billing": "monthly",
+      "group": "blog"
+    },
+    {
+      "id": "basic-n8n",
+      "category": "ai-automation",
+      "name": {
+        "uk": "Проста автоматизація n8n",
+        "pl": "Prosta automatyzacja n8n",
+        "en": "Basic n8n automation"
+      },
+      "description": {
+        "uk": "Один сценарій із кількома сервісами",
+        "pl": "Jeden scenariusz łączący kilka usług",
+        "en": "One workflow connecting a few services"
+      },
+      "prices": {
+        "UAH": 4000,
+        "PLN": 500,
+        "EUR": 125
+      },
+      "billing": "one-time"
+    },
+    {
+      "id": "intermediate-automation",
+      "category": "ai-automation",
+      "name": {
+        "uk": "Автоматизація середньої складності",
+        "pl": "Automatyzacja średniej złożoności",
+        "en": "Intermediate automation"
+      },
+      "description": {
+        "uk": "Кілька інтеграцій та умовна логіка",
+        "pl": "Kilka integracji i logika warunkowa",
+        "en": "Multiple integrations and conditional logic"
+      },
+      "prices": {
+        "UAH": 12000,
+        "PLN": 1500,
+        "EUR": 375
+      },
+      "billing": "one-time"
+    },
+    {
+      "id": "form-telegram",
+      "category": "ai-automation",
+      "name": {
+        "uk": "Інтеграція форми з Telegram",
+        "pl": "Integracja formularza z Telegramem",
+        "en": "Form to Telegram integration"
+      },
+      "description": {
+        "uk": "Сповіщення в Telegram про заявки",
+        "pl": "Powiadomienia o zgłoszeniach w Telegramie",
+        "en": "Telegram notifications for new inquiries"
+      },
+      "prices": {
+        "UAH": 3000,
+        "PLN": 350,
+        "EUR": 90
+      },
+      "billing": "one-time"
+    },
+    {
+      "id": "website-crm",
+      "category": "ai-automation",
+      "name": {
+        "uk": "Інтеграція сайту з CRM",
+        "pl": "Integracja strony z CRM",
+        "en": "Website CRM integration"
+      },
+      "description": {
+        "uk": "Передавання заявок із сайту в CRM",
+        "pl": "Przekazywanie zgłoszeń ze strony do CRM",
+        "en": "Website inquiry forwarding to a CRM"
+      },
+      "prices": {
+        "UAH": 6000,
+        "PLN": 750,
+        "EUR": 190
+      },
+      "billing": "one-time"
+    },
+    {
+      "id": "google-sheets",
+      "category": "ai-automation",
+      "name": {
+        "uk": "Автоматизація Google Sheets",
+        "pl": "Automatyzacja Google Sheets",
+        "en": "Google Sheets automation"
+      },
+      "description": {
+        "uk": "Автоматичне перенесення даних у таблиці",
+        "pl": "Automatyczne przekazywanie danych do arkuszy",
+        "en": "Automated data transfer to spreadsheets"
+      },
+      "prices": {
+        "UAH": 4000,
+        "PLN": 500,
+        "EUR": 125
+      },
+      "billing": "one-time"
+    },
+    {
+      "id": "ai-email-assistant",
+      "category": "ai-automation",
+      "name": {
+        "uk": "AI-асистент для електронної пошти",
+        "pl": "Asystent AI do poczty e-mail",
+        "en": "AI email assistant"
+      },
+      "description": {
+        "uk": "Обробка листів і підготовка відповідей",
+        "pl": "Obsługa wiadomości i przygotowywanie odpowiedzi",
+        "en": "Email processing and reply preparation"
+      },
+      "prices": {
+        "UAH": 10000,
+        "PLN": 1200,
+        "EUR": 300
+      },
+      "billing": "one-time"
+    },
+    {
+      "id": "website-ai-assistant",
+      "category": "ai-automation",
+      "name": {
+        "uk": "AI-консультант для сайту",
+        "pl": "Asystent AI na stronę",
+        "en": "Website AI assistant"
+      },
+      "description": {
+        "uk": "Відповіді на запитання відвідувачів сайту",
+        "pl": "Odpowiedzi na pytania odwiedzających stronę",
+        "en": "Answers to website visitors’ questions"
+      },
+      "prices": {
+        "UAH": 15000,
+        "PLN": 1800,
+        "EUR": 450
+      },
+      "billing": "one-time"
+    },
+    {
+      "id": "ai-knowledge-agent",
+      "category": "ai-automation",
+      "name": {
+        "uk": "AI-агент із базою знань",
+        "pl": "Agent AI z bazą wiedzy",
+        "en": "AI agent with a knowledge base"
+      },
+      "description": {
+        "uk": "Аналіз звернень на основі бази знань",
+        "pl": "Analiza zgłoszeń na podstawie bazy wiedzy",
+        "en": "Request analysis using a knowledge base"
+      },
+      "prices": {
+        "UAH": 25000,
+        "PLN": 2900,
+        "EUR": 750
+      },
+      "billing": "one-time"
+    },
+    {
+      "id": "reporting-automation",
+      "category": "ai-automation",
+      "name": {
+        "uk": "Автоматизація звітності",
+        "pl": "Automatyzacja raportowania",
+        "en": "Reporting automation"
+      },
+      "description": {
+        "uk": "Автоматичне збирання даних для звітів",
+        "pl": "Automatyczne zbieranie danych do raportów",
+        "en": "Automated collection of reporting data"
+      },
+      "prices": {
+        "UAH": 8000,
+        "PLN": 1000,
+        "EUR": 250
+      },
+      "billing": "one-time"
+    },
+    {
+      "id": "content-automation",
+      "category": "ai-automation",
+      "name": {
+        "uk": "Автоматизація контент-процесів",
+        "pl": "Automatyzacja procesów contentowych",
+        "en": "Content workflow automation"
+      },
+      "description": {
+        "uk": "Автоматизація повторюваних завдань із контентом",
+        "pl": "Automatyzacja powtarzalnych zadań związanych z treścią",
+        "en": "Automation of recurring content tasks"
+      },
+      "prices": {
+        "UAH": 12000,
+        "PLN": 1500,
+        "EUR": 375
+      },
+      "billing": "one-time"
+    },
+    {
+      "id": "n8n-vps",
+      "category": "ai-automation",
+      "name": {
+        "uk": "Встановлення n8n на VPS",
+        "pl": "Instalacja n8n na VPS",
+        "en": "n8n installation on VPS"
+      },
+      "description": {
+        "uk": "Розгортання n8n на віртуальному сервері",
+        "pl": "Wdrożenie n8n na serwerze wirtualnym",
+        "en": "Deployment of n8n on a virtual server"
+      },
+      "prices": {
+        "UAH": 5000,
+        "PLN": 600,
+        "EUR": 150
+      },
+      "billing": "one-time"
+    },
+    {
+      "id": "automation-maintenance",
+      "category": "ai-automation",
+      "name": {
+        "uk": "Супровід автоматизацій",
+        "pl": "Utrzymanie automatyzacji",
+        "en": "Automation maintenance"
+      },
+      "description": {
+        "uk": "Підтримка існуючих автоматизацій",
+        "pl": "Utrzymanie istniejących automatyzacji",
+        "en": "Support for existing workflows"
+      },
+      "prices": {
+        "UAH": 3000,
+        "PLN": 350,
+        "EUR": 90
+      },
+      "billing": "monthly"
+    },
+    {
+      "id": "performance-audit",
+      "category": "performance-support",
+      "name": {
+        "uk": "Аудит продуктивності",
+        "pl": "Audyt wydajności",
+        "en": "Performance audit"
+      },
+      "description": {
+        "uk": "Перевірка швидкості та вузьких місць",
+        "pl": "Sprawdzenie szybkości i wąskich gardeł",
+        "en": "Speed review and bottleneck identification"
+      },
+      "prices": {
+        "UAH": 2500,
+        "PLN": 300,
+        "EUR": 75
+      },
+      "billing": "one-time"
+    },
+    {
+      "id": "core-web-vitals",
+      "category": "performance-support",
+      "name": {
+        "uk": "Оптимізація Core Web Vitals",
+        "pl": "Optymalizacja Core Web Vitals",
+        "en": "Core Web Vitals optimization"
+      },
+      "description": {
+        "uk": "Робота з показниками завантаження та взаємодії",
+        "pl": "Praca nad wskaźnikami ładowania i interakcji",
+        "en": "Work on loading and interaction metrics"
+      },
+      "prices": {
+        "UAH": 6000,
+        "PLN": 750,
+        "EUR": 190
+      },
+      "billing": "one-time"
+    },
+    {
+      "id": "bug-fixes",
+      "category": "performance-support",
+      "name": {
+        "uk": "Виправлення технічних помилок",
+        "pl": "Usuwanie błędów technicznych",
+        "en": "Technical bug fixes"
+      },
+      "description": {
+        "uk": "Усунення збоїв у роботі сайту",
+        "pl": "Usuwanie usterek w działaniu witryny",
+        "en": "Fixes for website malfunctions"
+      },
+      "prices": {
+        "UAH": 2000,
+        "PLN": 250,
+        "EUR": 65
+      },
+      "billing": "one-time"
+    },
+    {
+      "id": "mobile-optimization",
+      "category": "performance-support",
+      "name": {
+        "uk": "Оптимізація мобільної версії",
+        "pl": "Optymalizacja wersji mobilnej",
+        "en": "Mobile website optimization"
+      },
+      "description": {
+        "uk": "Покращення роботи сайту на смартфонах",
+        "pl": "Usprawnienie działania strony na smartfonach",
+        "en": "Website improvements for mobile devices"
+      },
+      "prices": {
+        "UAH": 4000,
+        "PLN": 500,
+        "EUR": 125
+      },
+      "billing": "one-time"
+    },
+    {
+      "id": "ga4-configuration",
+      "category": "performance-support",
+      "name": {
+        "uk": "Налаштування GA4",
+        "pl": "Konfiguracja GA4",
+        "en": "GA4 configuration"
+      },
+      "description": {
+        "uk": "Підключення Google Analytics 4",
+        "pl": "Podłączenie Google Analytics 4",
+        "en": "Google Analytics 4 setup"
+      },
+      "prices": {
+        "UAH": 2500,
+        "PLN": 300,
+        "EUR": 75
+      },
+      "billing": "one-time"
+    },
+    {
+      "id": "ga4-gtm-conversions",
+      "category": "performance-support",
+      "name": {
+        "uk": "GA4 + GTM + конверсії",
+        "pl": "GA4 + GTM + śledzenie konwersji",
+        "en": "GA4 + GTM + conversion tracking"
+      },
+      "description": {
+        "uk": "Налаштування тегів і відстеження конверсій",
+        "pl": "Konfiguracja tagów i pomiaru konwersji",
+        "en": "Tag and conversion tracking setup"
+      },
+      "prices": {
+        "UAH": 6000,
+        "PLN": 750,
+        "EUR": 190
+      },
+      "billing": "one-time"
+    },
+    {
+      "id": "search-console",
+      "category": "performance-support",
+      "name": {
+        "uk": "Налаштування Search Console",
+        "pl": "Konfiguracja Search Console",
+        "en": "Search Console setup"
+      },
+      "description": {
+        "uk": "Підключення сайту до Google Search Console",
+        "pl": "Połączenie witryny z Google Search Console",
+        "en": "Connecting the website to Google Search Console"
+      },
+      "prices": {
+        "UAH": 1500,
+        "PLN": 180,
+        "EUR": 45
+      },
+      "billing": "one-time"
+    },
+    {
+      "id": "website-migration",
+      "category": "performance-support",
+      "name": {
+        "uk": "Перенесення сайту",
+        "pl": "Migracja strony",
+        "en": "Website migration"
+      },
+      "description": {
+        "uk": "Перенесення сайту в нове середовище",
+        "pl": "Przeniesienie witryny do nowego środowiska",
+        "en": "Moving the website to a new environment"
+      },
+      "prices": {
+        "UAH": 4000,
+        "PLN": 500,
+        "EUR": 125
+      },
+      "billing": "one-time"
+    },
+    {
+      "id": "basic-maintenance",
+      "category": "performance-support",
+      "name": {
+        "uk": "Базова технічна підтримка",
+        "pl": "Podstawowa opieka techniczna",
+        "en": "Basic website maintenance"
+      },
+      "description": {
+        "uk": "Базовий щомісячний догляд за сайтом",
+        "pl": "Podstawowa comiesięczna opieka nad witryną",
+        "en": "Basic monthly website care"
+      },
+      "prices": {
+        "UAH": 2500,
+        "PLN": 299,
+        "EUR": 75
+      },
+      "billing": "monthly",
+      "group": "maintenance"
+    },
+    {
+      "id": "extended-maintenance",
+      "category": "performance-support",
+      "name": {
+        "uk": "Розширена підтримка",
+        "pl": "Rozszerzona opieka techniczna",
+        "en": "Extended website maintenance"
+      },
+      "description": {
+        "uk": "Щомісячний супровід із розширеним обсягом робіт",
+        "pl": "Comiesięczna opieka o szerszym zakresie",
+        "en": "Monthly support with a broader scope"
+      },
+      "prices": {
+        "UAH": 6000,
+        "PLN": 750,
+        "EUR": 190
+      },
+      "billing": "monthly",
+      "group": "maintenance"
+    },
+    {
+      "id": "developer-hour",
+      "category": "performance-support",
+      "name": {
+        "uk": "Година роботи розробника",
+        "pl": "Godzina pracy programisty",
+        "en": "Developer hourly rate"
+      },
+      "description": {
+        "uk": "Технічні роботи за погодинною ставкою",
+        "pl": "Prace techniczne według stawki godzinowej",
+        "en": "Technical work billed by the hour"
+      },
+      "prices": {
+        "UAH": 1000,
+        "PLN": 120,
+        "EUR": 30
+      },
+      "billing": "hourly"
+    },
+    {
+      "id": "specialist-consultation",
+      "category": "performance-support",
+      "name": {
+        "uk": "Консультація спеціаліста",
+        "pl": "Konsultacja specjalisty",
+        "en": "Specialist consultation"
+      },
+      "description": {
+        "uk": "Розбір завдання та можливих рішень",
+        "pl": "Omówienie zadania i możliwych rozwiązań",
+        "en": "Review of the task and possible solutions"
+      },
+      "prices": {
+        "UAH": 1500,
+        "PLN": 150,
+        "EUR": 40
+      },
+      "billing": "one-time"
+    }
+  ],
+  "packages": [
+    {
+      "id": "business-start",
+      "name": "Business Start",
+      "prices": {
+        "UAH": 9000,
+        "PLN": 990,
+        "EUR": 250
+      },
+      "billing": "monthly",
+      "features": {
+        "uk": [
+          "Базове SEO.",
+          "Контроль індексації.",
+          "2 статті на місяць.",
+          "Базова технічна підтримка.",
+          "Щомісячний звіт."
+        ],
+        "pl": [
+          "Podstawowe SEO.",
+          "Monitorowanie indeksowania.",
+          "2 artykuły miesięcznie.",
+          "Podstawowa opieka techniczna.",
+          "Raport miesięczny."
+        ],
+        "en": [
+          "Basic SEO.",
+          "Indexing monitoring.",
+          "2 articles per month.",
+          "Basic technical support.",
+          "Monthly report."
+        ]
+      },
+      "includes": [
+        "basic-maintenance"
+      ],
+      "partial": [
+        "local-seo",
+        "comprehensive-seo",
+        "seo-geo-aeo",
+        "blog-4",
+        "blog-8",
+        "blog-12",
+        "extended-maintenance",
+        "developer-hour"
+      ]
+    },
+    {
+      "id": "business-growth",
+      "name": "Business Growth",
+      "prices": {
+        "UAH": 22000,
+        "PLN": 2490,
+        "EUR": 625
+      },
+      "billing": "monthly",
+      "features": {
+        "uk": [
+          "Комплексне SEO.",
+          "GEO та AEO.",
+          "4 статті на місяць.",
+          "Технічна підтримка.",
+          "Аналітика сайту.",
+          "Рекомендації щодо розвитку."
+        ],
+        "pl": [
+          "Kompleksowe SEO.",
+          "GEO i AEO.",
+          "4 artykuły miesięcznie.",
+          "Opieka techniczna.",
+          "Analityka strony.",
+          "Rekomendacje rozwoju."
+        ],
+        "en": [
+          "Comprehensive SEO.",
+          "GEO and AEO.",
+          "4 articles per month.",
+          "Technical support.",
+          "Website analytics.",
+          "Growth recommendations."
+        ]
+      },
+      "includes": [
+        "comprehensive-seo",
+        "blog-4",
+        "basic-maintenance"
+      ],
+      "partial": [
+        "local-seo",
+        "seo-geo-aeo",
+        "geo-aeo-optimization",
+        "blog-8",
+        "blog-12",
+        "extended-maintenance",
+        "developer-hour",
+        "ga4-configuration",
+        "ga4-gtm-conversions"
+      ]
+    },
+    {
+      "id": "digital-partner",
+      "name": "Digital Partner",
+      "prices": {
+        "UAH": 40000,
+        "PLN": 4490,
+        "EUR": 1125
+      },
+      "billing": "monthly",
+      "features": {
+        "uk": [
+          "Комплексний цифровий супровід.",
+          "SEO, GEO та AEO.",
+          "8 статей на місяць.",
+          "Розвиток структури сайту.",
+          "Технічна підтримка.",
+          "Супровід автоматизацій.",
+          "Аналітика та звітність."
+        ],
+        "pl": [
+          "Kompleksowa obsługa cyfrowa.",
+          "SEO, GEO i AEO.",
+          "8 artykułów miesięcznie.",
+          "Rozwój struktury strony.",
+          "Opieka techniczna.",
+          "Utrzymanie automatyzacji.",
+          "Analityka i raportowanie."
+        ],
+        "en": [
+          "Comprehensive digital support.",
+          "SEO, GEO and AEO.",
+          "8 articles per month.",
+          "Website structure development.",
+          "Technical support.",
+          "Automation maintenance.",
+          "Analytics and reporting."
+        ]
+      },
+      "includes": [
+        "comprehensive-seo",
+        "seo-geo-aeo",
+        "blog-4",
+        "blog-8",
+        "basic-maintenance",
+        "automation-maintenance"
+      ],
+      "partial": [
+        "local-seo",
+        "geo-aeo-optimization",
+        "blog-12",
+        "extended-maintenance",
+        "developer-hour",
+        "ga4-configuration",
+        "ga4-gtm-conversions"
+      ]
+    }
+  ],
+  "copy": {
+    "uk": {
+      "hero": {
+        "eyebrow": "RACCOON SEO STUDIO / SERVICES",
+        "title": "Послуги для розвитку вашого бізнесу",
+        "intro": "Розробляємо сучасні сайти, підвищуємо їхню видимість у пошукових та AI-системах, автоматизуємо бізнес-процеси й забезпечуємо технічну підтримку.",
+        "pricing": "Переглянути ціни",
+        "portfolio": "Наші роботи"
+      },
+      "summary": [
+        "Коротко про головне",
+        "Raccoon SEO Studio надає послуги веброзробки, технічного SEO, оптимізації для пошукових та AI-систем, створення контенту, автоматизації бізнес-процесів і технічної підтримки сайтів.",
+        "Вартість створення Landing Page починається від {landing-page}, повного технічного SEO-аудиту від {technical-seo-audit}, автоматизації на n8n від {basic-n8n}, а щомісячної технічної підтримки від {basic-maintenance}.",
+        "Працюємо з бізнесом в Україні, Польщі та на міжнародному ринку. Послуги доступні окремо або в межах комплексного обслуговування."
+      ],
+      "process": {
+        "title": "Як ми працюємо",
+        "steps": [
+          [
+            "Обговорення",
+            "Знайомимося з вашим бізнесом, визначаємо завдання та очікування."
+          ],
+          [
+            "Пропозиція",
+            "Узгоджуємо обсяг робіт, бюджет, терміни та формат співпраці."
+          ],
+          [
+            "Реалізація",
+            "Розробляємо, налаштовуємо та впроваджуємо погоджені рішення."
+          ],
+          [
+            "Розвиток",
+            "Аналізуємо результати, підтримуємо та вдосконалюємо проєкт відповідно до потреб бізнесу."
+          ]
+        ]
+      },
+      "faq": [
+        [
+          "Скільки коштує створення сайту?",
+          "Вартість Landing Page починається від {landing-page}, корпоративного сайту від {corporate-website}, мультимовного сайту від {multilingual-website}. Остаточна ціна залежить від структури, функціональності та обсягу робіт."
+        ],
+        [
+          "Що входить у вартість розробки сайту?",
+          "Базова розробка включає дизайн, адаптивну верстку, форму зворотного зв'язку, технічну SEO-підготовку, оптимізацію зображень, налаштування аналітики та публікацію сайту. Точний обсяг визначається перед початком робіт."
+        ],
+        [
+          "Чим відрізняються SEO, GEO та AEO?",
+          "SEO спрямоване на покращення видимості сайту в пошукових системах. GEO допомагає адаптувати інформацію до генеративних пошукових та AI-систем. AEO зосереджується на структурі контенту, який дає прямі відповіді на запитання користувачів."
+        ],
+        [
+          "Скільки коштує щомісячне SEO-просування?",
+          "Локальне SEO коштує від {local-seo} на місяць, комплексне SEO від {comprehensive-seo}, а SEO + GEO + AEO від {seo-geo-aeo}. Вартість залежить від конкуренції, розміру сайту та поставлених завдань."
+        ],
+        [
+          "Чи можна замовити лише технічний SEO-аудит?",
+          "Так. Повний технічний SEO-аудит доступний як окрема послуга від {technical-seo-audit}. Щомісячний супровід не є обов'язковим."
+        ],
+        [
+          "Скільки коштує ведення блогу?",
+          "Пакет із чотирьох статей на місяць коштує від {blog-4}, із восьми статей від {blog-8}, із дванадцяти статей від {blog-12}."
+        ],
+        [
+          "Які бізнес-процеси можна автоматизувати?",
+          "Можна автоматизувати обробку заявок, передавання даних до CRM, роботу з електронною поштою, Telegram, Google Sheets, звітність та інші повторювані процеси."
+        ],
+        [
+          "Скільки коштує автоматизація на n8n?",
+          "Прості автоматизації починаються від {basic-n8n}, рішення середньої складності від {intermediate-automation}. Остаточна вартість залежить від кількості інтеграцій, логіки сценарію та вимог до надійності."
+        ],
+        [
+          "Чи входять витрати на AI та сторонні сервіси у вартість?",
+          "Ні. Хостинг, VPS, платні API, використання AI-моделей та сторонні підписки оплачуються окремо."
+        ],
+        [
+          "Чи можна замовити послуги для існуючого сайту?",
+          "Так. Ми працюємо з існуючими сайтами, виконуємо технічну оптимізацію, виправляємо помилки, розвиваємо контент та інтегруємо нові функції."
+        ],
+        [
+          "Чи гарантуєте ви перші позиції в Google або рекомендації AI?",
+          "Ні. Ми працюємо над технічною якістю сайту, контентом та пошуковою видимістю, але не можемо гарантувати конкретні позиції або включення сайту до відповідей сторонніх AI-систем."
+        ],
+        [
+          "Як визначається остаточна вартість проєкту?",
+          "Після обговорення завдання, визначення обсягу робіт, необхідних інтеграцій та термінів. Конфігуратор на сайті дозволяє отримати попередню оцінку бюджету."
+        ]
+      ],
+      "landing": [
+        "Індивідуальний дизайн.",
+        "До восьми інформаційних блоків.",
+        "Адаптивна верстка Mobile First.",
+        "Форма зворотного зв'язку.",
+        "Базова технічна підготовка SEO, GEO та AEO.",
+        "Налаштування GA4 та Google Search Console.",
+        "Оптимізація зображень.",
+        "Публікація сайту.",
+        "30 днів гарантійного виправлення помилок реалізації."
+      ],
+      "seoWork": [
+        "Індексація та технічна структура.",
+        "Canonical, hreflang, sitemap та robots.txt.",
+        "Структуровані дані Schema.org.",
+        "Семантична оптимізація та внутрішня перелінковка.",
+        "Підготовка контенту до AI-пошуку.",
+        "Аналіз пошукової видимості.",
+        "Google Search Console та аналітика."
+      ],
+      "blogWork": "Дослідження тем, підготовка контент-плану, написання статей, SEO-метадані, внутрішня перелінковка, структуровані дані за потреби та публікація матеріалів на сайті.",
+      "automationNote": "Вартість хостингу, VPS, платних API, AI-моделей та сторонніх підписок не входить у вартість розробки й узгоджується окремо.",
+      "packagesTitle": "Комплексний розвиток бізнесу",
+      "packagesIntro": "Оберіть формат довгострокової співпраці зі студією.",
+      "packagesButton": "Обрати пакет",
+      "packagesNote": "Обсяг робіт, кількість годин технічної підтримки та умови співпраці визначаються індивідуально перед початком обслуговування.",
+      "projectsTitle": "Від послуг до реальних результатів",
+      "projectsButton": "Усі наші роботи",
+      "homeButton": "Усі послуги та ціни",
+      "cta": [
+        "Маєте ідею або проєкт?",
+        "Обговорімо, як перетворити вашу ідею на ефективне онлайн-рішення.",
+        "Обговорити проєкт"
+      ],
+      "meta": [
+        "Послуги веброзробки, SEO та AI | Raccoon SEO Studio",
+        "Створення сайтів, SEO, GEO, AEO, ведення блогів, автоматизація n8n та технічна підтримка. Послуги й ціни Raccoon SEO Studio."
+      ],
+      "ui": {
+        "project": "Ваш проєкт",
+        "add": "Додати послугу",
+        "remove": "Видалити",
+        "selected": "Вибрані послуги",
+        "once": "Разова вартість",
+        "monthly": "Щомісячна оплата",
+        "hourly": "Погодинна оплата",
+        "hours": "Кількість годин",
+        "clear": "Очистити вибір",
+        "submit": "Надіслати заявку",
+        "view": "Переглянути вибір",
+        "empty": "Послуги ще не вибрано",
+        "from": "Від",
+        "perMonth": "На місяць",
+        "perHour": "За годину",
+        "included": "Входить у пакет",
+        "agreement": "Індивідуальне узгодження",
+        "estimate": "Це попередня оцінка вартості. Остаточний бюджет визначається після узгодження обсягу робіт."
+      }
+    },
+    "pl": {
+      "hero": {
+        "eyebrow": "RACCOON SEO STUDIO / SERVICES",
+        "title": "Usługi cyfrowe dla rozwoju Twojej firmy",
+        "intro": "Tworzymy nowoczesne strony internetowe, zwiększamy ich widoczność w wyszukiwarkach i systemach AI, automatyzujemy procesy biznesowe oraz zapewniamy wsparcie techniczne.",
+        "pricing": "Zobacz cennik",
+        "portfolio": "Nasze realizacje"
+      },
+      "summary": [
+        "W skrócie",
+        "Raccoon SEO Studio świadczy usługi tworzenia stron internetowych, technicznego SEO, optymalizacji pod kątem wyszukiwarek i systemów AI, tworzenia treści, automatyzacji procesów biznesowych oraz wsparcia technicznego.",
+        "Cena stworzenia landing page zaczyna się od {landing-page}, pełnego audytu technicznego SEO od {technical-seo-audit}, automatyzacji n8n od {basic-n8n}, a miesięcznej opieki technicznej od {basic-maintenance}.",
+        "Współpracujemy z firmami w Polsce, Ukrainie i na rynkach międzynarodowych. Usługi można zamawiać indywidualnie lub w ramach kompleksowej współpracy."
+      ],
+      "process": {
+        "title": "Jak pracujemy",
+        "steps": [
+          [
+            "Rozmowa",
+            "Poznajemy Twoją firmę, określamy cele i oczekiwania."
+          ],
+          [
+            "Oferta",
+            "Ustalamy zakres prac, budżet, terminy i model współpracy."
+          ],
+          [
+            "Realizacja",
+            "Projektujemy, konfigurujemy i wdrażamy uzgodnione rozwiązania."
+          ],
+          [
+            "Rozwój",
+            "Analizujemy wyniki, wspieramy i rozwijamy projekt zgodnie z potrzebami firmy."
+          ]
+        ]
+      },
+      "faq": [
+        [
+          "Ile kosztuje stworzenie strony internetowej?",
+          "Cena landing page zaczyna się od {landing-page}, strony firmowej od {corporate-website}, a strony wielojęzycznej od {multilingual-website}. Ostateczna wycena zależy od struktury, funkcjonalności i zakresu prac."
+        ],
+        [
+          "Co obejmuje cena stworzenia strony?",
+          "Podstawowa usługa obejmuje projekt, responsywny układ, formularz kontaktowy, techniczne przygotowanie SEO, optymalizację obrazów, konfigurację analityki i publikację strony. Dokładny zakres ustalamy przed rozpoczęciem prac."
+        ],
+        [
+          "Czym różnią się SEO, GEO i AEO?",
+          "SEO poprawia widoczność strony w wyszukiwarkach. GEO pomaga dostosować informacje do generatywnych wyszukiwarek i systemów AI. AEO koncentruje się na treściach, które bezpośrednio odpowiadają na pytania użytkowników."
+        ],
+        [
+          "Ile kosztuje miesięczne pozycjonowanie strony?",
+          "Lokalne SEO kosztuje od {local-seo} miesięcznie, kompleksowe SEO od {comprehensive-seo}, a SEO + GEO + AEO od {seo-geo-aeo}. Cena zależy od konkurencji, wielkości serwisu i celów współpracy."
+        ],
+        [
+          "Czy można zamówić tylko audyt SEO?",
+          "Tak. Pełny audyt techniczny SEO jest dostępny jako samodzielna usługa od {technical-seo-audit}. Miesięczna współpraca nie jest obowiązkowa."
+        ],
+        [
+          "Ile kosztuje prowadzenie bloga firmowego?",
+          "Pakiet czterech artykułów miesięcznie kosztuje od {blog-4}, ośmiu artykułów od {blog-8}, a dwunastu artykułów od {blog-12}."
+        ],
+        [
+          "Jakie procesy biznesowe można automatyzować?",
+          "Można automatyzować obsługę zgłoszeń, przekazywanie danych do CRM, pocztę elektroniczną, Telegram, Google Sheets, raportowanie i inne powtarzalne procesy."
+        ],
+        [
+          "Ile kosztuje automatyzacja n8n?",
+          "Proste automatyzacje kosztują od {basic-n8n}, a rozwiązania średniej złożoności od {intermediate-automation}. Ostateczna cena zależy od liczby integracji, logiki scenariusza i wymagań dotyczących niezawodności."
+        ],
+        [
+          "Czy koszty AI i zewnętrznych usług są wliczone w cenę?",
+          "Nie. Hosting, VPS, płatne API, korzystanie z modeli AI i zewnętrzne subskrypcje są rozliczane oddzielnie."
+        ],
+        [
+          "Czy można zamówić usługi dla istniejącej strony?",
+          "Tak. Optymalizujemy istniejące strony, usuwamy błędy techniczne, rozwijamy treści i wdrażamy nowe funkcjonalności."
+        ],
+        [
+          "Czy gwarantujecie pierwsze pozycje w Google lub rekomendacje AI?",
+          "Nie. Pracujemy nad jakością techniczną strony, treściami i widocznością organiczną, ale nie możemy zagwarantować określonych pozycji ani obecności w odpowiedziach zewnętrznych systemów AI."
+        ],
+        [
+          "Jak ustalana jest ostateczna cena projektu?",
+          "Po omówieniu zadania, zakresu prac, wymaganych integracji i terminów. Konfigurator na stronie pozwala uzyskać wstępną wycenę."
+        ]
+      ],
+      "landing": [
+        "Indywidualny projekt graficzny.",
+        "Do ośmiu sekcji informacyjnych.",
+        "Responsywny układ Mobile First.",
+        "Formularz kontaktowy.",
+        "Podstawowe przygotowanie techniczne SEO, GEO i AEO.",
+        "Konfiguracja GA4 i Google Search Console.",
+        "Optymalizacja obrazów.",
+        "Publikacja strony.",
+        "30 dni gwarancyjnego usuwania błędów wdrożenia."
+      ],
+      "seoWork": [
+        "Indeksowanie i struktura techniczna.",
+        "Canonical, hreflang, sitemap i robots.txt.",
+        "Dane strukturalne Schema.org.",
+        "Optymalizacja semantyczna i linkowanie wewnętrzne.",
+        "Przygotowanie treści do wyszukiwania AI.",
+        "Analiza widoczności organicznej.",
+        "Google Search Console i analityka."
+      ],
+      "blogWork": "Analiza tematów, przygotowanie planu treści, pisanie artykułów, metadane SEO, linkowanie wewnętrzne, dane strukturalne w razie potrzeby oraz publikacja materiałów na stronie.",
+      "automationNote": "Koszty hostingu, VPS, płatnych API, modeli AI i zewnętrznych subskrypcji nie są wliczone w cenę wdrożenia i są ustalane indywidualnie.",
+      "packagesTitle": "Kompleksowy rozwój Twojej firmy",
+      "packagesIntro": "Wybierz odpowiedni model długoterminowej współpracy.",
+      "packagesButton": "Wybierz pakiet",
+      "packagesNote": "Zakres prac, liczba godzin wsparcia technicznego i warunki współpracy są ustalane indywidualnie przed rozpoczęciem obsługi.",
+      "projectsTitle": "Od usług do rzeczywistych realizacji",
+      "projectsButton": "Wszystkie realizacje",
+      "homeButton": "Wszystkie usługi i ceny",
+      "cta": [
+        "Masz pomysł lub projekt?",
+        "Porozmawiajmy o tym, jak przekształcić Twój pomysł w skuteczne rozwiązanie cyfrowe.",
+        "Omów projekt"
+      ],
+      "meta": [
+        "Tworzenie stron, SEO i automatyzacja AI | Raccoon Studio",
+        "Tworzenie stron internetowych, SEO, GEO, AEO, prowadzenie blogów, automatyzacja n8n i opieka techniczna. Poznaj usługi i cennik Raccoon Studio."
+      ],
+      "ui": {
+        "project": "Twój projekt",
+        "add": "Dodaj usługę",
+        "remove": "Usuń",
+        "selected": "Wybrane usługi",
+        "once": "Koszt jednorazowy",
+        "monthly": "Koszt miesięczny",
+        "hourly": "Stawka godzinowa",
+        "hours": "Liczba godzin",
+        "clear": "Wyczyść wybór",
+        "submit": "Wyślij zapytanie",
+        "view": "Zobacz wybrane usługi",
+        "empty": "Nie wybrano jeszcze usług",
+        "from": "Od",
+        "perMonth": "Miesięcznie",
+        "perHour": "Za godzinę",
+        "included": "W ramach pakietu",
+        "agreement": "Do indywidualnego ustalenia",
+        "estimate": "Jest to wstępna wycena. Ostateczny koszt ustalamy po uzgodnieniu zakresu prac."
+      }
+    },
+    "en": {
+      "hero": {
+        "eyebrow": "RACCOON SEO STUDIO / SERVICES",
+        "title": "Digital services for your business growth",
+        "intro": "We build modern websites, improve their visibility in search engines and AI systems, automate business processes and provide ongoing technical support.",
+        "pricing": "View pricing",
+        "portfolio": "Our work"
+      },
+      "summary": [
+        "At a glance",
+        "Raccoon SEO Studio provides website development, technical SEO, search and AI visibility optimization, content creation, business process automation and website maintenance.",
+        "Landing page development starts at {landing-page}, a comprehensive technical SEO audit at {technical-seo-audit}, n8n automation at {basic-n8n} and monthly website maintenance at {basic-maintenance}.",
+        "We work with businesses in Ukraine, Poland and international markets. Services are available individually or as part of ongoing digital support packages."
+      ],
+      "process": {
+        "title": "How we work",
+        "steps": [
+          [
+            "Discovery",
+            "We learn about your business and define your goals and expectations."
+          ],
+          [
+            "Proposal",
+            "We agree on the scope, budget, timeline and collaboration model."
+          ],
+          [
+            "Implementation",
+            "We develop, configure and implement the agreed solutions."
+          ],
+          [
+            "Growth",
+            "We analyze results, maintain and improve the project according to your business needs."
+          ]
+        ]
+      },
+      "faq": [
+        [
+          "How much does website development cost?",
+          "Landing page development starts at {landing-page}, corporate websites at {corporate-website} and multilingual websites at {multilingual-website}. The final price depends on the website structure, functionality and project scope."
+        ],
+        [
+          "What is included in website development?",
+          "Basic development includes design, responsive layout, a contact form, technical SEO preparation, image optimization, analytics configuration and website deployment. The exact scope is agreed before work begins."
+        ],
+        [
+          "What is the difference between SEO, GEO and AEO?",
+          "SEO focuses on improving website visibility in search engines. GEO helps adapt information for generative search and AI systems. AEO focuses on content that directly answers user questions."
+        ],
+        [
+          "How much does monthly SEO cost?",
+          "Local SEO starts at {local-seo} per month, comprehensive SEO at {comprehensive-seo} and SEO + GEO + AEO at {seo-geo-aeo}. Pricing depends on competition, website size and project goals."
+        ],
+        [
+          "Can I order a standalone SEO audit?",
+          "Yes. A comprehensive technical SEO audit is available as a standalone service starting at {technical-seo-audit}. Monthly support is not required."
+        ],
+        [
+          "How much does blog management cost?",
+          "A package of four articles per month starts at {blog-4}, eight articles at {blog-8} and twelve articles at {blog-12}."
+        ],
+        [
+          "Which business processes can be automated?",
+          "We can automate lead processing, CRM data transfers, email workflows, Telegram notifications, Google Sheets, reporting and other repetitive processes."
+        ],
+        [
+          "How much does n8n automation cost?",
+          "Basic automation starts at {basic-n8n}, while intermediate solutions start at {intermediate-automation}. The final price depends on integrations, workflow logic and reliability requirements."
+        ],
+        [
+          "Are AI and third-party service costs included?",
+          "No. Hosting, VPS, paid APIs, AI model usage and third-party subscriptions are charged separately."
+        ],
+        [
+          "Can I order services for an existing website?",
+          "Yes. We optimize existing websites, resolve technical issues, develop content and implement new functionality."
+        ],
+        [
+          "Do you guarantee top Google rankings or AI recommendations?",
+          "No. We improve technical quality, content and organic visibility, but cannot guarantee specific rankings or inclusion in third-party AI-generated answers."
+        ],
+        [
+          "How is the final project price determined?",
+          "The final price is determined after discussing the project scope, required integrations and timeline. The website configurator provides a preliminary budget estimate."
+        ]
+      ],
+      "landing": [
+        "Custom website design.",
+        "Up to eight content sections.",
+        "Mobile-first responsive layout.",
+        "Contact form.",
+        "Basic technical SEO, GEO and AEO setup.",
+        "GA4 and Google Search Console configuration.",
+        "Image optimization.",
+        "Website deployment.",
+        "30 days of implementation bug fixes."
+      ],
+      "seoWork": [
+        "Indexing and technical architecture.",
+        "Canonical tags, hreflang, sitemaps and robots.txt.",
+        "Schema.org structured data.",
+        "Semantic optimization and internal linking.",
+        "Content preparation for AI search.",
+        "Organic visibility analysis.",
+        "Google Search Console and analytics."
+      ],
+      "blogWork": "Topic research, content planning, article writing, SEO metadata, internal linking, structured data where appropriate and website publishing.",
+      "automationNote": "Hosting, VPS, paid APIs, AI model usage and third-party subscriptions are not included in implementation fees and are agreed separately.",
+      "packagesTitle": "Comprehensive digital business support",
+      "packagesIntro": "Choose the right model for long-term collaboration.",
+      "packagesButton": "Choose package",
+      "packagesNote": "The scope of work, technical support hours and collaboration terms are agreed individually before services begin.",
+      "projectsTitle": "From services to real projects",
+      "projectsButton": "View all projects",
+      "homeButton": "All services and pricing",
+      "cta": [
+        "Have an idea or a project?",
+        "Let's discuss how to turn your idea into an effective digital solution.",
+        "Discuss your project"
+      ],
+      "meta": [
+        "Web Development, SEO & AI Services | Raccoon Studio",
+        "Website development, SEO, GEO, AEO, content creation, n8n automation and technical support. Explore Raccoon SEO Studio services and pricing."
+      ],
+      "ui": {
+        "project": "Your project",
+        "add": "Add service",
+        "remove": "Remove",
+        "selected": "Selected services",
+        "once": "One-time cost",
+        "monthly": "Monthly cost",
+        "hourly": "Hourly rate",
+        "hours": "Number of hours",
+        "clear": "Clear selection",
+        "submit": "Submit inquiry",
+        "view": "View selection",
+        "empty": "No services selected yet",
+        "from": "From",
+        "perMonth": "Per month",
+        "perHour": "Per hour",
+        "included": "Included in package",
+        "agreement": "Subject to agreement",
+        "estimate": "This is a preliminary estimate. The final price is determined after agreeing on the project scope."
+      }
+    }
+  },
+  "projects": [
+    {
+      "id": "laser-tech-service",
+      "name": "Laser Tech Service",
+      "copy": {
+        "uk": "Розвиток мультимовного сервісного сайту, технічне SEO, GEO, AEO та контент.",
+        "pl": "Rozwój wielojęzycznej strony serwisowej, techniczne SEO, GEO, AEO i tworzenie treści.",
+        "en": "Multilingual service website development, technical SEO, GEO, AEO and content creation."
+      }
+    },
+    {
+      "id": "lts-market",
+      "name": "LTS Market",
+      "copy": {
+        "uk": "Розробка каталогу обладнання, комерційних сторінок та мультимовної структури.",
+        "pl": "Tworzenie katalogu urządzeń, stron sprzedażowych i struktury wielojęzycznej.",
+        "en": "Equipment catalog development, commercial landing pages and multilingual architecture."
+      }
+    },
+    {
+      "id": "expres-polish",
+      "name": "Expres Polish",
+      "copy": {
+        "uk": "Освітній сайт, локальне SEO, блог та інтерактивні навчальні інструменти.",
+        "pl": "Strona edukacyjna, lokalne SEO, blog i interaktywne narzędzia edukacyjne.",
+        "en": "Educational website, local SEO, blog and interactive learning tools."
+      }
+    },
+    {
+      "id": "gloss-garage",
+      "name": "Gloss Garage PDR",
+      "copy": {
+        "uk": "Сайт локального бізнесу, пошукова оптимізація та портфоліо виконаних робіт.",
+        "pl": "Strona lokalnej firmy, optymalizacja SEO i portfolio realizacji.",
+        "en": "Local business website, search optimization and project portfolio."
+      }
+    }
+  ],
+  "examples": [
+    {
+      "name": "Automation Basic",
+      "flow": {
+        "uk": [
+          "Форма",
+          "n8n",
+          "Telegram"
+        ],
+        "pl": [
+          "Formularz",
+          "n8n",
+          "Telegram"
+        ],
+        "en": [
+          "Form",
+          "n8n",
+          "Telegram"
+        ]
+      },
+      "copy": {
+        "uk": "Один сценарій, інтеграція 2–3 сервісів, автоматичне передавання даних та сповіщення.",
+        "pl": "Jeden scenariusz, integracja 2–3 usług, automatyczne przekazywanie danych i powiadomienia.",
+        "en": "One workflow, integration of 2–3 services, automated data transfer and notifications."
+      }
+    },
+    {
+      "name": "Automation Business",
+      "flow": {
+        "uk": [
+          "Заявка",
+          "n8n",
+          "CRM / Google Sheets / Telegram"
+        ],
+        "pl": [
+          "Zgłoszenie",
+          "n8n",
+          "CRM / Google Sheets / Telegram"
+        ],
+        "en": [
+          "Inquiry",
+          "n8n",
+          "CRM / Google Sheets / Telegram"
+        ]
+      },
+      "copy": {
+        "uk": "Декілька інтегрованих сервісів, умовна логіка, розгалуження сценаріїв, звітність та обробка помилок.",
+        "pl": "Kilka zintegrowanych usług, logika warunkowa, rozgałęzienia scenariuszy, raportowanie i obsługa błędów.",
+        "en": "Multiple connected services, conditional logic, workflow branching, reporting and error handling."
+      }
+    },
+    {
+      "name": "AI Business Agent",
+      "flow": {
+        "uk": [
+          "Email / Website",
+          "AI Agent + Knowledge Base",
+          "n8n",
+          "CRM / Telegram"
+        ],
+        "pl": [
+          "Email / Website",
+          "AI Agent + Knowledge Base",
+          "n8n",
+          "CRM / Telegram"
+        ],
+        "en": [
+          "Email / Website",
+          "AI Agent + Knowledge Base",
+          "n8n",
+          "CRM / Telegram"
+        ]
+      },
+      "copy": {
+        "uk": "AI-агент із базою знань, аналіз звернень, класифікація інформації та підготовка відповідей.",
+        "pl": "Agent AI z bazą wiedzy, analiza zgłoszeń, klasyfikacja informacji i przygotowywanie odpowiedzi.",
+        "en": "AI agent with a knowledge base, request analysis, information classification and response preparation."
+      }
+    }
+  ]
+}

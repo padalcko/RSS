@@ -71,6 +71,11 @@
 /pl/blog/automatyzacja-biznesu-n8n/index.html /pl/blog/automatyzacja-biznesu-n8n/ 301!
 /en/blog/n8n-business-automation/index.html /en/blog/n8n-business-automation/ 301!
 
+# Preserve access to the former AI resource URLs.
+/dist/ai-catalog.json /ai-catalog.json 301
+/dist/llms.txt /llms.txt 301
+/dist/llms-full.txt /llms-full.txt 301
+
 # Native localized 404 fallbacks. Existing files shadow these non-forced rules.
 /pl/* /pl/404.html 404
 /en/* /en/404.html 404

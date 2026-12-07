@@ -47,6 +47,8 @@ Raccoon SEO Studio розробляє сайти та цифрові рішен�
 
 Розвиваємо сайти після запуску: створюємо нові сторінки, наповнюємо блоги й каталоги, покращуємо швидкодію, SEO та автоматизації.
 
+[Усі послуги та ціни](https://raccoon-studio.com.ua/services/)
+
 ### Команда Raccoon SEO Studio
 
 Поєднуємо SEO, frontend-розробку, контент і автоматизацію, щоб створювати рішення, які працюють як єдина система.
@@ -5240,6 +5242,8 @@ We build AI agents and automations using n8n and APIs. We integrate Telegram, Go
 #### Website Maintenance and Development
 
 We develop websites after launch, create new pages, maintain blogs and catalogues, and improve performance, SEO and automation.
+
+[All services and pricing](https://raccoon-studio.com.ua/en/services/)
 
 ### Raccoon SEO Studio Team
 
@@ -10607,6 +10611,404 @@ Need a new website, search engine optimisation or business process automation? T
 
 ---
 
+## Digital services for your business growth
+
+Language: English
+
+Canonical HTML page: https://raccoon-studio.com.ua/en/services/
+
+Meta title: Web Development, SEO & AI Services | Raccoon Studio
+
+> Website development, SEO, GEO, AEO, content creation, n8n automation and technical support. Explore Raccoon SEO Studio services and pricing.
+
+We build modern websites, improve their visibility in search engines and AI systems, automate business processes and provide ongoing technical support.
+
+[View pricing](https://raccoon-studio.com.ua/en/services/#service-catalog) [Our work](https://raccoon-studio.com.ua/en/portfolio/)
+
+### [Web Development](https://raccoon-studio.com.ua/en/services/#web-development)
+
+Development of modern, fast and responsive websites.
+
+Services and pricing
+
+### [Technical SEO](https://raccoon-studio.com.ua/en/services/#technical-seo)
+
+Technical optimization, SEO, GEO, AEO and content development.
+
+Services and pricing
+
+### [AI & Automation](https://raccoon-studio.com.ua/en/services/#ai-automation)
+
+AI assistants, n8n workflows and business system integrations.
+
+Services and pricing
+
+### [Performance & Support](https://raccoon-studio.com.ua/en/services/#performance-support)
+
+Website performance, analytics and technical support.
+
+Services and pricing
+
+### At a glance
+
+Raccoon SEO Studio provides website development, technical SEO, search and AI visibility optimization, content creation, business process automation and website maintenance.
+
+Landing page development starts at €450, a comprehensive technical SEO audit at €190, n8n automation at €125 and monthly website maintenance at €75.
+
+We work with businesses in Ukraine, Poland and international markets. Services are available individually or as part of ongoing digital support packages.
+
+### Services and pricing
+
+### Website development
+
+We design and develop modern business websites with custom layouts, responsive interfaces, fast loading times and a solid technical foundation for search visibility.
+
+| Service | Starting price / Billing |
+| --- | --- |
+| Landing page<br>Single-page business website | From €450 One-time |
+| Advanced landing page<br>Custom design and integrations | From €750 One-time |
+| Business brochure website<br>Company and service presentation | From €750 One-time |
+| Corporate website<br>Full multi-page website | From €1,250 One-time |
+| Multilingual website<br>Website for multiple markets | From €1,500 One-time |
+| Product catalog website<br>Product and service catalog | From €1,750 One-time |
+| Website redesign<br>Visual update for an existing website | From €450 One-time |
+| Additional landing page<br>A new page for a specific offer | From €115 One-time |
+| Additional language version<br>Website localization into another language | From €190 One-time |
+| Interactive calculator<br>Calculations based on user input | From €150 One-time |
+
+#### What basic landing page development includes
+
+- Custom website design.
+
+- Up to eight content sections.
+
+- Mobile-first responsive layout.
+
+- Contact form.
+
+- Basic technical SEO, GEO and AEO setup.
+
+- GA4 and Google Search Console configuration.
+
+- Image optimization.
+
+- Website deployment.
+
+- 30 days of implementation bug fixes.
+
+Basic SEO/GEO/AEO setup does not include full monthly search optimization.
+
+#### Related articles
+
+- [Launching a New Website: Why SEO Should Start Before Publication](https://raccoon-studio.com.ua/en/blog/new-website-seo-launch/)
+
+- [Three SEO Rules I Would Not Ignore](https://raccoon-studio.com.ua/en/blog/three-seo-rules/)
+
+### SEO, GEO and AEO
+
+We optimize website architecture, improve indexing, develop organic search visibility and prepare content for modern search engines and generative AI systems.
+
+| Service | Starting price / Billing |
+| --- | --- |
+| Express SEO audit<br>Review of the website’s main issues | From €50 One-time |
+| Comprehensive technical SEO audit<br>Detailed review of the website’s technical health | From €190 One-time |
+| Technical SEO optimization<br>Fixes for technical SEO issues | From €300 One-time |
+| GEO and AI visibility audit<br>Generative search visibility review | From €150 One-time |
+| GEO and AEO optimization<br>Structure and content preparation for generative search | From €375 One-time |
+| Keyword research<br>Search query selection and grouping | From €125 One-time |
+| Competitor analysis<br>Review of competitors’ search visibility | From €125 One-time |
+| Local SEO<br>Local business search visibility | From €250 Per month |
+| Comprehensive SEO<br>Technical work and organic search visibility | From €500 Per month |
+| SEO + GEO + AEO<br>Organic visibility and AI search preparation | From €750 Per month |
+| Google Business Profile optimization<br>Google business profile updates | From €90 One-time |
+| Website migration SEO support<br>SEO preparation for site or URL changes | From €250 One-time |
+
+#### Areas of work
+
+- Indexing and technical architecture.
+
+- Canonical tags, hreflang, sitemaps and robots.txt.
+
+- Schema.org structured data.
+
+- Semantic optimization and internal linking.
+
+- Content preparation for AI search.
+
+- Organic visibility analysis.
+
+- Google Search Console and analytics.
+
+#### Content creation and blog management
+
+We create informative, expert and commercial content for businesses. We develop topical website structures, address customer questions and support organic search visibility.
+
+| Service | Starting price / Billing |
+| --- | --- |
+| SEO article<br>Article for relevant search queries | From €25 One-time |
+| Expert SEO/GEO/AEO article<br>Expert article with direct answers | From €45 One-time |
+| Commercial copy<br>Copy for a service or offer page | From €55 One-time |
+| Translation and SEO localization<br>Language and search adaptation | From €20 One-time |
+| Monthly content plan<br>One-off topic planning for one month | From €75 One-time |
+| Article publishing<br>Publishing a supplied article on the site | From €10 One-time |
+| Blog management: 4 articles<br>Preparation and publishing of 4 articles per month | From €190 Per month |
+| Blog management: 8 articles<br>Preparation and publishing of 8 articles per month | From €340 Per month |
+| Blog management: 12 articles<br>Preparation and publishing of 12 articles per month | From €475 Per month |
+
+##### What blog management includes
+
+Topic research, content planning, article writing, SEO metadata, internal linking, structured data where appropriate and website publishing.
+
+#### Related articles
+
+- [Semantic SEO in 2026–2027: Why Keywords Alone Are No Longer Enough for Business Visibility](https://raccoon-studio.com.ua/en/blog/semantic-seo-entities-topical-authority/)
+
+- [GEO in Europe: How to Make Your Business Visible in ChatGPT and Google AI](https://raccoon-studio.com.ua/en/blog/geo-optimization-europe-ai-search/)
+
+- [SEO in 2026: How to Attract Customers Through Google and AI Search](https://raccoon-studio.com.ua/en/blog/seo-2026-google-ai-search/)
+
+- [3 SEO Mistakes That Cost Your Website Google Traffic and Customers](https://raccoon-studio.com.ua/en/blog/3-seo-mistakes/)
+
+### AI and business process automation
+
+We build automations that reduce manual work, accelerate information processing and help businesses use digital tools more efficiently.
+
+| Service | Starting price / Billing |
+| --- | --- |
+| Basic n8n automation<br>One workflow connecting a few services | From €125 One-time |
+| Intermediate automation<br>Multiple integrations and conditional logic | From €375 One-time |
+| Form to Telegram integration<br>Telegram notifications for new inquiries | From €90 One-time |
+| Website CRM integration<br>Website inquiry forwarding to a CRM | From €190 One-time |
+| Google Sheets automation<br>Automated data transfer to spreadsheets | From €125 One-time |
+| AI email assistant<br>Email processing and reply preparation | From €300 One-time |
+| Website AI assistant<br>Answers to website visitors’ questions | From €450 One-time |
+| AI agent with a knowledge base<br>Request analysis using a knowledge base | From €750 One-time |
+| Reporting automation<br>Automated collection of reporting data | From €250 One-time |
+| Content workflow automation<br>Automation of recurring content tasks | From €375 One-time |
+| n8n installation on VPS<br>Deployment of n8n on a virtual server | From €150 One-time |
+| Automation maintenance<br>Support for existing workflows | From €90 Per month |
+
+#### Automation examples
+
+##### Automation Basic
+
+Form → n8n → Telegram
+
+One workflow, integration of 2–3 services, automated data transfer and notifications.
+
+##### Automation Business
+
+Inquiry → n8n → CRM / Google Sheets / Telegram
+
+Multiple connected services, conditional logic, workflow branching, reporting and error handling.
+
+##### AI Business Agent
+
+Email / Website → AI Agent + Knowledge Base → n8n → CRM / Telegram
+
+AI agent with a knowledge base, request analysis, information classification and response preparation.
+
+Hosting, VPS, paid APIs, AI model usage and third-party subscriptions are not included in implementation fees and are agreed separately.
+
+#### Related articles
+
+- [n8n: How to Automate Business Workflows and Reduce Repetitive Work](https://raccoon-studio.com.ua/en/blog/n8n-business-automation/)
+
+- [How to Build Your Own AI Agent with n8n and Automate Everyday Tasks](https://raccoon-studio.com.ua/en/blog/how-to-build-ai-agent-n8n/)
+
+- [Anatomy of an AI Agent: How AI Agents Really Work](https://raccoon-studio.com.ua/en/blog/how-ai-agents-work/)
+
+### Website performance and technical support
+
+We help maintain reliable website operation, improve loading speed, resolve technical issues and develop existing web projects.
+
+| Service | Starting price / Billing |
+| --- | --- |
+| Performance audit<br>Speed review and bottleneck identification | From €75 One-time |
+| Core Web Vitals optimization<br>Work on loading and interaction metrics | From €190 One-time |
+| Technical bug fixes<br>Fixes for website malfunctions | From €65 One-time |
+| Mobile website optimization<br>Website improvements for mobile devices | From €125 One-time |
+| GA4 configuration<br>Google Analytics 4 setup | From €75 One-time |
+| GA4 + GTM + conversion tracking<br>Tag and conversion tracking setup | From €190 One-time |
+| Search Console setup<br>Connecting the website to Google Search Console | From €45 One-time |
+| Website migration<br>Moving the website to a new environment | From €125 One-time |
+| Basic website maintenance<br>Basic monthly website care | From €75 Per month |
+| Extended website maintenance<br>Monthly support with a broader scope | From €190 Per month |
+| Developer hourly rate<br>Technical work billed by the hour | From €30 Per hour |
+| Specialist consultation<br>Review of the task and possible solutions | From €40 One-time |
+
+#### Related articles
+
+- [5 Lazy SEO Techniques That Can Actually Bring More Traffic](https://raccoon-studio.com.ua/en/blog/5-lazy-seo-techniques/)
+
+- [Fake SEO Traffic: How Dishonest Agencies Create the Illusion of Success](https://raccoon-studio.com.ua/en/blog/fake-seo-traffic/)
+
+### Comprehensive digital business support
+
+Choose the right model for long-term collaboration.
+
+#### Business Start
+
+From €250 Per month
+
+- Basic SEO.
+
+- Indexing monitoring.
+
+- 2 articles per month.
+
+- Basic technical support.
+
+- Monthly report.
+
+#### Business Growth
+
+From €625 Per month
+
+- Comprehensive SEO.
+
+- GEO and AEO.
+
+- 4 articles per month.
+
+- Technical support.
+
+- Website analytics.
+
+- Growth recommendations.
+
+#### Digital Partner
+
+From €1,125 Per month
+
+- Comprehensive digital support.
+
+- SEO, GEO and AEO.
+
+- 8 articles per month.
+
+- Website structure development.
+
+- Technical support.
+
+- Automation maintenance.
+
+- Analytics and reporting.
+
+The scope of work, technical support hours and collaboration terms are agreed individually before services begin.
+
+### From services to real projects
+
+![Laser Tech Service website design presentation on desktop and mobile devices.](https://raccoon-studio.com.ua/images/cases/laser-tech-service-portfolio.webp)
+
+#### Laser Tech Service
+
+Multilingual service website development, technical SEO, GEO, AEO and content creation.
+
+[Project details](https://raccoon-studio.com.ua/en/cases/laser-tech-service.html)
+
+![LTS Market B2B aesthetic equipment platform design presentation.](https://raccoon-studio.com.ua/images/cases/lts-market-portfolio.webp)
+
+#### LTS Market
+
+Equipment catalog development, commercial landing pages and multilingual architecture.
+
+[Project details](https://raccoon-studio.com.ua/en/cases/lts-market.html)
+
+![Expres Polish education platform design presentation on desktop and smartphone.](https://raccoon-studio.com.ua/images/cases/expres-polish-portfolio.webp)
+
+#### Expres Polish
+
+Educational website, local SEO, blog and interactive learning tools.
+
+[Project details](https://raccoon-studio.com.ua/en/cases/expres-polish.html)
+
+![Red and black website design presentation for Gloss Garage PDR service.](https://raccoon-studio.com.ua/images/cases/gloss-garage-portfolio.webp)
+
+#### Gloss Garage PDR
+
+Local business website, search optimization and project portfolio.
+
+[Project details](https://raccoon-studio.com.ua/en/cases/gloss-garage.html)
+
+[View all projects](https://raccoon-studio.com.ua/en/portfolio/)
+
+### How we work
+
+1. ### Discovery
+
+We learn about your business and define your goals and expectations.
+2. ### Proposal
+
+We agree on the scope, budget, timeline and collaboration model.
+3. ### Implementation
+
+We develop, configure and implement the agreed solutions.
+4. ### Growth
+
+We analyze results, maintain and improve the project according to your business needs.
+
+### Frequently asked questions
+
+#### How much does website development cost?
+
+Landing page development starts at €450, corporate websites at €1,250 and multilingual websites at €1,500. The final price depends on the website structure, functionality and project scope.
+
+#### What is included in website development?
+
+Basic development includes design, responsive layout, a contact form, technical SEO preparation, image optimization, analytics configuration and website deployment. The exact scope is agreed before work begins.
+
+#### What is the difference between SEO, GEO and AEO?
+
+SEO focuses on improving website visibility in search engines. GEO helps adapt information for generative search and AI systems. AEO focuses on content that directly answers user questions.
+
+#### How much does monthly SEO cost?
+
+Local SEO starts at €250 per month, comprehensive SEO at €500 and SEO + GEO + AEO at €750. Pricing depends on competition, website size and project goals.
+
+#### Can I order a standalone SEO audit?
+
+Yes. A comprehensive technical SEO audit is available as a standalone service starting at €190. Monthly support is not required.
+
+#### How much does blog management cost?
+
+A package of four articles per month starts at €190, eight articles at €340 and twelve articles at €475.
+
+#### Which business processes can be automated?
+
+We can automate lead processing, CRM data transfers, email workflows, Telegram notifications, Google Sheets, reporting and other repetitive processes.
+
+#### How much does n8n automation cost?
+
+Basic automation starts at €125, while intermediate solutions start at €375. The final price depends on integrations, workflow logic and reliability requirements.
+
+#### Are AI and third-party service costs included?
+
+No. Hosting, VPS, paid APIs, AI model usage and third-party subscriptions are charged separately.
+
+#### Can I order services for an existing website?
+
+Yes. We optimize existing websites, resolve technical issues, develop content and implement new functionality.
+
+#### Do you guarantee top Google rankings or AI recommendations?
+
+No. We improve technical quality, content and organic visibility, but cannot guarantee specific rankings or inclusion in third-party AI-generated answers.
+
+#### How is the final project price determined?
+
+The final price is determined after discussing the project scope, required integrations and timeline. The website configurator provides a preliminary budget estimate.
+
+### Have an idea or a project?
+
+Let's discuss how to turn your idea into an effective digital solution.
+
+### Contact — Raccoon SEO Studio
+
+- [+48 793-121-665](tel:+48793121665)
+- [seoraccoonstudio@gmail.com](mailto:seoraccoonstudio@gmail.com)
+
+---
+
 ## Tworzenie stron internetowych, SEO i automatyzacja AI
 
 Język: Polski
@@ -10646,6 +11048,8 @@ Tworzymy agentów AI i automatyzacje oparte na n8n oraz API. Integrujemy Telegra
 #### Opieka i rozwój stron internetowych
 
 Rozwijamy strony po uruchomieniu, tworzymy nowe podstrony, uzupełniamy blogi i katalogi oraz poprawiamy wydajność, SEO i automatyzacje.
+
+[Wszystkie usługi i ceny](https://raccoon-studio.com.ua/pl/uslugi/)
 
 ### Zespół Raccoon SEO Studio
 
@@ -15879,6 +16283,404 @@ Opowiedz nam o swoim projekcie. Pomożemy określić, jakie rozwiązanie będzie
 
 ---
 
+## Usługi cyfrowe dla rozwoju Twojej firmy
+
+Język: Polski
+
+Kanoniczna strona HTML: https://raccoon-studio.com.ua/pl/uslugi/
+
+Meta tytuł: Tworzenie stron, SEO i automatyzacja AI | Raccoon Studio
+
+> Tworzenie stron internetowych, SEO, GEO, AEO, prowadzenie blogów, automatyzacja n8n i opieka techniczna. Poznaj usługi i cennik Raccoon Studio.
+
+Tworzymy nowoczesne strony internetowe, zwiększamy ich widoczność w wyszukiwarkach i systemach AI, automatyzujemy procesy biznesowe oraz zapewniamy wsparcie techniczne.
+
+[Zobacz cennik](https://raccoon-studio.com.ua/pl/uslugi/#service-catalog) [Nasze realizacje](https://raccoon-studio.com.ua/pl/portfolio/)
+
+### [Web Development](https://raccoon-studio.com.ua/pl/uslugi/#web-development)
+
+Tworzenie nowoczesnych, szybkich i responsywnych stron internetowych.
+
+Usługi i ceny
+
+### [Technical SEO](https://raccoon-studio.com.ua/pl/uslugi/#technical-seo)
+
+Optymalizacja techniczna, SEO, GEO, AEO i rozwój treści.
+
+Usługi i ceny
+
+### [AI & Automation](https://raccoon-studio.com.ua/pl/uslugi/#ai-automation)
+
+Asystenci AI, n8n i integracje systemów biznesowych.
+
+Usługi i ceny
+
+### [Performance & Support](https://raccoon-studio.com.ua/pl/uslugi/#performance-support)
+
+Wydajność, analityka i wsparcie techniczne stron internetowych.
+
+Usługi i ceny
+
+### W skrócie
+
+Raccoon SEO Studio świadczy usługi tworzenia stron internetowych, technicznego SEO, optymalizacji pod kątem wyszukiwarek i systemów AI, tworzenia treści, automatyzacji procesów biznesowych oraz wsparcia technicznego.
+
+Cena stworzenia landing page zaczyna się od 1 800 zł, pełnego audytu technicznego SEO od 750 zł, automatyzacji n8n od 500 zł, a miesięcznej opieki technicznej od 299 zł.
+
+Współpracujemy z firmami w Polsce, Ukrainie i na rynkach międzynarodowych. Usługi można zamawiać indywidualnie lub w ramach kompleksowej współpracy.
+
+### Usługi i ceny
+
+### Tworzenie stron internetowych
+
+Projektujemy i tworzymy nowoczesne strony internetowe dla firm. Dbamy o indywidualny design, responsywność, szybkość działania i techniczne przygotowanie do pozycjonowania.
+
+| Usługa | Cena wyjściowa / Rozliczenie |
+| --- | --- |
+| Landing page<br>Jednostronicowa witryna dla firmy | Od 1 800 zł Jednorazowo |
+| Rozbudowany landing page<br>Indywidualny projekt i integracje | Od 2 900 zł Jednorazowo |
+| Strona wizytówka<br>Prezentacja firmy i jej usług | Od 2 900 zł Jednorazowo |
+| Strona firmowa<br>Rozbudowana witryna wielostronicowa | Od 4 900 zł Jednorazowo |
+| Strona wielojęzyczna<br>Projekt dla kilku rynków | Od 5 900 zł Jednorazowo |
+| Katalog produktów online<br>Katalog produktów i usług | Od 6 900 zł Jednorazowo |
+| Redesign strony<br>Odświeżenie projektu istniejącej strony | Od 1 800 zł Jednorazowo |
+| Dodatkowa strona docelowa<br>Nowa strona dla konkretnej oferty | Od 450 zł Jednorazowo |
+| Dodatkowa wersja językowa<br>Lokalizacja witryny w kolejnym języku | Od 750 zł Jednorazowo |
+| Kalkulator interaktywny<br>Obliczenia na podstawie wprowadzanych danych | Od 600 zł Jednorazowo |
+
+#### Co obejmuje podstawowa wersja landing page
+
+- Indywidualny projekt graficzny.
+
+- Do ośmiu sekcji informacyjnych.
+
+- Responsywny układ Mobile First.
+
+- Formularz kontaktowy.
+
+- Podstawowe przygotowanie techniczne SEO, GEO i AEO.
+
+- Konfiguracja GA4 i Google Search Console.
+
+- Optymalizacja obrazów.
+
+- Publikacja strony.
+
+- 30 dni gwarancyjnego usuwania błędów wdrożenia.
+
+Podstawowe przygotowanie SEO/GEO/AEO nie zastępuje pełnego miesięcznego pozycjonowania.
+
+#### Powiązane artykuły
+
+- [Start nowej strony internetowej. Dlaczego SEO warto zaplanować przed publikacją?](https://raccoon-studio.com.ua/pl/blog/start-nowej-strony-seo/)
+
+- [Trzy zasady SEO, których nie warto łamać](https://raccoon-studio.com.ua/pl/blog/trzy-zasady-seo/)
+
+### SEO, GEO i AEO
+
+Optymalizujemy strukturę techniczną stron, poprawiamy indeksowanie, rozwijamy widoczność organiczną i przygotowujemy treści do wykorzystania przez wyszukiwarki oraz generatywne systemy AI.
+
+| Usługa | Cena wyjściowa / Rozliczenie |
+| --- | --- |
+| Szybki audyt SEO<br>Przegląd głównych problemów witryny | Od 200 zł Jednorazowo |
+| Pełny audyt techniczny SEO<br>Szczegółowa ocena stanu technicznego witryny | Od 750 zł Jednorazowo |
+| Techniczna optymalizacja SEO<br>Usuwanie technicznych problemów SEO | Od 1 200 zł Jednorazowo |
+| Audyt GEO i widoczności AI<br>Ocena widoczności w systemach generatywnych | Od 600 zł Jednorazowo |
+| Optymalizacja GEO + AEO<br>Przygotowanie struktury i treści do wyszukiwania generatywnego | Od 1 500 zł Jednorazowo |
+| Analiza słów kluczowych<br>Dobór i grupowanie zapytań | Od 500 zł Jednorazowo |
+| Analiza konkurencji<br>Przegląd widoczności konkurentów | Od 500 zł Jednorazowo |
+| Lokalne SEO<br>Widoczność firmy w wyszukiwaniu lokalnym | Od 1 000 zł Miesięcznie |
+| Kompleksowe SEO<br>Prace techniczne i rozwój widoczności w wyszukiwarkach | Od 2 000 zł Miesięcznie |
+| SEO + GEO + AEO<br>Widoczność organiczna i przygotowanie do wyszukiwania AI | Od 2 900 zł Miesięcznie |
+| Optymalizacja Profilu Firmy w Google<br>Aktualizacja profilu firmy w Google | Od 350 zł Jednorazowo |
+| Wsparcie SEO podczas migracji<br>Przygotowanie SEO do zmiany strony lub adresów | Od 1 000 zł Jednorazowo |
+
+#### Zakres prac
+
+- Indeksowanie i struktura techniczna.
+
+- Canonical, hreflang, sitemap i robots.txt.
+
+- Dane strukturalne Schema.org.
+
+- Optymalizacja semantyczna i linkowanie wewnętrzne.
+
+- Przygotowanie treści do wyszukiwania AI.
+
+- Analiza widoczności organicznej.
+
+- Google Search Console i analityka.
+
+#### Tworzenie treści i prowadzenie bloga
+
+Tworzymy treści informacyjne, eksperckie i sprzedażowe dla firm. Rozwijamy strukturę tematyczną serwisu, odpowiadamy na pytania klientów i wspieramy widoczność organiczną.
+
+| Usługa | Cena wyjściowa / Rozliczenie |
+| --- | --- |
+| Artykuł SEO<br>Tekst dopasowany do zapytań tematycznych | Od 100 zł Jednorazowo |
+| Artykuł ekspercki SEO/GEO/AEO<br>Artykuł ekspercki z bezpośrednimi odpowiedziami | Od 180 zł Jednorazowo |
+| Tekst sprzedażowy<br>Tekst na stronę usługi lub oferty | Od 220 zł Jednorazowo |
+| Tłumaczenie i adaptacja SEO<br>Dostosowanie tekstu do innego języka i wyszukiwarek | Od 80 zł Jednorazowo |
+| Miesięczny plan treści<br>Jednorazowy dobór tematów na miesiąc | Od 300 zł Jednorazowo |
+| Publikacja gotowego artykułu<br>Publikacja gotowego materiału w witrynie | Od 40 zł Jednorazowo |
+| Prowadzenie bloga: 4 artykuły<br>Comiesięczne przygotowanie i publikacja 4 artykułów | Od 750 zł Miesięcznie |
+| Prowadzenie bloga: 8 artykułów<br>Comiesięczne przygotowanie i publikacja 8 artykułów | Od 1 350 zł Miesięcznie |
+| Prowadzenie bloga: 12 artykułów<br>Comiesięczne przygotowanie i publikacja 12 artykułów | Od 1 900 zł Miesięcznie |
+
+##### Co obejmuje prowadzenie bloga
+
+Analiza tematów, przygotowanie planu treści, pisanie artykułów, metadane SEO, linkowanie wewnętrzne, dane strukturalne w razie potrzeby oraz publikacja materiałów na stronie.
+
+#### Powiązane artykuły
+
+- [SEO semantyczne w latach 2026–2027: dlaczego same słowa kluczowe nie wystarczą do skutecznego pozycjonowania firmy](https://raccoon-studio.com.ua/pl/blog/seo-semantyczne-encje-topical-authority/)
+
+- [GEO w Polsce. Jak sprawić, żeby ChatGPT i Google AI zauważyły Twoją firmę?](https://raccoon-studio.com.ua/pl/blog/pozycjonowanie-geo-w-polsce/)
+
+- [SEO w 2026 roku: jak pozyskiwać klientów z Google i sztucznej inteligencji](https://raccoon-studio.com.ua/pl/blog/seo-2026-google-ai-search/)
+
+- [3 błędy SEO, przez które Twoja strona traci klientów z Google](https://raccoon-studio.com.ua/pl/blog/3-bledy-seo/)
+
+### AI i automatyzacja procesów biznesowych
+
+Tworzymy automatyzacje, które ograniczają pracę ręczną, przyspieszają przetwarzanie informacji i pomagają firmom efektywniej wykorzystywać narzędzia cyfrowe.
+
+| Usługa | Cena wyjściowa / Rozliczenie |
+| --- | --- |
+| Prosta automatyzacja n8n<br>Jeden scenariusz łączący kilka usług | Od 500 zł Jednorazowo |
+| Automatyzacja średniej złożoności<br>Kilka integracji i logika warunkowa | Od 1 500 zł Jednorazowo |
+| Integracja formularza z Telegramem<br>Powiadomienia o zgłoszeniach w Telegramie | Od 350 zł Jednorazowo |
+| Integracja strony z CRM<br>Przekazywanie zgłoszeń ze strony do CRM | Od 750 zł Jednorazowo |
+| Automatyzacja Google Sheets<br>Automatyczne przekazywanie danych do arkuszy | Od 500 zł Jednorazowo |
+| Asystent AI do poczty e-mail<br>Obsługa wiadomości i przygotowywanie odpowiedzi | Od 1 200 zł Jednorazowo |
+| Asystent AI na stronę<br>Odpowiedzi na pytania odwiedzających stronę | Od 1 800 zł Jednorazowo |
+| Agent AI z bazą wiedzy<br>Analiza zgłoszeń na podstawie bazy wiedzy | Od 2 900 zł Jednorazowo |
+| Automatyzacja raportowania<br>Automatyczne zbieranie danych do raportów | Od 1 000 zł Jednorazowo |
+| Automatyzacja procesów contentowych<br>Automatyzacja powtarzalnych zadań związanych z treścią | Od 1 500 zł Jednorazowo |
+| Instalacja n8n na VPS<br>Wdrożenie n8n na serwerze wirtualnym | Od 600 zł Jednorazowo |
+| Utrzymanie automatyzacji<br>Utrzymanie istniejących automatyzacji | Od 350 zł Miesięcznie |
+
+#### Przykłady automatyzacji
+
+##### Automation Basic
+
+Formularz → n8n → Telegram
+
+Jeden scenariusz, integracja 2–3 usług, automatyczne przekazywanie danych i powiadomienia.
+
+##### Automation Business
+
+Zgłoszenie → n8n → CRM / Google Sheets / Telegram
+
+Kilka zintegrowanych usług, logika warunkowa, rozgałęzienia scenariuszy, raportowanie i obsługa błędów.
+
+##### AI Business Agent
+
+Email / Website → AI Agent + Knowledge Base → n8n → CRM / Telegram
+
+Agent AI z bazą wiedzy, analiza zgłoszeń, klasyfikacja informacji i przygotowywanie odpowiedzi.
+
+Koszty hostingu, VPS, płatnych API, modeli AI i zewnętrznych subskrypcji nie są wliczone w cenę wdrożenia i są ustalane indywidualnie.
+
+#### Powiązane artykuły
+
+- [n8n: jak automatyzować procesy biznesowe i ograniczyć rutynę](https://raccoon-studio.com.ua/pl/blog/automatyzacja-biznesu-n8n/)
+
+- [Jak zbudować własnego agenta AI w n8n i ograniczyć codzienne obowiązki](https://raccoon-studio.com.ua/pl/blog/jak-stworzyc-agenta-ai-n8n/)
+
+- [Anatomia agenta AI: jak naprawdę działają agenci sztucznej inteligencji](https://raccoon-studio.com.ua/pl/blog/jak-dzialaja-agenci-ai/)
+
+### Wydajność i wsparcie techniczne
+
+Dbamy o stabilne działanie stron, poprawiamy szybkość ładowania, usuwamy błędy techniczne i rozwijamy istniejące projekty internetowe.
+
+| Usługa | Cena wyjściowa / Rozliczenie |
+| --- | --- |
+| Audyt wydajności<br>Sprawdzenie szybkości i wąskich gardeł | Od 300 zł Jednorazowo |
+| Optymalizacja Core Web Vitals<br>Praca nad wskaźnikami ładowania i interakcji | Od 750 zł Jednorazowo |
+| Usuwanie błędów technicznych<br>Usuwanie usterek w działaniu witryny | Od 250 zł Jednorazowo |
+| Optymalizacja wersji mobilnej<br>Usprawnienie działania strony na smartfonach | Od 500 zł Jednorazowo |
+| Konfiguracja GA4<br>Podłączenie Google Analytics 4 | Od 300 zł Jednorazowo |
+| GA4 + GTM + śledzenie konwersji<br>Konfiguracja tagów i pomiaru konwersji | Od 750 zł Jednorazowo |
+| Konfiguracja Search Console<br>Połączenie witryny z Google Search Console | Od 180 zł Jednorazowo |
+| Migracja strony<br>Przeniesienie witryny do nowego środowiska | Od 500 zł Jednorazowo |
+| Podstawowa opieka techniczna<br>Podstawowa comiesięczna opieka nad witryną | Od 299 zł Miesięcznie |
+| Rozszerzona opieka techniczna<br>Comiesięczna opieka o szerszym zakresie | Od 750 zł Miesięcznie |
+| Godzina pracy programisty<br>Prace techniczne według stawki godzinowej | Od 120 zł Za godzinę |
+| Konsultacja specjalisty<br>Omówienie zadania i możliwych rozwiązań | Od 150 zł Jednorazowo |
+
+#### Powiązane artykuły
+
+- [5 leniwych sposobów na SEO, które naprawdę mogą zwiększyć ruch](https://raccoon-studio.com.ua/pl/blog/5-lazy-seo-techniques/)
+
+- [Fałszywy ruch SEO: jak nieuczciwe agencje tworzą pozory sukcesu](https://raccoon-studio.com.ua/pl/blog/falszywy-ruch-seo/)
+
+### Kompleksowy rozwój Twojej firmy
+
+Wybierz odpowiedni model długoterminowej współpracy.
+
+#### Business Start
+
+Od 990 zł Miesięcznie
+
+- Podstawowe SEO.
+
+- Monitorowanie indeksowania.
+
+- 2 artykuły miesięcznie.
+
+- Podstawowa opieka techniczna.
+
+- Raport miesięczny.
+
+#### Business Growth
+
+Od 2 490 zł Miesięcznie
+
+- Kompleksowe SEO.
+
+- GEO i AEO.
+
+- 4 artykuły miesięcznie.
+
+- Opieka techniczna.
+
+- Analityka strony.
+
+- Rekomendacje rozwoju.
+
+#### Digital Partner
+
+Od 4 490 zł Miesięcznie
+
+- Kompleksowa obsługa cyfrowa.
+
+- SEO, GEO i AEO.
+
+- 8 artykułów miesięcznie.
+
+- Rozwój struktury strony.
+
+- Opieka techniczna.
+
+- Utrzymanie automatyzacji.
+
+- Analityka i raportowanie.
+
+Zakres prac, liczba godzin wsparcia technicznego i warunki współpracy są ustalane indywidualnie przed rozpoczęciem obsługi.
+
+### Od usług do rzeczywistych realizacji
+
+![Prezentacja projektu strony Laser Tech Service na komputerze i urządzeniu mobilnym.](https://raccoon-studio.com.ua/images/cases/laser-tech-service-portfolio.webp)
+
+#### Laser Tech Service
+
+Rozwój wielojęzycznej strony serwisowej, techniczne SEO, GEO, AEO i tworzenie treści.
+
+[Szczegóły projektu](https://raccoon-studio.com.ua/pl/cases/laser-tech-service.html)
+
+![Prezentacja platformy B2B LTS Market do sprzedaży urządzeń kosmetologicznych.](https://raccoon-studio.com.ua/images/cases/lts-market-portfolio.webp)
+
+#### LTS Market
+
+Tworzenie katalogu urządzeń, stron sprzedażowych i struktury wielojęzycznej.
+
+[Szczegóły projektu](https://raccoon-studio.com.ua/pl/cases/lts-market.html)
+
+![Prezentacja platformy edukacyjnej Expres Polish na komputerze i smartfonie.](https://raccoon-studio.com.ua/images/cases/expres-polish-portfolio.webp)
+
+#### Expres Polish
+
+Strona edukacyjna, lokalne SEO, blog i interaktywne narzędzia edukacyjne.
+
+[Szczegóły projektu](https://raccoon-studio.com.ua/pl/cases/expres-polish.html)
+
+![Prezentacja czerwono-czarnego projektu strony serwisu PDR Gloss Garage.](https://raccoon-studio.com.ua/images/cases/gloss-garage-portfolio.webp)
+
+#### Gloss Garage PDR
+
+Strona lokalnej firmy, optymalizacja SEO i portfolio realizacji.
+
+[Szczegóły projektu](https://raccoon-studio.com.ua/pl/cases/gloss-garage.html)
+
+[Wszystkie realizacje](https://raccoon-studio.com.ua/pl/portfolio/)
+
+### Jak pracujemy
+
+1. ### Rozmowa
+
+Poznajemy Twoją firmę, określamy cele i oczekiwania.
+2. ### Oferta
+
+Ustalamy zakres prac, budżet, terminy i model współpracy.
+3. ### Realizacja
+
+Projektujemy, konfigurujemy i wdrażamy uzgodnione rozwiązania.
+4. ### Rozwój
+
+Analizujemy wyniki, wspieramy i rozwijamy projekt zgodnie z potrzebami firmy.
+
+### Najczęściej zadawane pytania
+
+#### Ile kosztuje stworzenie strony internetowej?
+
+Cena landing page zaczyna się od 1 800 zł, strony firmowej od 4 900 zł, a strony wielojęzycznej od 5 900 zł. Ostateczna wycena zależy od struktury, funkcjonalności i zakresu prac.
+
+#### Co obejmuje cena stworzenia strony?
+
+Podstawowa usługa obejmuje projekt, responsywny układ, formularz kontaktowy, techniczne przygotowanie SEO, optymalizację obrazów, konfigurację analityki i publikację strony. Dokładny zakres ustalamy przed rozpoczęciem prac.
+
+#### Czym różnią się SEO, GEO i AEO?
+
+SEO poprawia widoczność strony w wyszukiwarkach. GEO pomaga dostosować informacje do generatywnych wyszukiwarek i systemów AI. AEO koncentruje się na treściach, które bezpośrednio odpowiadają na pytania użytkowników.
+
+#### Ile kosztuje miesięczne pozycjonowanie strony?
+
+Lokalne SEO kosztuje od 1 000 zł miesięcznie, kompleksowe SEO od 2 000 zł, a SEO + GEO + AEO od 2 900 zł. Cena zależy od konkurencji, wielkości serwisu i celów współpracy.
+
+#### Czy można zamówić tylko audyt SEO?
+
+Tak. Pełny audyt techniczny SEO jest dostępny jako samodzielna usługa od 750 zł. Miesięczna współpraca nie jest obowiązkowa.
+
+#### Ile kosztuje prowadzenie bloga firmowego?
+
+Pakiet czterech artykułów miesięcznie kosztuje od 750 zł, ośmiu artykułów od 1 350 zł, a dwunastu artykułów od 1 900 zł.
+
+#### Jakie procesy biznesowe można automatyzować?
+
+Można automatyzować obsługę zgłoszeń, przekazywanie danych do CRM, pocztę elektroniczną, Telegram, Google Sheets, raportowanie i inne powtarzalne procesy.
+
+#### Ile kosztuje automatyzacja n8n?
+
+Proste automatyzacje kosztują od 500 zł, a rozwiązania średniej złożoności od 1 500 zł. Ostateczna cena zależy od liczby integracji, logiki scenariusza i wymagań dotyczących niezawodności.
+
+#### Czy koszty AI i zewnętrznych usług są wliczone w cenę?
+
+Nie. Hosting, VPS, płatne API, korzystanie z modeli AI i zewnętrzne subskrypcje są rozliczane oddzielnie.
+
+#### Czy można zamówić usługi dla istniejącej strony?
+
+Tak. Optymalizujemy istniejące strony, usuwamy błędy techniczne, rozwijamy treści i wdrażamy nowe funkcjonalności.
+
+#### Czy gwarantujecie pierwsze pozycje w Google lub rekomendacje AI?
+
+Nie. Pracujemy nad jakością techniczną strony, treściami i widocznością organiczną, ale nie możemy zagwarantować określonych pozycji ani obecności w odpowiedziach zewnętrznych systemów AI.
+
+#### Jak ustalana jest ostateczna cena projektu?
+
+Po omówieniu zadania, zakresu prac, wymaganych integracji i terminów. Konfigurator na stronie pozwala uzyskać wstępną wycenę.
+
+### Masz pomysł lub projekt?
+
+Porozmawiajmy o tym, jak przekształcić Twój pomysł w skuteczne rozwiązanie cyfrowe.
+
+### Kontakt — Raccoon SEO Studio
+
+- [+48 793-121-665](tel:+48793121665)
+- [seoraccoonstudio@gmail.com](mailto:seoraccoonstudio@gmail.com)
+
+---
+
 ## Реалізовані проєкти Raccoon SEO Studio
 
 Мова: Українська
@@ -15958,3 +16760,401 @@ Web DevelopmentLocal SEOGEOAEOAI & AutomationContent MarketingPerformance & Supp
 Розкажіть про задачу. Ми допоможемо визначити, яке рішення буде найбільш доцільним для вашого проєкту.
 
 [Обговорити проєкт](https://raccoon-studio.com.ua/#lead)
+
+---
+
+## Послуги для розвитку вашого бізнесу
+
+Мова: Українська
+
+Канонічна HTML-сторінка: https://raccoon-studio.com.ua/services/
+
+Метазаголовок: Послуги веброзробки, SEO та AI | Raccoon SEO Studio
+
+> Створення сайтів, SEO, GEO, AEO, ведення блогів, автоматизація n8n та технічна підтримка. Послуги й ціни Raccoon SEO Studio.
+
+Розробляємо сучасні сайти, підвищуємо їхню видимість у пошукових та AI-системах, автоматизуємо бізнес-процеси й забезпечуємо технічну підтримку.
+
+[Переглянути ціни](https://raccoon-studio.com.ua/services/#service-catalog) [Наші роботи](https://raccoon-studio.com.ua/portfolio/)
+
+### [Web Development](https://raccoon-studio.com.ua/services/#web-development)
+
+Розробка сучасних, швидких та адаптивних сайтів.
+
+Послуги та ціни
+
+### [Technical SEO](https://raccoon-studio.com.ua/services/#technical-seo)
+
+Технічна оптимізація, SEO, GEO, AEO та розвиток контенту.
+
+Послуги та ціни
+
+### [AI & Automation](https://raccoon-studio.com.ua/services/#ai-automation)
+
+AI-асистенти, n8n та інтеграція бізнес-систем.
+
+Послуги та ціни
+
+### [Performance & Support](https://raccoon-studio.com.ua/services/#performance-support)
+
+Швидкість, аналітика та технічна підтримка сайтів.
+
+Послуги та ціни
+
+### Коротко про головне
+
+Raccoon SEO Studio надає послуги веброзробки, технічного SEO, оптимізації для пошукових та AI-систем, створення контенту, автоматизації бізнес-процесів і технічної підтримки сайтів.
+
+Вартість створення Landing Page починається від 15 000 грн, повного технічного SEO-аудиту від 6 000 грн, автоматизації на n8n від 4 000 грн, а щомісячної технічної підтримки від 2 500 грн.
+
+Працюємо з бізнесом в Україні, Польщі та на міжнародному ринку. Послуги доступні окремо або в межах комплексного обслуговування.
+
+### Послуги та ціни
+
+### Створення сайтів та веброзробка
+
+Розробляємо сучасні вебсайти для бізнесу з індивідуальним дизайном, адаптивною версткою, швидким завантаженням і технічною підготовкою до пошукового просування.
+
+| Послуга | Початкова ціна / Оплата |
+| --- | --- |
+| Landing Page<br>Односторінковий сайт для бізнесу | Від 15 000 грн Разова оплата |
+| Розширений лендінг під ключ<br>Індивідуальний дизайн та інтеграції | Від 25 000 грн Разова оплата |
+| Сайт-візитка<br>Презентація компанії та її послуг | Від 25 000 грн Разова оплата |
+| Корпоративний сайт<br>Повноцінний багатосторінковий сайт | Від 40 000 грн Разова оплата |
+| Мультимовний сайт<br>Розробка для декількох ринків | Від 50 000 грн Разова оплата |
+| Сайт-каталог продукції<br>Каталог продукції та послуг | Від 60 000 грн Разова оплата |
+| Редизайн сайту<br>Оновлення дизайну існуючого сайту | Від 15 000 грн Разова оплата |
+| Додаткова посадкова сторінка<br>Нова сторінка для окремої пропозиції | Від 4 000 грн Разова оплата |
+| Додаткова мовна версія<br>Локалізація сайту ще однією мовою | Від 6 000 грн Разова оплата |
+| Інтерактивний калькулятор<br>Розрахунки за введеними даними | Від 5 000 грн Разова оплата |
+
+#### Що входить у базову розробку Landing Page
+
+- Індивідуальний дизайн.
+
+- До восьми інформаційних блоків.
+
+- Адаптивна верстка Mobile First.
+
+- Форма зворотного зв'язку.
+
+- Базова технічна підготовка SEO, GEO та AEO.
+
+- Налаштування GA4 та Google Search Console.
+
+- Оптимізація зображень.
+
+- Публікація сайту.
+
+- 30 днів гарантійного виправлення помилок реалізації.
+
+Базова підготовка SEO/GEO/AEO не означає повноцінного щомісячного просування.
+
+#### Матеріали за темою
+
+- [Запуск нового сайту: чому SEO потрібно продумати ще до публікації](https://raccoon-studio.com.ua/blog/zapusk-novoho-saitu-seo/)
+
+- [Три правила SEO, які я не раджу порушувати](https://raccoon-studio.com.ua/blog/try-pravyla-seo/)
+
+### SEO, GEO та AEO
+
+Оптимізуємо технічну структуру сайтів, покращуємо індексацію, розвиваємо пошукову видимість і готуємо контент до використання сучасними пошуковими та генеративними AI-системами.
+
+| Послуга | Початкова ціна / Оплата |
+| --- | --- |
+| Експрес SEO-аудит<br>Огляд основних проблем сайту | Від 1 500 грн Разова оплата |
+| Повний технічний SEO-аудит<br>Детальна перевірка технічного стану сайту | Від 6 000 грн Разова оплата |
+| Технічна SEO-оптимізація<br>Виправлення технічних проблем SEO | Від 10 000 грн Разова оплата |
+| Аудит GEO та AI-видимості<br>Оцінка видимості в генеративних системах | Від 5 000 грн Разова оплата |
+| Підготовка сайту GEO + AEO<br>Підготовка структури й контенту до генеративного пошуку | Від 12 000 грн Разова оплата |
+| Збір семантичного ядра<br>Підбір і групування пошукових запитів | Від 4 000 грн Разова оплата |
+| Аналіз конкурентів<br>Огляд пошукової видимості конкурентів | Від 4 000 грн Разова оплата |
+| Локальне SEO<br>Видимість бізнесу в локальному пошуку | Від 9 000 грн На місяць |
+| Комплексне SEO<br>Технічні роботи та розвиток пошукової видимості | Від 18 000 грн На місяць |
+| SEO + GEO + AEO<br>Пошукова видимість і підготовка до AI-пошуку | Від 25 000 грн На місяць |
+| Оптимізація Google Business Profile<br>Оновлення профілю компанії в Google | Від 3 000 грн Разова оплата |
+| SEO-супровід міграції сайту<br>SEO-підготовка до зміни сайту або адрес | Від 8 000 грн Разова оплата |
+
+#### Напрямки робіт
+
+- Індексація та технічна структура.
+
+- Canonical, hreflang, sitemap та robots.txt.
+
+- Структуровані дані Schema.org.
+
+- Семантична оптимізація та внутрішня перелінковка.
+
+- Підготовка контенту до AI-пошуку.
+
+- Аналіз пошукової видимості.
+
+- Google Search Console та аналітика.
+
+#### Написання статей та ведення блогу
+
+Створюємо інформаційний, експертний і комерційний контент для бізнесу. Допомагаємо розвивати тематичну структуру сайту, відповідати на запитання клієнтів та підвищувати пошукову видимість.
+
+| Послуга | Початкова ціна / Оплата |
+| --- | --- |
+| SEO-стаття<br>Матеріал для тематичних пошукових запитів | Від 800 грн Разова оплата |
+| Експертна SEO/GEO/AEO стаття<br>Експертний матеріал із прямими відповідями | Від 1 500 грн Разова оплата |
+| Комерційний текст<br>Текст для сторінки послуги або пропозиції | Від 1 800 грн Разова оплата |
+| Переклад та SEO-адаптація<br>Адаптація матеріалу до іншої мови та пошуку | Від 600 грн Разова оплата |
+| Контент-план на місяць<br>Разова підготовка тем на один місяць | Від 2 500 грн Разова оплата |
+| Публікація готової статті<br>Розміщення готового матеріалу на сайті | Від 300 грн Разова оплата |
+| Ведення блогу: 4 статті<br>Щомісячна підготовка та публікація 4 статей | Від 6 000 грн На місяць |
+| Ведення блогу: 8 статей<br>Щомісячна підготовка та публікація 8 статей | Від 11 000 грн На місяць |
+| Ведення блогу: 12 статей<br>Щомісячна підготовка та публікація 12 статей | Від 15 000 грн На місяць |
+
+##### Що входить у ведення блогу
+
+Дослідження тем, підготовка контент-плану, написання статей, SEO-метадані, внутрішня перелінковка, структуровані дані за потреби та публікація матеріалів на сайті.
+
+#### Матеріали за темою
+
+- [Семантичне SEO у 2026–2027 роках: чому ключових слів більше недостатньо для просування бізнесу](https://raccoon-studio.com.ua/blog/semantychne-seo-sutnosti-topical-authority/)
+
+- [GEO-просування у 2026 році. Як зробити так, щоб ChatGPT і Google AI помітили ваш бізнес?](https://raccoon-studio.com.ua/blog/geo-prosuvannia-chatgpt-google-ai/)
+
+- [SEO у 2026 році: як залучати клієнтів із Google та штучного інтелекту](https://raccoon-studio.com.ua/blog/seo-2026-google-ai-search/)
+
+- [3 помилки SEO, через які сайт втрачає клієнтів із Google](https://raccoon-studio.com.ua/blog/3-pomylky-seo/)
+
+### AI та автоматизація бізнес-процесів
+
+Створюємо автоматизації, які зменшують кількість ручної роботи, прискорюють обробку інформації та допомагають бізнесу ефективніше використовувати цифрові інструменти.
+
+| Послуга | Початкова ціна / Оплата |
+| --- | --- |
+| Проста автоматизація n8n<br>Один сценарій із кількома сервісами | Від 4 000 грн Разова оплата |
+| Автоматизація середньої складності<br>Кілька інтеграцій та умовна логіка | Від 12 000 грн Разова оплата |
+| Інтеграція форми з Telegram<br>Сповіщення в Telegram про заявки | Від 3 000 грн Разова оплата |
+| Інтеграція сайту з CRM<br>Передавання заявок із сайту в CRM | Від 6 000 грн Разова оплата |
+| Автоматизація Google Sheets<br>Автоматичне перенесення даних у таблиці | Від 4 000 грн Разова оплата |
+| AI-асистент для електронної пошти<br>Обробка листів і підготовка відповідей | Від 10 000 грн Разова оплата |
+| AI-консультант для сайту<br>Відповіді на запитання відвідувачів сайту | Від 15 000 грн Разова оплата |
+| AI-агент із базою знань<br>Аналіз звернень на основі бази знань | Від 25 000 грн Разова оплата |
+| Автоматизація звітності<br>Автоматичне збирання даних для звітів | Від 8 000 грн Разова оплата |
+| Автоматизація контент-процесів<br>Автоматизація повторюваних завдань із контентом | Від 12 000 грн Разова оплата |
+| Встановлення n8n на VPS<br>Розгортання n8n на віртуальному сервері | Від 5 000 грн Разова оплата |
+| Супровід автоматизацій<br>Підтримка існуючих автоматизацій | Від 3 000 грн На місяць |
+
+#### Приклади автоматизацій
+
+##### Automation Basic
+
+Форма → n8n → Telegram
+
+Один сценарій, інтеграція 2–3 сервісів, автоматичне передавання даних та сповіщення.
+
+##### Automation Business
+
+Заявка → n8n → CRM / Google Sheets / Telegram
+
+Декілька інтегрованих сервісів, умовна логіка, розгалуження сценаріїв, звітність та обробка помилок.
+
+##### AI Business Agent
+
+Email / Website → AI Agent + Knowledge Base → n8n → CRM / Telegram
+
+AI-агент із базою знань, аналіз звернень, класифікація інформації та підготовка відповідей.
+
+Вартість хостингу, VPS, платних API, AI-моделей та сторонніх підписок не входить у вартість розробки й узгоджується окремо.
+
+#### Матеріали за темою
+
+- [n8n: як автоматизувати бізнес-процеси без зайвої рутини](https://raccoon-studio.com.ua/blog/n8n-avtomatyzatsiia-biznesu/)
+
+- [Як створити власного AI-агента на n8n і позбутися щоденної рутини](https://raccoon-studio.com.ua/blog/yak-stvoryty-ai-agenta-n8n/)
+
+- [Анатомія AI-агента: як насправді працюють агенти штучного інтелекту](https://raccoon-studio.com.ua/blog/yak-pratsiuiut-ai-ahenty/)
+
+### Продуктивність та технічна підтримка
+
+Допомагаємо підтримувати стабільну роботу сайтів, покращувати швидкість завантаження, усувати технічні помилки та розвивати існуючі вебпроєкти.
+
+| Послуга | Початкова ціна / Оплата |
+| --- | --- |
+| Аудит продуктивності<br>Перевірка швидкості та вузьких місць | Від 2 500 грн Разова оплата |
+| Оптимізація Core Web Vitals<br>Робота з показниками завантаження та взаємодії | Від 6 000 грн Разова оплата |
+| Виправлення технічних помилок<br>Усунення збоїв у роботі сайту | Від 2 000 грн Разова оплата |
+| Оптимізація мобільної версії<br>Покращення роботи сайту на смартфонах | Від 4 000 грн Разова оплата |
+| Налаштування GA4<br>Підключення Google Analytics 4 | Від 2 500 грн Разова оплата |
+| GA4 + GTM + конверсії<br>Налаштування тегів і відстеження конверсій | Від 6 000 грн Разова оплата |
+| Налаштування Search Console<br>Підключення сайту до Google Search Console | Від 1 500 грн Разова оплата |
+| Перенесення сайту<br>Перенесення сайту в нове середовище | Від 4 000 грн Разова оплата |
+| Базова технічна підтримка<br>Базовий щомісячний догляд за сайтом | Від 2 500 грн На місяць |
+| Розширена підтримка<br>Щомісячний супровід із розширеним обсягом робіт | Від 6 000 грн На місяць |
+| Година роботи розробника<br>Технічні роботи за погодинною ставкою | Від 1 000 грн За годину |
+| Консультація спеціаліста<br>Розбір завдання та можливих рішень | Від 1 500 грн Разова оплата |
+
+#### Матеріали за темою
+
+- [5 лінивих SEO-методів, які реально можуть принести трафік](https://raccoon-studio.com.ua/blog/5-lazy-seo-techniques/)
+
+- [Накрутка SEO-трафіку: як недобросовісні підрядники створюють ілюзію успіху](https://raccoon-studio.com.ua/blog/nakrutka-seo-trafiku/)
+
+### Комплексний розвиток бізнесу
+
+Оберіть формат довгострокової співпраці зі студією.
+
+#### Business Start
+
+Від 9 000 грн На місяць
+
+- Базове SEO.
+
+- Контроль індексації.
+
+- 2 статті на місяць.
+
+- Базова технічна підтримка.
+
+- Щомісячний звіт.
+
+#### Business Growth
+
+Від 22 000 грн На місяць
+
+- Комплексне SEO.
+
+- GEO та AEO.
+
+- 4 статті на місяць.
+
+- Технічна підтримка.
+
+- Аналітика сайту.
+
+- Рекомендації щодо розвитку.
+
+#### Digital Partner
+
+Від 40 000 грн На місяць
+
+- Комплексний цифровий супровід.
+
+- SEO, GEO та AEO.
+
+- 8 статей на місяць.
+
+- Розвиток структури сайту.
+
+- Технічна підтримка.
+
+- Супровід автоматизацій.
+
+- Аналітика та звітність.
+
+Обсяг робіт, кількість годин технічної підтримки та умови співпраці визначаються індивідуально перед початком обслуговування.
+
+### Від послуг до реальних результатів
+
+![Презентація дизайну сайту Laser Tech Service на комп'ютері та мобільному пристрої.](https://raccoon-studio.com.ua/images/cases/laser-tech-service-portfolio.webp)
+
+#### Laser Tech Service
+
+Розвиток мультимовного сервісного сайту, технічне SEO, GEO, AEO та контент.
+
+[Детальніше про проєкт](https://raccoon-studio.com.ua/cases/laser-tech-service.html)
+
+![Презентація B2B-платформи LTS Market для продажу косметологічного обладнання.](https://raccoon-studio.com.ua/images/cases/lts-market-portfolio.webp)
+
+#### LTS Market
+
+Розробка каталогу обладнання, комерційних сторінок та мультимовної структури.
+
+[Детальніше про проєкт](https://raccoon-studio.com.ua/cases/lts-market.html)
+
+![Презентація дизайну освітньої платформи Expres Polish на комп'ютері та смартфоні.](https://raccoon-studio.com.ua/images/cases/expres-polish-portfolio.webp)
+
+#### Expres Polish
+
+Освітній сайт, локальне SEO, блог та інтерактивні навчальні інструменти.
+
+[Детальніше про проєкт](https://raccoon-studio.com.ua/cases/expres-polish.html)
+
+![Презентація червоно-чорного дизайну сайту автомобільного PDR-сервісу Gloss Garage.](https://raccoon-studio.com.ua/images/cases/gloss-garage-portfolio.webp)
+
+#### Gloss Garage PDR
+
+Сайт локального бізнесу, пошукова оптимізація та портфоліо виконаних робіт.
+
+[Детальніше про проєкт](https://raccoon-studio.com.ua/cases/gloss-garage.html)
+
+[Усі наші роботи](https://raccoon-studio.com.ua/portfolio/)
+
+### Як ми працюємо
+
+1. ### Обговорення
+
+Знайомимося з вашим бізнесом, визначаємо завдання та очікування.
+2. ### Пропозиція
+
+Узгоджуємо обсяг робіт, бюджет, терміни та формат співпраці.
+3. ### Реалізація
+
+Розробляємо, налаштовуємо та впроваджуємо погоджені рішення.
+4. ### Розвиток
+
+Аналізуємо результати, підтримуємо та вдосконалюємо проєкт відповідно до потреб бізнесу.
+
+### Поширені запитання
+
+#### Скільки коштує створення сайту?
+
+Вартість Landing Page починається від 15 000 грн, корпоративного сайту від 40 000 грн, мультимовного сайту від 50 000 грн. Остаточна ціна залежить від структури, функціональності та обсягу робіт.
+
+#### Що входить у вартість розробки сайту?
+
+Базова розробка включає дизайн, адаптивну верстку, форму зворотного зв'язку, технічну SEO-підготовку, оптимізацію зображень, налаштування аналітики та публікацію сайту. Точний обсяг визначається перед початком робіт.
+
+#### Чим відрізняються SEO, GEO та AEO?
+
+SEO спрямоване на покращення видимості сайту в пошукових системах. GEO допомагає адаптувати інформацію до генеративних пошукових та AI-систем. AEO зосереджується на структурі контенту, який дає прямі відповіді на запитання користувачів.
+
+#### Скільки коштує щомісячне SEO-просування?
+
+Локальне SEO коштує від 9 000 грн на місяць, комплексне SEO від 18 000 грн, а SEO + GEO + AEO від 25 000 грн. Вартість залежить від конкуренції, розміру сайту та поставлених завдань.
+
+#### Чи можна замовити лише технічний SEO-аудит?
+
+Так. Повний технічний SEO-аудит доступний як окрема послуга від 6 000 грн. Щомісячний супровід не є обов'язковим.
+
+#### Скільки коштує ведення блогу?
+
+Пакет із чотирьох статей на місяць коштує від 6 000 грн, із восьми статей від 11 000 грн, із дванадцяти статей від 15 000 грн.
+
+#### Які бізнес-процеси можна автоматизувати?
+
+Можна автоматизувати обробку заявок, передавання даних до CRM, роботу з електронною поштою, Telegram, Google Sheets, звітність та інші повторювані процеси.
+
+#### Скільки коштує автоматизація на n8n?
+
+Прості автоматизації починаються від 4 000 грн, рішення середньої складності від 12 000 грн. Остаточна вартість залежить від кількості інтеграцій, логіки сценарію та вимог до надійності.
+
+#### Чи входять витрати на AI та сторонні сервіси у вартість?
+
+Ні. Хостинг, VPS, платні API, використання AI-моделей та сторонні підписки оплачуються окремо.
+
+#### Чи можна замовити послуги для існуючого сайту?
+
+Так. Ми працюємо з існуючими сайтами, виконуємо технічну оптимізацію, виправляємо помилки, розвиваємо контент та інтегруємо нові функції.
+
+#### Чи гарантуєте ви перші позиції в Google або рекомендації AI?
+
+Ні. Ми працюємо над технічною якістю сайту, контентом та пошуковою видимістю, але не можемо гарантувати конкретні позиції або включення сайту до відповідей сторонніх AI-систем.
+
+#### Як визначається остаточна вартість проєкту?
+
+Після обговорення завдання, визначення обсягу робіт, необхідних інтеграцій та термінів. Конфігуратор на сайті дозволяє отримати попередню оцінку бюджету.
+
+### Маєте ідею або проєкт?
+
+Обговорімо, як перетворити вашу ідею на ефективне онлайн-рішення.
+
+### Контакти — Raccoon SEO Studio
+
+- [+48 793-121-665](tel:+48793121665)
+- [seoraccoonstudio@gmail.com](mailto:seoraccoonstudio@gmail.com)

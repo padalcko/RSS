@@ -11,6 +11,7 @@ import xml.etree.ElementTree as ET
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit, unquote
+from services_data import DATA as SERVICES_DATA, ROUTES as SERVICE_ROUTES, machine_entry
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = 'https://raccoon-studio.com.ua'
@@ -94,7 +95,8 @@ def render(node, page, images=None):
     if node.tag=='table':
         rows=[]
         for row in node.all('tr'):
-            cells=[clean(render(c,page,images)).replace('|','\\|').replace('\n','<br>') for c in row.children if c.tag in ['th','td']]
+            cells=[clean(render(c,page,images)).replace('|','\\|').replace('\n','<br>')
+                   for c in row.children if c.tag in ('th','td') and not excluded(c)]
             if cells: rows.append(cells)
         if not rows:return ''
         width=max(map(len,rows)); rows=[r+['']*(width-len(r)) for r in rows]
@@ -102,6 +104,10 @@ def render(node, page, images=None):
         lines.insert(1,'| '+' | '.join(['---']*width)+' |')
         return '\n\n'+'\n'.join(lines)+'\n\n'
     body=''.join(render(c,page,images) for c in node.children)
+    if node.tag == 'small' and node.parent.tag == 'th':
+        return '\n' + body
+    if node.has('services-flow'):
+        return '\n\n' + ' → '.join(step.text() for step in node.all('b')) + '\n\n'
     if node.has('blog-meta'):
         body = ' · '.join(c.text() for c in node.children if c.tag and not excluded(c))
     if node.tag=='a':
@@ -211,14 +217,22 @@ def discover():
 
 
 def markdown(page):
-    labels = {'uk': ('Мова', 'Канонічна HTML-сторінка'), 'pl': ('Język', 'Kanoniczna strona HTML'), 'en': ('Language', 'Canonical HTML page')}[page['lang']]
+    lang = page['lang']
+    labels = {'uk': ('Мова', 'Канонічна HTML-сторінка'), 'pl': ('Język', 'Kanoniczna strona HTML'), 'en': ('Language', 'Canonical HTML page')}[lang]
+    is_services = urlsplit(page['canonical']).path == SERVICE_ROUTES[lang]
     title = ''
-    if page['canonical'] in HOME_URLS or any(n.get('@type') == 'CollectionPage' for n in page['schemas']):
-        title_label = {'uk': 'Метазаголовок', 'pl': 'Meta tytuł', 'en': 'Meta title'}[page['lang']]
+    if is_services or page['canonical'] in HOME_URLS or any(n.get('@type') == 'CollectionPage' for n in page['schemas']):
+        title_label = {'uk': 'Метазаголовок', 'pl': 'Meta tytuł', 'en': 'Meta title'}[lang]
         title = f'{title_label}: {page["meta_title"]}\n\n'
-    return (f'# {page["title"]}\n\n{labels[0]}: {LANGUAGES[page["lang"]]}\n\n'
+    contact = ''
+    if is_services:
+        contact_title = {'uk': 'Контакти', 'pl': 'Kontakt', 'en': 'Contact'}[lang]
+        footer = next(page['tree'].all('footer'))
+        links = [node for node in footer.all('a') if node.attrs.get('href', '').startswith(('tel:', 'mailto:'))]
+        contact = f'\n\n## {contact_title} — Raccoon SEO Studio\n\n' + '\n'.join(f'- {render(node, page)}' for node in links)
+    return (f'# {page["title"]}\n\n{labels[0]}: {LANGUAGES[lang]}\n\n'
             f'{labels[1]}: {page["canonical"]}\n\n{title}> {page["meta"]["description"]}\n\n'
-            + clean(render(page['main'], page)) + '\n')
+            + clean(render(page['main'], page)) + contact + '\n')
 
 
 def case_details(page):
@@ -281,9 +295,18 @@ def outputs(pages):
                 audience=service['audience']['audienceType'], services=service['serviceType'],
                 freeOfCharge=service['offers']['price'] == 0,
                 contact=service['availableChannel']['serviceUrl'])
-    section_links = '\n'.join(
-        f'- {LANGUAGES[p["lang"]]} · [Services]({p["canonical"]}#services) · [Contact]({p["canonical"]}#contacts)'
-        for p in localized_homes)
+    service_urls = {BASE + path for path in SERVICE_ROUTES.values()}
+    section_links = []
+    for home in localized_homes:
+        lang = home['lang']
+        services_url = BASE + SERVICE_ROUTES[lang]
+        service_page = pages_by_url.get(services_url)
+        if service_page:
+            service_link = f'[{service_page["title"]}]({services_url}) — {service_page["meta"]["description"]} · [Markdown]({service_page["md"]})'
+        else:
+            service_link = f'[Services]({home["canonical"]}#services)'
+        section_links.append(f'- {LANGUAGES[lang]} · {service_link} · [Contact]({home["canonical"]}#contacts)')
+    section_links = '\n'.join(section_links)
     llms = (f'# {organization["name"]}\n\n{organization["description"]}\n\n'
             f'Website: {BASE}/\n\nLanguages: {", ".join(LANGUAGES.values())}.\n\n'
             f'Service area: {areas}.\n\n{topics}\n\n'
@@ -323,6 +346,12 @@ def outputs(pages):
                                ('@id', 'name', 'url', 'description', 'logo', 'areaServed', 'knowsAbout')}
     catalog['contact'] = {key: organization[key] for key in ('email', 'telephone', 'address', 'contactPoint', 'sameAs')
                           if key in organization}
+    if service_urls <= pages_by_url.keys():
+        catalog['serviceCatalog'] = {
+            'pages': {lang: BASE + path for lang, path in SERVICE_ROUTES.items()},
+            'services': [machine_entry(item) for item in SERVICES_DATA['services']],
+            'packages': [machine_entry(item) for item in SERVICES_DATA['packages']],
+        }
     for p in pages:
         entry = dict(name=p['title'], description=p['meta']['description'], language=p['lang'], url=p['canonical'], markdown=p['md'])
         if p['canonical'] in initiatives:
@@ -343,7 +372,7 @@ def outputs(pages):
             if node.get('@type') == 'Service':
                 catalog['services'].append(dict(name=node['name'], description=node['description'],
                                                 language=p['lang'], url=node['url']))
-            if node.get('@type') == 'FAQPage' and p['canonical'] in HOME_URLS:
+            if node.get('@type') == 'FAQPage' and p['canonical'] in (*HOME_URLS, *service_urls):
                 entry['faq'] = [dict(question=q['name'], answer=q['acceptedAnswer']['text'])
                                 for q in node['mainEntity']]
             if node.get('@type') == 'CollectionPage':

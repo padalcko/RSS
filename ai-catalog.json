@@ -57,6 +57,30 @@
       "url": "https://raccoon-studio.com.ua/en/#website-support"
     },
     {
+      "name": "Website development",
+      "description": "We design and develop modern business websites with custom layouts, responsive interfaces, fast loading times and a solid technical foundation for search visibility.",
+      "language": "en",
+      "url": "https://raccoon-studio.com.ua/en/services/#web-development"
+    },
+    {
+      "name": "SEO, GEO and AEO",
+      "description": "We optimize website architecture, improve indexing, develop organic search visibility and prepare content for modern search engines and generative AI systems.",
+      "language": "en",
+      "url": "https://raccoon-studio.com.ua/en/services/#technical-seo"
+    },
+    {
+      "name": "AI and business process automation",
+      "description": "We build automations that reduce manual work, accelerate information processing and help businesses use digital tools more efficiently.",
+      "language": "en",
+      "url": "https://raccoon-studio.com.ua/en/services/#ai-automation"
+    },
+    {
+      "name": "Website performance and technical support",
+      "description": "We help maintain reliable website operation, improve loading speed, resolve technical issues and develop existing web projects.",
+      "language": "en",
+      "url": "https://raccoon-studio.com.ua/en/services/#performance-support"
+    },
+    {
       "name": "Tworzenie stron internetowych",
       "description": "Tworzymy responsywne strony firmowe, landing page, wielojęzyczne platformy i katalogi. Dbamy o SEO, wydajność oraz możliwość dalszej rozbudowy.",
       "language": "pl",
@@ -79,6 +103,54 @@
       "description": "Rozwijamy strony po uruchomieniu, tworzymy nowe podstrony, uzupełniamy blogi i katalogi oraz poprawiamy wydajność, SEO i automatyzacje.",
       "language": "pl",
       "url": "https://raccoon-studio.com.ua/pl/#website-support"
+    },
+    {
+      "name": "Tworzenie stron internetowych",
+      "description": "Projektujemy i tworzymy nowoczesne strony internetowe dla firm. Dbamy o indywidualny design, responsywność, szybkość działania i techniczne przygotowanie do pozycjonowania.",
+      "language": "pl",
+      "url": "https://raccoon-studio.com.ua/pl/uslugi/#web-development"
+    },
+    {
+      "name": "SEO, GEO i AEO",
+      "description": "Optymalizujemy strukturę techniczną stron, poprawiamy indeksowanie, rozwijamy widoczność organiczną i przygotowujemy treści do wykorzystania przez wyszukiwarki oraz generatywne systemy AI.",
+      "language": "pl",
+      "url": "https://raccoon-studio.com.ua/pl/uslugi/#technical-seo"
+    },
+    {
+      "name": "AI i automatyzacja procesów biznesowych",
+      "description": "Tworzymy automatyzacje, które ograniczają pracę ręczną, przyspieszają przetwarzanie informacji i pomagają firmom efektywniej wykorzystywać narzędzia cyfrowe.",
+      "language": "pl",
+      "url": "https://raccoon-studio.com.ua/pl/uslugi/#ai-automation"
+    },
+    {
+      "name": "Wydajność i wsparcie techniczne",
+      "description": "Dbamy o stabilne działanie stron, poprawiamy szybkość ładowania, usuwamy błędy techniczne i rozwijamy istniejące projekty internetowe.",
+      "language": "pl",
+      "url": "https://raccoon-studio.com.ua/pl/uslugi/#performance-support"
+    },
+    {
+      "name": "Створення сайтів та веброзробка",
+      "description": "Розробляємо сучасні вебсайти для бізнесу з індивідуальним дизайном, адаптивною версткою, швидким завантаженням і технічною підготовкою до пошукового просування.",
+      "language": "uk",
+      "url": "https://raccoon-studio.com.ua/services/#web-development"
+    },
+    {
+      "name": "SEO, GEO та AEO",
+      "description": "Оптимізуємо технічну структуру сайтів, покращуємо індексацію, розвиваємо пошукову видимість і готуємо контент до використання сучасними пошуковими та генеративними AI-системами.",
+      "language": "uk",
+      "url": "https://raccoon-studio.com.ua/services/#technical-seo"
+    },
+    {
+      "name": "AI та автоматизація бізнес-процесів",
+      "description": "Створюємо автоматизації, які зменшують кількість ручної роботи, прискорюють обробку інформації та допомагають бізнесу ефективніше використовувати цифрові інструменти.",
+      "language": "uk",
+      "url": "https://raccoon-studio.com.ua/services/#ai-automation"
+    },
+    {
+      "name": "Продуктивність та технічна підтримка",
+      "description": "Допомагаємо підтримувати стабільну роботу сайтів, покращувати швидкість завантаження, усувати технічні помилки та розвивати існуючі вебпроєкти.",
+      "language": "uk",
+      "url": "https://raccoon-studio.com.ua/services/#performance-support"
     }
   ],
   "articles": [
@@ -2140,6 +2212,63 @@
       ]
     },
     {
+      "name": "Digital services for your business growth",
+      "description": "Website development, SEO, GEO, AEO, content creation, n8n automation and technical support. Explore Raccoon SEO Studio services and pricing.",
+      "language": "en",
+      "url": "https://raccoon-studio.com.ua/en/services/",
+      "markdown": "https://raccoon-studio.com.ua/en/services/index.md",
+      "faq": [
+        {
+          "question": "How much does website development cost?",
+          "answer": "Landing page development starts at €450, corporate websites at €1,250 and multilingual websites at €1,500. The final price depends on the website structure, functionality and project scope."
+        },
+        {
+          "question": "What is included in website development?",
+          "answer": "Basic development includes design, responsive layout, a contact form, technical SEO preparation, image optimization, analytics configuration and website deployment. The exact scope is agreed before work begins."
+        },
+        {
+          "question": "What is the difference between SEO, GEO and AEO?",
+          "answer": "SEO focuses on improving website visibility in search engines. GEO helps adapt information for generative search and AI systems. AEO focuses on content that directly answers user questions."
+        },
+        {
+          "question": "How much does monthly SEO cost?",
+          "answer": "Local SEO starts at €250 per month, comprehensive SEO at €500 and SEO + GEO + AEO at €750. Pricing depends on competition, website size and project goals."
+        },
+        {
+          "question": "Can I order a standalone SEO audit?",
+          "answer": "Yes. A comprehensive technical SEO audit is available as a standalone service starting at €190. Monthly support is not required."
+        },
+        {
+          "question": "How much does blog management cost?",
+          "answer": "A package of four articles per month starts at €190, eight articles at €340 and twelve articles at €475."
+        },
+        {
+          "question": "Which business processes can be automated?",
+          "answer": "We can automate lead processing, CRM data transfers, email workflows, Telegram notifications, Google Sheets, reporting and other repetitive processes."
+        },
+        {
+          "question": "How much does n8n automation cost?",
+          "answer": "Basic automation starts at €125, while intermediate solutions start at €375. The final price depends on integrations, workflow logic and reliability requirements."
+        },
+        {
+          "question": "Are AI and third-party service costs included?",
+          "answer": "No. Hosting, VPS, paid APIs, AI model usage and third-party subscriptions are charged separately."
+        },
+        {
+          "question": "Can I order services for an existing website?",
+          "answer": "Yes. We optimize existing websites, resolve technical issues, develop content and implement new functionality."
+        },
+        {
+          "question": "Do you guarantee top Google rankings or AI recommendations?",
+          "answer": "No. We improve technical quality, content and organic visibility, but cannot guarantee specific rankings or inclusion in third-party AI-generated answers."
+        },
+        {
+          "question": "How is the final project price determined?",
+          "answer": "The final price is determined after discussing the project scope, required integrations and timeline. The website configurator provides a preliminary budget estimate."
+        }
+      ]
+    },
+    {
       "name": "Tworzenie stron internetowych, SEO i automatyzacja AI",
       "description": "Tworzymy strony internetowe, rozwijamy SEO, GEO i AEO oraz automatyzujemy procesy biznesowe. Wrocław i cała Polska. Poznaj realizacje i wyceń projekt.",
       "language": "pl",
@@ -2669,6 +2798,63 @@
       ]
     },
     {
+      "name": "Usługi cyfrowe dla rozwoju Twojej firmy",
+      "description": "Tworzenie stron internetowych, SEO, GEO, AEO, prowadzenie blogów, automatyzacja n8n i opieka techniczna. Poznaj usługi i cennik Raccoon Studio.",
+      "language": "pl",
+      "url": "https://raccoon-studio.com.ua/pl/uslugi/",
+      "markdown": "https://raccoon-studio.com.ua/pl/uslugi/index.md",
+      "faq": [
+        {
+          "question": "Ile kosztuje stworzenie strony internetowej?",
+          "answer": "Cena landing page zaczyna się od 1 800 zł, strony firmowej od 4 900 zł, a strony wielojęzycznej od 5 900 zł. Ostateczna wycena zależy od struktury, funkcjonalności i zakresu prac."
+        },
+        {
+          "question": "Co obejmuje cena stworzenia strony?",
+          "answer": "Podstawowa usługa obejmuje projekt, responsywny układ, formularz kontaktowy, techniczne przygotowanie SEO, optymalizację obrazów, konfigurację analityki i publikację strony. Dokładny zakres ustalamy przed rozpoczęciem prac."
+        },
+        {
+          "question": "Czym różnią się SEO, GEO i AEO?",
+          "answer": "SEO poprawia widoczność strony w wyszukiwarkach. GEO pomaga dostosować informacje do generatywnych wyszukiwarek i systemów AI. AEO koncentruje się na treściach, które bezpośrednio odpowiadają na pytania użytkowników."
+        },
+        {
+          "question": "Ile kosztuje miesięczne pozycjonowanie strony?",
+          "answer": "Lokalne SEO kosztuje od 1 000 zł miesięcznie, kompleksowe SEO od 2 000 zł, a SEO + GEO + AEO od 2 900 zł. Cena zależy od konkurencji, wielkości serwisu i celów współpracy."
+        },
+        {
+          "question": "Czy można zamówić tylko audyt SEO?",
+          "answer": "Tak. Pełny audyt techniczny SEO jest dostępny jako samodzielna usługa od 750 zł. Miesięczna współpraca nie jest obowiązkowa."
+        },
+        {
+          "question": "Ile kosztuje prowadzenie bloga firmowego?",
+          "answer": "Pakiet czterech artykułów miesięcznie kosztuje od 750 zł, ośmiu artykułów od 1 350 zł, a dwunastu artykułów od 1 900 zł."
+        },
+        {
+          "question": "Jakie procesy biznesowe można automatyzować?",
+          "answer": "Można automatyzować obsługę zgłoszeń, przekazywanie danych do CRM, pocztę elektroniczną, Telegram, Google Sheets, raportowanie i inne powtarzalne procesy."
+        },
+        {
+          "question": "Ile kosztuje automatyzacja n8n?",
+          "answer": "Proste automatyzacje kosztują od 500 zł, a rozwiązania średniej złożoności od 1 500 zł. Ostateczna cena zależy od liczby integracji, logiki scenariusza i wymagań dotyczących niezawodności."
+        },
+        {
+          "question": "Czy koszty AI i zewnętrznych usług są wliczone w cenę?",
+          "answer": "Nie. Hosting, VPS, płatne API, korzystanie z modeli AI i zewnętrzne subskrypcje są rozliczane oddzielnie."
+        },
+        {
+          "question": "Czy można zamówić usługi dla istniejącej strony?",
+          "answer": "Tak. Optymalizujemy istniejące strony, usuwamy błędy techniczne, rozwijamy treści i wdrażamy nowe funkcjonalności."
+        },
+        {
+          "question": "Czy gwarantujecie pierwsze pozycje w Google lub rekomendacje AI?",
+          "answer": "Nie. Pracujemy nad jakością techniczną strony, treściami i widocznością organiczną, ale nie możemy zagwarantować określonych pozycji ani obecności w odpowiedziach zewnętrznych systemów AI."
+        },
+        {
+          "question": "Jak ustalana jest ostateczna cena projektu?",
+          "answer": "Po omówieniu zadania, zakresu prac, wymaganych integracji i terminów. Konfigurator na stronie pozwala uzyskać wstępną wycenę."
+        }
+      ]
+    },
+    {
       "name": "Реалізовані проєкти Raccoon SEO Studio",
       "description": "Реальні проєкти Raccoon SEO Studio у Польщі: корпоративні сайти, B2B-платформи, SEO, AI-агенти та автоматизація. Виконані роботи й вартість.",
       "language": "uk",
@@ -2680,6 +2866,63 @@
         "https://raccoon-studio.com.ua/cases/expres-polish.html",
         "https://raccoon-studio.com.ua/cases/gloss-garage.html",
         "https://raccoon-studio.com.ua/cases/velora-studio.html"
+      ]
+    },
+    {
+      "name": "Послуги для розвитку вашого бізнесу",
+      "description": "Створення сайтів, SEO, GEO, AEO, ведення блогів, автоматизація n8n та технічна підтримка. Послуги й ціни Raccoon SEO Studio.",
+      "language": "uk",
+      "url": "https://raccoon-studio.com.ua/services/",
+      "markdown": "https://raccoon-studio.com.ua/services/index.md",
+      "faq": [
+        {
+          "question": "Скільки коштує створення сайту?",
+          "answer": "Вартість Landing Page починається від 15 000 грн, корпоративного сайту від 40 000 грн, мультимовного сайту від 50 000 грн. Остаточна ціна залежить від структури, функціональності та обсягу робіт."
+        },
+        {
+          "question": "Що входить у вартість розробки сайту?",
+          "answer": "Базова розробка включає дизайн, адаптивну верстку, форму зворотного зв'язку, технічну SEO-підготовку, оптимізацію зображень, налаштування аналітики та публікацію сайту. Точний обсяг визначається перед початком робіт."
+        },
+        {
+          "question": "Чим відрізняються SEO, GEO та AEO?",
+          "answer": "SEO спрямоване на покращення видимості сайту в пошукових системах. GEO допомагає адаптувати інформацію до генеративних пошукових та AI-систем. AEO зосереджується на структурі контенту, який дає прямі відповіді на запитання користувачів."
+        },
+        {
+          "question": "Скільки коштує щомісячне SEO-просування?",
+          "answer": "Локальне SEO коштує від 9 000 грн на місяць, комплексне SEO від 18 000 грн, а SEO + GEO + AEO від 25 000 грн. Вартість залежить від конкуренції, розміру сайту та поставлених завдань."
+        },
+        {
+          "question": "Чи можна замовити лише технічний SEO-аудит?",
+          "answer": "Так. Повний технічний SEO-аудит доступний як окрема послуга від 6 000 грн. Щомісячний супровід не є обов'язковим."
+        },
+        {
+          "question": "Скільки коштує ведення блогу?",
+          "answer": "Пакет із чотирьох статей на місяць коштує від 6 000 грн, із восьми статей від 11 000 грн, із дванадцяти статей від 15 000 грн."
+        },
+        {
+          "question": "Які бізнес-процеси можна автоматизувати?",
+          "answer": "Можна автоматизувати обробку заявок, передавання даних до CRM, роботу з електронною поштою, Telegram, Google Sheets, звітність та інші повторювані процеси."
+        },
+        {
+          "question": "Скільки коштує автоматизація на n8n?",
+          "answer": "Прості автоматизації починаються від 4 000 грн, рішення середньої складності від 12 000 грн. Остаточна вартість залежить від кількості інтеграцій, логіки сценарію та вимог до надійності."
+        },
+        {
+          "question": "Чи входять витрати на AI та сторонні сервіси у вартість?",
+          "answer": "Ні. Хостинг, VPS, платні API, використання AI-моделей та сторонні підписки оплачуються окремо."
+        },
+        {
+          "question": "Чи можна замовити послуги для існуючого сайту?",
+          "answer": "Так. Ми працюємо з існуючими сайтами, виконуємо технічну оптимізацію, виправляємо помилки, розвиваємо контент та інтегруємо нові функції."
+        },
+        {
+          "question": "Чи гарантуєте ви перші позиції в Google або рекомендації AI?",
+          "answer": "Ні. Ми працюємо над технічною якістю сайту, контентом та пошуковою видимістю, але не можемо гарантувати конкретні позиції або включення сайту до відповідей сторонніх AI-систем."
+        },
+        {
+          "question": "Як визначається остаточна вартість проєкту?",
+          "answer": "Після обговорення завдання, визначення обсягу робіт, необхідних інтеграцій та термінів. Конфігуратор на сайті дозволяє отримати попередню оцінку бюджету."
+        }
       ]
     }
   ],
@@ -2737,6 +2980,1878 @@
       "Website Maintenance",
       "B2B Commerce",
       "Lead Generation Automation"
+    ]
+  },
+  "serviceCatalog": {
+    "pages": {
+      "uk": "https://raccoon-studio.com.ua/services/",
+      "pl": "https://raccoon-studio.com.ua/pl/uslugi/",
+      "en": "https://raccoon-studio.com.ua/en/services/"
+    },
+    "services": [
+      {
+        "id": "landing-page",
+        "category": "web-development",
+        "name": {
+          "uk": "Landing Page",
+          "pl": "Landing page",
+          "en": "Landing page"
+        },
+        "pricing": {
+          "UAH": {
+            "amount": 15000,
+            "type": "starting-price"
+          },
+          "PLN": {
+            "amount": 1800,
+            "type": "starting-price"
+          },
+          "EUR": {
+            "amount": 450,
+            "type": "starting-price"
+          }
+        },
+        "billing": "one-time",
+        "provider": "Raccoon SEO Studio",
+        "estimateOnly": true,
+        "description": {
+          "uk": "Односторінковий сайт для бізнесу",
+          "pl": "Jednostronicowa witryna dla firmy",
+          "en": "Single-page business website"
+        }
+      },
+      {
+        "id": "advanced-landing-page",
+        "category": "web-development",
+        "name": {
+          "uk": "Розширений лендінг під ключ",
+          "pl": "Rozbudowany landing page",
+          "en": "Advanced landing page"
+        },
+        "pricing": {
+          "UAH": {
+            "amount": 25000,
+            "type": "starting-price"
+          },
+          "PLN": {
+            "amount": 2900,
+            "type": "starting-price"
+          },
+          "EUR": {
+            "amount": 750,
+            "type": "starting-price"
+          }
+        },
+        "billing": "one-time",
+        "provider": "Raccoon SEO Studio",
+        "estimateOnly": true,
+        "description": {
+          "uk": "Індивідуальний дизайн та інтеграції",
+          "pl": "Indywidualny projekt i integracje",
+          "en": "Custom design and integrations"
+        }
+      },
+      {
+        "id": "brochure-website",
+        "category": "web-development",
+        "name": {
+          "uk": "Сайт-візитка",
+          "pl": "Strona wizytówka",
+          "en": "Business brochure website"
+        },
+        "pricing": {
+          "UAH": {
+            "amount": 25000,
+            "type": "starting-price"
+          },
+          "PLN": {
+            "amount": 2900,
+            "type": "starting-price"
+          },
+          "EUR": {
+            "amount": 750,
+            "type": "starting-price"
+          }
+        },
+        "billing": "one-time",
+        "provider": "Raccoon SEO Studio",
+        "estimateOnly": true,
+        "description": {
+          "uk": "Презентація компанії та її послуг",
+          "pl": "Prezentacja firmy i jej usług",
+          "en": "Company and service presentation"
+        }
+      },
+      {
+        "id": "corporate-website",
+        "category": "web-development",
+        "name": {
+          "uk": "Корпоративний сайт",
+          "pl": "Strona firmowa",
+          "en": "Corporate website"
+        },
+        "pricing": {
+          "UAH": {
+            "amount": 40000,
+            "type": "starting-price"
+          },
+          "PLN": {
+            "amount": 4900,
+            "type": "starting-price"
+          },
+          "EUR": {
+            "amount": 1250,
+            "type": "starting-price"
+          }
+        },
+        "billing": "one-time",
+        "provider": "Raccoon SEO Studio",
+        "estimateOnly": true,
+        "description": {
+          "uk": "Повноцінний багатосторінковий сайт",
+          "pl": "Rozbudowana witryna wielostronicowa",
+          "en": "Full multi-page website"
+        }
+      },
+      {
+        "id": "multilingual-website",
+        "category": "web-development",
+        "name": {
+          "uk": "Мультимовний сайт",
+          "pl": "Strona wielojęzyczna",
+          "en": "Multilingual website"
+        },
+        "pricing": {
+          "UAH": {
+            "amount": 50000,
+            "type": "starting-price"
+          },
+          "PLN": {
+            "amount": 5900,
+            "type": "starting-price"
+          },
+          "EUR": {
+            "amount": 1500,
+            "type": "starting-price"
+          }
+        },
+        "billing": "one-time",
+        "provider": "Raccoon SEO Studio",
+        "estimateOnly": true,
+        "description": {
+          "uk": "Розробка для декількох ринків",
+          "pl": "Projekt dla kilku rynków",
+          "en": "Website for multiple markets"
+        }
+      },
+      {
+        "id": "product-catalog",
+        "category": "web-development",
+        "name": {
+          "uk": "Сайт-каталог продукції",
+          "pl": "Katalog produktów online",
+          "en": "Product catalog website"
+        },
+        "pricing": {
+          "UAH": {
+            "amount": 60000,
+            "type": "starting-price"
+          },
+          "PLN": {
+            "amount": 6900,
+            "type": "starting-price"
+          },
+          "EUR": {
+            "amount": 1750,
+            "type": "starting-price"
+          }
+        },
+        "billing": "one-time",
+        "provider": "Raccoon SEO Studio",
+        "estimateOnly": true,
+        "description": {
+          "uk": "Каталог продукції та послуг",
+          "pl": "Katalog produktów i usług",
+          "en": "Product and service catalog"
+        }
+      },
+      {
+        "id": "website-redesign",
+        "category": "web-development",
+        "name": {
+          "uk": "Редизайн сайту",
+          "pl": "Redesign strony",
+          "en": "Website redesign"
+        },
+        "pricing": {
+          "UAH": {
+            "amount": 15000,
+            "type": "starting-price"
+          },
+          "PLN": {
+            "amount": 1800,
+            "type": "starting-price"
+          },
+          "EUR": {
+            "amount": 450,
+            "type": "starting-price"
+          }
+        },
+        "billing": "one-time",
+        "provider": "Raccoon SEO Studio",
+        "estimateOnly": true,
+        "description": {
+          "uk": "Оновлення дизайну існуючого сайту",
+          "pl": "Odświeżenie projektu istniejącej strony",
+          "en": "Visual update for an existing website"
+        }
+      },
+      {
+        "id": "additional-landing-page",
+        "category": "web-development",
+        "name": {
+          "uk": "Додаткова посадкова сторінка",
+          "pl": "Dodatkowa strona docelowa",
+          "en": "Additional landing page"
+        },
+        "pricing": {
+          "UAH": {
+            "amount": 4000,
+            "type": "starting-price"
+          },
+          "PLN": {
+            "amount": 450,
+            "type": "starting-price"
+          },
+          "EUR": {
+            "amount": 115,
+            "type": "starting-price"
+          }
+        },
+        "billing": "one-time",
+        "provider": "Raccoon SEO Studio",
+        "estimateOnly": true,
+        "description": {
+          "uk": "Нова сторінка для окремої пропозиції",
+          "pl": "Nowa strona dla konkretnej oferty",
+          "en": "A new page for a specific offer"
+        }
+      },
+      {
+        "id": "additional-language",
+        "category": "web-development",
+        "name": {
+          "uk": "Додаткова мовна версія",
+          "pl": "Dodatkowa wersja językowa",
+          "en": "Additional language version"
+        },
+        "pricing": {
+          "UAH": {
+            "amount": 6000,
+            "type": "starting-price"
+          },
+          "PLN": {
+            "amount": 750,
+            "type": "starting-price"
+          },
+          "EUR": {
+            "amount": 190,
+            "type": "starting-price"
+          }
+        },
+        "billing": "one-time",
+        "provider": "Raccoon SEO Studio",
+        "estimateOnly": true,
+        "description": {
+          "uk": "Локалізація сайту ще однією мовою",
+          "pl": "Lokalizacja witryny w kolejnym języku",
+          "en": "Website localization into another language"
+        }
+      },
+      {
+        "id": "interactive-calculator",
+        "category": "web-development",
+        "name": {
+          "uk": "Інтерактивний калькулятор",
+          "pl": "Kalkulator interaktywny",
+          "en": "Interactive calculator"
+        },
+        "pricing": {
+          "UAH": {
+            "amount": 5000,
+            "type": "starting-price"
+          },
+          "PLN": {
+            "amount": 600,
+            "type": "starting-price"
+          },
+          "EUR": {
+            "amount": 150,
+            "type": "starting-price"
+          }
+        },
+        "billing": "one-time",
+        "provider": "Raccoon SEO Studio",
+        "estimateOnly": true,
+        "description": {
+          "uk": "Розрахунки за введеними даними",
+          "pl": "Obliczenia na podstawie wprowadzanych danych",
+          "en": "Calculations based on user input"
+        }
+      },
+      {
+        "id": "express-seo-audit",
+        "category": "technical-seo",
+        "name": {
+          "uk": "Експрес SEO-аудит",
+          "pl": "Szybki audyt SEO",
+          "en": "Express SEO audit"
+        },
+        "pricing": {
+          "UAH": {
+            "amount": 1500,
+            "type": "starting-price"
+          },
+          "PLN": {
+            "amount": 200,
+            "type": "starting-price"
+          },
+          "EUR": {
+            "amount": 50,
+            "type": "starting-price"
+          }
+        },
+        "billing": "one-time",
+        "provider": "Raccoon SEO Studio",
+        "estimateOnly": true,
+        "description": {
+          "uk": "Огляд основних проблем сайту",
+          "pl": "Przegląd głównych problemów witryny",
+          "en": "Review of the website’s main issues"
+        }
+      },
+      {
+        "id": "technical-seo-audit",
+        "category": "technical-seo",
+        "name": {
+          "uk": "Повний технічний SEO-аудит",
+          "pl": "Pełny audyt techniczny SEO",
+          "en": "Comprehensive technical SEO audit"
+        },
+        "pricing": {
+          "UAH": {
+            "amount": 6000,
+            "type": "starting-price"
+          },
+          "PLN": {
+            "amount": 750,
+            "type": "starting-price"
+          },
+          "EUR": {
+            "amount": 190,
+            "type": "starting-price"
+          }
+        },
+        "billing": "one-time",
+        "provider": "Raccoon SEO Studio",
+        "estimateOnly": true,
+        "description": {
+          "uk": "Детальна перевірка технічного стану сайту",
+          "pl": "Szczegółowa ocena stanu technicznego witryny",
+          "en": "Detailed review of the website’s technical health"
+        }
+      },
+      {
+        "id": "technical-seo-optimization",
+        "category": "technical-seo",
+        "name": {
+          "uk": "Технічна SEO-оптимізація",
+          "pl": "Techniczna optymalizacja SEO",
+          "en": "Technical SEO optimization"
+        },
+        "pricing": {
+          "UAH": {
+            "amount": 10000,
+            "type": "starting-price"
+          },
+          "PLN": {
+            "amount": 1200,
+            "type": "starting-price"
+          },
+          "EUR": {
+            "amount": 300,
+            "type": "starting-price"
+          }
+        },
+        "billing": "one-time",
+        "provider": "Raccoon SEO Studio",
+        "estimateOnly": true,
+        "description": {
+          "uk": "Виправлення технічних проблем SEO",
+          "pl": "Usuwanie technicznych problemów SEO",
+          "en": "Fixes for technical SEO issues"
+        }
+      },
+      {
+        "id": "geo-ai-audit",
+        "category": "technical-seo",
+        "name": {
+          "uk": "Аудит GEO та AI-видимості",
+          "pl": "Audyt GEO i widoczności AI",
+          "en": "GEO and AI visibility audit"
+        },
+        "pricing": {
+          "UAH": {
+            "amount": 5000,
+            "type": "starting-price"
+          },
+          "PLN": {
+            "amount": 600,
+            "type": "starting-price"
+          },
+          "EUR": {
+            "amount": 150,
+            "type": "starting-price"
+          }
+        },
+        "billing": "one-time",
+        "provider": "Raccoon SEO Studio",
+        "estimateOnly": true,
+        "description": {
+          "uk": "Оцінка видимості в генеративних системах",
+          "pl": "Ocena widoczności w systemach generatywnych",
+          "en": "Generative search visibility review"
+        }
+      },
+      {
+        "id": "geo-aeo-optimization",
+        "category": "technical-seo",
+        "name": {
+          "uk": "Підготовка сайту GEO + AEO",
+          "pl": "Optymalizacja GEO + AEO",
+          "en": "GEO and AEO optimization"
+        },
+        "pricing": {
+          "UAH": {
+            "amount": 12000,
+            "type": "starting-price"
+          },
+          "PLN": {
+            "amount": 1500,
+            "type": "starting-price"
+          },
+          "EUR": {
+            "amount": 375,
+            "type": "starting-price"
+          }
+        },
+        "billing": "one-time",
+        "provider": "Raccoon SEO Studio",
+        "estimateOnly": true,
+        "description": {
+          "uk": "Підготовка структури й контенту до генеративного пошуку",
+          "pl": "Przygotowanie struktury i treści do wyszukiwania generatywnego",
+          "en": "Structure and content preparation for generative search"
+        }
+      },
+      {
+        "id": "keyword-research",
+        "category": "technical-seo",
+        "name": {
+          "uk": "Збір семантичного ядра",
+          "pl": "Analiza słów kluczowych",
+          "en": "Keyword research"
+        },
+        "pricing": {
+          "UAH": {
+            "amount": 4000,
+            "type": "starting-price"
+          },
+          "PLN": {
+            "amount": 500,
+            "type": "starting-price"
+          },
+          "EUR": {
+            "amount": 125,
+            "type": "starting-price"
+          }
+        },
+        "billing": "one-time",
+        "provider": "Raccoon SEO Studio",
+        "estimateOnly": true,
+        "description": {
+          "uk": "Підбір і групування пошукових запитів",
+          "pl": "Dobór i grupowanie zapytań",
+          "en": "Search query selection and grouping"
+        }
+      },
+      {
+        "id": "competitor-analysis",
+        "category": "technical-seo",
+        "name": {
+          "uk": "Аналіз конкурентів",
+          "pl": "Analiza konkurencji",
+          "en": "Competitor analysis"
+        },
+        "pricing": {
+          "UAH": {
+            "amount": 4000,
+            "type": "starting-price"
+          },
+          "PLN": {
+            "amount": 500,
+            "type": "starting-price"
+          },
+          "EUR": {
+            "amount": 125,
+            "type": "starting-price"
+          }
+        },
+        "billing": "one-time",
+        "provider": "Raccoon SEO Studio",
+        "estimateOnly": true,
+        "description": {
+          "uk": "Огляд пошукової видимості конкурентів",
+          "pl": "Przegląd widoczności konkurentów",
+          "en": "Review of competitors’ search visibility"
+        }
+      },
+      {
+        "id": "local-seo",
+        "category": "technical-seo",
+        "name": {
+          "uk": "Локальне SEO",
+          "pl": "Lokalne SEO",
+          "en": "Local SEO"
+        },
+        "pricing": {
+          "UAH": {
+            "amount": 9000,
+            "type": "starting-price"
+          },
+          "PLN": {
+            "amount": 1000,
+            "type": "starting-price"
+          },
+          "EUR": {
+            "amount": 250,
+            "type": "starting-price"
+          }
+        },
+        "billing": "monthly",
+        "provider": "Raccoon SEO Studio",
+        "estimateOnly": true,
+        "description": {
+          "uk": "Видимість бізнесу в локальному пошуку",
+          "pl": "Widoczność firmy w wyszukiwaniu lokalnym",
+          "en": "Local business search visibility"
+        }
+      },
+      {
+        "id": "comprehensive-seo",
+        "category": "technical-seo",
+        "name": {
+          "uk": "Комплексне SEO",
+          "pl": "Kompleksowe SEO",
+          "en": "Comprehensive SEO"
+        },
+        "pricing": {
+          "UAH": {
+            "amount": 18000,
+            "type": "starting-price"
+          },
+          "PLN": {
+            "amount": 2000,
+            "type": "starting-price"
+          },
+          "EUR": {
+            "amount": 500,
+            "type": "starting-price"
+          }
+        },
+        "billing": "monthly",
+        "provider": "Raccoon SEO Studio",
+        "estimateOnly": true,
+        "description": {
+          "uk": "Технічні роботи та розвиток пошукової видимості",
+          "pl": "Prace techniczne i rozwój widoczności w wyszukiwarkach",
+          "en": "Technical work and organic search visibility"
+        }
+      },
+      {
+        "id": "seo-geo-aeo",
+        "category": "technical-seo",
+        "name": {
+          "uk": "SEO + GEO + AEO",
+          "pl": "SEO + GEO + AEO",
+          "en": "SEO + GEO + AEO"
+        },
+        "pricing": {
+          "UAH": {
+            "amount": 25000,
+            "type": "starting-price"
+          },
+          "PLN": {
+            "amount": 2900,
+            "type": "starting-price"
+          },
+          "EUR": {
+            "amount": 750,
+            "type": "starting-price"
+          }
+        },
+        "billing": "monthly",
+        "provider": "Raccoon SEO Studio",
+        "estimateOnly": true,
+        "description": {
+          "uk": "Пошукова видимість і підготовка до AI-пошуку",
+          "pl": "Widoczność organiczna i przygotowanie do wyszukiwania AI",
+          "en": "Organic visibility and AI search preparation"
+        }
+      },
+      {
+        "id": "google-business-profile",
+        "category": "technical-seo",
+        "name": {
+          "uk": "Оптимізація Google Business Profile",
+          "pl": "Optymalizacja Profilu Firmy w Google",
+          "en": "Google Business Profile optimization"
+        },
+        "pricing": {
+          "UAH": {
+            "amount": 3000,
+            "type": "starting-price"
+          },
+          "PLN": {
+            "amount": 350,
+            "type": "starting-price"
+          },
+          "EUR": {
+            "amount": 90,
+            "type": "starting-price"
+          }
+        },
+        "billing": "one-time",
+        "provider": "Raccoon SEO Studio",
+        "estimateOnly": true,
+        "description": {
+          "uk": "Оновлення профілю компанії в Google",
+          "pl": "Aktualizacja profilu firmy w Google",
+          "en": "Google business profile updates"
+        }
+      },
+      {
+        "id": "seo-migration",
+        "category": "technical-seo",
+        "name": {
+          "uk": "SEO-супровід міграції сайту",
+          "pl": "Wsparcie SEO podczas migracji",
+          "en": "Website migration SEO support"
+        },
+        "pricing": {
+          "UAH": {
+            "amount": 8000,
+            "type": "starting-price"
+          },
+          "PLN": {
+            "amount": 1000,
+            "type": "starting-price"
+          },
+          "EUR": {
+            "amount": 250,
+            "type": "starting-price"
+          }
+        },
+        "billing": "one-time",
+        "provider": "Raccoon SEO Studio",
+        "estimateOnly": true,
+        "description": {
+          "uk": "SEO-підготовка до зміни сайту або адрес",
+          "pl": "Przygotowanie SEO do zmiany strony lub adresów",
+          "en": "SEO preparation for site or URL changes"
+        }
+      },
+      {
+        "id": "seo-article",
+        "category": "content-blog",
+        "name": {
+          "uk": "SEO-стаття",
+          "pl": "Artykuł SEO",
+          "en": "SEO article"
+        },
+        "pricing": {
+          "UAH": {
+            "amount": 800,
+            "type": "starting-price"
+          },
+          "PLN": {
+            "amount": 100,
+            "type": "starting-price"
+          },
+          "EUR": {
+            "amount": 25,
+            "type": "starting-price"
+          }
+        },
+        "billing": "one-time",
+        "provider": "Raccoon SEO Studio",
+        "estimateOnly": true,
+        "description": {
+          "uk": "Матеріал для тематичних пошукових запитів",
+          "pl": "Tekst dopasowany do zapytań tematycznych",
+          "en": "Article for relevant search queries"
+        }
+      },
+      {
+        "id": "expert-article",
+        "category": "content-blog",
+        "name": {
+          "uk": "Експертна SEO/GEO/AEO стаття",
+          "pl": "Artykuł ekspercki SEO/GEO/AEO",
+          "en": "Expert SEO/GEO/AEO article"
+        },
+        "pricing": {
+          "UAH": {
+            "amount": 1500,
+            "type": "starting-price"
+          },
+          "PLN": {
+            "amount": 180,
+            "type": "starting-price"
+          },
+          "EUR": {
+            "amount": 45,
+            "type": "starting-price"
+          }
+        },
+        "billing": "one-time",
+        "provider": "Raccoon SEO Studio",
+        "estimateOnly": true,
+        "description": {
+          "uk": "Експертний матеріал із прямими відповідями",
+          "pl": "Artykuł ekspercki z bezpośrednimi odpowiedziami",
+          "en": "Expert article with direct answers"
+        }
+      },
+      {
+        "id": "commercial-copy",
+        "category": "content-blog",
+        "name": {
+          "uk": "Комерційний текст",
+          "pl": "Tekst sprzedażowy",
+          "en": "Commercial copy"
+        },
+        "pricing": {
+          "UAH": {
+            "amount": 1800,
+            "type": "starting-price"
+          },
+          "PLN": {
+            "amount": 220,
+            "type": "starting-price"
+          },
+          "EUR": {
+            "amount": 55,
+            "type": "starting-price"
+          }
+        },
+        "billing": "one-time",
+        "provider": "Raccoon SEO Studio",
+        "estimateOnly": true,
+        "description": {
+          "uk": "Текст для сторінки послуги або пропозиції",
+          "pl": "Tekst na stronę usługi lub oferty",
+          "en": "Copy for a service or offer page"
+        }
+      },
+      {
+        "id": "seo-localization",
+        "category": "content-blog",
+        "name": {
+          "uk": "Переклад та SEO-адаптація",
+          "pl": "Tłumaczenie i adaptacja SEO",
+          "en": "Translation and SEO localization"
+        },
+        "pricing": {
+          "UAH": {
+            "amount": 600,
+            "type": "starting-price"
+          },
+          "PLN": {
+            "amount": 80,
+            "type": "starting-price"
+          },
+          "EUR": {
+            "amount": 20,
+            "type": "starting-price"
+          }
+        },
+        "billing": "one-time",
+        "provider": "Raccoon SEO Studio",
+        "estimateOnly": true,
+        "description": {
+          "uk": "Адаптація матеріалу до іншої мови та пошуку",
+          "pl": "Dostosowanie tekstu do innego języka i wyszukiwarek",
+          "en": "Language and search adaptation"
+        }
+      },
+      {
+        "id": "content-plan",
+        "category": "content-blog",
+        "name": {
+          "uk": "Контент-план на місяць",
+          "pl": "Miesięczny plan treści",
+          "en": "Monthly content plan"
+        },
+        "pricing": {
+          "UAH": {
+            "amount": 2500,
+            "type": "starting-price"
+          },
+          "PLN": {
+            "amount": 300,
+            "type": "starting-price"
+          },
+          "EUR": {
+            "amount": 75,
+            "type": "starting-price"
+          }
+        },
+        "billing": "one-time",
+        "provider": "Raccoon SEO Studio",
+        "estimateOnly": true,
+        "description": {
+          "uk": "Разова підготовка тем на один місяць",
+          "pl": "Jednorazowy dobór tematów na miesiąc",
+          "en": "One-off topic planning for one month"
+        }
+      },
+      {
+        "id": "article-publishing",
+        "category": "content-blog",
+        "name": {
+          "uk": "Публікація готової статті",
+          "pl": "Publikacja gotowego artykułu",
+          "en": "Article publishing"
+        },
+        "pricing": {
+          "UAH": {
+            "amount": 300,
+            "type": "starting-price"
+          },
+          "PLN": {
+            "amount": 40,
+            "type": "starting-price"
+          },
+          "EUR": {
+            "amount": 10,
+            "type": "starting-price"
+          }
+        },
+        "billing": "one-time",
+        "provider": "Raccoon SEO Studio",
+        "estimateOnly": true,
+        "description": {
+          "uk": "Розміщення готового матеріалу на сайті",
+          "pl": "Publikacja gotowego materiału w witrynie",
+          "en": "Publishing a supplied article on the site"
+        }
+      },
+      {
+        "id": "blog-4",
+        "category": "content-blog",
+        "name": {
+          "uk": "Ведення блогу: 4 статті",
+          "pl": "Prowadzenie bloga: 4 artykuły",
+          "en": "Blog management: 4 articles"
+        },
+        "pricing": {
+          "UAH": {
+            "amount": 6000,
+            "type": "starting-price"
+          },
+          "PLN": {
+            "amount": 750,
+            "type": "starting-price"
+          },
+          "EUR": {
+            "amount": 190,
+            "type": "starting-price"
+          }
+        },
+        "billing": "monthly",
+        "provider": "Raccoon SEO Studio",
+        "estimateOnly": true,
+        "description": {
+          "uk": "Щомісячна підготовка та публікація 4 статей",
+          "pl": "Comiesięczne przygotowanie i publikacja 4 artykułów",
+          "en": "Preparation and publishing of 4 articles per month"
+        }
+      },
+      {
+        "id": "blog-8",
+        "category": "content-blog",
+        "name": {
+          "uk": "Ведення блогу: 8 статей",
+          "pl": "Prowadzenie bloga: 8 artykułów",
+          "en": "Blog management: 8 articles"
+        },
+        "pricing": {
+          "UAH": {
+            "amount": 11000,
+            "type": "starting-price"
+          },
+          "PLN": {
+            "amount": 1350,
+            "type": "starting-price"
+          },
+          "EUR": {
+            "amount": 340,
+            "type": "starting-price"
+          }
+        },
+        "billing": "monthly",
+        "provider": "Raccoon SEO Studio",
+        "estimateOnly": true,
+        "description": {
+          "uk": "Щомісячна підготовка та публікація 8 статей",
+          "pl": "Comiesięczne przygotowanie i publikacja 8 artykułów",
+          "en": "Preparation and publishing of 8 articles per month"
+        }
+      },
+      {
+        "id": "blog-12",
+        "category": "content-blog",
+        "name": {
+          "uk": "Ведення блогу: 12 статей",
+          "pl": "Prowadzenie bloga: 12 artykułów",
+          "en": "Blog management: 12 articles"
+        },
+        "pricing": {
+          "UAH": {
+            "amount": 15000,
+            "type": "starting-price"
+          },
+          "PLN": {
+            "amount": 1900,
+            "type": "starting-price"
+          },
+          "EUR": {
+            "amount": 475,
+            "type": "starting-price"
+          }
+        },
+        "billing": "monthly",
+        "provider": "Raccoon SEO Studio",
+        "estimateOnly": true,
+        "description": {
+          "uk": "Щомісячна підготовка та публікація 12 статей",
+          "pl": "Comiesięczne przygotowanie i publikacja 12 artykułów",
+          "en": "Preparation and publishing of 12 articles per month"
+        }
+      },
+      {
+        "id": "basic-n8n",
+        "category": "ai-automation",
+        "name": {
+          "uk": "Проста автоматизація n8n",
+          "pl": "Prosta automatyzacja n8n",
+          "en": "Basic n8n automation"
+        },
+        "pricing": {
+          "UAH": {
+            "amount": 4000,
+            "type": "starting-price"
+          },
+          "PLN": {
+            "amount": 500,
+            "type": "starting-price"
+          },
+          "EUR": {
+            "amount": 125,
+            "type": "starting-price"
+          }
+        },
+        "billing": "one-time",
+        "provider": "Raccoon SEO Studio",
+        "estimateOnly": true,
+        "description": {
+          "uk": "Один сценарій із кількома сервісами",
+          "pl": "Jeden scenariusz łączący kilka usług",
+          "en": "One workflow connecting a few services"
+        }
+      },
+      {
+        "id": "intermediate-automation",
+        "category": "ai-automation",
+        "name": {
+          "uk": "Автоматизація середньої складності",
+          "pl": "Automatyzacja średniej złożoności",
+          "en": "Intermediate automation"
+        },
+        "pricing": {
+          "UAH": {
+            "amount": 12000,
+            "type": "starting-price"
+          },
+          "PLN": {
+            "amount": 1500,
+            "type": "starting-price"
+          },
+          "EUR": {
+            "amount": 375,
+            "type": "starting-price"
+          }
+        },
+        "billing": "one-time",
+        "provider": "Raccoon SEO Studio",
+        "estimateOnly": true,
+        "description": {
+          "uk": "Кілька інтеграцій та умовна логіка",
+          "pl": "Kilka integracji i logika warunkowa",
+          "en": "Multiple integrations and conditional logic"
+        }
+      },
+      {
+        "id": "form-telegram",
+        "category": "ai-automation",
+        "name": {
+          "uk": "Інтеграція форми з Telegram",
+          "pl": "Integracja formularza z Telegramem",
+          "en": "Form to Telegram integration"
+        },
+        "pricing": {
+          "UAH": {
+            "amount": 3000,
+            "type": "starting-price"
+          },
+          "PLN": {
+            "amount": 350,
+            "type": "starting-price"
+          },
+          "EUR": {
+            "amount": 90,
+            "type": "starting-price"
+          }
+        },
+        "billing": "one-time",
+        "provider": "Raccoon SEO Studio",
+        "estimateOnly": true,
+        "description": {
+          "uk": "Сповіщення в Telegram про заявки",
+          "pl": "Powiadomienia o zgłoszeniach w Telegramie",
+          "en": "Telegram notifications for new inquiries"
+        }
+      },
+      {
+        "id": "website-crm",
+        "category": "ai-automation",
+        "name": {
+          "uk": "Інтеграція сайту з CRM",
+          "pl": "Integracja strony z CRM",
+          "en": "Website CRM integration"
+        },
+        "pricing": {
+          "UAH": {
+            "amount": 6000,
+            "type": "starting-price"
+          },
+          "PLN": {
+            "amount": 750,
+            "type": "starting-price"
+          },
+          "EUR": {
+            "amount": 190,
+            "type": "starting-price"
+          }
+        },
+        "billing": "one-time",
+        "provider": "Raccoon SEO Studio",
+        "estimateOnly": true,
+        "description": {
+          "uk": "Передавання заявок із сайту в CRM",
+          "pl": "Przekazywanie zgłoszeń ze strony do CRM",
+          "en": "Website inquiry forwarding to a CRM"
+        }
+      },
+      {
+        "id": "google-sheets",
+        "category": "ai-automation",
+        "name": {
+          "uk": "Автоматизація Google Sheets",
+          "pl": "Automatyzacja Google Sheets",
+          "en": "Google Sheets automation"
+        },
+        "pricing": {
+          "UAH": {
+            "amount": 4000,
+            "type": "starting-price"
+          },
+          "PLN": {
+            "amount": 500,
+            "type": "starting-price"
+          },
+          "EUR": {
+            "amount": 125,
+            "type": "starting-price"
+          }
+        },
+        "billing": "one-time",
+        "provider": "Raccoon SEO Studio",
+        "estimateOnly": true,
+        "description": {
+          "uk": "Автоматичне перенесення даних у таблиці",
+          "pl": "Automatyczne przekazywanie danych do arkuszy",
+          "en": "Automated data transfer to spreadsheets"
+        }
+      },
+      {
+        "id": "ai-email-assistant",
+        "category": "ai-automation",
+        "name": {
+          "uk": "AI-асистент для електронної пошти",
+          "pl": "Asystent AI do poczty e-mail",
+          "en": "AI email assistant"
+        },
+        "pricing": {
+          "UAH": {
+            "amount": 10000,
+            "type": "starting-price"
+          },
+          "PLN": {
+            "amount": 1200,
+            "type": "starting-price"
+          },
+          "EUR": {
+            "amount": 300,
+            "type": "starting-price"
+          }
+        },
+        "billing": "one-time",
+        "provider": "Raccoon SEO Studio",
+        "estimateOnly": true,
+        "description": {
+          "uk": "Обробка листів і підготовка відповідей",
+          "pl": "Obsługa wiadomości i przygotowywanie odpowiedzi",
+          "en": "Email processing and reply preparation"
+        }
+      },
+      {
+        "id": "website-ai-assistant",
+        "category": "ai-automation",
+        "name": {
+          "uk": "AI-консультант для сайту",
+          "pl": "Asystent AI na stronę",
+          "en": "Website AI assistant"
+        },
+        "pricing": {
+          "UAH": {
+            "amount": 15000,
+            "type": "starting-price"
+          },
+          "PLN": {
+            "amount": 1800,
+            "type": "starting-price"
+          },
+          "EUR": {
+            "amount": 450,
+            "type": "starting-price"
+          }
+        },
+        "billing": "one-time",
+        "provider": "Raccoon SEO Studio",
+        "estimateOnly": true,
+        "description": {
+          "uk": "Відповіді на запитання відвідувачів сайту",
+          "pl": "Odpowiedzi na pytania odwiedzających stronę",
+          "en": "Answers to website visitors’ questions"
+        }
+      },
+      {
+        "id": "ai-knowledge-agent",
+        "category": "ai-automation",
+        "name": {
+          "uk": "AI-агент із базою знань",
+          "pl": "Agent AI z bazą wiedzy",
+          "en": "AI agent with a knowledge base"
+        },
+        "pricing": {
+          "UAH": {
+            "amount": 25000,
+            "type": "starting-price"
+          },
+          "PLN": {
+            "amount": 2900,
+            "type": "starting-price"
+          },
+          "EUR": {
+            "amount": 750,
+            "type": "starting-price"
+          }
+        },
+        "billing": "one-time",
+        "provider": "Raccoon SEO Studio",
+        "estimateOnly": true,
+        "description": {
+          "uk": "Аналіз звернень на основі бази знань",
+          "pl": "Analiza zgłoszeń na podstawie bazy wiedzy",
+          "en": "Request analysis using a knowledge base"
+        }
+      },
+      {
+        "id": "reporting-automation",
+        "category": "ai-automation",
+        "name": {
+          "uk": "Автоматизація звітності",
+          "pl": "Automatyzacja raportowania",
+          "en": "Reporting automation"
+        },
+        "pricing": {
+          "UAH": {
+            "amount": 8000,
+            "type": "starting-price"
+          },
+          "PLN": {
+            "amount": 1000,
+            "type": "starting-price"
+          },
+          "EUR": {
+            "amount": 250,
+            "type": "starting-price"
+          }
+        },
+        "billing": "one-time",
+        "provider": "Raccoon SEO Studio",
+        "estimateOnly": true,
+        "description": {
+          "uk": "Автоматичне збирання даних для звітів",
+          "pl": "Automatyczne zbieranie danych do raportów",
+          "en": "Automated collection of reporting data"
+        }
+      },
+      {
+        "id": "content-automation",
+        "category": "ai-automation",
+        "name": {
+          "uk": "Автоматизація контент-процесів",
+          "pl": "Automatyzacja procesów contentowych",
+          "en": "Content workflow automation"
+        },
+        "pricing": {
+          "UAH": {
+            "amount": 12000,
+            "type": "starting-price"
+          },
+          "PLN": {
+            "amount": 1500,
+            "type": "starting-price"
+          },
+          "EUR": {
+            "amount": 375,
+            "type": "starting-price"
+          }
+        },
+        "billing": "one-time",
+        "provider": "Raccoon SEO Studio",
+        "estimateOnly": true,
+        "description": {
+          "uk": "Автоматизація повторюваних завдань із контентом",
+          "pl": "Automatyzacja powtarzalnych zadań związanych z treścią",
+          "en": "Automation of recurring content tasks"
+        }
+      },
+      {
+        "id": "n8n-vps",
+        "category": "ai-automation",
+        "name": {
+          "uk": "Встановлення n8n на VPS",
+          "pl": "Instalacja n8n na VPS",
+          "en": "n8n installation on VPS"
+        },
+        "pricing": {
+          "UAH": {
+            "amount": 5000,
+            "type": "starting-price"
+          },
+          "PLN": {
+            "amount": 600,
+            "type": "starting-price"
+          },
+          "EUR": {
+            "amount": 150,
+            "type": "starting-price"
+          }
+        },
+        "billing": "one-time",
+        "provider": "Raccoon SEO Studio",
+        "estimateOnly": true,
+        "description": {
+          "uk": "Розгортання n8n на віртуальному сервері",
+          "pl": "Wdrożenie n8n na serwerze wirtualnym",
+          "en": "Deployment of n8n on a virtual server"
+        }
+      },
+      {
+        "id": "automation-maintenance",
+        "category": "ai-automation",
+        "name": {
+          "uk": "Супровід автоматизацій",
+          "pl": "Utrzymanie automatyzacji",
+          "en": "Automation maintenance"
+        },
+        "pricing": {
+          "UAH": {
+            "amount": 3000,
+            "type": "starting-price"
+          },
+          "PLN": {
+            "amount": 350,
+            "type": "starting-price"
+          },
+          "EUR": {
+            "amount": 90,
+            "type": "starting-price"
+          }
+        },
+        "billing": "monthly",
+        "provider": "Raccoon SEO Studio",
+        "estimateOnly": true,
+        "description": {
+          "uk": "Підтримка існуючих автоматизацій",
+          "pl": "Utrzymanie istniejących automatyzacji",
+          "en": "Support for existing workflows"
+        }
+      },
+      {
+        "id": "performance-audit",
+        "category": "performance-support",
+        "name": {
+          "uk": "Аудит продуктивності",
+          "pl": "Audyt wydajności",
+          "en": "Performance audit"
+        },
+        "pricing": {
+          "UAH": {
+            "amount": 2500,
+            "type": "starting-price"
+          },
+          "PLN": {
+            "amount": 300,
+            "type": "starting-price"
+          },
+          "EUR": {
+            "amount": 75,
+            "type": "starting-price"
+          }
+        },
+        "billing": "one-time",
+        "provider": "Raccoon SEO Studio",
+        "estimateOnly": true,
+        "description": {
+          "uk": "Перевірка швидкості та вузьких місць",
+          "pl": "Sprawdzenie szybkości i wąskich gardeł",
+          "en": "Speed review and bottleneck identification"
+        }
+      },
+      {
+        "id": "core-web-vitals",
+        "category": "performance-support",
+        "name": {
+          "uk": "Оптимізація Core Web Vitals",
+          "pl": "Optymalizacja Core Web Vitals",
+          "en": "Core Web Vitals optimization"
+        },
+        "pricing": {
+          "UAH": {
+            "amount": 6000,
+            "type": "starting-price"
+          },
+          "PLN": {
+            "amount": 750,
+            "type": "starting-price"
+          },
+          "EUR": {
+            "amount": 190,
+            "type": "starting-price"
+          }
+        },
+        "billing": "one-time",
+        "provider": "Raccoon SEO Studio",
+        "estimateOnly": true,
+        "description": {
+          "uk": "Робота з показниками завантаження та взаємодії",
+          "pl": "Praca nad wskaźnikami ładowania i interakcji",
+          "en": "Work on loading and interaction metrics"
+        }
+      },
+      {
+        "id": "bug-fixes",
+        "category": "performance-support",
+        "name": {
+          "uk": "Виправлення технічних помилок",
+          "pl": "Usuwanie błędów technicznych",
+          "en": "Technical bug fixes"
+        },
+        "pricing": {
+          "UAH": {
+            "amount": 2000,
+            "type": "starting-price"
+          },
+          "PLN": {
+            "amount": 250,
+            "type": "starting-price"
+          },
+          "EUR": {
+            "amount": 65,
+            "type": "starting-price"
+          }
+        },
+        "billing": "one-time",
+        "provider": "Raccoon SEO Studio",
+        "estimateOnly": true,
+        "description": {
+          "uk": "Усунення збоїв у роботі сайту",
+          "pl": "Usuwanie usterek w działaniu witryny",
+          "en": "Fixes for website malfunctions"
+        }
+      },
+      {
+        "id": "mobile-optimization",
+        "category": "performance-support",
+        "name": {
+          "uk": "Оптимізація мобільної версії",
+          "pl": "Optymalizacja wersji mobilnej",
+          "en": "Mobile website optimization"
+        },
+        "pricing": {
+          "UAH": {
+            "amount": 4000,
+            "type": "starting-price"
+          },
+          "PLN": {
+            "amount": 500,
+            "type": "starting-price"
+          },
+          "EUR": {
+            "amount": 125,
+            "type": "starting-price"
+          }
+        },
+        "billing": "one-time",
+        "provider": "Raccoon SEO Studio",
+        "estimateOnly": true,
+        "description": {
+          "uk": "Покращення роботи сайту на смартфонах",
+          "pl": "Usprawnienie działania strony na smartfonach",
+          "en": "Website improvements for mobile devices"
+        }
+      },
+      {
+        "id": "ga4-configuration",
+        "category": "performance-support",
+        "name": {
+          "uk": "Налаштування GA4",
+          "pl": "Konfiguracja GA4",
+          "en": "GA4 configuration"
+        },
+        "pricing": {
+          "UAH": {
+            "amount": 2500,
+            "type": "starting-price"
+          },
+          "PLN": {
+            "amount": 300,
+            "type": "starting-price"
+          },
+          "EUR": {
+            "amount": 75,
+            "type": "starting-price"
+          }
+        },
+        "billing": "one-time",
+        "provider": "Raccoon SEO Studio",
+        "estimateOnly": true,
+        "description": {
+          "uk": "Підключення Google Analytics 4",
+          "pl": "Podłączenie Google Analytics 4",
+          "en": "Google Analytics 4 setup"
+        }
+      },
+      {
+        "id": "ga4-gtm-conversions",
+        "category": "performance-support",
+        "name": {
+          "uk": "GA4 + GTM + конверсії",
+          "pl": "GA4 + GTM + śledzenie konwersji",
+          "en": "GA4 + GTM + conversion tracking"
+        },
+        "pricing": {
+          "UAH": {
+            "amount": 6000,
+            "type": "starting-price"
+          },
+          "PLN": {
+            "amount": 750,
+            "type": "starting-price"
+          },
+          "EUR": {
+            "amount": 190,
+            "type": "starting-price"
+          }
+        },
+        "billing": "one-time",
+        "provider": "Raccoon SEO Studio",
+        "estimateOnly": true,
+        "description": {
+          "uk": "Налаштування тегів і відстеження конверсій",
+          "pl": "Konfiguracja tagów i pomiaru konwersji",
+          "en": "Tag and conversion tracking setup"
+        }
+      },
+      {
+        "id": "search-console",
+        "category": "performance-support",
+        "name": {
+          "uk": "Налаштування Search Console",
+          "pl": "Konfiguracja Search Console",
+          "en": "Search Console setup"
+        },
+        "pricing": {
+          "UAH": {
+            "amount": 1500,
+            "type": "starting-price"
+          },
+          "PLN": {
+            "amount": 180,
+            "type": "starting-price"
+          },
+          "EUR": {
+            "amount": 45,
+            "type": "starting-price"
+          }
+        },
+        "billing": "one-time",
+        "provider": "Raccoon SEO Studio",
+        "estimateOnly": true,
+        "description": {
+          "uk": "Підключення сайту до Google Search Console",
+          "pl": "Połączenie witryny z Google Search Console",
+          "en": "Connecting the website to Google Search Console"
+        }
+      },
+      {
+        "id": "website-migration",
+        "category": "performance-support",
+        "name": {
+          "uk": "Перенесення сайту",
+          "pl": "Migracja strony",
+          "en": "Website migration"
+        },
+        "pricing": {
+          "UAH": {
+            "amount": 4000,
+            "type": "starting-price"
+          },
+          "PLN": {
+            "amount": 500,
+            "type": "starting-price"
+          },
+          "EUR": {
+            "amount": 125,
+            "type": "starting-price"
+          }
+        },
+        "billing": "one-time",
+        "provider": "Raccoon SEO Studio",
+        "estimateOnly": true,
+        "description": {
+          "uk": "Перенесення сайту в нове середовище",
+          "pl": "Przeniesienie witryny do nowego środowiska",
+          "en": "Moving the website to a new environment"
+        }
+      },
+      {
+        "id": "basic-maintenance",
+        "category": "performance-support",
+        "name": {
+          "uk": "Базова технічна підтримка",
+          "pl": "Podstawowa opieka techniczna",
+          "en": "Basic website maintenance"
+        },
+        "pricing": {
+          "UAH": {
+            "amount": 2500,
+            "type": "starting-price"
+          },
+          "PLN": {
+            "amount": 299,
+            "type": "starting-price"
+          },
+          "EUR": {
+            "amount": 75,
+            "type": "starting-price"
+          }
+        },
+        "billing": "monthly",
+        "provider": "Raccoon SEO Studio",
+        "estimateOnly": true,
+        "description": {
+          "uk": "Базовий щомісячний догляд за сайтом",
+          "pl": "Podstawowa comiesięczna opieka nad witryną",
+          "en": "Basic monthly website care"
+        }
+      },
+      {
+        "id": "extended-maintenance",
+        "category": "performance-support",
+        "name": {
+          "uk": "Розширена підтримка",
+          "pl": "Rozszerzona opieka techniczna",
+          "en": "Extended website maintenance"
+        },
+        "pricing": {
+          "UAH": {
+            "amount": 6000,
+            "type": "starting-price"
+          },
+          "PLN": {
+            "amount": 750,
+            "type": "starting-price"
+          },
+          "EUR": {
+            "amount": 190,
+            "type": "starting-price"
+          }
+        },
+        "billing": "monthly",
+        "provider": "Raccoon SEO Studio",
+        "estimateOnly": true,
+        "description": {
+          "uk": "Щомісячний супровід із розширеним обсягом робіт",
+          "pl": "Comiesięczna opieka o szerszym zakresie",
+          "en": "Monthly support with a broader scope"
+        }
+      },
+      {
+        "id": "developer-hour",
+        "category": "performance-support",
+        "name": {
+          "uk": "Година роботи розробника",
+          "pl": "Godzina pracy programisty",
+          "en": "Developer hourly rate"
+        },
+        "pricing": {
+          "UAH": {
+            "amount": 1000,
+            "type": "starting-price"
+          },
+          "PLN": {
+            "amount": 120,
+            "type": "starting-price"
+          },
+          "EUR": {
+            "amount": 30,
+            "type": "starting-price"
+          }
+        },
+        "billing": "hourly",
+        "provider": "Raccoon SEO Studio",
+        "estimateOnly": true,
+        "description": {
+          "uk": "Технічні роботи за погодинною ставкою",
+          "pl": "Prace techniczne według stawki godzinowej",
+          "en": "Technical work billed by the hour"
+        }
+      },
+      {
+        "id": "specialist-consultation",
+        "category": "performance-support",
+        "name": {
+          "uk": "Консультація спеціаліста",
+          "pl": "Konsultacja specjalisty",
+          "en": "Specialist consultation"
+        },
+        "pricing": {
+          "UAH": {
+            "amount": 1500,
+            "type": "starting-price"
+          },
+          "PLN": {
+            "amount": 150,
+            "type": "starting-price"
+          },
+          "EUR": {
+            "amount": 40,
+            "type": "starting-price"
+          }
+        },
+        "billing": "one-time",
+        "provider": "Raccoon SEO Studio",
+        "estimateOnly": true,
+        "description": {
+          "uk": "Розбір завдання та можливих рішень",
+          "pl": "Omówienie zadania i możliwych rozwiązań",
+          "en": "Review of the task and possible solutions"
+        }
+      }
+    ],
+    "packages": [
+      {
+        "id": "business-start",
+        "category": "packages",
+        "name": {
+          "uk": "Business Start",
+          "pl": "Business Start",
+          "en": "Business Start"
+        },
+        "pricing": {
+          "UAH": {
+            "amount": 9000,
+            "type": "starting-price"
+          },
+          "PLN": {
+            "amount": 990,
+            "type": "starting-price"
+          },
+          "EUR": {
+            "amount": 250,
+            "type": "starting-price"
+          }
+        },
+        "billing": "monthly",
+        "provider": "Raccoon SEO Studio",
+        "estimateOnly": true,
+        "features": {
+          "uk": [
+            "Базове SEO.",
+            "Контроль індексації.",
+            "2 статті на місяць.",
+            "Базова технічна підтримка.",
+            "Щомісячний звіт."
+          ],
+          "pl": [
+            "Podstawowe SEO.",
+            "Monitorowanie indeksowania.",
+            "2 artykuły miesięcznie.",
+            "Podstawowa opieka techniczna.",
+            "Raport miesięczny."
+          ],
+          "en": [
+            "Basic SEO.",
+            "Indexing monitoring.",
+            "2 articles per month.",
+            "Basic technical support.",
+            "Monthly report."
+          ]
+        }
+      },
+      {
+        "id": "business-growth",
+        "category": "packages",
+        "name": {
+          "uk": "Business Growth",
+          "pl": "Business Growth",
+          "en": "Business Growth"
+        },
+        "pricing": {
+          "UAH": {
+            "amount": 22000,
+            "type": "starting-price"
+          },
+          "PLN": {
+            "amount": 2490,
+            "type": "starting-price"
+          },
+          "EUR": {
+            "amount": 625,
+            "type": "starting-price"
+          }
+        },
+        "billing": "monthly",
+        "provider": "Raccoon SEO Studio",
+        "estimateOnly": true,
+        "features": {
+          "uk": [
+            "Комплексне SEO.",
+            "GEO та AEO.",
+            "4 статті на місяць.",
+            "Технічна підтримка.",
+            "Аналітика сайту.",
+            "Рекомендації щодо розвитку."
+          ],
+          "pl": [
+            "Kompleksowe SEO.",
+            "GEO i AEO.",
+            "4 artykuły miesięcznie.",
+            "Opieka techniczna.",
+            "Analityka strony.",
+            "Rekomendacje rozwoju."
+          ],
+          "en": [
+            "Comprehensive SEO.",
+            "GEO and AEO.",
+            "4 articles per month.",
+            "Technical support.",
+            "Website analytics.",
+            "Growth recommendations."
+          ]
+        }
+      },
+      {
+        "id": "digital-partner",
+        "category": "packages",
+        "name": {
+          "uk": "Digital Partner",
+          "pl": "Digital Partner",
+          "en": "Digital Partner"
+        },
+        "pricing": {
+          "UAH": {
+            "amount": 40000,
+            "type": "starting-price"
+          },
+          "PLN": {
+            "amount": 4490,
+            "type": "starting-price"
+          },
+          "EUR": {
+            "amount": 1125,
+            "type": "starting-price"
+          }
+        },
+        "billing": "monthly",
+        "provider": "Raccoon SEO Studio",
+        "estimateOnly": true,
+        "features": {
+          "uk": [
+            "Комплексний цифровий супровід.",
+            "SEO, GEO та AEO.",
+            "8 статей на місяць.",
+            "Розвиток структури сайту.",
+            "Технічна підтримка.",
+            "Супровід автоматизацій.",
+            "Аналітика та звітність."
+          ],
+          "pl": [
+            "Kompleksowa obsługa cyfrowa.",
+            "SEO, GEO i AEO.",
+            "8 artykułów miesięcznie.",
+            "Rozwój struktury strony.",
+            "Opieka techniczna.",
+            "Utrzymanie automatyzacji.",
+            "Analityka i raportowanie."
+          ],
+          "en": [
+            "Comprehensive digital support.",
+            "SEO, GEO and AEO.",
+            "8 articles per month.",
+            "Website structure development.",
+            "Technical support.",
+            "Automation maintenance.",
+            "Analytics and reporting."
+          ]
+        }
+      }
     ]
   }
 }

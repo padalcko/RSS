@@ -241,6 +241,11 @@
   Link: <https://raccoon-studio.com.ua/en/portfolio/>; rel="canonical"
   X-Robots-Tag: noindex
 
+/en/services/index.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://raccoon-studio.com.ua/en/services/>; rel="canonical"
+  X-Robots-Tag: noindex
+
 /pl/index.md
   Content-Type: text/markdown; charset=utf-8
   Link: <https://raccoon-studio.com.ua/pl/>; rel="canonical"
@@ -356,9 +361,19 @@
   Link: <https://raccoon-studio.com.ua/pl/portfolio/>; rel="canonical"
   X-Robots-Tag: noindex
 
+/pl/uslugi/index.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://raccoon-studio.com.ua/pl/uslugi/>; rel="canonical"
+  X-Robots-Tag: noindex
+
 /portfolio/index.md
   Content-Type: text/markdown; charset=utf-8
   Link: <https://raccoon-studio.com.ua/portfolio/>; rel="canonical"
+  X-Robots-Tag: noindex
+
+/services/index.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://raccoon-studio.com.ua/services/>; rel="canonical"
   X-Robots-Tag: noindex
 
 /llms.txt

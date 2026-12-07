@@ -38,6 +38,8 @@ We build AI agents and automations using n8n and APIs. We integrate Telegram, Go
 
 We develop websites after launch, create new pages, maintain blogs and catalogues, and improve performance, SEO and automation.
 
+[All services and pricing](https://raccoon-studio.com.ua/en/services/)
+
 ## Raccoon SEO Studio Team
 
 We combine SEO, frontend development, content and automation to create solutions that work together as one system.

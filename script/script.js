@@ -258,8 +258,9 @@
     });
   }
 
+  const studioHeader = qs(".studio-v5 .header, .header--studio");
   window.addEventListener("resize", () => {
-    if (window.innerWidth > (document.body.classList.contains("studio-v5") ? 1100 : 900)) {
+    if (window.innerWidth > (studioHeader ? 1100 : 900)) {
       closeMobileMenu();
     }
   });
@@ -623,6 +624,7 @@
       const submitButton = qs('button[type="submit"]', form);
 
       const payload = collectLeadData(form);
+      form.dispatchEvent(new CustomEvent("lead:prepare", { detail: payload }));
 
       /* REQUIRED */
 
@@ -666,6 +668,17 @@
         await sendToWebhook(payload);
 
         setFormStatus(form, texts.success, "success");
+
+        if (payload.source === "services-page") {
+          form.dispatchEvent(new CustomEvent("lead:sent", { detail: {
+            currency: payload.currency,
+            market: payload.market,
+            serviceCount: payload.selectedServices.length,
+            oneTimeTotal: payload.oneTimeTotal,
+            monthlyTotal: payload.monthlyTotal,
+            packageId: payload.selectedPackage?.id,
+          } }));
+        }
 
         form.reset();
 

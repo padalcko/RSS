@@ -38,6 +38,8 @@ Tworzymy agentów AI i automatyzacje oparte na n8n oraz API. Integrujemy Telegra
 
 Rozwijamy strony po uruchomieniu, tworzymy nowe podstrony, uzupełniamy blogi i katalogi oraz poprawiamy wydajność, SEO i automatyzacje.
 
+[Wszystkie usługi i ceny](https://raccoon-studio.com.ua/pl/uslugi/)
+
 ## Zespół Raccoon SEO Studio
 
 Łączymy SEO, frontend, content i automatyzację, aby tworzyć rozwiązania, które działają jako jeden system.

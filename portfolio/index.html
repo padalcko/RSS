@@ -98,7 +98,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <!-- CSS -->
   <link
     rel="stylesheet"
-    href="/styles/style.css"
+    href="/styles/style.css?v=ac461d1ea2fd"
   />
   <link rel="manifest" href="/site.webmanifest" />
   <meta name="theme-color" content="#4D5AE5" />
@@ -265,8 +265,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
        HEADER
   ========================== -->
 
-  <header class="header">
-
+  <header class="header header--studio">
     <div class="container header-container">
 
         <a
@@ -277,7 +276,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           RACCOON<span class="logo-dark">STUDIO</span>
         </a>
 
-
       <div class="header-right">
 
       <nav
@@ -286,68 +284,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       >
 
 
-        <ul class="nav-list" id="site-navigation">
-
-          <li>
-            <a
-              href="/#studio"
-              class="nav-link"
-            >
-              Про нас
-            </a>
-          </li>
-
-          <li>
-            <a
-              href="/#portfolio"
-              class="nav-link"
-            >
-              Послуги
-            </a>
-          </li>
-
-          <li>
-            <a
-              href="/portfolio/"
-              class="nav-link active"
-            >
-              Кейси
-            </a>
-          </li>
-
-          <li>
-            <a
-              href="/#stack"
-              class="nav-link"
-            >
-              Стек
-            </a>
-          </li>
-
-          <li>
-            <a
-              href="/#automation"
-              class="nav-link"
-            >
-              Автоматизації
-            </a>
-          </li>
-
-          <li>
-            <a
-              href="/#contacts"
-              class="nav-link"
-            >
-              Контакти
-            </a>
-          </li>
-
-        <li><a class="nav-link" href="/blog/">Блог</a></li></ul>
+        <ul class="nav-list" id="site-navigation"><li><a class="nav-link" href="/">Головна</a></li><li><a class="nav-link" href="/services/">Послуги</a></li><li><a class="nav-link active" href="/portfolio/" aria-current="page">Портфоліо</a></li><li><a class="nav-link" href="/#team">Команда</a></li><li><a class="nav-link" href="/#contacts">Контакти</a></li><li><a class="nav-link" href="/blog/">Блог</a></li><li><button type="button" class="nav-cta js-open-modal">Обговорити проєкт</button></li></ul>
 
       </nav>
 
         <div class="language-switch"><button type="button" class="language-toggle" aria-expanded="false" aria-controls="language-options" aria-label="Мова сайту: Українська"><span aria-hidden="true">🇺🇦</span><span>UA</span><span class="language-chevron" aria-hidden="true">⌄</span></button><div class="language-options" id="language-options" hidden><a href="/portfolio/" class="language-link" lang="uk" hreflang="uk" aria-current="page"><span aria-hidden="true">🇺🇦</span><span>Українська</span><span class="language-check" aria-hidden="true">✓</span></a><a href="/pl/portfolio/" class="language-link" lang="pl" hreflang="pl"><span aria-hidden="true">🇵🇱</span><span>Polski</span><span class="language-check" aria-hidden="true"></span></a><a href="/en/portfolio/" class="language-link" lang="en" hreflang="en"><span aria-hidden="true">🇬🇧</span><span>English</span><span class="language-check" aria-hidden="true"></span></a></div></div>
-
 
         <button
           class="burger"
@@ -364,30 +305,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </div>
 
 
-      <ul class="contacts-list">
-
-        <li>
-          <a
-            href="mailto:seoraccoonstudio@gmail.com"
-            class="contact-link"
-          >
-            seoraccoonstudio@gmail.com
-          </a>
-        </li>
-
-        <li>
-          <a
-            href="tel:+48793121665"
-            class="contact-link"
-          >
-            +48 793-121-665
-          </a>
-        </li>
-
-      </ul>
-
     </div>
-
   </header>
 
 
@@ -587,7 +505,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <nav class="footer-links" aria-labelledby="footer-navigation-title">
         <p class="footer-subtitle" id="footer-navigation-title">Навігація</p>
         <a href="/">Головна</a>
-        <a href="/#services">Послуги</a>
+        <a href="/services/">Послуги</a>
         <a href="/portfolio/">Портфоліо</a>
         <a href="/#team">Команда</a>
         <a href="/blog/">Блог</a>
@@ -619,6 +537,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
     <div class="footer-bottom">
       Created by Raccoon Studio © 2026
+      <span class="footer-signature" aria-hidden="true">
+        <img src="/images/brand/raccoon-dhvaja.webp" alt="" width="780" height="230" loading="lazy" decoding="async" style="width:min(100%,260px);height:auto;margin-inline:auto">
+      </span>
     </div>
 
   </footer>
@@ -750,7 +671,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 
   <!-- JS -->
-  <script src="/script/script.js"></script>
+  <script src="/script/script.js?v=fb8a18ed5f82"></script>
 
 </body>
 </html>
