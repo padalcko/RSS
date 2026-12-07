@@ -12,25 +12,31 @@ Projektujemy i rozwijamy rozwiązania cyfrowe dla firm we Wrocławiu, w całej P
 
 [Nasze realizacje](https://raccoon-studio.com.ua/pl/#work)
 
+## Wspieramy tych, którzy wspierają Ukrainę
+
+Jesteście wolontariuszami, wspieracie ukraińską armię, organizujecie zbiórki lub pomagacie Ukrainie? Bezpłatnie stworzymy dla Was stronę internetową, zapewnimy jej obsługę techniczną oraz pozycjonowanie.
+
+[Napiszcie do nas na Telegramie](https://t.me/+48793121665)
+
 ## Usługi tworzenia stron, SEO i automatyzacji
 
 Raccoon SEO Studio tworzy strony internetowe i rozwiązania cyfrowe dla małych i średnich firm we Wrocławiu, w Polsce, Ukrainie oraz innych krajach Europy. Łączymy tworzenie stron, pozycjonowanie, przygotowywanie eksperckich treści i automatyzację procesów biznesowych. Realizujemy nowe projekty oraz rozwijamy istniejące serwisy internetowe.
 
 ### Tworzenie stron internetowych
 
-Tworzymy responsywne strony internetowe: od stron firmowych i landing page po wielojęzyczne platformy, katalogi produktów i serwisy edukacyjne. Już na etapie projektowania dbamy o techniczne SEO, wydajność oraz możliwość dalszej rozbudowy.
+Tworzymy responsywne strony firmowe, landing page, wielojęzyczne platformy i katalogi. Dbamy o SEO, wydajność oraz możliwość dalszej rozbudowy.
 
 ### SEO techniczne, GEO i AEO
 
-Optymalizujemy strony internetowe pod kątem wyszukiwarek oraz systemów wyszukiwania wykorzystujących sztuczną inteligencję. Pracujemy nad indeksacją, semantyką, lokalnym SEO, danymi strukturalnymi, linkowaniem wewnętrznym i eksperckimi treściami. Przygotowujemy serwisy do wyszukiwania Google, AI Overviews, AI Mode oraz innych systemów AI, bez gwarantowania pozycji lub cytowania.
+Optymalizujemy strony pod kątem Google i wyszukiwarek AI. Pracujemy nad indeksacją, semantyką, lokalnym SEO, danymi strukturalnymi i eksperckimi treściami.
 
 ### Agenci AI i automatyzacja
 
-Tworzymy agentów AI i automatyzacje z wykorzystaniem n8n, API oraz modeli językowych. Integrujemy strony internetowe z Telegramem, Google Sheets, pocztą elektroniczną i innymi narzędziami biznesowymi. Automatyzujemy zbieranie zgłoszeń, przekazywanie danych, powiadomienia, raportowanie i powtarzalne zadania.
+Tworzymy agentów AI i automatyzacje oparte na n8n oraz API. Integrujemy Telegram, Google Sheets i inne narzędzia do automatyzacji zgłoszeń i procesów.
 
 ### Opieka i rozwój stron internetowych
 
-Zapewniamy opiekę nad stronami po ich uruchomieniu. Rozwijamy funkcjonalności, tworzymy nowe podstrony, uzupełniamy blogi i katalogi, poprawiamy wydajność, SEO oraz automatyzacje. Koszt miesięcznej obsługi zależy od skali projektu i zakresu prac.
+Rozwijamy strony po uruchomieniu, tworzymy nowe podstrony, uzupełniamy blogi i katalogi oraz poprawiamy wydajność, SEO i automatyzacje.
 
 ## Zespół Raccoon SEO Studio
 

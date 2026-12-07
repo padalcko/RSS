@@ -12,25 +12,31 @@ We build and develop digital solutions for businesses in Poland and across Europ
 
 [Our work](https://raccoon-studio.com.ua/en/#work)
 
+## Supporting Those Who Support Ukraine
+
+Are you volunteers supporting the Ukrainian army, organising fundraisers or helping Ukraine? We will build your website and provide ongoing technical support and SEO services free of charge.
+
+[Contact us on Telegram](https://t.me/+48793121665)
+
 ## Web Development, SEO and Automation Services
 
 Raccoon SEO Studio develops websites and digital solutions for small and medium-sized businesses in Wrocław, Poland, Ukraine and other European countries. We combine web development, search engine optimisation, expert content creation and business process automation. We work on new projects and the ongoing development of existing websites.
 
 ### Professional Web Development
 
-We develop responsive websites, from corporate websites and landing pages to multilingual platforms, product catalogues and educational projects. Technical SEO, performance and future scalability are built into the website from the development stage.
+We build responsive business websites, landing pages, multilingual platforms and catalogues, with technical SEO, performance and scalability in mind.
 
 ### Technical SEO, GEO and AEO
 
-We optimise websites for search engines and AI-powered search systems. Our work covers indexing, semantic structure, local SEO, structured data, internal linking and expert content. We prepare websites for Google Search, AI Overviews, AI Mode and other AI systems without guaranteeing rankings or citations.
+We optimise websites for Google and AI-powered search systems, focusing on indexing, semantics, local SEO, structured data and expert content.
 
 ### AI Agents and Automation
 
-We build AI agents and automations using n8n, APIs and language models. We integrate websites with Telegram, Google Sheets, email and other business tools. We automate lead collection, data transfers, notifications, reporting and repetitive operations.
+We build AI agents and automations using n8n and APIs. We integrate Telegram, Google Sheets and other tools to automate enquiries and business processes.
 
 ### Website Maintenance and Development
 
-We provide ongoing website support after launch, including new functionality, additional pages, blog and catalogue content, performance improvements, SEO and automation. Monthly maintenance costs depend on project complexity and the scope of work.
+We develop websites after launch, create new pages, maintain blogs and catalogues, and improve performance, SEO and automation.
 
 ## Raccoon SEO Studio Team
 

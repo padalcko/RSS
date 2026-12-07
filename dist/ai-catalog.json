@@ -10,73 +10,73 @@
   "services": [
     {
       "name": "Розробка сайтів під ключ",
-      "description": "Розробляємо адаптивні сайти під ключ: від корпоративних сайтів і посадкових сторінок до багатомовних платформ, каталогів товарів та освітніх проєктів. Закладаємо технічну SEO-архітектуру, швидкодію та можливість подальшого розвитку вже на етапі створення сайту.",
+      "description": "Створюємо адаптивні корпоративні сайти, посадкові сторінки, багатомовні платформи та каталоги. Закладаємо SEO, швидкодію та можливість подальшого розвитку.",
       "language": "uk",
       "url": "https://raccoon-studio.com.ua/#web-development"
     },
     {
       "name": "Технічне SEO, GEO та AEO",
-      "description": "Оптимізуємо сайти для пошукових систем і пошукових сервісів на основі штучного інтелекту. Працюємо з індексацією, семантикою, локальним SEO, структурованими даними, внутрішньою перелінковкою та експертним контентом. Готуємо сайти до пошуку Google, AI Overviews, AI Mode та інших AI-систем без обіцянок гарантованих позицій або цитування.",
+      "description": "Оптимізуємо сайти для Google та пошукових AI-систем. Працюємо з індексацією, семантикою, локальним SEO, структурованими даними й експертним контентом.",
       "language": "uk",
       "url": "https://raccoon-studio.com.ua/#technical-seo"
     },
     {
       "name": "AI-агенти та автоматизація",
-      "description": "Створюємо AI-агентів та автоматизації на базі n8n, API й мовних моделей. Інтегруємо сайти з Telegram, Google Sheets, електронною поштою та іншими бізнес-інструментами. Автоматизуємо збір заявок, передавання даних, сповіщення, звітність і повторювані операції.",
+      "description": "Створюємо AI-агентів та автоматизації на базі n8n і API. Інтегруємо Telegram, Google Sheets та інші бізнес-інструменти для автоматизації заявок і процесів.",
       "language": "uk",
       "url": "https://raccoon-studio.com.ua/#ai-automation"
     },
     {
       "name": "Супровід та розвиток сайтів",
-      "description": "Супроводжуємо сайти після запуску: розширюємо функціональність, створюємо нові сторінки, наповнюємо блоги та каталоги, покращуємо швидкодію, SEO й автоматизації. Вартість щомісячного супроводу залежить від масштабу проєкту та обсягу робіт.",
+      "description": "Розвиваємо сайти після запуску: створюємо нові сторінки, наповнюємо блоги й каталоги, покращуємо швидкодію, SEO та автоматизації.",
       "language": "uk",
       "url": "https://raccoon-studio.com.ua/#website-support"
     },
     {
       "name": "Professional Web Development",
-      "description": "We develop responsive websites, from corporate websites and landing pages to multilingual platforms, product catalogues and educational projects. Technical SEO, performance and future scalability are built into the website from the development stage.",
+      "description": "We build responsive business websites, landing pages, multilingual platforms and catalogues, with technical SEO, performance and scalability in mind.",
       "language": "en",
       "url": "https://raccoon-studio.com.ua/en/#web-development"
     },
     {
       "name": "Technical SEO, GEO and AEO",
-      "description": "We optimise websites for search engines and AI-powered search systems. Our work covers indexing, semantic structure, local SEO, structured data, internal linking and expert content. We prepare websites for Google Search, AI Overviews, AI Mode and other AI systems without guaranteeing rankings or citations.",
+      "description": "We optimise websites for Google and AI-powered search systems, focusing on indexing, semantics, local SEO, structured data and expert content.",
       "language": "en",
       "url": "https://raccoon-studio.com.ua/en/#technical-seo"
     },
     {
       "name": "AI Agents and Automation",
-      "description": "We build AI agents and automations using n8n, APIs and language models. We integrate websites with Telegram, Google Sheets, email and other business tools. We automate lead collection, data transfers, notifications, reporting and repetitive operations.",
+      "description": "We build AI agents and automations using n8n and APIs. We integrate Telegram, Google Sheets and other tools to automate enquiries and business processes.",
       "language": "en",
       "url": "https://raccoon-studio.com.ua/en/#ai-automation"
     },
     {
       "name": "Website Maintenance and Development",
-      "description": "We provide ongoing website support after launch, including new functionality, additional pages, blog and catalogue content, performance improvements, SEO and automation. Monthly maintenance costs depend on project complexity and the scope of work.",
+      "description": "We develop websites after launch, create new pages, maintain blogs and catalogues, and improve performance, SEO and automation.",
       "language": "en",
       "url": "https://raccoon-studio.com.ua/en/#website-support"
     },
     {
       "name": "Tworzenie stron internetowych",
-      "description": "Tworzymy responsywne strony internetowe: od stron firmowych i landing page po wielojęzyczne platformy, katalogi produktów i serwisy edukacyjne. Już na etapie projektowania dbamy o techniczne SEO, wydajność oraz możliwość dalszej rozbudowy.",
+      "description": "Tworzymy responsywne strony firmowe, landing page, wielojęzyczne platformy i katalogi. Dbamy o SEO, wydajność oraz możliwość dalszej rozbudowy.",
       "language": "pl",
       "url": "https://raccoon-studio.com.ua/pl/#web-development"
     },
     {
       "name": "SEO techniczne, GEO i AEO",
-      "description": "Optymalizujemy strony internetowe pod kątem wyszukiwarek oraz systemów wyszukiwania wykorzystujących sztuczną inteligencję. Pracujemy nad indeksacją, semantyką, lokalnym SEO, danymi strukturalnymi, linkowaniem wewnętrznym i eksperckimi treściami. Przygotowujemy serwisy do wyszukiwania Google, AI Overviews, AI Mode oraz innych systemów AI, bez gwarantowania pozycji lub cytowania.",
+      "description": "Optymalizujemy strony pod kątem Google i wyszukiwarek AI. Pracujemy nad indeksacją, semantyką, lokalnym SEO, danymi strukturalnymi i eksperckimi treściami.",
       "language": "pl",
       "url": "https://raccoon-studio.com.ua/pl/#technical-seo"
     },
     {
       "name": "Agenci AI i automatyzacja",
-      "description": "Tworzymy agentów AI i automatyzacje z wykorzystaniem n8n, API oraz modeli językowych. Integrujemy strony internetowe z Telegramem, Google Sheets, pocztą elektroniczną i innymi narzędziami biznesowymi. Automatyzujemy zbieranie zgłoszeń, przekazywanie danych, powiadomienia, raportowanie i powtarzalne zadania.",
+      "description": "Tworzymy agentów AI i automatyzacje oparte na n8n oraz API. Integrujemy Telegram, Google Sheets i inne narzędzia do automatyzacji zgłoszeń i procesów.",
       "language": "pl",
       "url": "https://raccoon-studio.com.ua/pl/#ai-automation"
     },
     {
       "name": "Opieka i rozwój stron internetowych",
-      "description": "Zapewniamy opiekę nad stronami po ich uruchomieniu. Rozwijamy funkcjonalności, tworzymy nowe podstrony, uzupełniamy blogi i katalogi, poprawiamy wydajność, SEO oraz automatyzacje. Koszt miesięcznej obsługi zależy od skali projektu i zakresu prac.",
+      "description": "Rozwijamy strony po uruchomieniu, tworzymy nowe podstrony, uzupełniamy blogi i katalogi oraz poprawiamy wydajność, SEO i automatyzacje.",
       "language": "pl",
       "url": "https://raccoon-studio.com.ua/pl/#website-support"
     }
@@ -1101,6 +1101,19 @@
       "language": "uk",
       "url": "https://raccoon-studio.com.ua/",
       "markdown": "https://raccoon-studio.com.ua/index.md",
+      "socialInitiative": {
+        "name": "Підтримуємо тих, хто підтримує Україну",
+        "description": "Ви волонтери, допомагаєте українській армії, організовуєте збори або підтримуєте Україну? Безкоштовно розробимо для вас сайт, забезпечимо його технічний супровід та пошукове просування.",
+        "url": "https://raccoon-studio.com.ua/#ukraine-volunteer-support",
+        "audience": "Українські волонтерські ініціативи",
+        "services": [
+          "Розробка сайту",
+          "Подальший технічний супровід",
+          "Пошукове просування (SEO)"
+        ],
+        "freeOfCharge": true,
+        "contact": "https://t.me/+48793121665"
+      },
       "faq": [
         {
           "question": "Скільки коштує створення сайту в Польщі?",
@@ -1603,6 +1616,19 @@
       "language": "en",
       "url": "https://raccoon-studio.com.ua/en/",
       "markdown": "https://raccoon-studio.com.ua/en/index.md",
+      "socialInitiative": {
+        "name": "Supporting Those Who Support Ukraine",
+        "description": "Are you volunteers supporting the Ukrainian army, organising fundraisers or helping Ukraine? We will build your website and provide ongoing technical support and SEO services free of charge.",
+        "url": "https://raccoon-studio.com.ua/en/#ukraine-volunteer-support",
+        "audience": "Ukrainian volunteer initiatives",
+        "services": [
+          "Website development",
+          "Ongoing technical support",
+          "Search engine optimisation (SEO)"
+        ],
+        "freeOfCharge": true,
+        "contact": "https://t.me/+48793121665"
+      },
       "faq": [
         {
           "question": "How much does website development cost in Poland?",
@@ -2119,6 +2145,19 @@
       "language": "pl",
       "url": "https://raccoon-studio.com.ua/pl/",
       "markdown": "https://raccoon-studio.com.ua/pl/index.md",
+      "socialInitiative": {
+        "name": "Wspieramy tych, którzy wspierają Ukrainę",
+        "description": "Jesteście wolontariuszami, wspieracie ukraińską armię, organizujecie zbiórki lub pomagacie Ukrainie? Bezpłatnie stworzymy dla Was stronę internetową, zapewnimy jej obsługę techniczną oraz pozycjonowanie.",
+        "url": "https://raccoon-studio.com.ua/pl/#ukraine-volunteer-support",
+        "audience": "Ukraińskie inicjatywy wolontariackie",
+        "services": [
+          "Tworzenie stron internetowych",
+          "Stała obsługa techniczna",
+          "Pozycjonowanie (SEO)"
+        ],
+        "freeOfCharge": true,
+        "contact": "https://t.me/+48793121665"
+      },
       "faq": [
         {
           "question": "Ile kosztuje stworzenie strony internetowej w Polsce?",

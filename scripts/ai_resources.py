@@ -15,6 +15,7 @@ from urllib.parse import urljoin, urlsplit, unquote
 ROOT = Path(__file__).resolve().parents[1]
 BASE = 'https://raccoon-studio.com.ua'
 HOME_URLS = (BASE+'/', BASE+'/pl/', BASE+'/en/')
+VOLUNTEER_ANCHOR = '#ukraine-volunteer-support'
 LANGUAGES = {'uk': 'Українська', 'pl': 'Polski', 'en': 'English'}
 VOID = set('area base br col embed hr img input link meta param source track wbr'.split())
 SKIP = set('script style nav footer noscript form input select textarea button svg iframe'.split())
@@ -269,13 +270,30 @@ def outputs(pages):
     topics = '\n'.join(f'- {topic}' for topic in organization['knowsAbout'])
     pages_by_url = {p['canonical']: p for p in pages}
     localized_homes = [pages_by_url[url] for url in HOME_URLS]
+    initiatives = {}
+    for page in localized_homes:
+        anchor = page['canonical'] + VOLUNTEER_ANCHOR
+        initiative = next((node for node in page['schemas'] if node.get('@id') == anchor), None)
+        if initiative:
+            service = initiative['mainEntity']
+            initiatives[page['canonical']] = dict(
+                name=initiative['name'], description=initiative['description'], url=anchor,
+                audience=service['audience']['audienceType'], services=service['serviceType'],
+                freeOfCharge=service['offers']['price'] == 0,
+                contact=service['availableChannel']['serviceUrl'])
     section_links = '\n'.join(
         f'- {LANGUAGES[p["lang"]]} · [Services]({p["canonical"]}#services) · [Contact]({p["canonical"]}#contacts)'
         for p in localized_homes)
     llms = (f'# {organization["name"]}\n\n{organization["description"]}\n\n'
             f'Website: {BASE}/\n\nLanguages: {", ".join(LANGUAGES.values())}.\n\n'
             f'Service area: {areas}.\n\n{topics}\n\n'
-            f'## Services and contact\n\n{section_links}\n\n## Pages / Сторінки / Strony\n\n')
+            f'## Services and contact\n\n{section_links}\n\n')
+    if initiatives:
+        llms += '## Support for Ukrainian volunteers\n\n'
+        for initiative in initiatives.values():
+            llms += f'- [{initiative["name"]}]({initiative["url"]}) — {initiative["description"]}\n'
+        llms += '\n'
+    llms += '## Pages / Сторінки / Strony\n\n'
     pricing_sections = {
         p['canonical']: node
         for p in pages for node in p['main'].all('section')
@@ -307,6 +325,8 @@ def outputs(pages):
                           if key in organization}
     for p in pages:
         entry = dict(name=p['title'], description=p['meta']['description'], language=p['lang'], url=p['canonical'], markdown=p['md'])
+        if p['canonical'] in initiatives:
+            entry['socialInitiative'] = initiatives[p['canonical']]
         pricing = pricing_sections.get(p['canonical'])
         if pricing:
             entry['pricing'] = ' '.join(paragraph.text() for paragraph in pricing.all('p'))

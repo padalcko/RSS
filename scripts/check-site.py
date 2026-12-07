@@ -140,7 +140,8 @@ llms_text = (ROOT / 'llms.txt').read_text()
 llms_urls = re.findall(r'\]\((https://raccoon-studio\.com\.ua/[^)]*)\)', llms_text)
 check(len(llms_urls) == len(set(llms_urls)), 'Duplicate llms.txt page links')
 expected_md = {u + 'index.md' if u.endswith('/') else u.removesuffix('.html') + '.md' for u in locations}
-section_links = {BASE + prefix + '#' + section for prefix in ('', 'pl/', 'en/') for section in ('services', 'contacts')}
+section_links = {BASE + prefix + '#' + section for prefix in ('', 'pl/', 'en/')
+                 for section in ('services', 'contacts', 'ukraine-volunteer-support')}
 check(set(llms_urls) == set(locations) | expected_md | section_links |
       {BASE + 'llms-full.txt', BASE + 'ai-catalog.json'}, 'llms.txt canonical/Markdown/resource links mismatch')
 manifest = json.loads((ROOT / 'site.webmanifest').read_text())
