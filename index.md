@@ -122,7 +122,7 @@ Web Development · Local SEO · GEO · AEO · AI & Automation · Content Marketi
 
 Перші три місяці безкоштовно
 
-[Детальніше про проєкт →](https://raccoon-studio.com.ua/cases/velora-studio.html)
+[Детальніше про проєкт →](https://raccoon-studio.com.ua/cases/velora-studio/)
 
 ![Презентація дизайну сайту Laser Tech Service на комп'ютері та мобільному пристрої.](https://raccoon-studio.com.ua/images/cases/laser-tech-service-portfolio.webp)
 
@@ -142,7 +142,7 @@ Web Development · Technical SEO · GEO · AEO · AI & Automation · Content Mar
 
 3 000 PLN
 
-[Детальніше про проєкт →](https://raccoon-studio.com.ua/cases/laser-tech-service.html)
+[Детальніше про проєкт →](https://raccoon-studio.com.ua/cases/laser-tech-service/)
 
 ![Презентація B2B-платформи LTS Market для продажу косметологічного обладнання.](https://raccoon-studio.com.ua/images/cases/lts-market-portfolio.webp)
 
@@ -162,7 +162,7 @@ Web Development · B2B Commerce · Technical SEO · GEO · AEO · Content Market
 
 2 000 PLN
 
-[Детальніше про проєкт →](https://raccoon-studio.com.ua/cases/lts-market.html)
+[Детальніше про проєкт →](https://raccoon-studio.com.ua/cases/lts-market/)
 
 ![Презентація дизайну освітньої платформи Expres Polish на комп'ютері та смартфоні.](https://raccoon-studio.com.ua/images/cases/expres-polish-portfolio.webp)
 
@@ -182,7 +182,7 @@ Web Development · EdTech · SEO · GEO · AEO · AI & Automation · Content Mar
 
 1 500 PLN
 
-[Детальніше про проєкт →](https://raccoon-studio.com.ua/cases/expres-polish.html)
+[Детальніше про проєкт →](https://raccoon-studio.com.ua/cases/expres-polish/)
 
 ![Презентація червоно-чорного дизайну сайту автомобільного PDR-сервісу Gloss Garage.](https://raccoon-studio.com.ua/images/cases/gloss-garage-portfolio.webp)
 
@@ -204,7 +204,7 @@ Web Development · Local SEO · GEO · AEO · Content Marketing · Performance &
 
 Перші три місяці безкоштовно
 
-[Детальніше про проєкт →](https://raccoon-studio.com.ua/cases/gloss-garage.html)
+[Детальніше про проєкт →](https://raccoon-studio.com.ua/cases/gloss-garage/)
 
 ## Технології та інструменти
 
@@ -266,15 +266,15 @@ GA4, GTM, Search Console, відстеження конверсій та ана�
 
 ### Скільки коштує створення сайту в Польщі?
 
-Вартість залежить від структури, функціональності, кількості мов та необхідних інтеграцій. Наприклад, розробка сайтів [VELORA Studio](https://raccoon-studio.com.ua/cases/velora-studio.html) та [Gloss Garage](https://raccoon-studio.com.ua/cases/gloss-garage.html) коштувала по 4 000 PLN. Складніші цифрові платформи потребують більшого бюджету. Остаточну вартість визначаємо після обговорення завдання.
+Вартість залежить від структури, функціональності, кількості мов та необхідних інтеграцій. Наприклад, розробка сайтів [VELORA Studio](https://raccoon-studio.com.ua/cases/velora-studio/) та [Gloss Garage](https://raccoon-studio.com.ua/cases/gloss-garage/) коштувала по 4 000 PLN. Складніші цифрові платформи потребують більшого бюджету. Остаточну вартість визначаємо після обговорення завдання.
 
 ### Скільки коштує розробка багатомовного сайту?
 
-Ціна залежить від кількості сторінок, мовних версій, функціональності та SEO-архітектури. Прикладом комплексного багатомовного проєкту є [Laser Tech Service](https://raccoon-studio.com.ua/cases/laser-tech-service.html) із початковою вартістю 25 000 PLN. До нього входять каталог послуг, база ремонтів, технічний блог та AI-помічник.
+Ціна залежить від кількості сторінок, мовних версій, функціональності та SEO-архітектури. Прикладом комплексного багатомовного проєкту є [Laser Tech Service](https://raccoon-studio.com.ua/cases/laser-tech-service/) із початковою вартістю 25 000 PLN. До нього входять каталог послуг, база ремонтів, технічний блог та AI-помічник.
 
 ### Скільки коштує створення товарного каталогу або B2B-платформи?
 
-Початкова вартість реалізованого нами проєкту [LTS Market](https://raccoon-studio.com.ua/cases/lts-market.html) становила 20 000 PLN. Платформа містить каталоги нового та вживаного обладнання, інформацію про лізинг, експертний блог і зв'язки з сервісною екосистемою. Вартість інших проєктів визначається індивідуально.
+Початкова вартість реалізованого нами проєкту [LTS Market](https://raccoon-studio.com.ua/cases/lts-market/) становила 20 000 PLN. Платформа містить каталоги нового та вживаного обладнання, інформацію про лізинг, експертний блог і зв'язки з сервісною екосистемою. Вартість інших проєктів визначається індивідуально.
 
 ### Скільки коштує щомісячний супровід сайту?
 
@@ -282,7 +282,7 @@ GA4, GTM, Search Console, відстеження конверсій та ана�
 
 ### Чи працюєте ви з компаніями у Вроцлаві та Польщі?
 
-Так. Raccoon SEO Studio працює з бізнесом у Вроцлаві, інших містах Польщі та Європи. Серед [наших проєктів](https://raccoon-studio.com.ua/portfolio/) є [VELORA Studio](https://raccoon-studio.com.ua/cases/velora-studio.html), [Gloss Garage](https://raccoon-studio.com.ua/cases/gloss-garage.html), [Laser Tech Service](https://raccoon-studio.com.ua/cases/laser-tech-service.html), [LTS Market](https://raccoon-studio.com.ua/cases/lts-market.html) та школа польської мови [Expres Polish](https://raccoon-studio.com.ua/cases/expres-polish.html).
+Так. Raccoon SEO Studio працює з бізнесом у Вроцлаві, інших містах Польщі та Європи. Серед [наших проєктів](https://raccoon-studio.com.ua/portfolio/) є [VELORA Studio](https://raccoon-studio.com.ua/cases/velora-studio/), [Gloss Garage](https://raccoon-studio.com.ua/cases/gloss-garage/), [Laser Tech Service](https://raccoon-studio.com.ua/cases/laser-tech-service/), [LTS Market](https://raccoon-studio.com.ua/cases/lts-market/) та школа польської мови [Expres Polish](https://raccoon-studio.com.ua/cases/expres-polish/).
 
 ### Чим відрізняються SEO, GEO та AEO?
 
@@ -294,23 +294,23 @@ GA4, GTM, Search Console, відстеження конверсій та ана�
 
 ### Чи створюєте ви AI-агентів для бізнесу?
 
-Так. Розробляємо AI-агентів та автоматизації з використанням [n8n](https://raccoon-studio.com.ua/#ai-automation), API й мовних моделей. Вони можуть допомагати з обробкою інформації, комунікацією, звітністю та повторюваними бізнес-процесами. Прикладом AI-помічника є Lazar на сайті [Laser Tech Service](https://raccoon-studio.com.ua/cases/laser-tech-service.html).
+Так. Розробляємо AI-агентів та автоматизації з використанням [n8n](https://raccoon-studio.com.ua/#ai-automation), API й мовних моделей. Вони можуть допомагати з обробкою інформації, комунікацією, звітністю та повторюваними бізнес-процесами. Прикладом AI-помічника є Lazar на сайті [Laser Tech Service](https://raccoon-studio.com.ua/cases/laser-tech-service/).
 
 ### Чи можна автоматизувати збір заявок із сайту?
 
-Так. Заявки можна автоматично передавати до Telegram, Google Sheets або іншої системи обліку. Це допомагає швидше отримувати повідомлення про нових клієнтів та централізовано зберігати інформацію. Такий підхід використано у проєкті [VELORA Studio](https://raccoon-studio.com.ua/cases/velora-studio.html).
+Так. Заявки можна автоматично передавати до Telegram, Google Sheets або іншої системи обліку. Це допомагає швидше отримувати повідомлення про нових клієнтів та централізовано зберігати інформацію. Такий підхід використано у проєкті [VELORA Studio](https://raccoon-studio.com.ua/cases/velora-studio/).
 
 ### Чи можна використовувати Google Sheets як просту CRM?
 
-Так. Для невеликого бізнесу [Google Sheets](https://raccoon-studio.com.ua/cases/velora-studio.html) може бути початковою системою обліку заявок. За допомогою [автоматизацій](https://raccoon-studio.com.ua/#ai-automation) можна зберігати контактні дані, джерело заявки, дату звернення та статус опрацювання. Доступ до персональних даних повинен бути обмежений відповідно до потреб бізнесу та вимог законодавства.
+Так. Для невеликого бізнесу [Google Sheets](https://raccoon-studio.com.ua/cases/velora-studio/) може бути початковою системою обліку заявок. За допомогою [автоматизацій](https://raccoon-studio.com.ua/#ai-automation) можна зберігати контактні дані, джерело заявки, дату звернення та статус опрацювання. Доступ до персональних даних повинен бути обмежений відповідно до потреб бізнесу та вимог законодавства.
 
 ### Чи займаєтеся ви наповненням сайту після запуску?
 
-Так. Ми створюємо статті, сторінки послуг, описи реалізованих проєктів, товарні картки та інші матеріали. Прикладами постійного розвитку є [Laser Tech Service](https://raccoon-studio.com.ua/cases/laser-tech-service.html), [LTS Market](https://raccoon-studio.com.ua/cases/lts-market.html) та [Expres Polish](https://raccoon-studio.com.ua/cases/expres-polish.html).
+Так. Ми створюємо статті, сторінки послуг, описи реалізованих проєктів, товарні картки та інші матеріали. Прикладами постійного розвитку є [Laser Tech Service](https://raccoon-studio.com.ua/cases/laser-tech-service/), [LTS Market](https://raccoon-studio.com.ua/cases/lts-market/) та [Expres Polish](https://raccoon-studio.com.ua/cases/expres-polish/).
 
 ### Чи можна замовити сайт кількома мовами?
 
-Так. Розробляємо [багатомовні сайти](https://raccoon-studio.com.ua/#web-development) з окремими мовними URL, локалізованими метаданими, hreflang та структурованими даними. Серед наших багатомовних проєктів є [Laser Tech Service](https://raccoon-studio.com.ua/cases/laser-tech-service.html), [LTS Market](https://raccoon-studio.com.ua/cases/lts-market.html) та [Expres Polish](https://raccoon-studio.com.ua/cases/expres-polish.html).
+Так. Розробляємо [багатомовні сайти](https://raccoon-studio.com.ua/#web-development) з окремими мовними URL, локалізованими метаданими, hreflang та структурованими даними. Серед наших багатомовних проєктів є [Laser Tech Service](https://raccoon-studio.com.ua/cases/laser-tech-service/), [LTS Market](https://raccoon-studio.com.ua/cases/lts-market/) та [Expres Polish](https://raccoon-studio.com.ua/cases/expres-polish/).
 
 ## Обговорімо ваш проєкт
 

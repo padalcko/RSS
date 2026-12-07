@@ -180,7 +180,7 @@ for file in ['index.html', 'pl/index.html', 'en/index.html',
     page = pages[file]
     prefix = '/' + file.split('/')[0] if file.startswith(('pl/', 'en/')) else ''
     for slug in ['gloss-garage', 'expres-polish', 'laser-tech-service', 'lts-market', 'velora-studio']:
-        check(bool(page.select('a', href=f'{prefix}/cases/{slug}.html')), f'{file}: missing case {slug}')
+        check(bool(page.select('a', href=f'{prefix}/cases/{slug}/')), f'{file}: missing case {slug}')
         check(any(slug + '-portfolio.webp' in a.get('src', '') for a in page.select('img')), f'{file}: missing cover {slug}')
 print(json.dumps({'pages': len(pages), 'indexable': len(indexable), 'images': image_count, 'sitemap_urls': len(locations), 'errors': errors}, ensure_ascii=False, indent=2))
 raise SystemExit(bool(errors))

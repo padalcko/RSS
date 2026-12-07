@@ -22,7 +22,7 @@ A premium website for a Wrocław laser hair removal studio, featuring interactiv
 
 Launched, ongoing support
 
-[View case study](https://raccoon-studio.com.ua/en/cases/velora-studio.html)
+[View case study](https://raccoon-studio.com.ua/en/cases/velora-studio/)
 
 ![Laser Tech Service website design presentation on desktop and mobile devices.](https://raccoon-studio.com.ua/images/cases/laser-tech-service-portfolio.webp)
 
@@ -34,7 +34,7 @@ A multilingual service platform featuring service listings, repair case studies,
 
 Launched, ongoing support
 
-[View case study](https://raccoon-studio.com.ua/en/cases/laser-tech-service.html)
+[View case study](https://raccoon-studio.com.ua/en/cases/laser-tech-service/)
 
 ![LTS Market B2B aesthetic equipment platform design presentation.](https://raccoon-studio.com.ua/images/cases/lts-market-portfolio.webp)
 
@@ -46,7 +46,7 @@ A multilingual B2B platform for new and used aesthetic equipment, featuring prod
 
 Launched, ongoing support
 
-[View case study](https://raccoon-studio.com.ua/en/cases/lts-market.html)
+[View case study](https://raccoon-studio.com.ua/en/cases/lts-market/)
 
 ![Expres Polish education platform design presentation on desktop and smartphone.](https://raccoon-studio.com.ua/images/cases/expres-polish-portfolio.webp)
 
@@ -58,7 +58,7 @@ A digital education platform with course programmes, interactive tests, TELC B1 
 
 Launched, ongoing support
 
-[View case study](https://raccoon-studio.com.ua/en/cases/expres-polish.html)
+[View case study](https://raccoon-studio.com.ua/en/cases/expres-polish/)
 
 ![Red and black website design presentation for Gloss Garage PDR service.](https://raccoon-studio.com.ua/images/cases/gloss-garage-portfolio.webp)
 
@@ -70,7 +70,7 @@ A responsive website for a Wrocław PDR service, featuring repair case studies, 
 
 Launched, ongoing support
 
-[View case study](https://raccoon-studio.com.ua/en/cases/gloss-garage.html)
+[View case study](https://raccoon-studio.com.ua/en/cases/gloss-garage/)
 
 ## Let's Discuss Your Project
 

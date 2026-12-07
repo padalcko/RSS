@@ -122,7 +122,7 @@ PLN 500
 
 First three months free
 
-[View case study →](https://raccoon-studio.com.ua/en/cases/velora-studio.html)
+[View case study →](https://raccoon-studio.com.ua/en/cases/velora-studio/)
 
 ![Laser Tech Service website design presentation on desktop and mobile devices.](https://raccoon-studio.com.ua/images/cases/laser-tech-service-portfolio.webp)
 
@@ -142,7 +142,7 @@ Monthly support
 
 PLN 3,000
 
-[View case study →](https://raccoon-studio.com.ua/en/cases/laser-tech-service.html)
+[View case study →](https://raccoon-studio.com.ua/en/cases/laser-tech-service/)
 
 ![LTS Market B2B aesthetic equipment platform design presentation.](https://raccoon-studio.com.ua/images/cases/lts-market-portfolio.webp)
 
@@ -162,7 +162,7 @@ Monthly support
 
 PLN 2,000
 
-[View case study →](https://raccoon-studio.com.ua/en/cases/lts-market.html)
+[View case study →](https://raccoon-studio.com.ua/en/cases/lts-market/)
 
 ![Expres Polish education platform design presentation on desktop and smartphone.](https://raccoon-studio.com.ua/images/cases/expres-polish-portfolio.webp)
 
@@ -182,7 +182,7 @@ Monthly support
 
 PLN 1,500
 
-[View case study →](https://raccoon-studio.com.ua/en/cases/expres-polish.html)
+[View case study →](https://raccoon-studio.com.ua/en/cases/expres-polish/)
 
 ![Red and black website design presentation for Gloss Garage PDR service.](https://raccoon-studio.com.ua/images/cases/gloss-garage-portfolio.webp)
 
@@ -204,7 +204,7 @@ PLN 500
 
 First three months free
 
-[View case study →](https://raccoon-studio.com.ua/en/cases/gloss-garage.html)
+[View case study →](https://raccoon-studio.com.ua/en/cases/gloss-garage/)
 
 ## Technologies and Tools
 
@@ -266,15 +266,15 @@ YOUR QUESTIONS ANSWERED
 
 ### How much does website development cost in Poland?
 
-The cost depends on website structure, functionality, language versions and required integrations. For example, the [VELORA Studio](https://raccoon-studio.com.ua/en/cases/velora-studio.html) and [Gloss Garage](https://raccoon-studio.com.ua/en/cases/gloss-garage.html) websites each cost PLN 4,000. More complex digital platforms require larger budgets. Final pricing is determined after discussing the project requirements.
+The cost depends on website structure, functionality, language versions and required integrations. For example, the [VELORA Studio](https://raccoon-studio.com.ua/en/cases/velora-studio/) and [Gloss Garage](https://raccoon-studio.com.ua/en/cases/gloss-garage/) websites each cost PLN 4,000. More complex digital platforms require larger budgets. Final pricing is determined after discussing the project requirements.
 
 ### How much does a multilingual website cost?
 
-Pricing depends on the number of pages, language versions, functionality and SEO architecture. [Laser Tech Service](https://raccoon-studio.com.ua/en/cases/laser-tech-service.html) is an example of a comprehensive multilingual project with an initial cost of PLN 25,000. It includes a service catalogue, repair case studies, a technical blog and an AI assistant.
+Pricing depends on the number of pages, language versions, functionality and SEO architecture. [Laser Tech Service](https://raccoon-studio.com.ua/en/cases/laser-tech-service/) is an example of a comprehensive multilingual project with an initial cost of PLN 25,000. It includes a service catalogue, repair case studies, a technical blog and an AI assistant.
 
 ### How much does a product catalogue or B2B platform cost?
 
-The initial cost of our [LTS Market](https://raccoon-studio.com.ua/en/cases/lts-market.html) project was PLN 20,000. The platform includes new and used equipment catalogues, leasing information, an expert blog and connections to a service ecosystem. Other projects are priced individually.
+The initial cost of our [LTS Market](https://raccoon-studio.com.ua/en/cases/lts-market/) project was PLN 20,000. The platform includes new and used equipment catalogues, leasing information, an expert blog and connections to a service ecosystem. Other projects are priced individually.
 
 ### How much does monthly website maintenance cost?
 
@@ -282,7 +282,7 @@ Monthly support for our featured projects ranges from PLN 500 to PLN 3,000. [Mai
 
 ### Do you work with businesses in Wrocław and Poland?
 
-Yes. Raccoon SEO Studio works with businesses in Wrocław, other Polish cities and across Europe. [Our projects](https://raccoon-studio.com.ua/en/portfolio/) include [VELORA Studio](https://raccoon-studio.com.ua/en/cases/velora-studio.html), [Gloss Garage](https://raccoon-studio.com.ua/en/cases/gloss-garage.html), [Laser Tech Service](https://raccoon-studio.com.ua/en/cases/laser-tech-service.html), [LTS Market](https://raccoon-studio.com.ua/en/cases/lts-market.html) and the [Expres Polish](https://raccoon-studio.com.ua/en/cases/expres-polish.html) language school.
+Yes. Raccoon SEO Studio works with businesses in Wrocław, other Polish cities and across Europe. [Our projects](https://raccoon-studio.com.ua/en/portfolio/) include [VELORA Studio](https://raccoon-studio.com.ua/en/cases/velora-studio/), [Gloss Garage](https://raccoon-studio.com.ua/en/cases/gloss-garage/), [Laser Tech Service](https://raccoon-studio.com.ua/en/cases/laser-tech-service/), [LTS Market](https://raccoon-studio.com.ua/en/cases/lts-market/) and the [Expres Polish](https://raccoon-studio.com.ua/en/cases/expres-polish/) language school.
 
 ### What is the difference between SEO, GEO and AEO?
 
@@ -294,23 +294,23 @@ Yes. Websites can be made more accessible and understandable to [AI-powered sear
 
 ### Do you develop AI agents for businesses?
 
-Yes. We develop AI agents and automations using [n8n](https://raccoon-studio.com.ua/en/#ai-automation), APIs and language models. These solutions can support information processing, communication, reporting and repetitive business processes. Lazar on the [Laser Tech Service](https://raccoon-studio.com.ua/en/cases/laser-tech-service.html) website is an example of an AI assistant.
+Yes. We develop AI agents and automations using [n8n](https://raccoon-studio.com.ua/en/#ai-automation), APIs and language models. These solutions can support information processing, communication, reporting and repetitive business processes. Lazar on the [Laser Tech Service](https://raccoon-studio.com.ua/en/cases/laser-tech-service/) website is an example of an AI assistant.
 
 ### Can website lead collection be automated?
 
-Yes. Website enquiries can be automatically forwarded to Telegram, Google Sheets or another lead management system. This helps businesses receive notifications faster and keep enquiry information in one place. This approach was implemented for [VELORA Studio](https://raccoon-studio.com.ua/en/cases/velora-studio.html).
+Yes. Website enquiries can be automatically forwarded to Telegram, Google Sheets or another lead management system. This helps businesses receive notifications faster and keep enquiry information in one place. This approach was implemented for [VELORA Studio](https://raccoon-studio.com.ua/en/cases/velora-studio/).
 
 ### Can Google Sheets be used as a simple CRM?
 
-Yes. For a small business, [Google Sheets](https://raccoon-studio.com.ua/en/cases/velora-studio.html) can serve as an initial lead management system. [Automations](https://raccoon-studio.com.ua/en/#ai-automation) can record contact information, lead sources, enquiry dates and processing statuses. Access to personal data should be restricted according to business needs and applicable legislation.
+Yes. For a small business, [Google Sheets](https://raccoon-studio.com.ua/en/cases/velora-studio/) can serve as an initial lead management system. [Automations](https://raccoon-studio.com.ua/en/#ai-automation) can record contact information, lead sources, enquiry dates and processing statuses. Access to personal data should be restricted according to business needs and applicable legislation.
 
 ### Do you provide content development after a website launches?
 
-Yes. We create articles, service pages, case studies, product descriptions and other website content. [Laser Tech Service](https://raccoon-studio.com.ua/en/cases/laser-tech-service.html), [LTS Market](https://raccoon-studio.com.ua/en/cases/lts-market.html) and [Expres Polish](https://raccoon-studio.com.ua/en/cases/expres-polish.html) are examples of projects under ongoing development.
+Yes. We create articles, service pages, case studies, product descriptions and other website content. [Laser Tech Service](https://raccoon-studio.com.ua/en/cases/laser-tech-service/), [LTS Market](https://raccoon-studio.com.ua/en/cases/lts-market/) and [Expres Polish](https://raccoon-studio.com.ua/en/cases/expres-polish/) are examples of projects under ongoing development.
 
 ### Can I order a website in multiple languages?
 
-Yes. We develop [multilingual websites](https://raccoon-studio.com.ua/en/#web-development) with separate language URLs, localised metadata, hreflang and structured data. Our multilingual projects include [Laser Tech Service](https://raccoon-studio.com.ua/en/cases/laser-tech-service.html), [LTS Market](https://raccoon-studio.com.ua/en/cases/lts-market.html) and [Expres Polish](https://raccoon-studio.com.ua/en/cases/expres-polish.html).
+Yes. We develop [multilingual websites](https://raccoon-studio.com.ua/en/#web-development) with separate language URLs, localised metadata, hreflang and structured data. Our multilingual projects include [Laser Tech Service](https://raccoon-studio.com.ua/en/cases/laser-tech-service/), [LTS Market](https://raccoon-studio.com.ua/en/cases/lts-market/) and [Expres Polish](https://raccoon-studio.com.ua/en/cases/expres-polish/).
 
 ## Let's Discuss Your Project
 

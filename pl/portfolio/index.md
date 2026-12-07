@@ -22,7 +22,7 @@ Wielojęzyczna platforma serwisowa z katalogiem usług, bazą realizacji, blogie
 
 Strona działa, obsługa trwa
 
-[Zobacz realizację](https://raccoon-studio.com.ua/pl/cases/laser-tech-service.html)
+[Zobacz realizację](https://raccoon-studio.com.ua/pl/cases/laser-tech-service/)
 
 ![Prezentacja platformy B2B LTS Market do sprzedaży urządzeń kosmetologicznych.](https://raccoon-studio.com.ua/images/cases/lts-market-portfolio.webp)
 
@@ -34,7 +34,7 @@ Wielojęzyczna platforma B2B sprzedaży nowych i używanych urządzeń kosmetolo
 
 Strona działa, obsługa trwa
 
-[Zobacz realizację](https://raccoon-studio.com.ua/pl/cases/lts-market.html)
+[Zobacz realizację](https://raccoon-studio.com.ua/pl/cases/lts-market/)
 
 ![Prezentacja platformy edukacyjnej Expres Polish na komputerze i smartfonie.](https://raccoon-studio.com.ua/images/cases/expres-polish-portfolio.webp)
 
@@ -46,7 +46,7 @@ Cyfrowa platforma edukacyjna z programami nauczania, interaktywnymi testami, prz
 
 Strona działa, obsługa trwa
 
-[Zobacz realizację](https://raccoon-studio.com.ua/pl/cases/expres-polish.html)
+[Zobacz realizację](https://raccoon-studio.com.ua/pl/cases/expres-polish/)
 
 ![Prezentacja czerwono-czarnego projektu strony serwisu PDR Gloss Garage.](https://raccoon-studio.com.ua/images/cases/gloss-garage-portfolio.webp)
 
@@ -58,7 +58,7 @@ Responsywna strona serwisu PDR we Wrocławiu z katalogiem realizacji, zdjęciami
 
 Strona działa, obsługa trwa
 
-[Zobacz realizację](https://raccoon-studio.com.ua/pl/cases/gloss-garage.html)
+[Zobacz realizację](https://raccoon-studio.com.ua/pl/cases/gloss-garage/)
 
 ![Responsywna strona internetowa VELORA Studio na laptopie i smartfonie, stworzona przez Raccoon SEO Studio.](https://raccoon-studio.com.ua/images/cases/velora-studio-portfolio.webp)
 
@@ -70,7 +70,7 @@ Strona premium studia depilacji laserowej we Wrocławiu z interaktywnym cennikie
 
 Strona działa, obsługa trwa
 
-[Zobacz realizację](https://raccoon-studio.com.ua/pl/cases/velora-studio.html)
+[Zobacz realizację](https://raccoon-studio.com.ua/pl/cases/velora-studio/)
 
 ## Potrzebujesz strony, SEO lub automatyzacji dla swojej firmy?
 

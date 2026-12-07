@@ -8,6 +8,7 @@ import xml.etree.ElementTree as ET
 
 from ai_resources import BASE, ROOT, Parser, local_path
 from gtm import inject_gtm
+from site_header import render_header
 from services_data import DATA, DEFAULT_CURRENCIES, DIRECTIONS, HOME_PATHS, MARKETS, ROUTES, display_price
 
 COPY = {
@@ -236,7 +237,7 @@ def projects_section(lang, copy, homepage):
     cards = []
     sources = re.findall(r'<article class="home-case-card[^>]*>.*?</article>', homepage, re.S)
     for project in DATA['projects']:
-        path = HOME_PATHS[lang] + 'cases/' + project['id'] + '.html'
+        path = HOME_PATHS[lang] + 'cases/' + project['id'] + '/'
         source = next(card for card in sources if f'href="{path}"' in card)
         img = re.search(r'<img\b[^>]*>', source)[0]
         name = e(project['name'])
@@ -338,11 +339,7 @@ def page(lang, path):
     copy = DATA['copy'][lang]
     title, description = copy['meta']
     url = BASE + path
-    header = section(homepage, 'header')
-    header = re.sub(r'href="[^"]+"( class="language-link" lang="(uk|pl|en)")',
-                    lambda m: f'href="{ROUTES[m[2]]}"{m[1]}', header)
-    header = re.sub(r'class="nav-link" href="(?:' + re.escape(path) + r'|#services|[^"]+#services)"',
-                    f'class="nav-link active" href="{path}" aria-current="page"', header)
+    header = render_header(homepage, path, ROUTES)
     footer = section(homepage, 'footer')
     modal = homepage[homepage.index('  <div class="js-backdrop'):homepage.index('  <!-- JS -->')]
     common = '\n'.join(re.findall(r'<link\b(?=[^>]*rel="(?:stylesheet|preconnect|icon|shortcut icon|apple-touch-icon|manifest)")[^>]*>', homepage, re.S))

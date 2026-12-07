@@ -22,7 +22,7 @@ Web DevelopmentTechnical SEOGEOAEOAI & AutomationContent MarketingPerformance & 
 
 Запущено, супровід триває
 
-[Детальніше про проєкт](https://raccoon-studio.com.ua/cases/laser-tech-service.html)
+[Детальніше про проєкт](https://raccoon-studio.com.ua/cases/laser-tech-service/)
 
 ![Презентація B2B-платформи LTS Market для продажу косметологічного обладнання.](https://raccoon-studio.com.ua/images/cases/lts-market-portfolio.webp)
 
@@ -34,7 +34,7 @@ Web DevelopmentB2B CommerceTechnical SEOGEOAEOContent MarketingPerformance & Sup
 
 Запущено, супровід триває
 
-[Детальніше про проєкт](https://raccoon-studio.com.ua/cases/lts-market.html)
+[Детальніше про проєкт](https://raccoon-studio.com.ua/cases/lts-market/)
 
 ![Презентація дизайну освітньої платформи Expres Polish на комп'ютері та смартфоні.](https://raccoon-studio.com.ua/images/cases/expres-polish-portfolio.webp)
 
@@ -46,7 +46,7 @@ Web DevelopmentEdTechSEOGEOAEOAI & AutomationContent MarketingPerformance & Supp
 
 Запущено, супровід триває
 
-[Детальніше про проєкт](https://raccoon-studio.com.ua/cases/expres-polish.html)
+[Детальніше про проєкт](https://raccoon-studio.com.ua/cases/expres-polish/)
 
 ![Презентація червоно-чорного дизайну сайту автомобільного PDR-сервісу Gloss Garage.](https://raccoon-studio.com.ua/images/cases/gloss-garage-portfolio.webp)
 
@@ -58,7 +58,7 @@ Web DevelopmentLocal SEOGEOAEOContent MarketingPerformance & Support
 
 Запущено, супровід триває
 
-[Детальніше про проєкт](https://raccoon-studio.com.ua/cases/gloss-garage.html)
+[Детальніше про проєкт](https://raccoon-studio.com.ua/cases/gloss-garage/)
 
 ![Адаптивний сайт VELORA Studio на ноутбуці та смартфоні, розроблений Raccoon SEO Studio.](https://raccoon-studio.com.ua/images/cases/velora-studio-portfolio.webp)
 
@@ -70,7 +70,7 @@ Web DevelopmentLocal SEOGEOAEOAI & AutomationContent MarketingPerformance & Supp
 
 Запущено, супровід триває
 
-[Детальніше про проєкт](https://raccoon-studio.com.ua/cases/velora-studio.html)
+[Детальніше про проєкт](https://raccoon-studio.com.ua/cases/velora-studio/)
 
 ## Потрібен сайт, SEO або автоматизація для вашого бізнесу?
 

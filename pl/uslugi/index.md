@@ -292,7 +292,7 @@ Zakres prac, liczba godzin wsparcia technicznego i warunki współpracy są usta
 
 Rozwój wielojęzycznej strony serwisowej, techniczne SEO, GEO, AEO i tworzenie treści.
 
-[Szczegóły projektu](https://raccoon-studio.com.ua/pl/cases/laser-tech-service.html)
+[Szczegóły projektu](https://raccoon-studio.com.ua/pl/cases/laser-tech-service/)
 
 ![Prezentacja platformy B2B LTS Market do sprzedaży urządzeń kosmetologicznych.](https://raccoon-studio.com.ua/images/cases/lts-market-portfolio.webp)
 
@@ -300,7 +300,7 @@ Rozwój wielojęzycznej strony serwisowej, techniczne SEO, GEO, AEO i tworzenie 
 
 Tworzenie katalogu urządzeń, stron sprzedażowych i struktury wielojęzycznej.
 
-[Szczegóły projektu](https://raccoon-studio.com.ua/pl/cases/lts-market.html)
+[Szczegóły projektu](https://raccoon-studio.com.ua/pl/cases/lts-market/)
 
 ![Prezentacja platformy edukacyjnej Expres Polish na komputerze i smartfonie.](https://raccoon-studio.com.ua/images/cases/expres-polish-portfolio.webp)
 
@@ -308,7 +308,7 @@ Tworzenie katalogu urządzeń, stron sprzedażowych i struktury wielojęzycznej.
 
 Strona edukacyjna, lokalne SEO, blog i interaktywne narzędzia edukacyjne.
 
-[Szczegóły projektu](https://raccoon-studio.com.ua/pl/cases/expres-polish.html)
+[Szczegóły projektu](https://raccoon-studio.com.ua/pl/cases/expres-polish/)
 
 ![Prezentacja czerwono-czarnego projektu strony serwisu PDR Gloss Garage.](https://raccoon-studio.com.ua/images/cases/gloss-garage-portfolio.webp)
 
@@ -316,7 +316,7 @@ Strona edukacyjna, lokalne SEO, blog i interaktywne narzędzia edukacyjne.
 
 Strona lokalnej firmy, optymalizacja SEO i portfolio realizacji.
 
-[Szczegóły projektu](https://raccoon-studio.com.ua/pl/cases/gloss-garage.html)
+[Szczegóły projektu](https://raccoon-studio.com.ua/pl/cases/gloss-garage/)
 
 [Wszystkie realizacje](https://raccoon-studio.com.ua/pl/portfolio/)
 

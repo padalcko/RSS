@@ -292,7 +292,7 @@ AI-агент із базою знань, аналіз звернень, кла�
 
 Розвиток мультимовного сервісного сайту, технічне SEO, GEO, AEO та контент.
 
-[Детальніше про проєкт](https://raccoon-studio.com.ua/cases/laser-tech-service.html)
+[Детальніше про проєкт](https://raccoon-studio.com.ua/cases/laser-tech-service/)
 
 ![Презентація B2B-платформи LTS Market для продажу косметологічного обладнання.](https://raccoon-studio.com.ua/images/cases/lts-market-portfolio.webp)
 
@@ -300,7 +300,7 @@ AI-агент із базою знань, аналіз звернень, кла�
 
 Розробка каталогу обладнання, комерційних сторінок та мультимовної структури.
 
-[Детальніше про проєкт](https://raccoon-studio.com.ua/cases/lts-market.html)
+[Детальніше про проєкт](https://raccoon-studio.com.ua/cases/lts-market/)
 
 ![Презентація дизайну освітньої платформи Expres Polish на комп'ютері та смартфоні.](https://raccoon-studio.com.ua/images/cases/expres-polish-portfolio.webp)
 
@@ -308,7 +308,7 @@ AI-агент із базою знань, аналіз звернень, кла�
 
 Освітній сайт, локальне SEO, блог та інтерактивні навчальні інструменти.
 
-[Детальніше про проєкт](https://raccoon-studio.com.ua/cases/expres-polish.html)
+[Детальніше про проєкт](https://raccoon-studio.com.ua/cases/expres-polish/)
 
 ![Презентація червоно-чорного дизайну сайту автомобільного PDR-сервісу Gloss Garage.](https://raccoon-studio.com.ua/images/cases/gloss-garage-portfolio.webp)
 
@@ -316,7 +316,7 @@ AI-агент із базою знань, аналіз звернень, кла�
 
 Сайт локального бізнесу, пошукова оптимізація та портфоліо виконаних робіт.
 
-[Детальніше про проєкт](https://raccoon-studio.com.ua/cases/gloss-garage.html)
+[Детальніше про проєкт](https://raccoon-studio.com.ua/cases/gloss-garage/)
 
 [Усі наші роботи](https://raccoon-studio.com.ua/portfolio/)
 

@@ -1,36 +1,54 @@
-# Preserve the canonical .html URLs; index documents use their directory URL.
+# Index documents use their directory URL.
 /index.html / 301!
 /pl/index.html /pl/ 301!
-/cases/expres-polish /cases/expres-polish.html 301!
-/cases/expres-polish/ /cases/expres-polish.html 301!
-/cases/gloss-garage /cases/gloss-garage.html 301!
-/cases/gloss-garage/ /cases/gloss-garage.html 301!
-/cases/laser-tech-service /cases/laser-tech-service.html 301!
-/cases/laser-tech-service/ /cases/laser-tech-service.html 301!
-/cases/lts-market /cases/lts-market.html 301!
-/cases/lts-market/ /cases/lts-market.html 301!
-/pl/cases/expres-polish /pl/cases/expres-polish.html 301!
-/pl/cases/expres-polish/ /pl/cases/expres-polish.html 301!
-/pl/cases/gloss-garage /pl/cases/gloss-garage.html 301!
-/pl/cases/gloss-garage/ /pl/cases/gloss-garage.html 301!
-/pl/cases/laser-tech-service /pl/cases/laser-tech-service.html 301!
-/pl/cases/laser-tech-service/ /pl/cases/laser-tech-service.html 301!
-/pl/cases/lts-market /pl/cases/lts-market.html 301!
-/pl/cases/lts-market/ /pl/cases/lts-market.html 301!
-/cases/velora-studio /cases/velora-studio.html 301!
-/cases/velora-studio/ /cases/velora-studio.html 301!
-/pl/cases/velora-studio /pl/cases/velora-studio.html 301!
-/pl/cases/velora-studio/ /pl/cases/velora-studio.html 301!
-/en/cases/velora-studio /en/cases/velora-studio.html 301!
-/en/cases/velora-studio/ /en/cases/velora-studio.html 301!
-/en/cases/laser-tech-service /en/cases/laser-tech-service.html 301!
-/en/cases/laser-tech-service/ /en/cases/laser-tech-service.html 301!
-/en/cases/lts-market /en/cases/lts-market.html 301!
-/en/cases/lts-market/ /en/cases/lts-market.html 301!
-/en/cases/expres-polish /en/cases/expres-polish.html 301!
-/en/cases/expres-polish/ /en/cases/expres-polish.html 301!
-/en/cases/gloss-garage /en/cases/gloss-garage.html 301!
-/en/cases/gloss-garage/ /en/cases/gloss-garage.html 301!
+
+# Legacy case URLs.
+/cases/expres-polish.html /cases/expres-polish/ 301!
+/cases/expres-polish/index.html /cases/expres-polish/ 301!
+/cases/expres-polish.md /cases/expres-polish/index.md 301!
+/cases/gloss-garage.html /cases/gloss-garage/ 301!
+/cases/gloss-garage/index.html /cases/gloss-garage/ 301!
+/cases/gloss-garage.md /cases/gloss-garage/index.md 301!
+/cases/laser-tech-service.html /cases/laser-tech-service/ 301!
+/cases/laser-tech-service/index.html /cases/laser-tech-service/ 301!
+/cases/laser-tech-service.md /cases/laser-tech-service/index.md 301!
+/cases/lts-market.html /cases/lts-market/ 301!
+/cases/lts-market/index.html /cases/lts-market/ 301!
+/cases/lts-market.md /cases/lts-market/index.md 301!
+/cases/velora-studio.html /cases/velora-studio/ 301!
+/cases/velora-studio/index.html /cases/velora-studio/ 301!
+/cases/velora-studio.md /cases/velora-studio/index.md 301!
+/pl/cases/expres-polish.html /pl/cases/expres-polish/ 301!
+/pl/cases/expres-polish/index.html /pl/cases/expres-polish/ 301!
+/pl/cases/expres-polish.md /pl/cases/expres-polish/index.md 301!
+/pl/cases/gloss-garage.html /pl/cases/gloss-garage/ 301!
+/pl/cases/gloss-garage/index.html /pl/cases/gloss-garage/ 301!
+/pl/cases/gloss-garage.md /pl/cases/gloss-garage/index.md 301!
+/pl/cases/laser-tech-service.html /pl/cases/laser-tech-service/ 301!
+/pl/cases/laser-tech-service/index.html /pl/cases/laser-tech-service/ 301!
+/pl/cases/laser-tech-service.md /pl/cases/laser-tech-service/index.md 301!
+/pl/cases/lts-market.html /pl/cases/lts-market/ 301!
+/pl/cases/lts-market/index.html /pl/cases/lts-market/ 301!
+/pl/cases/lts-market.md /pl/cases/lts-market/index.md 301!
+/pl/cases/velora-studio.html /pl/cases/velora-studio/ 301!
+/pl/cases/velora-studio/index.html /pl/cases/velora-studio/ 301!
+/pl/cases/velora-studio.md /pl/cases/velora-studio/index.md 301!
+/en/cases/expres-polish.html /en/cases/expres-polish/ 301!
+/en/cases/expres-polish/index.html /en/cases/expres-polish/ 301!
+/en/cases/expres-polish.md /en/cases/expres-polish/index.md 301!
+/en/cases/gloss-garage.html /en/cases/gloss-garage/ 301!
+/en/cases/gloss-garage/index.html /en/cases/gloss-garage/ 301!
+/en/cases/gloss-garage.md /en/cases/gloss-garage/index.md 301!
+/en/cases/laser-tech-service.html /en/cases/laser-tech-service/ 301!
+/en/cases/laser-tech-service/index.html /en/cases/laser-tech-service/ 301!
+/en/cases/laser-tech-service.md /en/cases/laser-tech-service/index.md 301!
+/en/cases/lts-market.html /en/cases/lts-market/ 301!
+/en/cases/lts-market/index.html /en/cases/lts-market/ 301!
+/en/cases/lts-market.md /en/cases/lts-market/index.md 301!
+/en/cases/velora-studio.html /en/cases/velora-studio/ 301!
+/en/cases/velora-studio/index.html /en/cases/velora-studio/ 301!
+/en/cases/velora-studio.md /en/cases/velora-studio/index.md 301!
+
 /clients.html /portfolio/ 301!
 /clients /portfolio/ 301!
 /clients/ /portfolio/ 301!
@@ -72,9 +90,9 @@
 /en/blog/n8n-business-automation/index.html /en/blog/n8n-business-automation/ 301!
 
 # Preserve access to the former AI resource URLs.
-/dist/ai-catalog.json /ai-catalog.json 301
-/dist/llms.txt /llms.txt 301
-/dist/llms-full.txt /llms-full.txt 301
+/dist/ai-catalog.json /ai-catalog.json 301!
+/dist/llms.txt /llms.txt 301!
+/dist/llms-full.txt /llms-full.txt 301!
 
 # Native localized 404 fallbacks. Existing files shadow these non-forced rules.
 /pl/* /pl/404.html 404

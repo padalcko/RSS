@@ -122,7 +122,7 @@ Obsługa miesięczna
 
 Pierwsze trzy miesiące bezpłatnie
 
-[Zobacz realizację →](https://raccoon-studio.com.ua/pl/cases/velora-studio.html)
+[Zobacz realizację →](https://raccoon-studio.com.ua/pl/cases/velora-studio/)
 
 ![Prezentacja projektu strony Laser Tech Service na komputerze i urządzeniu mobilnym.](https://raccoon-studio.com.ua/images/cases/laser-tech-service-portfolio.webp)
 
@@ -142,7 +142,7 @@ Obsługa miesięczna
 
 3 000 PLN
 
-[Zobacz realizację →](https://raccoon-studio.com.ua/pl/cases/laser-tech-service.html)
+[Zobacz realizację →](https://raccoon-studio.com.ua/pl/cases/laser-tech-service/)
 
 ![Prezentacja platformy B2B LTS Market do sprzedaży urządzeń kosmetologicznych.](https://raccoon-studio.com.ua/images/cases/lts-market-portfolio.webp)
 
@@ -162,7 +162,7 @@ Obsługa miesięczna
 
 2 000 PLN
 
-[Zobacz realizację →](https://raccoon-studio.com.ua/pl/cases/lts-market.html)
+[Zobacz realizację →](https://raccoon-studio.com.ua/pl/cases/lts-market/)
 
 ![Prezentacja platformy edukacyjnej Expres Polish na komputerze i smartfonie.](https://raccoon-studio.com.ua/images/cases/expres-polish-portfolio.webp)
 
@@ -182,7 +182,7 @@ Obsługa miesięczna
 
 1 500 PLN
 
-[Zobacz realizację →](https://raccoon-studio.com.ua/pl/cases/expres-polish.html)
+[Zobacz realizację →](https://raccoon-studio.com.ua/pl/cases/expres-polish/)
 
 ![Prezentacja czerwono-czarnego projektu strony serwisu PDR Gloss Garage.](https://raccoon-studio.com.ua/images/cases/gloss-garage-portfolio.webp)
 
@@ -204,7 +204,7 @@ Obsługa miesięczna
 
 Pierwsze trzy miesiące bezpłatnie
 
-[Zobacz realizację →](https://raccoon-studio.com.ua/pl/cases/gloss-garage.html)
+[Zobacz realizację →](https://raccoon-studio.com.ua/pl/cases/gloss-garage/)
 
 ## Technologie i narzędzia
 
@@ -266,15 +266,15 @@ NAJCZĘSTSZE PYTANIA
 
 ### Ile kosztuje stworzenie strony internetowej w Polsce?
 
-Koszt zależy od struktury, funkcjonalności, liczby wersji językowych oraz potrzebnych integracji. Przykładowo stworzenie stron [VELORA Studio](https://raccoon-studio.com.ua/pl/cases/velora-studio.html) i [Gloss Garage](https://raccoon-studio.com.ua/pl/cases/gloss-garage.html) kosztowało po 4 000 PLN. Bardziej rozbudowane platformy cyfrowe wymagają większego budżetu. Ostateczną wycenę przygotowujemy po omówieniu projektu.
+Koszt zależy od struktury, funkcjonalności, liczby wersji językowych oraz potrzebnych integracji. Przykładowo stworzenie stron [VELORA Studio](https://raccoon-studio.com.ua/pl/cases/velora-studio/) i [Gloss Garage](https://raccoon-studio.com.ua/pl/cases/gloss-garage/) kosztowało po 4 000 PLN. Bardziej rozbudowane platformy cyfrowe wymagają większego budżetu. Ostateczną wycenę przygotowujemy po omówieniu projektu.
 
 ### Ile kosztuje stworzenie wielojęzycznej strony internetowej?
 
-Cena zależy od liczby podstron, wersji językowych, funkcjonalności i architektury SEO. Przykładem kompleksowego projektu wielojęzycznego jest [Laser Tech Service](https://raccoon-studio.com.ua/pl/cases/laser-tech-service.html), którego początkowy koszt wyniósł 25 000 PLN. Serwis obejmuje katalog usług, bazę realizacji, blog techniczny oraz asystenta AI.
+Cena zależy od liczby podstron, wersji językowych, funkcjonalności i architektury SEO. Przykładem kompleksowego projektu wielojęzycznego jest [Laser Tech Service](https://raccoon-studio.com.ua/pl/cases/laser-tech-service/), którego początkowy koszt wyniósł 25 000 PLN. Serwis obejmuje katalog usług, bazę realizacji, blog techniczny oraz asystenta AI.
 
 ### Ile kosztuje stworzenie katalogu produktów lub platformy B2B?
 
-Początkowy koszt zrealizowanego przez nas projektu [LTS Market](https://raccoon-studio.com.ua/pl/cases/lts-market.html) wyniósł 20 000 PLN. Platforma obejmuje katalogi nowych i używanych urządzeń, informacje o leasingu, ekspercki blog oraz powiązania z zapleczem serwisowym. Pozostałe projekty wyceniamy indywidualnie.
+Początkowy koszt zrealizowanego przez nas projektu [LTS Market](https://raccoon-studio.com.ua/pl/cases/lts-market/) wyniósł 20 000 PLN. Platforma obejmuje katalogi nowych i używanych urządzeń, informacje o leasingu, ekspercki blog oraz powiązania z zapleczem serwisowym. Pozostałe projekty wyceniamy indywidualnie.
 
 ### Ile kosztuje miesięczna opieka nad stroną internetową?
 
@@ -282,7 +282,7 @@ W prezentowanych realizacjach koszt miesięcznej obsługi wynosi od 500 do 3 000
 
 ### Czy współpracujecie z firmami we Wrocławiu i w Polsce?
 
-Tak. Raccoon SEO Studio współpracuje z firmami we Wrocławiu, innych miastach Polski oraz Europy. Wśród [naszych projektów](https://raccoon-studio.com.ua/pl/portfolio/) znajdują się [VELORA Studio](https://raccoon-studio.com.ua/pl/cases/velora-studio.html), [Gloss Garage](https://raccoon-studio.com.ua/pl/cases/gloss-garage.html), [Laser Tech Service](https://raccoon-studio.com.ua/pl/cases/laser-tech-service.html), [LTS Market](https://raccoon-studio.com.ua/pl/cases/lts-market.html) oraz szkoła języka polskiego [Expres Polish](https://raccoon-studio.com.ua/pl/cases/expres-polish.html).
+Tak. Raccoon SEO Studio współpracuje z firmami we Wrocławiu, innych miastach Polski oraz Europy. Wśród [naszych projektów](https://raccoon-studio.com.ua/pl/portfolio/) znajdują się [VELORA Studio](https://raccoon-studio.com.ua/pl/cases/velora-studio/), [Gloss Garage](https://raccoon-studio.com.ua/pl/cases/gloss-garage/), [Laser Tech Service](https://raccoon-studio.com.ua/pl/cases/laser-tech-service/), [LTS Market](https://raccoon-studio.com.ua/pl/cases/lts-market/) oraz szkoła języka polskiego [Expres Polish](https://raccoon-studio.com.ua/pl/cases/expres-polish/).
 
 ### Czym różnią się SEO, GEO i AEO?
 
@@ -294,23 +294,23 @@ Tak, można poprawić dostępność, strukturę i czytelność informacji dla [s
 
 ### Czy tworzycie agentów AI dla firm?
 
-Tak. Tworzymy agentów AI oraz automatyzacje z wykorzystaniem [n8n](https://raccoon-studio.com.ua/pl/#ai-automation), API i modeli językowych. Mogą wspierać przetwarzanie informacji, komunikację, raportowanie oraz powtarzalne procesy biznesowe. Przykładem asystenta AI jest Lazar na stronie [Laser Tech Service](https://raccoon-studio.com.ua/pl/cases/laser-tech-service.html).
+Tak. Tworzymy agentów AI oraz automatyzacje z wykorzystaniem [n8n](https://raccoon-studio.com.ua/pl/#ai-automation), API i modeli językowych. Mogą wspierać przetwarzanie informacji, komunikację, raportowanie oraz powtarzalne procesy biznesowe. Przykładem asystenta AI jest Lazar na stronie [Laser Tech Service](https://raccoon-studio.com.ua/pl/cases/laser-tech-service/).
 
 ### Czy można zautomatyzować zbieranie zgłoszeń ze strony internetowej?
 
-Tak. Zgłoszenia można automatycznie przekazywać do Telegrama, Google Sheets lub innego systemu ewidencji. Pozwala to szybciej otrzymywać informacje o nowych klientach i przechowywać dane w jednym miejscu. Takie rozwiązanie zastosowano w projekcie [VELORA Studio](https://raccoon-studio.com.ua/pl/cases/velora-studio.html).
+Tak. Zgłoszenia można automatycznie przekazywać do Telegrama, Google Sheets lub innego systemu ewidencji. Pozwala to szybciej otrzymywać informacje o nowych klientach i przechowywać dane w jednym miejscu. Takie rozwiązanie zastosowano w projekcie [VELORA Studio](https://raccoon-studio.com.ua/pl/cases/velora-studio/).
 
 ### Czy Google Sheets może pełnić funkcję prostego CRM?
 
-Tak. W małej firmie [Google Sheets](https://raccoon-studio.com.ua/pl/cases/velora-studio.html) może służyć jako podstawowy system ewidencji zgłoszeń. [Automatyzacje](https://raccoon-studio.com.ua/pl/#ai-automation) pozwalają zapisywać dane kontaktowe, źródło zgłoszenia, datę kontaktu oraz status obsługi. Dostęp do danych osobowych powinien być ograniczony zgodnie z potrzebami firmy i obowiązującymi przepisami.
+Tak. W małej firmie [Google Sheets](https://raccoon-studio.com.ua/pl/cases/velora-studio/) może służyć jako podstawowy system ewidencji zgłoszeń. [Automatyzacje](https://raccoon-studio.com.ua/pl/#ai-automation) pozwalają zapisywać dane kontaktowe, źródło zgłoszenia, datę kontaktu oraz status obsługi. Dostęp do danych osobowych powinien być ograniczony zgodnie z potrzebami firmy i obowiązującymi przepisami.
 
 ### Czy zajmujecie się rozwojem treści po uruchomieniu strony?
 
-Tak. Przygotowujemy artykuły, podstrony usług, opisy realizacji, karty produktów oraz inne materiały. Przykładami stale rozwijanych projektów są [Laser Tech Service](https://raccoon-studio.com.ua/pl/cases/laser-tech-service.html), [LTS Market](https://raccoon-studio.com.ua/pl/cases/lts-market.html) i [Expres Polish](https://raccoon-studio.com.ua/pl/cases/expres-polish.html).
+Tak. Przygotowujemy artykuły, podstrony usług, opisy realizacji, karty produktów oraz inne materiały. Przykładami stale rozwijanych projektów są [Laser Tech Service](https://raccoon-studio.com.ua/pl/cases/laser-tech-service/), [LTS Market](https://raccoon-studio.com.ua/pl/cases/lts-market/) i [Expres Polish](https://raccoon-studio.com.ua/pl/cases/expres-polish/).
 
 ### Czy można zamówić stronę internetową w kilku językach?
 
-Tak. Tworzymy [wielojęzyczne strony internetowe](https://raccoon-studio.com.ua/pl/#web-development) z osobnymi adresami URL, lokalnymi metadanymi, hreflang oraz danymi strukturalnymi. Przykładami naszych wielojęzycznych projektów są [Laser Tech Service](https://raccoon-studio.com.ua/pl/cases/laser-tech-service.html), [LTS Market](https://raccoon-studio.com.ua/pl/cases/lts-market.html) i [Expres Polish](https://raccoon-studio.com.ua/pl/cases/expres-polish.html).
+Tak. Tworzymy [wielojęzyczne strony internetowe](https://raccoon-studio.com.ua/pl/#web-development) z osobnymi adresami URL, lokalnymi metadanymi, hreflang oraz danymi strukturalnymi. Przykładami naszych wielojęzycznych projektów są [Laser Tech Service](https://raccoon-studio.com.ua/pl/cases/laser-tech-service/), [LTS Market](https://raccoon-studio.com.ua/pl/cases/lts-market/) i [Expres Polish](https://raccoon-studio.com.ua/pl/cases/expres-polish/).
 
 ## Porozmawiajmy o Twoim projekcie
 

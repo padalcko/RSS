@@ -425,60 +425,34 @@
      SCROLL SPY
   ========================================================= */
 
-  const sections = qsa("section[id]");
+  const navLinks = qsa(".nav-list .nav-link");
+  const [homeNavLink] = navLinks;
+  const sectionLinks = navLinks.flatMap((link) => {
+    const url = new URL(link.href);
+    const section = url.pathname === location.pathname && url.hash
+      ? document.getElementById(url.hash.slice(1))
+      : null;
+    return section ? [{ link, section }] : [];
+  });
 
-  const internalNavLinks = qsa(
-    '.nav-link[href^="#"], ' +
-      '.nav-link[href^="/#"], ' +
-      '.nav-link[href^="/pl/#"], ' +
-      '.nav-link[href^="/en/#"]',
-  );
+  if (homeNavLink?.getAttribute("aria-current") === "page" && sectionLinks.length) {
+    const updateActiveNav = () => {
+      const offset = (qs(".header")?.offsetHeight ?? 0) + 120;
+      const currentSection = sectionLinks.findLast(({ section }) => section.getBoundingClientRect().top <= offset);
 
-  const getAnchorIdFromHref = (href) => {
-    if (!href) {
-      return "";
-    }
+      homeNavLink.classList.toggle("active", !currentSection);
+      if (currentSection) homeNavLink.removeAttribute("aria-current");
+      else homeNavLink.setAttribute("aria-current", "page");
 
-    const hashPosition = href.indexOf("#");
+      sectionLinks.forEach(({ link, section }) => {
+        const active = section === currentSection?.section;
+        link.classList.toggle("active", active);
+        if (active) link.setAttribute("aria-current", "location");
+        else link.removeAttribute("aria-current");
+      });
+    };
 
-    if (hashPosition === -1) {
-      return "";
-    }
-
-    return href.substring(hashPosition + 1);
-  };
-
-  const updateActiveNav = () => {
-    if (!sections.length || !internalNavLinks.length) {
-      return;
-    }
-
-    const header = qs(".header");
-
-    const offset = window.scrollY + (header ? header.offsetHeight : 0) + 120;
-
-    let currentSection = "";
-
-    sections.forEach((section) => {
-      if (offset >= section.offsetTop) {
-        currentSection = section.id;
-      }
-    });
-
-    if (!currentSection) {
-      return;
-    }
-
-    internalNavLinks.forEach((link) => {
-      const id = getAnchorIdFromHref(link.getAttribute("href"));
-
-      link.classList.toggle("active", id === currentSection);
-    });
-  };
-
-  if (sections.length && internalNavLinks.length) {
     window.addEventListener("scroll", updateActiveNav, { passive: true });
-
     updateActiveNav();
   }
 

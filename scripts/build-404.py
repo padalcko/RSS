@@ -2,6 +2,7 @@
 """Build the three static error pages with the existing localized site chrome."""
 from pathlib import Path
 from gtm import inject_gtm
+from site_header import ERROR_ROUTES, render_header
 import re
 from html import escape
 
@@ -43,14 +44,7 @@ def build():
  for lang,c in COPY.items():
   home='/' if lang=='uk' else f'/{lang}/'
   source=(ROOT/('index.html' if lang=='uk' else f'{lang}/index.html')).read_text()
-  header=re.search(r'<header\b.*?</header>',source,re.S)[0]
-  # Point language choices to actual localized error documents, never invented translations.
-  def options(m):
-   s=m[0]
-   for l,url in [('uk','/404.html'),('pl','/pl/404.html'),('en','/en/404.html')]:
-    s=re.sub(r'href="[^"]+"( class="language-link" lang="'+l+r'")',lambda x:f'href="{url}"'+x[1],s)
-   return s
-  header=re.sub(r'<div class="language-switch">.*?</div></div>',options,header,flags=re.S)
+  header=render_header(source, ERROR_ROUTES[lang], ERROR_ROUTES)
   footer=re.search(r'<footer\b.*?</footer>',source,re.S)[0].replace('href="#', f'href="{home}#')
   modal=source[source.index('  <div class="js-backdrop'):source.index('  <!-- JS -->')]
   skip=re.search(r'<a[^>]*class="skip-link".*?</a>',source,re.S)[0]

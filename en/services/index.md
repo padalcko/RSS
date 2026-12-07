@@ -292,7 +292,7 @@ The scope of work, technical support hours and collaboration terms are agreed in
 
 Multilingual service website development, technical SEO, GEO, AEO and content creation.
 
-[Project details](https://raccoon-studio.com.ua/en/cases/laser-tech-service.html)
+[Project details](https://raccoon-studio.com.ua/en/cases/laser-tech-service/)
 
 ![LTS Market B2B aesthetic equipment platform design presentation.](https://raccoon-studio.com.ua/images/cases/lts-market-portfolio.webp)
 
@@ -300,7 +300,7 @@ Multilingual service website development, technical SEO, GEO, AEO and content cr
 
 Equipment catalog development, commercial landing pages and multilingual architecture.
 
-[Project details](https://raccoon-studio.com.ua/en/cases/lts-market.html)
+[Project details](https://raccoon-studio.com.ua/en/cases/lts-market/)
 
 ![Expres Polish education platform design presentation on desktop and smartphone.](https://raccoon-studio.com.ua/images/cases/expres-polish-portfolio.webp)
 
@@ -308,7 +308,7 @@ Equipment catalog development, commercial landing pages and multilingual archite
 
 Educational website, local SEO, blog and interactive learning tools.
 
-[Project details](https://raccoon-studio.com.ua/en/cases/expres-polish.html)
+[Project details](https://raccoon-studio.com.ua/en/cases/expres-polish/)
 
 ![Red and black website design presentation for Gloss Garage PDR service.](https://raccoon-studio.com.ua/images/cases/gloss-garage-portfolio.webp)
 
@@ -316,7 +316,7 @@ Educational website, local SEO, blog and interactive learning tools.
 
 Local business website, search optimization and project portfolio.
 
-[Project details](https://raccoon-studio.com.ua/en/cases/gloss-garage.html)
+[Project details](https://raccoon-studio.com.ua/en/cases/gloss-garage/)
 
 [View all projects](https://raccoon-studio.com.ua/en/portfolio/)
 

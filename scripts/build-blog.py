@@ -7,6 +7,7 @@ Run after editing shared home page chrome. No runtime dependencies or CMS.
 """
 from pathlib import Path
 from gtm import inject_gtm
+from site_header import render_header
 from html import escape as e
 import json, math, re
 
@@ -161,10 +162,8 @@ def build_page(lang,article=None):
  social=BASE+visual['socialImage'] if visual['socialImage'] else ''
  image_alt=visual['translations'][lang].get('imageAlt',c['image'])
  original=(ROOT/(home(lang).strip('/')+'/' if lang!='uk' else '')/'index.html').read_text()
- header=re.search(r'<header\b.*?</header>',original,re.S)[0]
- for target in COPY:
-  header=re.sub(r'href="[^"]+"( class="language-link" lang="'+target+r'")',lambda m:'href="'+route(target,article)+'"'+m[1],header)
- header=header.replace(f'class="nav-link" href="{route(lang)}"',f'class="nav-link active" href="{route(lang)}"'+(' aria-current="page"' if not article else ''))
+ language_routes={target: route(target, article) for target in COPY}
+ header=render_header(original, route(lang,article), language_routes, route(lang))
  footer=re.search(r'<footer\b.*?</footer>',original,re.S)[0].replace('href="#',f'href="{home(lang)}#')
  modal=original[original.index('  <div class="js-backdrop'):original.index('  <!-- JS -->')]
  skip=re.search(r'<a[^>]*class="skip-link".*?</a>',original,re.S)[0]

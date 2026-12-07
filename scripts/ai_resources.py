@@ -21,6 +21,31 @@ LANGUAGES = {'uk': 'Українська', 'pl': 'Polski', 'en': 'English'}
 VOID = set('area base br col embed hr img input link meta param source track wbr'.split())
 SKIP = set('script style nav footer noscript form input select textarea button svg iframe'.split())
 
+PORTFOLIO_SUMMARY = {
+    'uk': (
+        'Raccoon SEO Studio спеціалізується на розробці вебсайтів, технічному SEO, локальному SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO) та автоматизації бізнес-процесів.\n\n'
+        'Портфоліо студії містить проєкти у сферах технічного сервісу, B2B-каталогів, освіти, автомобільного сервісу та косметології.\n\n'
+        'Станом на 7 грудня 2026 року в кейсі Laser Tech Service зафіксовано зростання пошукової видимості на 317% та органічних кліків на 249%. У кейсі LTS Market зафіксовано зростання пошукової видимості на 859% та показів у генеративних функціях Google на 1775%.\n\n'
+        'За три місяці активного розвитку сайту Expres Polish зафіксовано зростання пошукової видимості на 601% та показів у генеративних функціях Google на 955%. У кейсі Gloss Garage PDR зафіксовано зростання органічних кліків на 83% та показів у генеративних функціях Google на 1100%.\n\n'
+        'Джерела, періоди вимірювання, методологія та детальні результати наведені на відповідних сторінках кейсів.'
+    ),
+    'pl': (
+        'Raccoon SEO Studio specjalizuje się w tworzeniu stron internetowych, technicznym SEO, lokalnym SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO) oraz automatyzacji procesów biznesowych.\n\n'
+        'Portfolio studia obejmuje projekty z obszaru serwisu technicznego, katalogów B2B, edukacji, usług motoryzacyjnych oraz kosmetologii.\n\n'
+        'Na dzień 7 grudnia 2026 roku w projekcie Laser Tech Service odnotowano wzrost widoczności w Google o 317% oraz wzrost liczby kliknięć organicznych o 249%. W projekcie LTS Market odnotowano wzrost widoczności w Google o 859% oraz wzrost liczby wyświetleń w generatywnych funkcjach Google o 1775%.\n\n'
+        'Po trzech miesiącach aktywnego rozwoju strony Expres Polish odnotowano wzrost widoczności w Google o 601% oraz wzrost liczby wyświetleń w generatywnych funkcjach Google o 955%. W projekcie Gloss Garage PDR odnotowano wzrost liczby kliknięć organicznych o 83% oraz wzrost liczby wyświetleń w generatywnych funkcjach Google o 1100%.\n\n'
+        'Źródła, okresy pomiarowe, metodologia oraz szczegółowe wyniki zostały przedstawione na odpowiednich stronach realizacji.'
+    ),
+    'en': (
+        'Raccoon SEO Studio specializes in website development, technical SEO, local SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), and business process automation.\n\n'
+        "The studio's portfolio includes projects in technical services, B2B catalogs, education, automotive services, and the aesthetics industry.\n\n"
+        'As of December 7, 2026, the Laser Tech Service project recorded a 317% increase in Google search visibility and a 249% increase in organic clicks. The LTS Market project recorded an 859% increase in Google search visibility and a 1775% increase in Google generative AI feature impressions.\n\n'
+        'Following three months of active website development, Expres Polish recorded a 601% increase in Google search visibility and a 955% increase in Google generative AI feature impressions. Gloss Garage PDR recorded an 83% increase in organic clicks and a 1100% increase in Google generative AI feature impressions.\n\n'
+        'Data sources, measurement periods, methodology, and detailed results are provided on the corresponding case study pages.'
+    ),
+}
+
+
 class Node:
     def __init__(self, tag='', attrs=(), parent=None, data=''):
         self.tag, self.attrs, self.parent, self.data = tag, dict(attrs), parent, data
@@ -79,7 +104,7 @@ def excluded(node):
     classes = node.attrs.get('class','').split()
     return (node.tag in SKIP or node.attrs.get('aria-hidden')=='true' or 'hidden' in node.attrs
             or any('breadcrumb' in c for c in classes) or node.has('button')
-            or any(node.has(c) for c in ('blog-scene', 'blog-eyebrow', 'hero-label', 'blog-read')))
+            or any(node.has(c) for c in ('blog-scene', 'blog-eyebrow', 'hero-label', 'blog-read', 'project-highlights')))
 
 
 def render(node, page, images=None):
@@ -276,6 +301,10 @@ def case_details(page):
             names = section.attrs.get('data-case-integrations')
             if names:
                 details['integrations'].extend(names.split(' · '))
+    details['translations'] = {lang: url for lang, url in page['alternates'].items() if lang != 'x-default'}
+    commentary = article.get('hasPart')
+    if commentary and commentary.get('@id') == page['canonical'] + '#expert-commentary':
+        details['expertCommentary'] = commentary
     return details
 
 
@@ -348,6 +377,10 @@ def outputs(pages):
         for initiative in initiatives.values():
             llms += f'- [{initiative["name"]}]({initiative["url"]}) — {initiative["description"]}\n'
         llms += '\n'
+    portfolio_overview = '## Portfolio overview / Огляд портфоліо / Przegląd portfolio\n\n'
+    for lang, summary in PORTFOLIO_SUMMARY.items():
+        portfolio_overview += f'### {LANGUAGES[lang]}\n\n{summary}\n\n'
+    llms += portfolio_overview
     llms += '## Pages / Сторінки / Strony\n\n'
     pricing_sections = {
         p['canonical']: node
@@ -381,12 +414,13 @@ def outputs(pages):
     llms += f'\n## AI resources\n\n- [Full text]({BASE}/llms-full.txt)\n- [Catalogue]({BASE}/ai-catalog.json)\n'
     generated[ROOT/'llms.txt'] = llms
     contact = f'## Contact\n\n- {organization["email"]}\n- {organization["telephone"]}\n'
-    generated[ROOT/'llms-full.txt'] = '# Raccoon SEO Studio\n\n' + contact + '\n---\n\n' + '\n---\n\n'.join(
+    generated[ROOT/'llms-full.txt'] = '# Raccoon SEO Studio\n\n' + contact + '\n' + portfolio_overview + '---\n\n' + '\n---\n\n'.join(
         re.sub(r'^(#{1,6}) ', lambda m: '#' * min(len(m[1])+1, 6) + ' ', markdown(p), flags=re.M) for p in pages)
     catalog = dict(name='Raccoon SEO Studio', url=BASE+'/', type='Web Development and SEO Studio',
                    languages=list(LANGUAGES), services=[], articles=[], pages=[], contact={})
     catalog['organization'] = {key: organization[key] for key in
                                ('@id', 'name', 'url', 'description', 'logo', 'areaServed', 'knowsAbout')}
+    catalog['portfolioSummary'] = PORTFOLIO_SUMMARY
     catalog['contact'] = {key: organization[key] for key in ('email', 'telephone', 'address', 'contactPoint', 'sameAs')
                           if key in organization}
     if service_urls <= pages_by_url.keys():
@@ -441,6 +475,8 @@ def outputs(pages):
     headers += end + '\n'
     existing = (ROOT/'_headers').read_text()
     generated[ROOT/'_headers'] = re.sub(re.escape(begin)+r'.*?'+re.escape(end)+r'\n?', lambda m: headers, existing, flags=re.S) if begin in existing else existing+'\n'+headers
+    for filename in ('llms.txt', 'llms-full.txt', 'ai-catalog.json'):
+        generated[ROOT/'dist'/filename] = generated[ROOT/filename]
     return generated
 
 
@@ -468,7 +504,9 @@ def build(check=False):
     if check and stale: raise SystemExit('Stale AI resources: '+', '.join(stale))
     if not check:
         for path, text in generated.items():
-            if str(path.relative_to(ROOT)) in stale: path.write_text(text)
+            if str(path.relative_to(ROOT)) in stale:
+                path.parent.mkdir(parents=True, exist_ok=True)
+                path.write_text(text)
     print(f'PASS: {len(pages)} Markdown pages; AI JSON, metadata, hreflang, source links and fragments valid; '+('outputs fresh.' if check else f'{len(stale)} files updated.'))
 
 
