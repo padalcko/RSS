@@ -8,7 +8,7 @@ Canonical HTML page: https://raccoon-studio.com.ua/en/blog/web-design-in-the-ai-
 
 Artificial Intelligence · SEO · Web Development
 
-Lately, I have been thinking more and more about how much time I spend on the visual side of websites. Section proportions, button placement, the order of cards, spacing between elements and text positioning. How everything looks on a large monitor, a laptop or a phone.
+Lately, I have been thinking more and more about how much time I spend on the [visual side of websites](https://raccoon-studio.com.ua/en/blog/return-to-html/). Section proportions, button placement, the order of cards, spacing between elements and text positioning. How everything looks on a large monitor, a laptop or a phone.
 
 Oleksandr Padalko · 08/12/2026 · 8 min read
 

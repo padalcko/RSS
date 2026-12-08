@@ -8,6 +8,16 @@ Kanoniczna strona HTML: https://raccoon-studio.com.ua/pl/blog/
 
 SEO, AI, tworzenie stron i automatyzacja. Piszemy o tym, co sprawdzamy w praktyce.
 
+![Szop Raccoon SEO Studio rozważa znaczenie semantycznego HTML i rozwoju stron internetowych w erze sztucznej inteligencji.](https://raccoon-studio.com.ua/images/blog/return-to-html-ai-era.webp)
+
+Tworzenie stron · SEO · Sztuczna inteligencja
+
+## [Powrót do HTML: dlaczego sztuczna inteligencja przypomina nam o podstawach tworzenia stron internetowych](https://raccoon-studio.com.ua/pl/blog/powrot-do-html/)
+
+Autorskie przemyślenia Oleksandra Padalko o semantycznym HTML, nauce w GoIT, rezygnacji z CMS oraz znaczeniu fundamentów web developmentu dla SEO i GEO.
+
+Oleksandr Padalko · 08.12.2026 · 7 min czytania
+
 ![Szop Raccoon SEO Studio medytuje pomiędzy projektowaniem interfejsów a uporządkowanymi danymi.](https://raccoon-studio.com.ua/images/blog/web-design-ai-era-raccoon.webp)
 
 Sztuczna inteligencja · SEO · Tworzenie stron

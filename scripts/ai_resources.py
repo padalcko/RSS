@@ -439,6 +439,9 @@ def outputs(pages):
         if p['article']:
             article = next(n for n in p['schemas'] if n.get('@type') in ('BlogPosting', 'Article'))
             article_entry = {**entry, **{key: article[key] for key in ('author', 'image') if key in article}}
+            if 'genre' in article:
+                article_entry.update({key: article[key] for key in
+                                      ('genre', 'articleSection', 'keywords', 'about', 'mentions') if key in article})
             author = article_entry.get('author')
             if isinstance(author, dict) and '@id' in author:
                 article_entry['author'] = next((n for n in p['schemas'] if n.get('@id') == author['@id']), author)

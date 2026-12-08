@@ -301,6 +301,100 @@
       "image": "https://raccoon-studio.com.ua/images/blog/raccoon-seo-fake-traffic-detection.webp"
     },
     {
+      "name": "Повернення до HTML: чому штучний інтелект змушує нас згадати основи веброзробки",
+      "description": "Авторські роздуми Олександра Падалко про семантичний HTML, навчання в GoIT, відмову від CMS та значення фундаментальних принципів веброзробки для SEO і GEO.",
+      "language": "uk",
+      "url": "https://raccoon-studio.com.ua/blog/povernennia-do-html/",
+      "markdown": "https://raccoon-studio.com.ua/blog/povernennia-do-html/index.md",
+      "author": {
+        "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
+        "name": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer & SEO Engineer",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/return-to-html-ai-era.webp",
+      "genre": "Авторська колонка",
+      "articleSection": [
+        "Розробка сайтів",
+        "SEO",
+        "Штучний інтелект"
+      ],
+      "keywords": [
+        "семантичний HTML",
+        "вебдоступність",
+        "генерація статичних сайтів",
+        "система управління контентом",
+        "технічне SEO",
+        "Answer Engine Optimization",
+        "Generative Engine Optimization",
+        "штучний інтелект"
+      ],
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Semantic HTML"
+        },
+        {
+          "@type": "Thing",
+          "name": "Web Accessibility"
+        },
+        {
+          "@type": "Thing",
+          "name": "Static Site Generation"
+        },
+        {
+          "@type": "Thing",
+          "name": "Content Management System"
+        },
+        {
+          "@type": "Thing",
+          "name": "Technical SEO"
+        },
+        {
+          "@type": "Thing",
+          "name": "Answer Engine Optimization"
+        },
+        {
+          "@type": "Thing",
+          "name": "Generative Engine Optimization"
+        },
+        {
+          "@type": "Thing",
+          "name": "Artificial Intelligence"
+        }
+      ],
+      "mentions": [
+        {
+          "@type": "Thing",
+          "name": "Oleksandr Repeta"
+        },
+        {
+          "@type": "Thing",
+          "name": "GoIT"
+        },
+        {
+          "@type": "Thing",
+          "name": "Raccoon SEO Studio"
+        },
+        {
+          "@type": "Thing",
+          "name": "Laser Tech Service"
+        },
+        {
+          "@type": "Thing",
+          "name": "Gloss Garage"
+        },
+        {
+          "@type": "Thing",
+          "name": "Expres Polish"
+        }
+      ]
+    },
+    {
       "name": "Семантичне SEO у 2026–2027 роках: чому ключових слів більше недостатньо для просування бізнесу",
       "description": "Як працює семантичне SEO у 2027 році: сутності, тематичні кластери, Topical Authority, GEO, AEO та AI-агенти для розвитку бізнесу.",
       "language": "uk",
@@ -688,6 +782,100 @@
       "image": "https://raccoon-studio.com.ua/images/blog/website-launch.png"
     },
     {
+      "name": "The Return to HTML: Why Artificial Intelligence Is Bringing Us Back to the Fundamentals of Web Development",
+      "description": "Oleksandr Padalko reflects on semantic HTML, studying at GoIT, moving beyond traditional CMS platforms, and the foundations of SEO and GEO in the AI era.",
+      "language": "en",
+      "url": "https://raccoon-studio.com.ua/en/blog/return-to-html/",
+      "markdown": "https://raccoon-studio.com.ua/en/blog/return-to-html/index.md",
+      "author": {
+        "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
+        "name": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer & SEO Engineer",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/return-to-html-ai-era.webp",
+      "genre": "Personal column",
+      "articleSection": [
+        "Web Development",
+        "SEO",
+        "Artificial Intelligence"
+      ],
+      "keywords": [
+        "semantic HTML",
+        "web accessibility",
+        "static site generation",
+        "content management system",
+        "technical SEO",
+        "Answer Engine Optimization",
+        "Generative Engine Optimization",
+        "artificial intelligence"
+      ],
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Semantic HTML"
+        },
+        {
+          "@type": "Thing",
+          "name": "Web Accessibility"
+        },
+        {
+          "@type": "Thing",
+          "name": "Static Site Generation"
+        },
+        {
+          "@type": "Thing",
+          "name": "Content Management System"
+        },
+        {
+          "@type": "Thing",
+          "name": "Technical SEO"
+        },
+        {
+          "@type": "Thing",
+          "name": "Answer Engine Optimization"
+        },
+        {
+          "@type": "Thing",
+          "name": "Generative Engine Optimization"
+        },
+        {
+          "@type": "Thing",
+          "name": "Artificial Intelligence"
+        }
+      ],
+      "mentions": [
+        {
+          "@type": "Thing",
+          "name": "Oleksandr Repeta"
+        },
+        {
+          "@type": "Thing",
+          "name": "GoIT"
+        },
+        {
+          "@type": "Thing",
+          "name": "Raccoon SEO Studio"
+        },
+        {
+          "@type": "Thing",
+          "name": "Laser Tech Service"
+        },
+        {
+          "@type": "Thing",
+          "name": "Gloss Garage"
+        },
+        {
+          "@type": "Thing",
+          "name": "Expres Polish"
+        }
+      ]
+    },
+    {
       "name": "Semantic SEO in 2026–2027: Why Keywords Alone Are No Longer Enough for Business Visibility",
       "description": "Explore semantic SEO in 2027, including entities, topical clusters, Topical Authority, GEO, AEO and AI agents for business visibility.",
       "language": "en",
@@ -991,6 +1179,100 @@
         }
       },
       "image": "https://raccoon-studio.com.ua/images/blog/user-behavior-manipulation.webp"
+    },
+    {
+      "name": "Powrót do HTML: dlaczego sztuczna inteligencja przypomina nam o podstawach tworzenia stron internetowych",
+      "description": "Autorskie przemyślenia Oleksandra Padalko o semantycznym HTML, nauce w GoIT, rezygnacji z CMS oraz znaczeniu fundamentów web developmentu dla SEO i GEO.",
+      "language": "pl",
+      "url": "https://raccoon-studio.com.ua/pl/blog/powrot-do-html/",
+      "markdown": "https://raccoon-studio.com.ua/pl/blog/powrot-do-html/index.md",
+      "author": {
+        "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
+        "name": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer & SEO Engineer",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/return-to-html-ai-era.webp",
+      "genre": "Felieton autorski",
+      "articleSection": [
+        "Tworzenie stron",
+        "SEO",
+        "Sztuczna inteligencja"
+      ],
+      "keywords": [
+        "semantyczny HTML",
+        "dostępność stron internetowych",
+        "generowanie stron statycznych",
+        "system zarządzania treścią",
+        "techniczne SEO",
+        "Answer Engine Optimization",
+        "Generative Engine Optimization",
+        "sztuczna inteligencja"
+      ],
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Semantic HTML"
+        },
+        {
+          "@type": "Thing",
+          "name": "Web Accessibility"
+        },
+        {
+          "@type": "Thing",
+          "name": "Static Site Generation"
+        },
+        {
+          "@type": "Thing",
+          "name": "Content Management System"
+        },
+        {
+          "@type": "Thing",
+          "name": "Technical SEO"
+        },
+        {
+          "@type": "Thing",
+          "name": "Answer Engine Optimization"
+        },
+        {
+          "@type": "Thing",
+          "name": "Generative Engine Optimization"
+        },
+        {
+          "@type": "Thing",
+          "name": "Artificial Intelligence"
+        }
+      ],
+      "mentions": [
+        {
+          "@type": "Thing",
+          "name": "Oleksandr Repeta"
+        },
+        {
+          "@type": "Thing",
+          "name": "GoIT"
+        },
+        {
+          "@type": "Thing",
+          "name": "Raccoon SEO Studio"
+        },
+        {
+          "@type": "Thing",
+          "name": "Laser Tech Service"
+        },
+        {
+          "@type": "Thing",
+          "name": "Gloss Garage"
+        },
+        {
+          "@type": "Thing",
+          "name": "Expres Polish"
+        }
+      ]
     },
     {
       "name": "GEO w Polsce. Jak sprawić, żeby ChatGPT i Google AI zauważyły Twoją firmę?",
@@ -1360,6 +1642,13 @@
       "language": "uk",
       "url": "https://raccoon-studio.com.ua/blog/nakrutka-seo-trafiku/",
       "markdown": "https://raccoon-studio.com.ua/blog/nakrutka-seo-trafiku/index.md"
+    },
+    {
+      "name": "Повернення до HTML: чому штучний інтелект змушує нас згадати основи веброзробки",
+      "description": "Авторські роздуми Олександра Падалко про семантичний HTML, навчання в GoIT, відмову від CMS та значення фундаментальних принципів веброзробки для SEO і GEO.",
+      "language": "uk",
+      "url": "https://raccoon-studio.com.ua/blog/povernennia-do-html/",
+      "markdown": "https://raccoon-studio.com.ua/blog/povernennia-do-html/index.md"
     },
     {
       "name": "Семантичне SEO у 2026–2027 роках: чому ключових слів більше недостатньо для просування бізнесу",
@@ -2064,6 +2353,13 @@
       "language": "en",
       "url": "https://raccoon-studio.com.ua/en/blog/new-website-seo-launch/",
       "markdown": "https://raccoon-studio.com.ua/en/blog/new-website-seo-launch/index.md"
+    },
+    {
+      "name": "The Return to HTML: Why Artificial Intelligence Is Bringing Us Back to the Fundamentals of Web Development",
+      "description": "Oleksandr Padalko reflects on semantic HTML, studying at GoIT, moving beyond traditional CMS platforms, and the foundations of SEO and GEO in the AI era.",
+      "language": "en",
+      "url": "https://raccoon-studio.com.ua/en/blog/return-to-html/",
+      "markdown": "https://raccoon-studio.com.ua/en/blog/return-to-html/index.md"
     },
     {
       "name": "Semantic SEO in 2026–2027: Why Keywords Alone Are No Longer Enough for Business Visibility",
@@ -2804,6 +3100,13 @@
       "language": "pl",
       "url": "https://raccoon-studio.com.ua/pl/blog/manipulacja-czynnikami-behawioralnymi/",
       "markdown": "https://raccoon-studio.com.ua/pl/blog/manipulacja-czynnikami-behawioralnymi/index.md"
+    },
+    {
+      "name": "Powrót do HTML: dlaczego sztuczna inteligencja przypomina nam o podstawach tworzenia stron internetowych",
+      "description": "Autorskie przemyślenia Oleksandra Padalko o semantycznym HTML, nauce w GoIT, rezygnacji z CMS oraz znaczeniu fundamentów web developmentu dla SEO i GEO.",
+      "language": "pl",
+      "url": "https://raccoon-studio.com.ua/pl/blog/powrot-do-html/",
+      "markdown": "https://raccoon-studio.com.ua/pl/blog/powrot-do-html/index.md"
     },
     {
       "name": "GEO w Polsce. Jak sprawić, żeby ChatGPT i Google AI zauważyły Twoją firmę?",

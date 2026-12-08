@@ -8,6 +8,16 @@ Canonical HTML page: https://raccoon-studio.com.ua/en/blog/
 
 SEO, AI, web development and automation. We write about what we actually test.
 
+![Raccoon SEO Studio mascot reflecting on semantic HTML and the evolution of web development in the AI era.](https://raccoon-studio.com.ua/images/blog/return-to-html-ai-era.webp)
+
+Web Development · SEO · Artificial Intelligence
+
+## [The Return to HTML: Why Artificial Intelligence Is Bringing Us Back to the Fundamentals of Web Development](https://raccoon-studio.com.ua/en/blog/return-to-html/)
+
+Oleksandr Padalko reflects on semantic HTML, studying at GoIT, moving beyond traditional CMS platforms, and the foundations of SEO and GEO in the AI era.
+
+Oleksandr Padalko · 08/12/2026 · 8 min read
+
 ![Raccoon SEO Studio mascot meditating between interface design and structured information.](https://raccoon-studio.com.ua/images/blog/web-design-ai-era-raccoon.webp)
 
 Artificial Intelligence · SEO · Web Development

@@ -1,5 +1,424 @@
 [
   {
+    "id": "return-to-html",
+    "category": "development",
+    "categories": [
+      "development",
+      "seo",
+      "ai"
+    ],
+    "published": "2026-12-08",
+    "modified": "2026-12-08",
+    "image": "/images/blog/return-to-html-ai-era.webp",
+    "socialImage": "/images/blog/return-to-html-ai-era.webp",
+    "imageWidth": 1672,
+    "imageHeight": 941,
+    "orderedLists": true,
+    "unorderedLists": true,
+    "inlineCode": true,
+    "inlineStrong": true,
+    "inlineEmphasis": true,
+    "showCta": true,
+    "showAuthorBox": true,
+    "authorPhoto": true,
+    "faqSchema": true,
+    "returnHtml": true,
+    "xDefaultLang": "uk",
+    "sources": [
+      "https://goit.global/ua/courses/fullstack/",
+      "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+      "https://developers.google.com/search/blog/2026/05/a-new-resource-for-optimizing",
+      "https://developers.google.com/search/docs/fundamentals/get-started-developers"
+    ],
+    "relatedIds": [
+      "web-design-ai-era",
+      "semantic-seo-entities-topical-authority",
+      "geo-optimization-europe"
+    ],
+    "genre": {
+      "uk": "Авторська колонка",
+      "pl": "Felieton autorski",
+      "en": "Personal column"
+    },
+    "keywords": {
+      "uk": [
+        "семантичний HTML",
+        "вебдоступність",
+        "генерація статичних сайтів",
+        "система управління контентом",
+        "технічне SEO",
+        "Answer Engine Optimization",
+        "Generative Engine Optimization",
+        "штучний інтелект"
+      ],
+      "pl": [
+        "semantyczny HTML",
+        "dostępność stron internetowych",
+        "generowanie stron statycznych",
+        "system zarządzania treścią",
+        "techniczne SEO",
+        "Answer Engine Optimization",
+        "Generative Engine Optimization",
+        "sztuczna inteligencja"
+      ],
+      "en": [
+        "semantic HTML",
+        "web accessibility",
+        "static site generation",
+        "content management system",
+        "technical SEO",
+        "Answer Engine Optimization",
+        "Generative Engine Optimization",
+        "artificial intelligence"
+      ]
+    },
+    "about": [
+      "Semantic HTML",
+      "Web Accessibility",
+      "Static Site Generation",
+      "Content Management System",
+      "Technical SEO",
+      "Answer Engine Optimization",
+      "Generative Engine Optimization",
+      "Artificial Intelligence"
+    ],
+    "mentions": [
+      "Oleksandr Repeta",
+      "GoIT",
+      "Raccoon SEO Studio",
+      "Laser Tech Service",
+      "Gloss Garage",
+      "Expres Polish"
+    ],
+    "diagrams": {
+      "uk": {
+        "flow": [
+          "Статичний HTML",
+          "CMS та бази даних",
+          "JavaScript-фреймворки",
+          "HTML + AI + автоматизація"
+        ],
+        "caption1": "Умовна еволюція архітектурних підходів. Технології продовжують співіснувати.",
+        "leftTitle": "Універсальні контейнери div",
+        "rightTitle": "Семантичні елементи HTML5",
+        "leftCode": "<div>\n  <div>\n    <div>Заголовок</div>\n    <div>Навігація</div>\n    <div>Основний вміст</div>\n  </div>\n</div>",
+        "rightCode": "<header>Заголовок</header>\n<nav>Навігація</nav>\n<main>\n  <article>\n    <section>Розділ</section>\n    <section>Розділ</section>\n  </article>\n</main>\n<footer>Нижній колонтитул</footer>",
+        "caption2": "Однаковий зовнішній вигляд сторінки може приховувати різну внутрішню структуру.",
+        "aria1": "Етапи розвитку архітектурних підходів до вебсайтів.",
+        "aria2": "Порівняння структури з універсальних div і семантичних HTML-елементів."
+      },
+      "pl": {
+        "flow": [
+          "Statyczny HTML",
+          "CMS i bazy danych",
+          "Frameworki JavaScript",
+          "HTML + AI + automatyzacja"
+        ],
+        "caption1": "Umowna ewolucja podejść architektonicznych. Technologie nadal współistnieją.",
+        "leftTitle": "Uniwersalne kontenery div",
+        "rightTitle": "Semantyczne elementy HTML5",
+        "leftCode": "<div>\n  <div>\n    <div>Nagłówek</div>\n    <div>Nawigacja</div>\n    <div>Główna treść</div>\n  </div>\n</div>",
+        "rightCode": "<header>Nagłówek</header>\n<nav>Nawigacja</nav>\n<main>\n  <article>\n    <section>Sekcja</section>\n    <section>Sekcja</section>\n  </article>\n</main>\n<footer>Stopka</footer>",
+        "caption2": "Ten sam wygląd strony może kryć różną strukturę wewnętrzną.",
+        "aria1": "Etapy ewolucji podejść do architektury stron internetowych.",
+        "aria2": "Porównanie struktury z uniwersalnych elementów div i semantycznych elementów HTML."
+      },
+      "en": {
+        "flow": [
+          "Static HTML",
+          "CMS and databases",
+          "JavaScript frameworks",
+          "HTML + AI + automation"
+        ],
+        "caption1": "A conceptual evolution of architectural approaches. Technologies continue to coexist.",
+        "leftTitle": "Generic div containers",
+        "rightTitle": "Semantic HTML5 elements",
+        "leftCode": "<div>\n  <div>\n    <div>Header</div>\n    <div>Navigation</div>\n    <div>Main content</div>\n  </div>\n</div>",
+        "rightCode": "<header>Header</header>\n<nav>Navigation</nav>\n<main>\n  <article>\n    <section>Section</section>\n    <section>Section</section>\n  </article>\n</main>\n<footer>Footer</footer>",
+        "caption2": "The same visual page can contain a different internal structure.",
+        "aria1": "Stages in the evolution of website architecture approaches.",
+        "aria2": "Comparison of a structure made with generic div elements and semantic HTML elements."
+      }
+    },
+    "faq": {
+      "uk": [
+        {
+          "q": "Чи має статичний HTML перевагу для SEO?",
+          "a": "Статичний HTML може спростити доступ пошукових роботів до контенту, підвищити передбачуваність роботи сайту та зменшити кількість технічних залежностей. Однак сам вибір HTML не гарантує кращого ранжування."
+        },
+        {
+          "q": "Чи потрібна семантична HTML-розмітка для AI-пошуку?",
+          "a": "Семантична розмітка допомагає визначити структуру та призначення елементів документа. Вона корисна для доступності та програмного опрацювання контенту, але не гарантує цитування штучним інтелектом."
+        },
+        {
+          "q": "Чи варто відмовлятися від WordPress та інших CMS?",
+          "a": "Це залежить від завдань проєкту. Статична архітектура може бути раціональною для інформаційних сайтів, блогів та каталогів. Складні інтерактивні продукти можуть потребувати інших рішень."
+        },
+        {
+          "q": "Чи замінює GEO традиційне SEO?",
+          "a": "Ні. Технічна доступність, якісний контент, зрозуміла структура та достовірність інформації залишаються важливими для пошукових і генеративних систем."
+        },
+        {
+          "q": "Чи стає вебдизайн непотрібним через AI?",
+          "a": "Ні. AI може представляти інформацію компанії у власному інтерфейсі, але дизайн сайту залишається важливим для доступності, довіри, навігації та конверсій."
+        }
+      ],
+      "pl": [
+        {
+          "q": "Czy statyczny HTML daje przewagę w SEO?",
+          "a": "Statyczny HTML może ułatwiać robotom dostęp do treści, zwiększać przewidywalność działania strony i ograniczać zależności techniczne. Sam wybór HTML nie gwarantuje jednak lepszych pozycji."
+        },
+        {
+          "q": "Czy semantyczny HTML jest potrzebny w wyszukiwaniu AI?",
+          "a": "Semantyczny HTML pomaga określić strukturę i przeznaczenie elementów dokumentu. Wspiera dostępność i przetwarzanie treści, ale nie gwarantuje cytowania przez AI."
+        },
+        {
+          "q": "Czy warto rezygnować z WordPressa i innych systemów CMS?",
+          "a": "Zależy to od wymagań projektu. Architektura statyczna może być odpowiednia dla stron informacyjnych, blogów i katalogów. Złożone produkty interaktywne mogą wymagać innych rozwiązań."
+        },
+        {
+          "q": "Czy GEO zastępuje tradycyjne SEO?",
+          "a": "Nie. Dostępność techniczna, wartościowa treść, czytelna struktura i wiarygodność informacji pozostają istotne dla wyszukiwarek i systemów generatywnych."
+        },
+        {
+          "q": "Czy AI sprawia, że web design staje się zbędny?",
+          "a": "Nie. AI może prezentować informacje o firmie we własnym interfejsie, ale design strony nadal wpływa na dostępność, zaufanie, nawigację i konwersje."
+        }
+      ],
+      "en": [
+        {
+          "q": "Does static HTML offer an SEO advantage?",
+          "a": "Static HTML can simplify crawler access, improve operational predictability, and reduce technical dependencies. However, choosing HTML alone does not guarantee better rankings."
+        },
+        {
+          "q": "Is semantic HTML necessary for AI search?",
+          "a": "Semantic HTML helps communicate document structure and the purpose of its elements. It supports accessibility and content processing but does not guarantee AI citations."
+        },
+        {
+          "q": "Should businesses abandon WordPress and other CMS platforms?",
+          "a": "It depends on project requirements. Static architecture can be suitable for informational websites, blogs, and catalogues. Complex interactive products may require different solutions."
+        },
+        {
+          "q": "Does GEO replace traditional SEO?",
+          "a": "No. Technical accessibility, valuable content, clear structure, and reliable information remain important for search engines and generative systems."
+        },
+        {
+          "q": "Is AI making web design unnecessary?",
+          "a": "No. AI can present business information through its own interface, but website design remains important for accessibility, trust, navigation, and conversions."
+        }
+      ]
+    },
+    "translations": {
+      "uk": {
+        "slug": "povernennia-do-html",
+        "title": "Повернення до HTML: чому штучний інтелект змушує нас згадати основи веброзробки",
+        "seoTitle": "Повернення до HTML: веброзробка в епоху AI | Raccoon SEO Studio",
+        "description": "Авторські роздуми Олександра Падалко про семантичний HTML, навчання в GoIT, відмову від CMS та значення фундаментальних принципів веброзробки для SEO і GEO.",
+        "imageAlt": "Фірмовий єнот Raccoon SEO Studio розмірковує над семантичним HTML та розвитком веброзробки в епоху штучного інтелекту.",
+        "author": "Олександр Падалко",
+        "authorPhotoAlt": "Олександр Падалко, Frontend Developer & SEO Engineer",
+        "authorRole": "Frontend Developer & SEO Engineer",
+        "sourceHeading": "Джерела",
+        "toc": "Зміст статті",
+        "faqTitle": "Поширені запитання",
+        "excerpt": "Авторські роздуми Олександра Падалко про семантичний HTML, навчання в GoIT, відмову від CMS та значення фундаментальних принципів веброзробки для SEO і GEO.",
+        "source": "return-to-html-uk.md",
+        "keywords": [
+          "семантичний HTML",
+          "вебдоступність",
+          "генерація статичних сайтів",
+          "система управління контентом",
+          "технічне SEO",
+          "Answer Engine Optimization",
+          "Generative Engine Optimization",
+          "штучний інтелект"
+        ],
+        "sourcesHeading": "Джерела",
+        "sourceLabels": [
+          "GoIT — курс Full Stack та інформація про Олександра Репету",
+          "Google Search Central — оптимізація вебсайту для генеративних функцій пошуку",
+          "Google Search Central — новий ресурс з оптимізації для генеративного AI-пошуку",
+          "Google Search Central — SEO Guide for Web Developers"
+        ],
+        "inlineLinks": [
+          {
+            "text": "дизайн сайтів",
+            "href": "/blog/vebdyzain-v-epokhu-ai/"
+          },
+          {
+            "text": "технічну базу знань",
+            "href": "/blog/semantychne-seo-sutnosti-topical-authority/"
+          },
+          {
+            "text": "GEO",
+            "href": "/blog/geo-prosuvannia-chatgpt-google-ai/"
+          },
+          {
+            "text": "якісної веброзробки",
+            "href": "/#web-development"
+          },
+          {
+            "text": "Laser Tech Service",
+            "href": "/cases/laser-tech-service/"
+          },
+          {
+            "text": "Gloss Garage",
+            "href": "/cases/gloss-garage/"
+          },
+          {
+            "text": "Expres Polish",
+            "href": "/cases/expres-polish/"
+          }
+        ],
+        "ctaTitle": "Плануєте новий вебсайт або розвиток наявного?",
+        "button": "Обговорити проєкт",
+        "languageAlternates": {
+          "uk": "/blog/povernennia-do-html/",
+          "pl": "/pl/blog/powrot-do-html/",
+          "en": "/en/blog/return-to-html/"
+        }
+      },
+      "pl": {
+        "slug": "powrot-do-html",
+        "title": "Powrót do HTML: dlaczego sztuczna inteligencja przypomina nam o podstawach tworzenia stron internetowych",
+        "seoTitle": "Powrót do HTML: tworzenie stron w erze AI | Raccoon SEO Studio",
+        "description": "Autorskie przemyślenia Oleksandra Padalko o semantycznym HTML, nauce w GoIT, rezygnacji z CMS oraz znaczeniu fundamentów web developmentu dla SEO i GEO.",
+        "imageAlt": "Szop Raccoon SEO Studio rozważa znaczenie semantycznego HTML i rozwoju stron internetowych w erze sztucznej inteligencji.",
+        "author": "Oleksandr Padalko",
+        "authorPhotoAlt": "Oleksandr Padalko, Frontend Developer & SEO Engineer",
+        "authorRole": "Frontend Developer & SEO Engineer",
+        "sourceHeading": "Źródła",
+        "toc": "Spis treści",
+        "faqTitle": "Najczęstsze pytania",
+        "excerpt": "Autorskie przemyślenia Oleksandra Padalko o semantycznym HTML, nauce w GoIT, rezygnacji z CMS oraz znaczeniu fundamentów web developmentu dla SEO i GEO.",
+        "source": "return-to-html-pl.md",
+        "keywords": [
+          "semantyczny HTML",
+          "dostępność stron internetowych",
+          "generowanie stron statycznych",
+          "system zarządzania treścią",
+          "techniczne SEO",
+          "Answer Engine Optimization",
+          "Generative Engine Optimization",
+          "sztuczna inteligencja"
+        ],
+        "sourcesHeading": "Źródła",
+        "sourceLabels": [
+          "GoIT — kurs Full Stack i informacje o Oleksandrze Repecie",
+          "Google Search Central — optymalizacja witryny pod kątem generatywnych funkcji wyszukiwarki",
+          "Google Search Central — nowe materiały o optymalizacji pod kątem generatywnej AI w wyszukiwarce",
+          "Google Search Central — SEO Guide for Web Developers"
+        ],
+        "inlineLinks": [
+          {
+            "text": "designu",
+            "href": "/pl/blog/web-design-w-erze-ai/"
+          },
+          {
+            "text": "bazę wiedzy",
+            "href": "/pl/blog/seo-semantyczne-encje-topical-authority/"
+          },
+          {
+            "text": "GEO",
+            "href": "/pl/blog/pozycjonowanie-geo-w-polsce/"
+          },
+          {
+            "text": "jakości tworzenia stron internetowych",
+            "href": "/pl/#web-development"
+          },
+          {
+            "text": "Laser Tech Service",
+            "href": "/pl/cases/laser-tech-service/"
+          },
+          {
+            "text": "Gloss Garage",
+            "href": "/pl/cases/gloss-garage/"
+          },
+          {
+            "text": "Expres Polish",
+            "href": "/pl/cases/expres-polish/"
+          }
+        ],
+        "ctaTitle": "Planujesz nową stronę lub rozwój obecnej?",
+        "button": "Porozmawiajmy o projekcie",
+        "languageAlternates": {
+          "uk": "/blog/povernennia-do-html/",
+          "pl": "/pl/blog/powrot-do-html/",
+          "en": "/en/blog/return-to-html/"
+        }
+      },
+      "en": {
+        "slug": "return-to-html",
+        "title": "The Return to HTML: Why Artificial Intelligence Is Bringing Us Back to the Fundamentals of Web Development",
+        "seoTitle": "The Return to HTML: Web Development in the AI Era | Raccoon SEO Studio",
+        "description": "Oleksandr Padalko reflects on semantic HTML, studying at GoIT, moving beyond traditional CMS platforms, and the foundations of SEO and GEO in the AI era.",
+        "imageAlt": "Raccoon SEO Studio mascot reflecting on semantic HTML and the evolution of web development in the AI era.",
+        "author": "Oleksandr Padalko",
+        "authorPhotoAlt": "Oleksandr Padalko, Frontend Developer & SEO Engineer",
+        "authorRole": "Frontend Developer & SEO Engineer",
+        "sourceHeading": "Sources",
+        "toc": "Table of contents",
+        "faqTitle": "Frequently asked questions",
+        "excerpt": "Oleksandr Padalko reflects on semantic HTML, studying at GoIT, moving beyond traditional CMS platforms, and the foundations of SEO and GEO in the AI era.",
+        "source": "return-to-html-en.md",
+        "keywords": [
+          "semantic HTML",
+          "web accessibility",
+          "static site generation",
+          "content management system",
+          "technical SEO",
+          "Answer Engine Optimization",
+          "Generative Engine Optimization",
+          "artificial intelligence"
+        ],
+        "sourcesHeading": "Sources",
+        "sourceLabels": [
+          "GoIT — Full Stack course and information about Oleksandr Repeta",
+          "Google Search Central — Optimizing your website for generative AI features on Google Search",
+          "Google Search Central — A new resource for optimizing for generative AI in Google Search",
+          "Google Search Central — SEO Guide for Web Developers"
+        ],
+        "inlineLinks": [
+          {
+            "text": "designing websites",
+            "href": "/en/blog/web-design-in-the-ai-era/"
+          },
+          {
+            "text": "technical knowledge base",
+            "href": "/en/blog/semantic-seo-entities-topical-authority/"
+          },
+          {
+            "text": "GEO",
+            "href": "/en/blog/geo-optimization-europe-ai-search/"
+          },
+          {
+            "text": "quality web development",
+            "href": "/en/#web-development"
+          },
+          {
+            "text": "Laser Tech Service",
+            "href": "/en/cases/laser-tech-service/"
+          },
+          {
+            "text": "Gloss Garage",
+            "href": "/en/cases/gloss-garage/"
+          },
+          {
+            "text": "Expres Polish",
+            "href": "/en/cases/expres-polish/"
+          }
+        ],
+        "ctaTitle": "Planning a new website or improving an existing one?",
+        "button": "Discuss Your Project",
+        "languageAlternates": {
+          "uk": "/blog/povernennia-do-html/",
+          "pl": "/pl/blog/powrot-do-html/",
+          "en": "/en/blog/return-to-html/"
+        }
+      }
+    }
+  },
+  {
     "id": "web-design-ai-era",
     "category": "ai",
     "categories": [
@@ -250,6 +669,14 @@
           {
             "text": "AI-асистент",
             "href": "/blog/yak-pratsiuiut-ai-ahenty/"
+          },
+          {
+            "text": "візуальну складову вебсайтів",
+            "href": "/blog/return-to-html/"
+          },
+          {
+            "text": "візуальну складову вебсайтів",
+            "href": "/blog/povernennia-do-html/"
           }
         ],
         "languageAlternates": {
@@ -297,6 +724,14 @@
           {
             "text": "Asystent AI",
             "href": "/pl/blog/jak-dzialaja-agenci-ai/"
+          },
+          {
+            "text": "wizualną stronę serwisów internetowych",
+            "href": "/pl/blog/powrot-do-html/"
+          },
+          {
+            "text": "wizualną stronę serwisów internetowych",
+            "href": "/pl/blog/powrot-do-html/"
           }
         ],
         "languageAlternates": {
@@ -344,6 +779,14 @@
           {
             "text": "AI assistant",
             "href": "/en/blog/how-ai-agents-work/"
+          },
+          {
+            "text": "visual side of websites",
+            "href": "/en/blog/return-to-html/"
+          },
+          {
+            "text": "visual side of websites",
+            "href": "/en/blog/return-to-html/"
           }
         ],
         "languageAlternates": {

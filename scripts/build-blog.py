@@ -128,6 +128,9 @@ def article_body(article,lang):
  if article.get('webDesignAI'):
   from web_design_ai_article import enhance
   body=enhance(body,lang)
+ if article.get('returnHtml'):
+  from return_html_article import enhance
+  body=enhance(body,lang,article)
  cta_button=(f"<a class=\"nav-cta\" style=\"color: var(--white)\" href=\"{home(lang)}#contacts\">{e(t.get('button',c['button']))}</a>" if article.get('contactLink') else f"<button type=\"button\" class=\"nav-cta js-open-modal\">{e(t.get('button',c['button']))}</button>")
  cta_heading=f"<h2>{e(t['ctaTitle'])}</h2>" if t.get('ctaTitle') else ''
  cta_html=f'<aside class="blog-cta">{cta_heading}<p>{e(t.get("cta",c["cta"]))}</p><div>{cta_button}<a href="{home(lang)}#services">{c["services"]}</a></div></aside>' if article.get('showCta',True) else ''
@@ -194,8 +197,15 @@ def build_page(lang,article=None):
   schema['mentions']={'@id':extra[1]['@id']}
   graph.extend(extra)
  if article and article.get('faqSchema'):
-  from web_design_ai_article import schema as faq_schema
-  graph.append(faq_schema(lang,url))
+  if article.get('returnHtml'):
+   from return_html_article import faq_schema
+   graph.append(faq_schema(lang,url,article))
+  else:
+   from web_design_ai_article import schema as faq_schema
+   graph.append(faq_schema(lang,url))
+ if article and article.get('returnHtml'):
+  from return_html_article import structured_data
+  schema.update(structured_data(lang,article))
  x_default=article.get('xDefaultLang','uk') if article else 'uk'
  alternates='\n'.join(f'<link rel="alternate" hreflang="{language_tag(l,article)}" href="{BASE+route(l,article)}">' for l in COPY)+f'\n<link rel="alternate" hreflang="x-default" href="{BASE+route(x_default,article)}">'
  locale={'uk':'uk_UA','pl':'pl_PL','en':'en_GB'}

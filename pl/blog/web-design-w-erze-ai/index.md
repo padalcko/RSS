@@ -8,7 +8,7 @@ Kanoniczna strona HTML: https://raccoon-studio.com.ua/pl/blog/web-design-w-erze-
 
 Sztuczna inteligencja · SEO · Tworzenie stron
 
-Ostatnio coraz częściej zastanawiam się nad tym, ile czasu poświęcam na wizualną stronę serwisów internetowych. Proporcje sekcji, rozmieszczenie przycisków, kolejność kart, odstępy między elementami i układ tekstu. To, jak wszystko wygląda na dużym monitorze, laptopie czy telefonie.
+Ostatnio coraz częściej zastanawiam się nad tym, ile czasu poświęcam na [wizualną stronę serwisów internetowych](https://raccoon-studio.com.ua/pl/blog/powrot-do-html/). Proporcje sekcji, rozmieszczenie przycisków, kolejność kart, odstępy między elementami i układ tekstu. To, jak wszystko wygląda na dużym monitorze, laptopie czy telefonie.
 
 Oleksandr Padalko · 08.12.2026 · 7 min czytania
 
