@@ -349,6 +349,24 @@
       "image": "https://raccoon-studio.com.ua/images/blog/three-seo-rules-raccoon-studio.png"
     },
     {
+      "name": "Чи потрібен вебдизайн в епоху штучного інтелекту? Роздуми frontend-розробника",
+      "description": "Як штучний інтелект змінює роль вебдизайну, UI/UX та інформаційної архітектури. Авторські роздуми frontend-розробника про майбутнє вебсайтів.",
+      "language": "uk",
+      "url": "https://raccoon-studio.com.ua/blog/vebdyzain-v-epokhu-ai/",
+      "markdown": "https://raccoon-studio.com.ua/blog/vebdyzain-v-epokhu-ai/index.md",
+      "author": {
+        "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
+        "name": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer & SEO Engineer",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/web-design-ai-era-raccoon.webp"
+    },
+    {
       "name": "Анатомія AI-агента: як насправді працюють агенти штучного інтелекту",
       "description": "Як працюють AI-агенти, з чого вони складаються, чому помиляються та як автоматизують бізнес. Пояснення від розробника простими словами.",
       "language": "uk",
@@ -734,6 +752,24 @@
       "image": "https://raccoon-studio.com.ua/images/blog/user-behavior-manipulation.webp"
     },
     {
+      "name": "Does Web Design Still Matter in the Age of Artificial Intelligence? A Frontend Developer's Reflections",
+      "description": "How artificial intelligence is changing web design, UI/UX and information architecture. A frontend developer's reflections on the future of websites.",
+      "language": "en",
+      "url": "https://raccoon-studio.com.ua/en/blog/web-design-in-the-ai-era/",
+      "markdown": "https://raccoon-studio.com.ua/en/blog/web-design-in-the-ai-era/index.md",
+      "author": {
+        "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
+        "name": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer & SEO Engineer",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/web-design-ai-era-raccoon.webp"
+    },
+    {
       "name": "Expres Polish: from a language school website to a digital education platform",
       "description": "Digital education platform with interactive tests, TELC B1 preparation, Agnieszka AI agent, n8n automation and SEO.",
       "language": "en",
@@ -1071,6 +1107,24 @@
       "image": "https://raccoon-studio.com.ua/images/blog/three-seo-rules-raccoon-studio.png"
     },
     {
+      "name": "Czy web design jest potrzebny w erze sztucznej inteligencji? Refleksje frontend developera",
+      "description": "Jak sztuczna inteligencja zmienia znaczenie web designu, UI/UX i architektury informacji. Refleksje frontend developera o przyszłości stron internetowych.",
+      "language": "pl",
+      "url": "https://raccoon-studio.com.ua/pl/blog/web-design-w-erze-ai/",
+      "markdown": "https://raccoon-studio.com.ua/pl/blog/web-design-w-erze-ai/index.md",
+      "author": {
+        "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
+        "name": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer & SEO Engineer",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/web-design-ai-era-raccoon.webp"
+    },
+    {
       "name": "Expres Polish: od strony szkoły językowej do cyfrowej platformy edukacyjnej",
       "description": "Platforma edukacyjna Expres Polish: interaktywne testy, TELC B1, agent AI Agnieszka, automatyzacje n8n i SEO.",
       "language": "pl",
@@ -1327,6 +1381,13 @@
       "language": "uk",
       "url": "https://raccoon-studio.com.ua/blog/try-pravyla-seo/",
       "markdown": "https://raccoon-studio.com.ua/blog/try-pravyla-seo/index.md"
+    },
+    {
+      "name": "Чи потрібен вебдизайн в епоху штучного інтелекту? Роздуми frontend-розробника",
+      "description": "Як штучний інтелект змінює роль вебдизайну, UI/UX та інформаційної архітектури. Авторські роздуми frontend-розробника про майбутнє вебсайтів.",
+      "language": "uk",
+      "url": "https://raccoon-studio.com.ua/blog/vebdyzain-v-epokhu-ai/",
+      "markdown": "https://raccoon-studio.com.ua/blog/vebdyzain-v-epokhu-ai/index.md"
     },
     {
       "name": "Анатомія AI-агента: як насправді працюють агенти штучного інтелекту",
@@ -2031,6 +2092,13 @@
       "language": "en",
       "url": "https://raccoon-studio.com.ua/en/blog/user-behavior-manipulation/",
       "markdown": "https://raccoon-studio.com.ua/en/blog/user-behavior-manipulation/index.md"
+    },
+    {
+      "name": "Does Web Design Still Matter in the Age of Artificial Intelligence? A Frontend Developer's Reflections",
+      "description": "How artificial intelligence is changing web design, UI/UX and information architecture. A frontend developer's reflections on the future of websites.",
+      "language": "en",
+      "url": "https://raccoon-studio.com.ua/en/blog/web-design-in-the-ai-era/",
+      "markdown": "https://raccoon-studio.com.ua/en/blog/web-design-in-the-ai-era/index.md"
     },
     {
       "name": "Expres Polish: from a language school website to a digital education platform",
@@ -2785,6 +2853,13 @@
       "language": "pl",
       "url": "https://raccoon-studio.com.ua/pl/blog/trzy-zasady-seo/",
       "markdown": "https://raccoon-studio.com.ua/pl/blog/trzy-zasady-seo/index.md"
+    },
+    {
+      "name": "Czy web design jest potrzebny w erze sztucznej inteligencji? Refleksje frontend developera",
+      "description": "Jak sztuczna inteligencja zmienia znaczenie web designu, UI/UX i architektury informacji. Refleksje frontend developera o przyszłości stron internetowych.",
+      "language": "pl",
+      "url": "https://raccoon-studio.com.ua/pl/blog/web-design-w-erze-ai/",
+      "markdown": "https://raccoon-studio.com.ua/pl/blog/web-design-w-erze-ai/index.md"
     },
     {
       "name": "Expres Polish: od strony szkoły językowej do cyfrowej platformy edukacyjnej",

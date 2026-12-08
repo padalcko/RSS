@@ -8,6 +8,16 @@ Kanoniczna strona HTML: https://raccoon-studio.com.ua/pl/blog/
 
 SEO, AI, tworzenie stron i automatyzacja. Piszemy o tym, co sprawdzamy w praktyce.
 
+![Szop Raccoon SEO Studio medytuje pomiędzy projektowaniem interfejsów a uporządkowanymi danymi.](https://raccoon-studio.com.ua/images/blog/web-design-ai-era-raccoon.webp)
+
+Sztuczna inteligencja · SEO · Tworzenie stron
+
+## [Czy web design jest potrzebny w erze sztucznej inteligencji? Refleksje frontend developera](https://raccoon-studio.com.ua/pl/blog/web-design-w-erze-ai/)
+
+Autorskie refleksje o tym, jak sztuczna inteligencja zmienia rolę web designu i dlaczego informacja może stać się ważniejsza niż sposób jej wizualnej prezentacji.
+
+Oleksandr Padalko · 08.12.2026 · 7 min czytania
+
 ![Szop Raccoon SEO Studio analizuje graf semantyczny, encje i powiązania tematyczne strony internetowej.](https://raccoon-studio.com.ua/images/blog/semantic-seo-entities-topical-authority.webp)
 
 SEO · Sztuczna inteligencja · Automatyzacja

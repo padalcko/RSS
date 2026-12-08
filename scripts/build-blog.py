@@ -125,6 +125,9 @@ def article_body(article,lang):
   from semantic_blog import enhance_body
   path=article['downloadPath']
   body=enhance_body(body,t['guide'],path,(ROOT/path.lstrip('/')).stat().st_size)
+ if article.get('webDesignAI'):
+  from web_design_ai_article import enhance
+  body=enhance(body,lang)
  cta_button=(f"<a class=\"nav-cta\" style=\"color: var(--white)\" href=\"{home(lang)}#contacts\">{e(t.get('button',c['button']))}</a>" if article.get('contactLink') else f"<button type=\"button\" class=\"nav-cta js-open-modal\">{e(t.get('button',c['button']))}</button>")
  cta_heading=f"<h2>{e(t['ctaTitle'])}</h2>" if t.get('ctaTitle') else ''
  cta_html=f'<aside class="blog-cta">{cta_heading}<p>{e(t.get("cta",c["cta"]))}</p><div>{cta_button}<a href="{home(lang)}#services">{c["services"]}</a></div></aside>' if article.get('showCta',True) else ''
@@ -133,7 +136,7 @@ def article_body(article,lang):
   text=e(t['serviceLinkText'])
   body=body.replace(text, f'<a href="{home(lang)}#services">{text}</a>', 1)
  sources_html=('<section class="blog-prose blog-sources"><h2>'+e(t['sourcesHeading'])+'</h2><ul>'+''.join(f'<li><a href="{e(url,quote=True)}">{e(label)}</a></li>' for url,label in zip(article['sources'],t['sourceLabels']))+'</ul></section>') if article.get('sources') else ''
- author_html=(f'<aside class="blog-author"><h2>{c["authorLabel"]}</h2>'+''.join(f'<p>{e(line)}</p>' for line in signature)+'</aside>') if signature else (f'<aside class="blog-author"><h2>{c["authorLabel"]}</h2><p>{c["author"]}</p><p>Frontend Developer / SEO Engineer</p><p>Raccoon SEO Studio</p></aside>' if article.get('showAuthorBox',True) else '')
+ author_html=(f'<aside class="blog-author"><h2>{c["authorLabel"]}</h2>'+''.join(f'<p>{e(line)}</p>' for line in signature)+'</aside>') if signature else (f'<aside class="blog-author"><h2>{c["authorLabel"]}</h2>'+ (f'<img class="blog-author-photo" src="/images/optimized/oleksandr-400.webp" width="96" height="96" alt="{e(t.get("authorPhotoAlt",c["author"]))}" loading="lazy" decoding="async">' if article.get('authorPhoto') else '') +f'<p>{c["author"]}</p><p>{e(t.get("authorRole","Frontend Developer / SEO Engineer"))}</p><p>Raccoon SEO Studio</p></aside>' if article.get('showAuthorBox',True) else '')
  html=f'''<div class="container blog-article-container">{bc}<article><header class="blog-article-heading"><p class="blog-category">{category_label(article,lang)}</p><h1>{e(t['title'])}</h1><p class="blog-intro" data-article-intro>{e(intro)}</p><div class="blog-meta"><span>{c['author']}</span><time datetime="{article['published']}">{date_label(article['published'],lang)}</time><span>{minutes(article,lang)} {c['minutes']}</span></div></header><img class="blog-article-image" src="{article['image']}" alt="{e(t.get('imageAlt',c['image']))}" width="{article.get('imageWidth',1200)}" height="{article.get('imageHeight',675)}" fetchpriority="high" decoding="async"><div class="blog-prose" data-article-body>{body}</div>{sources_html}{author_html}</article>{cta_html}{related_html}</div>'''
 
  return re.sub(r'<img class="blog-article-image"[^>]*>', '', html) if not article['image'] else html
@@ -171,11 +174,14 @@ def build_page(lang,article=None):
  common='\n'.join(re.findall(r'<link\b(?=[^>]*(?:rel="(?:stylesheet|preconnect|icon|shortcut icon|apple-touch-icon|manifest)"))[^>]*>',original,re.S))
  publisher={'@type':'Organization','@id':BASE+'/#organization','name':'Raccoon SEO Studio','url':BASE+'/','logo':{'@type':'ImageObject','url':BASE+'/images/brand/raccoon-icon-512.png'}}
  _,bc=breadcrumbs(lang,article)
- author={'@type':'Organization','name':t.get('author','Oleksandr Padalko'),'@id':BASE+'/#organization'} if article and t.get('author')=='Raccoon SEO Studio' else {'@type':'Person','name':'Oleksandr Padalko','jobTitle':'Frontend Developer / SEO Engineer','worksFor':{'@id':BASE+'/#organization'}}
+ author={'@type':'Organization','name':t.get('author','Oleksandr Padalko'),'@id':BASE+'/#organization'} if article and t.get('author')=='Raccoon SEO Studio' else {'@type':'Person','@id':BASE+'/#oleksandr-padalko','name':'Oleksandr Padalko','jobTitle':t.get('authorRole','Frontend Developer / SEO Engineer') if article else 'Frontend Developer / SEO Engineer','image':BASE+'/images/optimized/oleksandr-400.webp','worksFor':{'@id':BASE+'/#organization'}}
  schema={'@type':'BlogPosting' if article else 'Blog','@id':url+'#'+('article' if article else 'blog'),'url':url,'name':title,'description':description,'inLanguage':lang,'publisher':{'@id':BASE+'/#organization'}}
  if article: schema.update(headline=t['title'],author=author,datePublished=article['published'],dateModified=article['modified'],image=social,wordCount=words(article,lang),articleSection=[c['categories'][KEYS.index(key)] for key in categories(article)] if article.get('categories') else c['categories'][KEYS.index(article['category'])],mainEntityOfPage={'@type':'WebPage','@id':url},isPartOf={'@type':'Blog','@id':BASE+route(lang)+'#blog','name':c['name']})
  else: schema['blogPost']=[{'@type':'BlogPosting','headline':a['translations'][lang]['title'],'url':BASE+route(lang,a),'author':author,'datePublished':a['published'],'dateModified':a['modified'],**({'image':BASE+localized_visual(a,lang)['socialImage']} if localized_visual(a,lang)['socialImage'] else {})} for a in ARTICLES if lang in a['translations']]
  if article and t.get('keywords'): schema['keywords']=t['keywords']
+ if article and article.get('webDesignAI'):
+  schema['about']=[{'@type':'Thing','name':name} for name in article['about']]
+  schema['mentions']=[{'@type':'Organization' if name in ('Laser Tech Service','VELORA Studio') else 'Thing','name':name} for name in article['mentions']]
  if article and article.get('sources'): schema['citation']=article['sources']
  if article and not social: schema.pop('image',None)
  if article and t.get('audio'):
@@ -187,6 +193,9 @@ def build_page(lang,article=None):
   extra=guide_schema(source(article,lang),t['guide'],url,BASE,article['downloadPath'])
   schema['mentions']={'@id':extra[1]['@id']}
   graph.extend(extra)
+ if article and article.get('faqSchema'):
+  from web_design_ai_article import schema as faq_schema
+  graph.append(faq_schema(lang,url))
  x_default=article.get('xDefaultLang','uk') if article else 'uk'
  alternates='\n'.join(f'<link rel="alternate" hreflang="{language_tag(l,article)}" href="{BASE+route(l,article)}">' for l in COPY)+f'\n<link rel="alternate" hreflang="x-default" href="{BASE+route(x_default,article)}">'
  locale={'uk':'uk_UA','pl':'pl_PL','en':'en_GB'}

@@ -223,3 +223,30 @@
 @media (max-width: 699px) {
   .blog-semantic-download .nav-cta { width: 100%; }
 }
+
+/* Diagrams and FAQ for the web design and AI article only. */
+.web-ai-diagram { max-width: 760px; margin: 36px auto; padding: 22px; border: 1px solid var(--border-color); border-radius: 12px; background: var(--cloud); }
+.web-ai-diagram figcaption { margin-top: 18px; color: var(--muted); font-size: 15px; text-align: center; }
+.web-ai-flow-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.web-ai-flow { min-width: 0; padding: 16px; border: 1px solid var(--border-color); border-radius: 8px; background: var(--white); }
+.web-ai-flow h3 { margin: 0 0 14px; color: var(--heading-color); font-size: 17px; }
+.web-ai-flow-steps { display: flex; flex-direction: column; align-items: stretch; gap: 8px; }
+.web-ai-step { display: block; padding: 10px 12px; border: 1px solid var(--border-color); border-radius: 7px; background: var(--white); color: var(--heading-color); font-size: 15px; line-height: 1.45; text-align: center; }
+.web-ai-step--optional { border-style: dashed; }
+.web-ai-arrow, .web-ai-down { color: var(--primary-color); font-weight: 700; line-height: 1; text-align: center; }
+.web-ai-arrow--optional { color: var(--muted); }
+.web-ai-architecture { display: grid; justify-items: center; gap: 10px; }
+.web-ai-architecture > .web-ai-step { width: min(100%, 560px); }
+.web-ai-branches { display: grid; width: 100%; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.web-ai-branches .web-ai-step { height: 100%; }
+.web-ai-faq { max-width: 760px; margin-inline: auto; }
+.web-ai-faq > h2 { color: var(--heading-color); font-size: clamp(24px, 3vw, 30px); line-height: 1.3; margin-block: 44px 20px; }
+.web-ai-faq-item { margin-block: 0 24px; }
+.web-ai-faq-item h3 { margin-block: 0 8px; color: var(--heading-color); font-size: 19px; line-height: 1.45; }
+.web-ai-faq-item p { margin: 0; }
+.blog-author-photo { float: left; width: 72px; height: 72px; margin: 0 18px 12px 0; border-radius: 50%; object-fit: cover; object-position: center 8%; }
+.blog-author:after { display: block; clear: both; content: ''; }
+@media (max-width: 640px) {
+  .web-ai-diagram { padding: 14px; }
+  .web-ai-flow-grid, .web-ai-branches { grid-template-columns: 1fr; }
+}

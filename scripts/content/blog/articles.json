@@ -1,5 +1,360 @@
 [
   {
+    "id": "web-design-ai-era",
+    "category": "ai",
+    "categories": [
+      "ai",
+      "seo",
+      "development"
+    ],
+    "published": "2026-12-08",
+    "modified": "2026-12-08",
+    "image": "/images/blog/web-design-ai-era-raccoon.webp",
+    "socialImage": "/images/blog/web-design-ai-era-raccoon.webp",
+    "imageWidth": 1671,
+    "imageHeight": 941,
+    "orderedLists": true,
+    "unorderedLists": true,
+    "inlineStrong": true,
+    "inlineEmphasis": true,
+    "showCta": true,
+    "showAuthorBox": true,
+    "authorPhoto": true,
+    "faqSchema": true,
+    "webDesignAI": true,
+    "xDefaultLang": "uk",
+    "relatedIds": [
+      "semantic-seo-entities-topical-authority",
+      "ai-agents-work",
+      "seo-future-2027"
+    ],
+    "about": [
+      "Web design",
+      "User experience",
+      "Artificial intelligence",
+      "Information architecture",
+      "Semantic HTML",
+      "Knowledge base"
+    ],
+    "mentions": [
+      "Laser Tech Service",
+      "VELORA Studio",
+      "JSON-LD",
+      "AI assistants",
+      "Answer Engine Optimization",
+      "Generative Engine Optimization"
+    ],
+    "faq": {
+      "uk": [
+        {
+          "q": "Чи потрібен вебдизайн в епоху штучного інтелекту?",
+          "a": "Так. Вебдизайн забезпечує зручність, доступність, довіру та взаємодію з користувачами. Однак для інформаційних ресурсів зростає значення якості контенту та його інформаційної архітектури."
+        },
+        {
+          "q": "Чи впливає дизайн сайту на цитування штучним інтелектом?",
+          "a": "Візуальна привабливість сама по собі не гарантує цитування. Важливими є доступність, релевантність, достовірність та зрозуміла структура інформації."
+        },
+        {
+          "q": "Що таке Information First Architecture?",
+          "a": "Це підхід до проєктування, за якого спочатку формується інформаційна основа бізнесу, а потім створюються інтерфейси для людей та автоматизованих систем."
+        },
+        {
+          "q": "Чи може база знань замінити вебсайт?",
+          "a": "База знань може забезпечити інформаційну основу для багатьох цифрових сервісів. Однак вебсайт залишається важливим каналом прямої взаємодії, перевірки інформації та виконання комерційних дій."
+        },
+        {
+          "q": "Чи гарантують JSON-LD та llms.txt появу в AI-відповідях?",
+          "a": "Ні. Ці формати можуть допомагати організовувати та представляти інформацію, але їх наявність не гарантує індексації, ранжування або цитування."
+        },
+        {
+          "q": "Що важливіше для технічного сайту: дизайн чи контент?",
+          "a": "Для технічного ресурсу першочерговими є точність, повнота та доступність інформації. Дизайн має забезпечувати її зручне використання."
+        }
+      ],
+      "pl": [
+        {
+          "q": "Czy web design jest potrzebny w erze sztucznej inteligencji?",
+          "a": "Tak. Web design zapewnia wygodę, dostępność, zaufanie i możliwość interakcji z użytkownikiem. W przypadku serwisów informacyjnych rośnie jednak znaczenie jakości treści oraz architektury informacji."
+        },
+        {
+          "q": "Czy wygląd strony wpływa na cytowanie przez sztuczną inteligencję?",
+          "a": "Atrakcyjność wizualna sama w sobie nie gwarantuje cytowania. Ważne są dostępność, trafność, wiarygodność oraz zrozumiała struktura informacji."
+        },
+        {
+          "q": "Czym jest Information First Architecture?",
+          "a": "To podejście projektowe, w którym najpierw tworzy się podstawę informacyjną firmy, a następnie interfejsy dla ludzi i systemów automatycznych."
+        },
+        {
+          "q": "Czy baza wiedzy może zastąpić stronę internetową?",
+          "a": "Baza wiedzy może stanowić podstawę informacyjną wielu usług cyfrowych. Strona pozostaje jednak ważnym kanałem bezpośredniej interakcji, weryfikacji informacji i realizacji działań komercyjnych."
+        },
+        {
+          "q": "Czy JSON-LD i llms.txt gwarantują obecność w odpowiedziach AI?",
+          "a": "Nie. Formaty te mogą pomagać w organizowaniu i prezentowaniu informacji, ale nie gwarantują indeksowania, pozycji w wynikach ani cytowania."
+        },
+        {
+          "q": "Co jest ważniejsze w serwisie technicznym: design czy treść?",
+          "a": "W serwisie technicznym najważniejsze są dokładność, kompletność i dostępność informacji. Design powinien ułatwiać korzystanie z nich."
+        }
+      ],
+      "en": [
+        {
+          "q": "Is web design still necessary in the age of artificial intelligence?",
+          "a": "Yes. Web design supports usability, accessibility, trust and user interaction. However, content quality and information architecture are becoming increasingly important for information-focused websites."
+        },
+        {
+          "q": "Does website design affect AI citations?",
+          "a": "Visual appeal alone does not guarantee citations. Information accessibility, relevance, reliability and clear structure are important considerations."
+        },
+        {
+          "q": "What is Information First Architecture?",
+          "a": "It is a design approach in which a company's information foundation is established first, followed by interfaces for people and automated systems."
+        },
+        {
+          "q": "Can a knowledge base replace a website?",
+          "a": "A knowledge base can provide the information foundation for multiple digital services. However, a website remains an important channel for direct interaction, information verification and commercial activities."
+        },
+        {
+          "q": "Do JSON-LD and llms.txt guarantee inclusion in AI-generated answers?",
+          "a": "No. These formats can help organise and present information, but their presence does not guarantee indexing, ranking or citation."
+        },
+        {
+          "q": "Which matters more for a technical website: design or content?",
+          "a": "Accuracy, completeness and accessibility of information are primary considerations for technical websites. Design should make that information easy to use."
+        }
+      ]
+    },
+    "diagrams": {
+      "uk": {
+        "traditional": [
+          "Користувач",
+          "Пошукова система",
+          "Вебсайт / UI",
+          "Інформація"
+        ],
+        "ai": [
+          "Користувач",
+          "AI-асистент",
+          "Інформація з джерел",
+          "Вебсайт (необов’язковий перехід)"
+        ],
+        "cap1": "Концептуальне порівняння двох моделей отримання інформації.",
+        "knowledge": "Знання бізнесу: досвід, факти, дослідження, дані.",
+        "architecture": "Інформаційна архітектура: сутності, структура, зв’язки.",
+        "human": "Інтерфейс для людини: Website, UI/UX, Design, Interaction.",
+        "machine": "Інтерфейс для машин: HTML, JSON-LD, API, Search, AI Agents.",
+        "cap2": "Єдина інформаційна основа та різні способи взаємодії з нею.",
+        "titles": [
+          "Традиційний пошук",
+          "Пошук через AI"
+        ],
+        "aria": [
+          "Схема традиційного пошуку",
+          "Схема пошуку через AI"
+        ]
+      },
+      "pl": {
+        "traditional": [
+          "Użytkownik",
+          "Wyszukiwarka",
+          "Strona internetowa / UI",
+          "Informacja"
+        ],
+        "ai": [
+          "Użytkownik",
+          "Asystent AI",
+          "Informacje ze źródeł",
+          "Strona internetowa (opcjonalna wizyta)"
+        ],
+        "cap1": "Koncepcyjne porównanie dwóch modeli pozyskiwania informacji.",
+        "knowledge": "Wiedza biznesowa: doświadczenie, fakty, badania, dane.",
+        "architecture": "Architektura informacji: encje, struktura, relacje.",
+        "human": "Interfejs dla człowieka: Website, UI/UX, Design, Interaction.",
+        "machine": "Interfejs maszynowy: HTML, JSON-LD, API, Search, AI Agents.",
+        "cap2": "Wspólna podstawa informacyjna i różne sposoby korzystania z niej.",
+        "titles": [
+          "Tradycyjne wyszukiwanie",
+          "Wyszukiwanie przez AI"
+        ],
+        "aria": [
+          "Schemat tradycyjnego wyszukiwania",
+          "Schemat wyszukiwania przez AI"
+        ]
+      },
+      "en": {
+        "traditional": [
+          "User",
+          "Search engine",
+          "Website / UI",
+          "Information"
+        ],
+        "ai": [
+          "User",
+          "AI assistant",
+          "Information from sources",
+          "Website (optional visit)"
+        ],
+        "cap1": "A conceptual comparison of two information retrieval models.",
+        "knowledge": "Business Knowledge: experience, facts, research, data.",
+        "architecture": "Information Architecture: entities, structure, relationships.",
+        "human": "Human Interface: Website, UI/UX, Design, Interaction.",
+        "machine": "Machine Interface: HTML, JSON-LD, API, Search, AI Agents.",
+        "cap2": "A shared information foundation and different ways of interacting with it.",
+        "titles": [
+          "Traditional search",
+          "AI-assisted search"
+        ],
+        "aria": [
+          "Traditional search diagram",
+          "AI-assisted search diagram"
+        ]
+      }
+    },
+    "translations": {
+      "uk": {
+        "slug": "vebdyzain-v-epokhu-ai",
+        "title": "Чи потрібен вебдизайн в епоху штучного інтелекту? Роздуми frontend-розробника",
+        "seoTitle": "Чи потрібен вебдизайн в епоху AI? | Raccoon SEO Studio",
+        "description": "Як штучний інтелект змінює роль вебдизайну, UI/UX та інформаційної архітектури. Авторські роздуми frontend-розробника про майбутнє вебсайтів.",
+        "excerpt": "Авторські роздуми про те, як штучний інтелект змінює роль вебдизайну та чому інформація може стати важливішою за спосіб її візуального представлення.",
+        "source": "web-design-ai-era-uk.md",
+        "imageAlt": "Єнот Raccoon SEO Studio медитує між візуальним дизайном та структурованими даними.",
+        "author": "Олександр Падалко",
+        "authorRole": "Frontend Developer & SEO Engineer",
+        "authorPhotoAlt": "Олександр Падалко, Frontend Developer & SEO Engineer",
+        "keywords": [
+          "вебдизайн",
+          "штучний інтелект",
+          "UI/UX",
+          "інформаційна архітектура",
+          "Information First Architecture",
+          "AEO",
+          "GEO"
+        ],
+        "ctaTitle": "Плануєте новий вебсайт або розвиток інформаційної платформи?",
+        "cta": "Raccoon SEO Studio допомагає з веброзробкою, технічним SEO та структуруванням інформації про бізнес.",
+        "button": "Обговорити проєкт",
+        "inlineLinks": [
+          {
+            "text": "Laser Tech Service",
+            "href": "/cases/laser-tech-service/"
+          },
+          {
+            "text": "VELORA Studio",
+            "href": "/cases/velora-studio/"
+          },
+          {
+            "text": "бази знань для AI-асистентів",
+            "href": "/blog/semantychne-seo-sutnosti-topical-authority/"
+          },
+          {
+            "text": "AI-асистент",
+            "href": "/blog/yak-pratsiuiut-ai-ahenty/"
+          }
+        ],
+        "languageAlternates": {
+          "uk": "/blog/vebdyzain-v-epokhu-ai/",
+          "pl": "/pl/blog/web-design-w-erze-ai/",
+          "en": "/en/blog/web-design-in-the-ai-era/"
+        }
+      },
+      "pl": {
+        "slug": "web-design-w-erze-ai",
+        "title": "Czy web design jest potrzebny w erze sztucznej inteligencji? Refleksje frontend developera",
+        "seoTitle": "Czy web design jest potrzebny w erze AI? | Raccoon SEO Studio",
+        "description": "Jak sztuczna inteligencja zmienia znaczenie web designu, UI/UX i architektury informacji. Refleksje frontend developera o przyszłości stron internetowych.",
+        "excerpt": "Autorskie refleksje o tym, jak sztuczna inteligencja zmienia rolę web designu i dlaczego informacja może stać się ważniejsza niż sposób jej wizualnej prezentacji.",
+        "source": "web-design-ai-era-pl.md",
+        "imageAlt": "Szop Raccoon SEO Studio medytuje pomiędzy projektowaniem interfejsów a uporządkowanymi danymi.",
+        "author": "Oleksandr Padalko",
+        "authorRole": "Frontend Developer & SEO Engineer",
+        "authorPhotoAlt": "Oleksandr Padalko, Frontend Developer & SEO Engineer",
+        "keywords": [
+          "web design",
+          "sztuczna inteligencja",
+          "UI/UX",
+          "architektura informacji",
+          "Information First Architecture",
+          "AEO",
+          "GEO"
+        ],
+        "ctaTitle": "Planujesz nową stronę internetową lub rozwój platformy informacyjnej?",
+        "cta": "Raccoon SEO Studio pomaga w tworzeniu stron, technicznym SEO i porządkowaniu informacji o firmie.",
+        "button": "Porozmawiajmy o projekcie",
+        "inlineLinks": [
+          {
+            "text": "Laser Tech Service",
+            "href": "/pl/cases/laser-tech-service/"
+          },
+          {
+            "text": "VELORA Studio",
+            "href": "/pl/cases/velora-studio/"
+          },
+          {
+            "text": "bazy wiedzy dla asystentów AI",
+            "href": "/pl/blog/seo-semantyczne-encje-topical-authority/"
+          },
+          {
+            "text": "Asystent AI",
+            "href": "/pl/blog/jak-dzialaja-agenci-ai/"
+          }
+        ],
+        "languageAlternates": {
+          "uk": "/blog/vebdyzain-v-epokhu-ai/",
+          "pl": "/pl/blog/web-design-w-erze-ai/",
+          "en": "/en/blog/web-design-in-the-ai-era/"
+        }
+      },
+      "en": {
+        "slug": "web-design-in-the-ai-era",
+        "title": "Does Web Design Still Matter in the Age of Artificial Intelligence? A Frontend Developer's Reflections",
+        "seoTitle": "Does Web Design Still Matter in the AI Era? | Raccoon SEO Studio",
+        "description": "How artificial intelligence is changing web design, UI/UX and information architecture. A frontend developer's reflections on the future of websites.",
+        "excerpt": "Personal reflections on how artificial intelligence is changing the role of web design and why information may become more important than its visual presentation.",
+        "source": "web-design-ai-era-en.md",
+        "imageAlt": "Raccoon SEO Studio mascot meditating between interface design and structured information.",
+        "author": "Oleksandr Padalko",
+        "authorRole": "Frontend Developer & SEO Engineer",
+        "authorPhotoAlt": "Oleksandr Padalko, Frontend Developer & SEO Engineer",
+        "keywords": [
+          "web design",
+          "artificial intelligence",
+          "UI/UX",
+          "information architecture",
+          "Information First Architecture",
+          "AEO",
+          "GEO"
+        ],
+        "ctaTitle": "Planning a new website or information platform?",
+        "cta": "Raccoon SEO Studio works with web development, technical SEO and structuring business information.",
+        "button": "Discuss Your Project",
+        "inlineLinks": [
+          {
+            "text": "Laser Tech Service",
+            "href": "/en/cases/laser-tech-service/"
+          },
+          {
+            "text": "VELORA Studio",
+            "href": "/en/cases/velora-studio/"
+          },
+          {
+            "text": "knowledge bases for AI assistants",
+            "href": "/en/blog/semantic-seo-entities-topical-authority/"
+          },
+          {
+            "text": "AI assistant",
+            "href": "/en/blog/how-ai-agents-work/"
+          }
+        ],
+        "languageAlternates": {
+          "uk": "/blog/vebdyzain-v-epokhu-ai/",
+          "pl": "/pl/blog/web-design-w-erze-ai/",
+          "en": "/en/blog/web-design-in-the-ai-era/"
+        }
+      }
+    }
+  },
+  {
     "id": "semantic-seo-entities-topical-authority",
     "category": "seo",
     "categories": [

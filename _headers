@@ -86,6 +86,11 @@
   Link: <https://raccoon-studio.com.ua/blog/try-pravyla-seo/>; rel="canonical"
   X-Robots-Tag: noindex
 
+/blog/vebdyzain-v-epokhu-ai/index.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://raccoon-studio.com.ua/blog/vebdyzain-v-epokhu-ai/>; rel="canonical"
+  X-Robots-Tag: noindex
+
 /blog/yak-pratsiuiut-ai-ahenty/index.md
   Content-Type: text/markdown; charset=utf-8
   Link: <https://raccoon-studio.com.ua/blog/yak-pratsiuiut-ai-ahenty/>; rel="canonical"
@@ -211,6 +216,11 @@
   Link: <https://raccoon-studio.com.ua/en/blog/user-behavior-manipulation/>; rel="canonical"
   X-Robots-Tag: noindex
 
+/en/blog/web-design-in-the-ai-era/index.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://raccoon-studio.com.ua/en/blog/web-design-in-the-ai-era/>; rel="canonical"
+  X-Robots-Tag: noindex
+
 /en/cases/expres-polish/index.md
   Content-Type: text/markdown; charset=utf-8
   Link: <https://raccoon-studio.com.ua/en/cases/expres-polish/>; rel="canonical"
@@ -329,6 +339,11 @@
 /pl/blog/trzy-zasady-seo/index.md
   Content-Type: text/markdown; charset=utf-8
   Link: <https://raccoon-studio.com.ua/pl/blog/trzy-zasady-seo/>; rel="canonical"
+  X-Robots-Tag: noindex
+
+/pl/blog/web-design-w-erze-ai/index.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://raccoon-studio.com.ua/pl/blog/web-design-w-erze-ai/>; rel="canonical"
   X-Robots-Tag: noindex
 
 /pl/cases/expres-polish/index.md

@@ -8,6 +8,16 @@ Canonical HTML page: https://raccoon-studio.com.ua/en/blog/
 
 SEO, AI, web development and automation. We write about what we actually test.
 
+![Raccoon SEO Studio mascot meditating between interface design and structured information.](https://raccoon-studio.com.ua/images/blog/web-design-ai-era-raccoon.webp)
+
+Artificial Intelligence · SEO · Web Development
+
+## [Does Web Design Still Matter in the Age of Artificial Intelligence? A Frontend Developer's Reflections](https://raccoon-studio.com.ua/en/blog/web-design-in-the-ai-era/)
+
+Personal reflections on how artificial intelligence is changing the role of web design and why information may become more important than its visual presentation.
+
+Oleksandr Padalko · 08/12/2026 · 8 min read
+
 ![Raccoon SEO Studio mascot analysing a semantic graph, entities and topical relationships within a website.](https://raccoon-studio.com.ua/images/blog/semantic-seo-entities-topical-authority.webp)
 
 SEO · Artificial Intelligence · Automation
