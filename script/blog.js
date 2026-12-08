@@ -6,6 +6,14 @@
   const cards = [...root.querySelectorAll('.blog-card')];
   const search = root.querySelector('input[type="search"]');
   const filters = [...root.querySelectorAll('button[data-category]')];
+  // Keep the category dictionary in the shared builder, but only expose filters
+  // represented by published cards on this localized listing.
+  filters.forEach(button => {
+    const key = button.dataset.category;
+    if (key !== 'all' && !cards.some(card => card.dataset.category.split(' ').includes(key))) {
+      button.hidden = true;
+    }
+  });
   const empty = root.querySelector('.blog-empty');
   const count = root.querySelector('.blog-count');
   const pagination = root.querySelector('.blog-pagination');
