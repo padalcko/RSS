@@ -375,6 +375,16 @@ GA4, GTM, Search Console, відстеження конверсій та ана�
 
 SEO, AI, розробка сайтів та автоматизація. Пишемо про те, що перевіряємо на практиці.
 
+![Єнот Raccoon SEO Studio аналізує звіт Generative AI у Google Search Console.](https://raccoon-studio.com.ua/images/blog/google-search-console-generative-ai-report.webp)
+
+SEO · Штучний інтелект
+
+### [Google Search Console: як вимірювати видимість сайту в AI Overviews та AI Mode](https://raccoon-studio.com.ua/blog/google-search-console-generative-ai-report/)
+
+Google розширив аналітику генеративного пошуку. Розбираємо нові метрики, тематичні групи запитів, частку AI-показів та методологію оцінювання ефективності AI SEO.
+
+Олександр Падалко · 08.12.2026 · 10 хв читання
+
 ![Єнот показує workflow AI-агента n8n із власною базою знань](https://raccoon-studio.com.ua/images/blog/n8n-ai-agent-knowledge-base.webp)
 
 Штучний інтелект · Автоматизація
@@ -1598,6 +1608,535 @@ GEO не скасовує потреби в технічному аудиті, �
 ![Raccoon SEO Studio](https://raccoon-studio.com.ua/images/brand/raccoon-icon-512.png)
 
 Raccoon SEO Studio
+
+---
+
+## Google Search Console: як вимірювати видимість сайту в AI Overviews та AI Mode
+
+Мова: Українська
+
+Канонічна HTML-сторінка: https://raccoon-studio.com.ua/blog/google-search-console-generative-ai-report/
+
+> Як вимірювати AI-видимість сайту в Google Search Console: Generative AI Report, AI Impression Share, кліки, CTR, групи запитів та практична аналітика GEO.
+
+SEO · Штучний інтелект
+
+Протягом останніх років SEO-індустрія активно обговорює оптимізацію сайтів під генеративний пошук. З'явилися терміни AEO, GEO, AI SEO, нові методики підготовки контенту та різноманітні інструменти моніторингу.
+
+Олександр Падалко · 08.12.2026 · 10 хв читання
+
+![Єнот Raccoon SEO Studio аналізує звіт Generative AI у Google Search Console.](https://raccoon-studio.com.ua/images/blog/google-search-console-generative-ai-report.webp)
+
+#### Зміст статті
+
+1. [Коротко про головне](https://raccoon-studio.com.ua/blog/google-search-console-generative-ai-report/#gsc-section-1)
+2. [1. Що таке Generative AI Performance Report](https://raccoon-studio.com.ua/blog/google-search-console-generative-ai-report/#gsc-section-2)
+3. [2. Як Google зараховує покази в генеративних відповідях](https://raccoon-studio.com.ua/blog/google-search-console-generative-ai-report/#gsc-section-3)
+4. [3. AI Clicks та AI CTR](https://raccoon-studio.com.ua/blog/google-search-console-generative-ai-report/#gsc-section-4)
+5. [4. Чому дані графіка і таблиці можуть відрізнятися](https://raccoon-studio.com.ua/blog/google-search-console-generative-ai-report/#gsc-section-5)
+6. [5. AI Query Groups та семантичне SEO](https://raccoon-studio.com.ua/blog/google-search-console-generative-ai-report/#gsc-section-6)
+7. [6. AI Impression Share: новий спосіб оцінювання тематичної видимості](https://raccoon-studio.com.ua/blog/google-search-console-generative-ai-report/#gsc-section-7)
+8. [7. Web Multimodal та візуальний пошук](https://raccoon-studio.com.ua/blog/google-search-console-generative-ai-report/#gsc-section-8)
+9. [8. AI-видимість не дорівнює трафіку](https://raccoon-studio.com.ua/blog/google-search-console-generative-ai-report/#gsc-section-9)
+10. [9. Як покращувати присутність у генеративному пошуку](https://raccoon-studio.com.ua/blog/google-search-console-generative-ai-report/#gsc-section-10)
+11. [10. Практична методологія Raccoon SEO Studio](https://raccoon-studio.com.ua/blog/google-search-console-generative-ai-report/#gsc-section-11)
+12. [11. Соціальні мережі та об'єднана аналітика](https://raccoon-studio.com.ua/blog/google-search-console-generative-ai-report/#gsc-section-12)
+13. [12. Автоматизація аналітики через n8n](https://raccoon-studio.com.ua/blog/google-search-console-generative-ai-report/#gsc-section-13)
+14. [13. Обмеження нової аналітики](https://raccoon-studio.com.ua/blog/google-search-console-generative-ai-report/#gsc-section-14)
+15. [Висновок](https://raccoon-studio.com.ua/blog/google-search-console-generative-ai-report/#gsc-section-15)
+16. [FAQ](https://raccoon-studio.com.ua/blog/google-search-console-generative-ai-report/#gsc-section-16)
+
+Проте тривалий час залишалося відкритим принципове питання: як вимірювати результати цієї роботи?
+
+Класична пошукова аналітика дозволяє оцінювати покази, кліки, CTR, позиції та конверсії. Генеративні відповіді змінюють цю модель, оскільки користувач може отримати необхідну інформацію без переходу на сайт.
+
+Поява спеціалізованих звітів Google Search Console дозволяє поступово перейти від припущень щодо AI-видимості до аналізу вимірюваних показників.
+
+1 грудня 2026 року Google представив чергове розширення цієї системи. Для SEO-фахівців це важлива подія, оскільки тепер можна детальніше досліджувати не лише присутність сайту в генеративних відповідях, але й отриманий трафік та тематичне охоплення.
+
+### Коротко про головне
+
+- Generative AI Performance Report дозволяє аналізувати присутність контенту в генеративних функціях Google.
+
+- AI Clicks та AI CTR допомагають оцінювати переходи на сайт.
+
+- AI Query Groups об'єднують семантично близькі пошукові запити.
+
+- AI Impression Share показує частку генеративних відповідей, що містять посилання на ресурс.
+
+- Web Multimodal допомагає досліджувати візуальний пошук.
+
+- AI-видимість необхідно аналізувати разом із трафіком, конверсіями та бізнес-результатами.
+
+### 1. Що таке Generative AI Performance Report
+
+Generative AI Performance Report — спеціалізований звіт Google Search Console, призначений для аналізу ефективності контенту в генеративних функціях Google.
+
+Перші спеціалізовані звіти Google представив 3 червня 2026 року. Наприкінці серпня їх розгортання було поширено на ресурси по всьому світу.
+
+Грудневе оновлення розширило набір доступних показників.
+
+| Метрика | Що вимірює |
+| --- | --- |
+| AI Impressions | Покази посилань у генеративних функціях |
+| AI Clicks | Переходи з генеративних функцій |
+| AI CTR | Співвідношення кліків і показів |
+| AI Query Groups | Тематичні групи пошукових запитів |
+| AI Impression Share | Частку генеративних відповідей із посиланням на ресурс |
+| Property Groups | Сукупну ефективність пов'язаних ресурсів |
+
+Важливо розуміти, що новий звіт не замінює класичну пошукову аналітику. Він деталізує окрему частину пошукової екосистеми Google.
+
+### 2. Як Google зараховує покази в генеративних відповідях
+
+Наявність посилання всередині генеративної відповіді не завжди означає, що користувач фактично його побачив.
+
+Для елементів, які необхідно розгорнути або прокрутити, застосовуються відповідні правила видимості. Посилання, приховане в згорнутому блоці, може не отримати показ до моменту його відкриття користувачем.
+
+Таким чином, необхідно розрізняти три події:
+
+1. Посилання включено до генеративної відповіді.
+2. Посилання отримало показ відповідно до правил Google.
+3. Користувач перейшов на сайт.
+
+Ці події не є тотожними.
+
+#### Схема 1. Від генеративної відповіді до конверсії
+
+1. Пошуковий запит
+2. Генеративна відповідь
+3. Посилання на джерело
+4. Зарахований показ
+5. Клік
+6. Відвідування сайту
+7. Конверсія
+
+Пошуковий запит → Генеративна відповідь → Посилання на джерело → Зарахований показ → Клік → Відвідування сайту → Конверсія.
+
+Кожен етап може мати власний рівень втрат аудиторії.
+
+Для бізнесу важливо розуміти не лише кількість появ у відповідях, але й те, наскільки ці появи допомагають залучати потенційних клієнтів.
+
+### 3. AI Clicks та AI CTR
+
+Покази характеризують видимість, тоді як кліки дозволяють оцінити фактичну зацікавленість користувачів у переході до першоджерела.
+
+CTR розраховується за стандартною формулою:
+
+CTR = кліки / покази × 100%.
+
+Розглянемо умовний приклад.
+
+| Показник | Значення |
+| --- | --- |
+| AI-покази | 10 000 |
+| AI-кліки | 180 |
+| AI CTR | 1,8% |
+
+Це демонстраційні дані, а не статистика конкретного сайту.
+
+Низький CTR не завжди свідчить про погану оптимізацію. Генеративна відповідь може повністю задовольнити інформаційну потребу користувача.
+
+Водночас сторінки з калькуляторами, інтерактивними інструментами, детальними дослідженнями, актуальними цінами та практичними прикладами можуть створювати додаткову мотивацію для переходу.
+
+Завдання SEO-фахівця полягає не в приховуванні корисної інформації, а у створенні цінності, яка виходить за межі короткої відповіді.
+
+### 4. Чому дані графіка і таблиці можуть відрізнятися
+
+Однією з особливостей Search Console є різні рівні агрегації даних.
+
+Графік може відображати статистику ресурсу загалом, тоді як таблиця групує дані за окремими URL.
+
+Припустимо, генеративна відповідь містить посилання на дві сторінки одного сайту.
+
+На рівні ресурсу така поява може враховуватися як один показ, тоді як на рівні сторінок кожна URL може отримати власний показ відповідно до правил обліку.
+
+| Рівень агрегації | Умовна кількість показів |
+| --- | --- |
+| Ресурс загалом | 1 |
+| Сторінка A | 1 |
+| Сторінка B | 1 |
+| Сума рядків таблиці | 2 |
+
+Тому механічне підсумовування всіх рядків таблиці не завжди дає результат, ідентичний загальному показнику ресурсу.
+
+Цю особливість необхідно враховувати при створенні автоматизованих звітів та аналітичних дашбордів.
+
+### 5. AI Query Groups та семантичне SEO
+
+Генеративний пошук дозволяє користувачам формулювати складніші запити природною мовою.
+
+Замість короткого запиту «ремонт лазера» людина може детально описати модель обладнання, симптоми несправності, місто та бажаний результат.
+
+Через різноманітність таких формулювань аналіз кожної окремої фрази стає менш практичним.
+
+AI Query Groups об'єднують семантично близькі запити в тематичні групи.
+
+Для SEO-фахівців це створює можливість оцінювати охоплення цілих напрямків, а не лише окремих ключових слів.
+
+#### Приклад тематичного кластера
+
+Основна сутність: ремонт косметологічних лазерів.
+
+Пов'язані тематики:
+
+- діагностика несправностей;
+
+- коди помилок;
+
+- системи охолодження;
+
+- ремонт маніпул;
+
+- технічне обслуговування;
+
+- вартість ремонту.
+
+Цей підхід добре поєднується із семантичним SEO та концепцією Topical Authority.
+
+У Raccoon SEO Studio ми розглядаємо тематичну структуру сайту як систему взаємопов'язаних матеріалів, сутностей, послуг та експертного досвіду.
+
+Докладніше цей підхід описано в нашій статті про [семантичне SEO, сутності та Topical Authority](https://raccoon-studio.com.ua/blog/semantychne-seo-sutnosti-topical-authority/).
+
+### 6. AI Impression Share: новий спосіб оцінювання тематичної видимості
+
+AI Impression Share показує частку генеративних відповідей Google у певній групі запитів, які містили хоча б одне посилання на відповідний ресурс.
+
+Формула для пояснення принципу:
+
+AI Impression Share = кількість генеративних відповідей із посиланням на ресурс / загальна кількість генеративних відповідей у групі × 100%.
+
+Припустимо, у певній тематичній групі було сформовано 1000 генеративних відповідей. У 300 із них містилося посилання на сайт.
+
+Умовна частка становитиме 30%.
+
+Google відображає показник діапазонами:
+
+| Діапазон | Інтерпретація |
+| --- | --- |
+| 0–20% | Нижній діапазон охоплення |
+| 20–40% | Обмежена або помірна присутність |
+| 40–60% | Середній діапазон охоплення |
+| 60–80% | Висока присутність |
+| 80–100% | Верхній діапазон охоплення |
+
+Наведена інтерпретація є робочою аналітичною класифікацією, а не офіційною шкалою якості Google.
+
+Для умовного результату 30% буде показано діапазон 20–40%.
+
+Показник доступний лише для тематичних груп із достатньою кількістю показів. Розгортання нової функціональності відбувається поступово.
+
+Не слід використовувати середину діапазону як точне виміряне значення або трактувати Impression Share як позицію сайту в пошуковій видачі.
+
+#### Схема 2. AI Impression Share
+
+Демонстраційні дані: 1000 генеративних відповідей.
+
+30%70%
+
+- Відповіді з посиланням: 300 (30%).
+
+- Відповіді без посилання: 700 (70%).
+
+Діапазони Google
+
+1. 0–20%
+2. **20–40%**
+3. 40–60%
+4. 60–80%
+5. 80–100%
+
+1000 генеративних відповідей:
+
+- 300 містять посилання на ресурс.
+
+- 700 не містять посилання на ресурс.
+
+- Умовний результат: 30%.
+
+- Діапазон Search Console: 20–40%.
+
+### 7. Web Multimodal та візуальний пошук
+
+Пошукова поведінка поступово виходить за межі текстових запитів.
+
+Користувачі можуть шукати інформацію за фотографіями, скриншотами, об'єктами на екрані та іншими візуальними матеріалами.
+
+Web Multimodal дозволяє аналізувати відповідний сегмент вебпошуку, зокрема переходи, пов'язані з Google Lens та Circle to Search.
+
+Цей звіт необхідно розглядати окремо від Generative AI Performance Report. Мультимодальний пошук не завжди передбачає генеративну відповідь.
+
+Для бізнесу це створює додаткові можливості:
+
+| Галузь | Потенційно корисний контент |
+| --- | --- |
+| Технічний сервіс | Фотографії несправностей та обладнання |
+| Автосервіс | Пошкодження автомобілів до та після ремонту |
+| Інтернет-магазини | Реальні фотографії товарів |
+| Освіта | Навчальні схеми та візуальні матеріали |
+| Косметологія | Обладнання та пояснення технологій |
+
+Зображення необхідно супроводжувати точними ALT-описами, змістовними підписами та релевантним текстовим контекстом.
+
+Саме контекст допомагає пояснити, що зображено на фотографії та чому це важливо для користувача.
+
+### 8. AI-видимість не дорівнює трафіку
+
+Одна з найбільших помилок при оцінюванні GEO полягає в ототожненні видимості з комерційним результатом.
+
+Розглянемо два умовні сайти.
+
+| Показник | Сайт A | Сайт B |
+| --- | --- | --- |
+| AI-покази | 50 000 | 10 000 |
+| AI-кліки | 250 | 300 |
+| AI CTR | 0,5% | 3% |
+| Конверсії | 5 | 15 |
+
+Сайт A отримав значно більше показів. Проте сайт B залучив більше відвідувачів і конверсій.
+
+Висновок залежить від бізнес-цілей.
+
+Для інформаційного ресурсу важливим може бути широке охоплення. Для локального сервісного бізнесу пріоритетом часто є кількість якісних звернень.
+
+Необхідно оцінювати весь шлях користувача, а не один показник.
+
+### 9. Як покращувати присутність у генеративному пошуку
+
+У грудневих рекомендаціях Google окрему увагу приділено матеріалам, які демонструють власний досвід та експертизу.
+
+На практиці це означає необхідність створення контенту, який містить самостійну інформаційну цінність.
+
+Для бізнесу такими матеріалами можуть бути:
+
+- реальні кейси;
+
+- власні дослідження;
+
+- результати вимірювань;
+
+- порівняння продуктів;
+
+- фотографії виконаних робіт;
+
+- відеодемонстрації;
+
+- пояснення спеціалістів;
+
+- актуальні технічні характеристики та ціни.
+
+Класичне технічне SEO залишається фундаментом цієї роботи.
+
+Доступність сторінок для пошукових систем, зрозуміла архітектура, коректні canonical, внутрішня перелінковка, мобільна адаптація та структуровані дані допомагають підтримувати якісну пошукову інфраструктуру.
+
+Водночас жоден окремий технічний файл або тип структурованих даних не гарантує появу в AI Overviews чи AI Mode.
+
+### 10. Практична методологія Raccoon SEO Studio
+
+Для оцінювання ефективності AI SEO ми пропонуємо використовувати чотири рівні аналітики.
+
+| Рівень | Основні показники |
+| --- | --- |
+| Visibility | AI Impressions, Impression Share |
+| Engagement | AI Clicks, AI CTR |
+| Website performance | Сеанси, взаємодії, ключові події |
+| Business impact | Заявки, дзвінки, продажі |
+
+#### Схема 3. Raccoon AI Search Analytics Framework
+
+1. **Видимість**
+AI Impressions, Impression Share
+2. **Залучення**
+AI Clicks, AI CTR
+3. **Поведінка на сайті**
+Сеанси, взаємодії, ключові події
+4. **Бізнес-результат**
+Заявки, дзвінки, продажі
+
+Видимість → Залучення → Поведінка на сайті → Бізнес-результат.
+
+Рекомендований базовий період порівняння — 28 днів проти попередніх 28 днів.
+
+Для сезонних галузей додатково варто використовувати порівняння з аналогічним періодом попереднього року, якщо дані доступні.
+
+| Ситуація | Рекомендована дія |
+| --- | --- |
+| Покази зростають, кліки не зростають | Аналізувати намір користувача та цінність переходу |
+| Низький Impression Share | Досліджувати тематичні прогалини |
+| Високий CTR | Вивчати успішні сторінки |
+| Зниження показів | Перевіряти актуальність, попит та індексацію |
+| Кліки без конверсій | Аналізувати посадкові сторінки |
+| Зростання мультимодального пошуку | Розвивати візуальний контент |
+
+Зміна показника після оновлення сайту не доводить автоматично причинно-наслідкового зв'язку. Необхідно враховувати сезонність, зміни попиту, оновлення Google та інші фактори.
+
+### 11. Соціальні мережі та об'єднана аналітика
+
+Google розширює можливості Search Console для підтверджених ресурсів YouTube, Instagram, TikTok та X.
+
+Property Groups дозволяють аналізувати пов'язані ресурси в межах ширшої цифрової присутності бренду.
+
+Це створює можливість досліджувати, які формати контенту краще відповідають потребам аудиторії.
+
+Одна експертна стаття може бути основою для відеодемонстрації, короткого пояснення в соціальних мережах та тематичного обговорення.
+
+При цьому кожна публікація повинна мати власну цінність, а не бути механічною копією іншого матеріалу.
+
+Google Favorites також може допомагати формувати постійну аудиторію. Проте персоналізована присутність у пошуку не є гарантією підвищення загальних органічних позицій.
+
+### 12. Автоматизація аналітики через n8n
+
+Регулярне збирання статистики з декількох сайтів може потребувати значного часу.
+
+У Raccoon SEO Studio ми розглядаємо можливість автоматизації цього процесу за допомогою n8n.
+
+#### Схема 4. Архітектура AI Visibility Monitor
+
+**Джерела**
+
+Google Search ConsoleGA4експорт AI-звітів
+
+**Обробка**
+
+n8nнормалізація данихGoogle Sheets
+
+**Результат**
+
+аналітичний звітTelegram
+
+Google Search Console + GA4 + експорт AI-звітів → n8n → нормалізація даних → Google Sheets → аналітичний звіт → Telegram.
+
+Така система може допомагати:
+
+- зберігати історію показників;
+
+- порівнювати періоди;
+
+- знаходити тематичні прогалини;
+
+- виявляти аномалії;
+
+- формувати рекомендації для контент-плану;
+
+- створювати регулярні звіти.
+
+Доступність окремих нових AI-метрик через офіційний Search Console API необхідно перевіряти за актуальною документацією.
+
+Якщо програмний доступ до певного показника відсутній, можна використовувати доступний експорт даних.
+
+Описана архітектура є концепцією автоматизації, а не заявою про вже реалізований продукт.
+
+### 13. Обмеження нової аналітики
+
+Нові звіти Google створюють додаткові можливості, але не вирішують усіх проблем вимірювання GEO.
+
+Необхідно враховувати:
+
+- обмеження деталізації пошукових запитів;
+
+- відображення Impression Share діапазонами;
+
+- поступове розгортання функцій;
+
+- різні рівні агрегації;
+
+- відсутність гарантії прямої атрибуції кожної конверсії до AI-відповіді;
+
+- охоплення лише відповідних сервісів Google.
+
+Дані Search Console не дозволяють автоматично визначити присутність сайту в ChatGPT, Perplexity або інших незалежних AI-системах.
+
+Крім того, AI-кліки вже враховуються у відповідній загальній пошуковій статистиці. Їх не потрібно повторно додавати до загального органічного трафіку.
+
+### Висновок
+
+Розвиток Generative AI Performance Report є важливим етапом еволюції пошукової аналітики.
+
+SEO-фахівці отримують можливість детальніше досліджувати присутність сайтів у генеративному пошуку, аналізувати тематичне охоплення та оцінювати переходи.
+
+Проте фундаментальні принципи роботи залишаються незмінними.
+
+Необхідно створювати корисний контент, демонструвати реальний досвід, підтримувати актуальність інформації та забезпечувати технічну доступність сайту.
+
+У Raccoon SEO Studio ми розглядаємо AI SEO як продовження технічного та семантичного SEO, доповнене новими форматами контенту й аналітики.
+
+Головним критерієм ефективності залишається не кількість технологій, інтегрованих у сайт, а їхній внесок у розвиток бізнесу.
+
+### FAQ
+
+#### Що таке Generative AI Performance Report?
+
+Це спеціалізований звіт Google Search Console для аналізу ефективності контенту в генеративних функціях Google.
+
+#### Чи можна вимірювати кліки з AI Overviews та AI Mode?
+
+Так. Грудневе оновлення 2026 року додало показники кліків та CTR до генеративних звітів.
+
+#### Що означає AI Impression Share?
+
+Це частка генеративних відповідей у певній групі запитів, які містили посилання на ресурс.
+
+#### Чому Impression Share відображається діапазоном?
+
+Google використовує п'ять діапазонів для представлення цього показника замість точного відсоткового значення.
+
+#### Чи гарантує високий Impression Share більше клієнтів?
+
+Ні. Комерційний результат залежить від кліків, якості аудиторії, посадкових сторінок та конверсій.
+
+#### Чи потрібен llms.txt для появи в AI Overviews?
+
+Google не встановлює llms.txt як обов'язкову умову присутності в генеративному пошуку.
+
+#### Чи показує Search Console видимість у ChatGPT?
+
+Ні. Звіт охоплює відповідні генеративні функції Google.
+
+#### Чи можна автоматизувати аналіз AI-видимості?
+
+Так, використовуючи доступні API та експорт даних. Підтримку конкретних AI-метрик необхідно перевіряти окремо.
+
+### Джерела та документація Google.
+
+- [Google Search Central — Детальніша аналітика генеративного пошуку та груп ресурсів, 01.12.2026](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights)
+
+- [Довідка Google Search Console — Звіт про ефективність генеративного AI](https://support.google.com/webmasters/answer/16984139)
+
+- [Довідка Google Search Console — Звіт Insights](https://support.google.com/webmasters/answer/16308503)
+
+- [Google Search Central — Оптимізація для генеративних AI-функцій](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)
+
+- [Google Search Central — Як бути почутим у розмові AI-пошуку](https://developers.google.com/search/blog/2026/12/the-ai-search-conversation)
+
+- [Google Search Central — Аналіз соціального та відеоконтенту](https://developers.google.com/search/docs/monitor-debug/analyze-social-video-content)
+
+- [Google Search Central — Представлення звітів про генеративний AI у Search Console](https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports)
+
+### Про автора
+
+![Олександр Падалко](https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp)
+
+Олександр Падалко
+
+Frontend Developer & SEO Engineer
+
+Raccoon SEO Studio
+
+Плануєте запуск нового сайту або хочете зрозуміти, чому чинний сайт не отримує трафіку? Raccoon SEO Studio допомагає з технічним SEO, розробкою та оптимізацією сайтів.
+
+[Послуги студії](https://raccoon-studio.com.ua/#services)
+
+### Пов’язані статті
+
+![Фірмовий єнот Raccoon SEO Studio аналізує семантичний граф, сутності та тематичні зв'язки сайту.](https://raccoon-studio.com.ua/images/blog/semantic-seo-entities-topical-authority.webp)
+
+SEO · Штучний інтелект · Автоматизація
+
+#### [Семантичне SEO у 2026–2027 роках: чому ключових слів більше недостатньо для просування бізнесу](https://raccoon-studio.com.ua/blog/semantychne-seo-sutnosti-topical-authority/)
+
+Чому оптимізації під ключові слова вже недостатньо, як побудувати семантичну структуру сайту та підготувати бізнес до пошуку в Google і системах штучного інтелекту.
+
+Олександр Падалко · 02.12.2026 · 19 хв читання
 
 ---
 
@@ -7213,6 +7752,16 @@ Canonical HTML page: https://raccoon-studio.com.ua/en/blog/
 
 SEO, AI, web development and automation. We write about what we actually test.
 
+![Raccoon SEO Studio mascot analyzing the Generative AI report in Google Search Console.](https://raccoon-studio.com.ua/images/blog/google-search-console-generative-ai-report.webp)
+
+SEO · Artificial Intelligence
+
+### [Google Search Console: How to Measure Visibility in AI Overviews and AI Mode](https://raccoon-studio.com.ua/en/blog/google-search-console-generative-ai-report/)
+
+Google is expanding generative search analytics. Explore new metrics, query groups, impression share and practical methods for measuring AI SEO performance.
+
+Oleksandr Padalko · 08/12/2026 · 10 min read
+
 ![A raccoon demonstrates an n8n AI agent workflow with a dedicated knowledge base](https://raccoon-studio.com.ua/images/blog/n8n-ai-agent-knowledge-base.webp)
 
 Artificial Intelligence · Automation
@@ -8903,6 +9452,449 @@ There is no universal timeframe. Visibility depends on competition, website qual
 ![Raccoon SEO Studio](https://raccoon-studio.com.ua/images/brand/raccoon-icon-512.png)
 
 Raccoon SEO Studio
+
+---
+
+## Google Search Console: How to Measure Visibility in AI Overviews and AI Mode
+
+Language: English
+
+Canonical HTML page: https://raccoon-studio.com.ua/en/blog/google-search-console-generative-ai-report/
+
+> Learn how to measure AI search visibility using Google Search Console, Generative AI reports, impression share, query groups, clicks, CTR and GEO analytics.
+
+SEO · Artificial Intelligence
+
+Over the past few years, the SEO industry has increasingly focused on optimizing websites for generative search. Terms such as AEO, GEO and AI SEO have emerged alongside new content strategies and monitoring tools.
+
+Oleksandr Padalko · 08/12/2026 · 10 min read
+
+![Raccoon SEO Studio mascot analyzing the Generative AI report in Google Search Console.](https://raccoon-studio.com.ua/images/blog/google-search-console-generative-ai-report.webp)
+
+#### Contents
+
+1. [Key takeaways](https://raccoon-studio.com.ua/en/blog/google-search-console-generative-ai-report/#gsc-section-1)
+2. [1. What is the Generative AI Performance Report?](https://raccoon-studio.com.ua/en/blog/google-search-console-generative-ai-report/#gsc-section-2)
+3. [2. How Google counts generative search impressions](https://raccoon-studio.com.ua/en/blog/google-search-console-generative-ai-report/#gsc-section-3)
+4. [3. AI Clicks and AI CTR](https://raccoon-studio.com.ua/en/blog/google-search-console-generative-ai-report/#gsc-section-4)
+5. [4. Why chart and table totals may differ](https://raccoon-studio.com.ua/en/blog/google-search-console-generative-ai-report/#gsc-section-5)
+6. [5. AI Query Groups and semantic SEO](https://raccoon-studio.com.ua/en/blog/google-search-console-generative-ai-report/#gsc-section-6)
+7. [6. AI Impression Share](https://raccoon-studio.com.ua/en/blog/google-search-console-generative-ai-report/#gsc-section-7)
+8. [7. Web Multimodal and visual search](https://raccoon-studio.com.ua/en/blog/google-search-console-generative-ai-report/#gsc-section-8)
+9. [8. AI visibility does not equal traffic](https://raccoon-studio.com.ua/en/blog/google-search-console-generative-ai-report/#gsc-section-9)
+10. [9. Improving generative search visibility](https://raccoon-studio.com.ua/en/blog/google-search-console-generative-ai-report/#gsc-section-10)
+11. [10. The Raccoon SEO Studio methodology](https://raccoon-studio.com.ua/en/blog/google-search-console-generative-ai-report/#gsc-section-11)
+12. [11. Social platforms and combined analytics](https://raccoon-studio.com.ua/en/blog/google-search-console-generative-ai-report/#gsc-section-12)
+13. [12. Automating AI search analytics with n8n](https://raccoon-studio.com.ua/en/blog/google-search-console-generative-ai-report/#gsc-section-13)
+14. [13. Limitations of the new reports](https://raccoon-studio.com.ua/en/blog/google-search-console-generative-ai-report/#gsc-section-14)
+15. [Conclusion](https://raccoon-studio.com.ua/en/blog/google-search-console-generative-ai-report/#gsc-section-15)
+16. [FAQ](https://raccoon-studio.com.ua/en/blog/google-search-console-generative-ai-report/#gsc-section-16)
+
+However, one fundamental question remained unanswered for a long time: how should businesses measure the results of these activities?
+
+Traditional search analytics allows us to evaluate impressions, clicks, CTR, rankings and conversions. Generative answers change this model because users may obtain the information they need without visiting a website.
+
+Dedicated Google Search Console reports make it possible to move from assumptions about AI visibility toward measurable performance data.
+
+On December 1, 2026, Google announced another expansion of its reporting capabilities. SEO professionals can now examine generative search visibility, traffic and topical coverage in greater detail.
+
+### Key takeaways
+
+- The Generative AI Performance Report measures content performance in Google's generative features.
+
+- AI Clicks and AI CTR help evaluate traffic.
+
+- AI Query Groups organize semantically related searches.
+
+- AI Impression Share measures the proportion of generative responses containing a link to a property.
+
+- Web Multimodal supports visual search analysis.
+
+- AI visibility should be evaluated alongside traffic, conversions and business outcomes.
+
+### 1. What is the Generative AI Performance Report?
+
+The Generative AI Performance Report is a dedicated Google Search Console report designed to analyze content performance within Google's generative features.
+
+Google introduced the first dedicated reports on June 3, 2026. Their global rollout was completed by the end of August. The December update expanded the available metrics.
+
+| Metric | What it measures |
+| --- | --- |
+| AI Impressions | Link impressions in generative features |
+| AI Clicks | Clicks from generative features |
+| AI CTR | Clicks relative to impressions |
+| AI Query Groups | Groups of related search queries |
+| AI Impression Share | Share of responses linking to a property |
+| Property Groups | Combined performance of related properties |
+
+The report does not replace traditional search analytics. It provides a more detailed view of a particular part of Google's search ecosystem.
+
+### 2. How Google counts generative search impressions
+
+A link included in a generative response is not necessarily a link that a user has actually seen.
+
+Elements that require expansion or scrolling are subject to applicable visibility rules. A link hidden inside a collapsed element may only receive an impression after the user expands it.
+
+It is important to distinguish between inclusion in a response, a recorded impression and a click.
+
+#### Diagram 1. From a generative answer to a conversion
+
+1. Search query
+2. Generative response
+3. Source link
+4. Recorded impression
+5. Click
+6. Website visit
+7. Conversion
+
+Search query → Generative response → Source link → Recorded impression → Click → Website visit → Conversion.
+
+Users may leave this process at any stage.
+
+Businesses should therefore evaluate not only how often their websites appear but also whether that visibility contributes to customer acquisition.
+
+### 3. AI Clicks and AI CTR
+
+Impressions describe visibility, while clicks help measure users' interest in visiting the original source.
+
+CTR = clicks / impressions × 100%.
+
+| Metric | Illustrative value |
+| --- | --- |
+| AI impressions | 10,000 |
+| AI clicks | 180 |
+| AI CTR | 1.8% |
+
+These figures are hypothetical.
+
+A low CTR does not necessarily indicate poor optimization. A generative answer may satisfy the user's informational needs.
+
+Calculators, interactive tools, detailed research, current prices and practical examples can provide additional reasons to visit a website.
+
+The objective is not to withhold useful information but to create value beyond a short generated answer.
+
+### 4. Why chart and table totals may differ
+
+Search Console uses different levels of data aggregation.
+
+A chart may represent performance at the property level, while a table groups data by individual URLs.
+
+If a generative response includes links to two pages on the same website, the property may receive one impression while individual pages receive impressions according to page-level counting rules.
+
+| Aggregation level | Illustrative impressions |
+| --- | --- |
+| Entire property | 1 |
+| Page A | 1 |
+| Page B | 1 |
+| Sum of table rows | 2 |
+
+Adding all table rows does not necessarily reproduce the property-level total.
+
+This distinction is particularly important when developing automated reporting systems.
+
+### 5. AI Query Groups and semantic SEO
+
+Generative search allows users to express complex questions in natural language.
+
+Instead of searching for a short phrase such as “laser repair,” a user may describe the equipment model, fault symptoms, location and desired outcome.
+
+AI Query Groups organize related searches into thematic clusters.
+
+A topical cluster for cosmetic laser servicing could include diagnostics, error codes, cooling systems, handpiece repairs, preventive maintenance and repair costs.
+
+This approach aligns with semantic SEO and the concept of topical authority.
+
+At Raccoon SEO Studio, we view website architecture as a connected system of content, entities, services and expert knowledge.
+
+We discuss this approach in more detail in our article about [semantic SEO, entities and topical authority](https://raccoon-studio.com.ua/en/blog/semantic-seo-entities-topical-authority/).
+
+### 6. AI Impression Share
+
+AI Impression Share represents the proportion of generative responses within a query group that contained at least one link to the relevant property.
+
+AI Impression Share = responses linking to the property / all generative responses in the query group × 100%.
+
+Suppose a query group generated 1,000 responses and 300 included a link to a website.
+
+The illustrative impression share would be 30%.
+
+Google presents this metric using five ranges.
+
+| Range | Analytical interpretation |
+| --- | --- |
+| 0–20% | Lower visibility range |
+| 20–40% | Limited or moderate presence |
+| 40–60% | Middle visibility range |
+| 60–80% | High presence |
+| 80–100% | Upper visibility range |
+
+These descriptions are proposed analytical interpretations, not Google's official quality ratings.
+
+A hypothetical share of 30% would appear within the 20–40% range.
+
+The metric is available for query groups with sufficient impressions, and the feature is being rolled out gradually.
+
+The midpoint of a range should not be treated as an exact measurement. Impression share should not be confused with a search ranking.
+
+#### Diagram 2. AI Impression Share
+
+Demonstration data: 1,000 generative responses.
+
+30%70%
+
+- Responses with a link: 300 (30%).
+
+- Responses without a link: 700 (70%).
+
+Google ranges
+
+1. 0–20%
+2. **20–40%**
+3. 40–60%
+4. 60–80%
+5. 80–100%
+
+1,000 generative responses:
+
+- 300 contain a link to the property.
+
+- 700 do not contain a link.
+
+- Illustrative share: 30%.
+
+- Search Console range: 20–40%.
+
+### 7. Web Multimodal and visual search
+
+Search behavior increasingly extends beyond text queries.
+
+Users can search using photographs, screenshots and objects displayed on their screens.
+
+Web Multimodal provides insights into the relevant segment of web search, including experiences associated with Google Lens and Circle to Search.
+
+This reporting should be distinguished from the Generative AI Performance Report. Multimodal searches do not always produce generative answers.
+
+| Industry | Potentially valuable content |
+| --- | --- |
+| Technical servicing | Equipment and fault photographs |
+| Automotive | Before-and-after repair documentation |
+| E-commerce | Original product photographs |
+| Education | Diagrams and learning materials |
+| Aesthetic services | Equipment and technology explanations |
+
+Images should be supported by accurate alternative text, meaningful captions and relevant surrounding content.
+
+Context helps explain what an image represents and why it matters.
+
+### 8. AI visibility does not equal traffic
+
+A high number of impressions does not guarantee a high number of customers.
+
+| Metric | Website A | Website B |
+| --- | --- | --- |
+| AI impressions | 50,000 | 10,000 |
+| AI clicks | 250 | 300 |
+| AI CTR | 0.5% | 3% |
+| Conversions | 5 | 15 |
+
+Website A achieved broader visibility, while Website B generated more visits and conversions.
+
+These are hypothetical figures.
+
+Performance evaluation should reflect business objectives. For a local service business, qualified inquiries may be more valuable than broad informational reach.
+
+### 9. Improving generative search visibility
+
+Google's December recommendations emphasize content that demonstrates original experience and expertise.
+
+Businesses can create such value through real case studies, original research, measurements, product comparisons, photographs of completed work, video demonstrations and current technical specifications.
+
+Traditional technical SEO remains the foundation.
+
+Accessible pages, clear website architecture, appropriate canonical URLs, internal linking, mobile optimization and relevant structured data support a reliable search infrastructure.
+
+However, no individual technical file or structured data type guarantees inclusion in AI Overviews or AI Mode.
+
+### 10. The Raccoon SEO Studio methodology
+
+We propose four levels of analysis for evaluating AI SEO performance.
+
+| Level | Metrics |
+| --- | --- |
+| Visibility | AI Impressions, Impression Share |
+| Engagement | AI Clicks, AI CTR |
+| Website performance | Sessions, interactions, key events |
+| Business impact | Inquiries, calls, sales |
+
+#### Diagram 3. Raccoon AI Search Analytics Framework
+
+1. **Visibility**
+AI Impressions, Impression Share
+2. **Engagement**
+AI Clicks, AI CTR
+3. **Website behavior**
+Sessions, interactions, key events
+4. **Business outcome**
+Inquiries, calls, sales
+
+Visibility → Engagement → Website behavior → Business outcome.
+
+A practical baseline is to compare the latest 28 days with the previous 28 days.
+
+Seasonal businesses should also consider year-over-year comparisons when sufficient historical data is available.
+
+| Situation | Recommended action |
+| --- | --- |
+| Impressions increase without click growth | Review search intent and reasons to visit |
+| Low Impression Share | Identify topical content gaps |
+| High CTR | Study successful pages |
+| Declining impressions | Review freshness, demand and indexing |
+| Clicks without conversions | Evaluate landing pages |
+| Growing multimodal search traffic | Develop visual content |
+
+A metric changing after a website update does not automatically establish causation.
+
+Seasonality, demand fluctuations and changes to Google's systems must also be considered.
+
+### 11. Social platforms and combined analytics
+
+Google is expanding reporting for verified YouTube, Instagram, TikTok and X platform properties.
+
+Property Groups make it possible to evaluate related properties within a brand's broader digital presence.
+
+An expert article can become the basis for a video demonstration, a short educational post or a professional discussion.
+
+Each format should nevertheless provide independent value rather than simply duplicating another publication.
+
+Google Favorites may help businesses develop a returning audience. Personalized visibility, however, does not guarantee improvements in general organic rankings.
+
+### 12. Automating AI search analytics with n8n
+
+Collecting performance data from multiple websites on a regular basis can be time-consuming.
+
+At Raccoon SEO Studio, we are exploring how n8n could automate this process.
+
+#### Diagram 4. AI Visibility Monitor architecture
+
+**Sources**
+
+Google Search ConsoleGA4AI report exports
+
+**Processing**
+
+n8nData normalizationGoogle Sheets
+
+**Output**
+
+Analytical reportTelegram
+
+Google Search Console + GA4 + AI report exports → n8n → Data normalization → Google Sheets → Analytical report → Telegram.
+
+This architecture could support historical data storage, period comparisons, anomaly detection, topical gap analysis and content recommendations.
+
+The availability of individual new AI metrics through the official Search Console API must be verified separately.
+
+Where programmatic access is unavailable, supported data exports can provide an alternative.
+
+This architecture is a proposed automation concept, not a claim that a finished product has already been deployed.
+
+### 13. Limitations of the new reports
+
+The new reports do not solve every GEO measurement challenge.
+
+Important limitations include restricted query-level detail, impression share ranges, gradual feature availability, different aggregation levels and incomplete conversion attribution.
+
+Google Search Console does not automatically measure visibility in ChatGPT, Perplexity or other independent AI systems.
+
+Clicks from generative features are already included in the relevant overall search performance data. They should not be added to those totals a second time.
+
+### Conclusion
+
+The development of the Generative AI Performance Report represents an important stage in the evolution of search analytics.
+
+SEO professionals can now examine generative visibility, topical coverage and traffic in greater detail.
+
+Nevertheless, the fundamental principles remain unchanged: useful content, genuine experience, accurate information and technically accessible websites.
+
+At Raccoon SEO Studio, we consider AI SEO an extension of technical and semantic SEO, supported by new content formats and analytical capabilities.
+
+The most important measure of effectiveness remains the contribution of these activities to business development.
+
+### FAQ
+
+#### What is the Generative AI Performance Report?
+
+It is a Google Search Console report for analyzing content performance in Google's generative features.
+
+#### Can clicks from AI Overviews and AI Mode be measured?
+
+Yes. The December 2026 update introduced clicks and CTR to generative performance reports.
+
+#### What is AI Impression Share?
+
+It is the proportion of generative responses within a query group that included a link to a property.
+
+#### Why is Impression Share displayed as a range?
+
+Google uses five ranges rather than displaying exact percentage values.
+
+#### Does a high Impression Share guarantee more customers?
+
+No. Business outcomes also depend on clicks, audience quality, landing pages and conversions.
+
+#### Is llms.txt required for AI Overviews?
+
+No. Google does not specify llms.txt as a requirement for generative search visibility.
+
+#### Does Search Console measure visibility in ChatGPT?
+
+No. The report covers relevant Google generative features.
+
+#### Can AI visibility analytics be automated?
+
+Yes, using supported APIs and data exports. Availability of specific metrics must be confirmed separately.
+
+### Sources and Google documentation.
+
+- [Google Search Central — Deeper insights into your Search generative AI and property group performance in Search Console, 01.12.2026](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights)
+
+- [Google Search Console Help — Generative AI performance report](https://support.google.com/webmasters/answer/16984139)
+
+- [Google Search Console Help — Insights report](https://support.google.com/webmasters/answer/16308503)
+
+- [Google Search Central — Google’s guide to optimizing for generative AI features](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)
+
+- [Google Search Central — How to be heard within the AI search conversation](https://developers.google.com/search/blog/2026/12/the-ai-search-conversation)
+
+- [Google Search Central — Analyze social and video content in Search Console](https://developers.google.com/search/docs/monitor-debug/analyze-social-video-content)
+
+- [Google Search Central — Introducing Search Generative AI performance reports in Search Console](https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports)
+
+### About the author
+
+![Oleksandr Padalko](https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp)
+
+Oleksandr Padalko
+
+Frontend Developer & SEO Engineer
+
+Raccoon SEO Studio
+
+Planning a new website or trying to understand why your existing site gets little organic traffic? Raccoon SEO Studio works with technical SEO, web development and website optimization.
+
+[Studio services](https://raccoon-studio.com.ua/en/#services)
+
+### Related articles
+
+![Raccoon SEO Studio mascot analysing a semantic graph, entities and topical relationships within a website.](https://raccoon-studio.com.ua/images/blog/semantic-seo-entities-topical-authority.webp)
+
+SEO · Artificial Intelligence · Automation
+
+#### [Semantic SEO in 2026–2027: Why Keywords Alone Are No Longer Enough for Business Visibility](https://raccoon-studio.com.ua/en/blog/semantic-seo-entities-topical-authority/)
+
+Why keyword optimisation alone is no longer enough, how to build a semantic website structure and prepare a business for traditional and AI-powered search.
+
+Oleksandr Padalko · 02/12/2026 · 21 min read
 
 ---
 
@@ -14593,6 +15585,16 @@ Kanoniczna strona HTML: https://raccoon-studio.com.ua/pl/blog/
 
 SEO, AI, tworzenie stron i automatyzacja. Piszemy o tym, co sprawdzamy w praktyce.
 
+![Szop Raccoon SEO Studio analizujący raport Generative AI w Google Search Console.](https://raccoon-studio.com.ua/images/blog/google-search-console-generative-ai-report.webp)
+
+SEO · Sztuczna inteligencja
+
+### [Google Search Console: jak mierzyć widoczność strony w AI Overviews i AI Mode](https://raccoon-studio.com.ua/pl/blog/google-search-console-raport-generatywnej-ai/)
+
+Google rozszerza analitykę wyszukiwania generatywnego. Omawiamy nowe wskaźniki, grupy zapytań i metody oceny skuteczności AI SEO.
+
+Oleksandr Padalko · 08.12.2026 · 9 min czytania
+
 ![Szop pokazuje workflow agenta AI n8n z własną bazą wiedzy](https://raccoon-studio.com.ua/images/blog/n8n-ai-agent-knowledge-base.webp)
 
 Sztuczna inteligencja · Automatyzacja
@@ -15950,6 +16952,443 @@ Oleksandr Padalko
 Frontend Developer & SEO Engineer
 
 Raccoon SEO Studio
+
+---
+
+## Google Search Console: jak mierzyć widoczność strony w AI Overviews i AI Mode
+
+Język: Polski
+
+Kanoniczna strona HTML: https://raccoon-studio.com.ua/pl/blog/google-search-console-raport-generatywnej-ai/
+
+> Jak mierzyć widoczność strony w AI Overviews i AI Mode? Generative AI Report, AI Impression Share, kliknięcia, CTR oraz praktyczna analityka GEO.
+
+SEO · Sztuczna inteligencja
+
+W ostatnich latach branża SEO coraz częściej zajmuje się optymalizacją witryn pod kątem wyszukiwania generatywnego. Pojawiły się pojęcia AEO, GEO oraz AI SEO, a także nowe narzędzia monitorowania widoczności.
+
+Oleksandr Padalko · 08.12.2026 · 9 min czytania
+
+![Szop Raccoon SEO Studio analizujący raport Generative AI w Google Search Console.](https://raccoon-studio.com.ua/images/blog/google-search-console-generative-ai-report.webp)
+
+#### Spis treści
+
+1. [Najważniejsze informacje](https://raccoon-studio.com.ua/pl/blog/google-search-console-raport-generatywnej-ai/#gsc-section-1)
+2. [1. Czym jest Generative AI Performance Report?](https://raccoon-studio.com.ua/pl/blog/google-search-console-raport-generatywnej-ai/#gsc-section-2)
+3. [2. Jak Google liczy wyświetlenia?](https://raccoon-studio.com.ua/pl/blog/google-search-console-raport-generatywnej-ai/#gsc-section-3)
+4. [3. AI Clicks i AI CTR](https://raccoon-studio.com.ua/pl/blog/google-search-console-raport-generatywnej-ai/#gsc-section-4)
+5. [4. Dlaczego dane wykresu i tabeli mogą się różnić?](https://raccoon-studio.com.ua/pl/blog/google-search-console-raport-generatywnej-ai/#gsc-section-5)
+6. [5. AI Query Groups i semantyczne SEO](https://raccoon-studio.com.ua/pl/blog/google-search-console-raport-generatywnej-ai/#gsc-section-6)
+7. [6. AI Impression Share](https://raccoon-studio.com.ua/pl/blog/google-search-console-raport-generatywnej-ai/#gsc-section-7)
+8. [7. Web Multimodal i wyszukiwanie wizualne](https://raccoon-studio.com.ua/pl/blog/google-search-console-raport-generatywnej-ai/#gsc-section-8)
+9. [8. Widoczność AI nie jest równoznaczna z ruchem](https://raccoon-studio.com.ua/pl/blog/google-search-console-raport-generatywnej-ai/#gsc-section-9)
+10. [9. Jak zwiększać widoczność w wyszukiwaniu generatywnym?](https://raccoon-studio.com.ua/pl/blog/google-search-console-raport-generatywnej-ai/#gsc-section-10)
+11. [10. Metodologia Raccoon SEO Studio](https://raccoon-studio.com.ua/pl/blog/google-search-console-raport-generatywnej-ai/#gsc-section-11)
+12. [11. Media społecznościowe i wspólna analityka](https://raccoon-studio.com.ua/pl/blog/google-search-console-raport-generatywnej-ai/#gsc-section-12)
+13. [12. Automatyzacja analityki za pomocą n8n](https://raccoon-studio.com.ua/pl/blog/google-search-console-raport-generatywnej-ai/#gsc-section-13)
+14. [13. Ograniczenia raportowania](https://raccoon-studio.com.ua/pl/blog/google-search-console-raport-generatywnej-ai/#gsc-section-14)
+15. [Podsumowanie](https://raccoon-studio.com.ua/pl/blog/google-search-console-raport-generatywnej-ai/#gsc-section-15)
+16. [FAQ](https://raccoon-studio.com.ua/pl/blog/google-search-console-raport-generatywnej-ai/#gsc-section-16)
+
+Przez długi czas pozostawało jednak otwarte podstawowe pytanie: jak mierzyć efekty tych działań?
+
+Klasyczna analityka wyszukiwania pozwala oceniać wyświetlenia, kliknięcia, CTR, pozycje i konwersje. Odpowiedzi generatywne zmieniają ten model, ponieważ użytkownik może uzyskać potrzebne informacje bez odwiedzania witryny.
+
+Specjalistyczne raporty Google Search Console umożliwiają stopniowe przejście od szacowania widoczności AI do analizy mierzalnych danych.
+
+1 grudnia 2026 roku Google rozszerzył możliwości raportowania. Dla specjalistów SEO oznacza to nowe sposoby oceny obecności w odpowiedziach generatywnych, ruchu oraz zasięgu tematycznego.
+
+### Najważniejsze informacje
+
+- Generative AI Performance Report pozwala analizować obecność treści w funkcjach generatywnych Google.
+
+- AI Clicks i AI CTR pomagają mierzyć ruch.
+
+- AI Query Groups grupują zapytania o zbliżonym znaczeniu.
+
+- AI Impression Share określa udział odpowiedzi zawierających link do zasobu.
+
+- Web Multimodal wspiera analizę wyszukiwania wizualnego.
+
+- Widoczność AI należy analizować razem z ruchem, konwersjami i wynikami biznesowymi.
+
+### 1. Czym jest Generative AI Performance Report?
+
+Jest to specjalistyczny raport Google Search Console dotyczący skuteczności treści w funkcjach generatywnych Google.
+
+Pierwsze raporty zaprezentowano 3 czerwca 2026 roku. Pod koniec sierpnia zakończono ich globalne wdrażanie. Grudniowa aktualizacja rozszerzyła dostępne wskaźniki.
+
+| Wskaźnik | Znaczenie |
+| --- | --- |
+| AI Impressions | Wyświetlenia linków w funkcjach generatywnych |
+| AI Clicks | Kliknięcia prowadzące do witryny |
+| AI CTR | Stosunek kliknięć do wyświetleń |
+| AI Query Groups | Tematyczne grupy zapytań |
+| AI Impression Share | Udział odpowiedzi zawierających link do zasobu |
+| Property Groups | Łączna skuteczność powiązanych usług |
+
+Raport nie zastępuje klasycznej analityki wyszukiwania. Pozwala dokładniej zbadać jeden z jej obszarów.
+
+### 2. Jak Google liczy wyświetlenia?
+
+Obecność linku w odpowiedzi generatywnej nie zawsze oznacza, że użytkownik faktycznie go zobaczył.
+
+W przypadku elementów wymagających rozwinięcia lub przewinięcia obowiązują odpowiednie zasady widoczności. Link ukryty w zwiniętym elemencie może uzyskać wyświetlenie dopiero po jego otwarciu.
+
+Należy rozróżniać umieszczenie linku w odpowiedzi, zarejestrowane wyświetlenie oraz kliknięcie.
+
+#### Schemat 1. Od odpowiedzi AI do konwersji
+
+1. Zapytanie
+2. Odpowiedź generatywna
+3. Link do źródła
+4. Wyświetlenie
+5. Kliknięcie
+6. Wizyta
+7. Konwersja
+
+Zapytanie → Odpowiedź generatywna → Link do źródła → Wyświetlenie → Kliknięcie → Wizyta → Konwersja.
+
+Na każdym etapie część użytkowników może zakończyć swoją aktywność. Sama obecność w odpowiedzi nie jest równoznaczna z pozyskaniem klienta.
+
+### 3. AI Clicks i AI CTR
+
+Wyświetlenia opisują widoczność, natomiast kliknięcia pomagają ocenić zainteresowanie przejściem do źródła.
+
+CTR = kliknięcia / wyświetlenia × 100%.
+
+| Wskaźnik | Przykładowa wartość |
+| --- | --- |
+| Wyświetlenia AI | 10 000 |
+| Kliknięcia AI | 180 |
+| AI CTR | 1,8% |
+
+Są to dane demonstracyjne.
+
+Niski CTR nie musi oznaczać problemu z optymalizacją. Odpowiedź generatywna może zaspokoić potrzebę informacyjną użytkownika.
+
+Kalkulatory, interaktywne narzędzia, szczegółowe badania, aktualne ceny i praktyczne przykłady mogą jednak tworzyć dodatkową wartość zachęcającą do odwiedzenia witryny.
+
+Celem nie jest ukrywanie informacji, lecz dostarczanie wartości wykraczającej poza krótką odpowiedź.
+
+### 4. Dlaczego dane wykresu i tabeli mogą się różnić?
+
+Search Console wykorzystuje różne poziomy agregacji danych.
+
+Wykres może przedstawiać skuteczność całej usługi, natomiast tabela grupuje dane według poszczególnych adresów URL.
+
+Jeżeli odpowiedź zawiera dwa linki do tej samej witryny, na poziomie usługi może zostać uwzględnione jedno wyświetlenie, a na poziomie stron odpowiednie wyświetlenia poszczególnych adresów.
+
+| Poziom agregacji | Przykładowe wyświetlenia |
+| --- | --- |
+| Cała usługa | 1 |
+| Strona A | 1 |
+| Strona B | 1 |
+| Suma wierszy | 2 |
+
+Sumowanie wierszy nie zawsze daje wynik identyczny z wartością całej usługi.
+
+Ma to szczególne znaczenie podczas tworzenia automatycznych raportów.
+
+### 5. AI Query Groups i semantyczne SEO
+
+Wyszukiwanie generatywne umożliwia formułowanie rozbudowanych pytań w języku naturalnym.
+
+Zamiast krótkiej frazy „naprawa lasera” użytkownik może opisać model urządzenia, objawy awarii, lokalizację i oczekiwany rezultat.
+
+AI Query Groups pozwalają analizować grupy zapytań powiązanych znaczeniowo.
+
+Przykładowy klaster tematyczny dotyczący serwisu laserów kosmetologicznych może obejmować diagnostykę, kody błędów, układy chłodzenia, naprawę głowic, konserwację oraz koszty naprawy.
+
+Takie podejście jest zgodne z koncepcją semantycznego SEO i Topical Authority.
+
+W Raccoon SEO Studio traktujemy strukturę tematyczną witryny jako system powiązanych treści, encji, usług i doświadczenia ekspertów.
+
+Więcej informacji przedstawiliśmy w artykule o [semantycznym SEO, encjach i Topical Authority](https://raccoon-studio.com.ua/pl/blog/seo-semantyczne-encje-topical-authority/).
+
+### 6. AI Impression Share
+
+AI Impression Share określa udział odpowiedzi generatywnych w danej grupie zapytań, które zawierały co najmniej jeden link do analizowanego zasobu.
+
+AI Impression Share = liczba odpowiedzi zawierających link do zasobu / całkowita liczba odpowiedzi generatywnych w grupie × 100%.
+
+Jeżeli spośród 1000 odpowiedzi 300 zawiera link do witryny, przykładowy udział wynosi 30%.
+
+Google prezentuje ten wskaźnik w pięciu przedziałach.
+
+| Przedział | Interpretacja analityczna |
+| --- | --- |
+| 0–20% | Dolny zakres widoczności |
+| 20–40% | Ograniczona lub umiarkowana obecność |
+| 40–60% | Środkowy zakres widoczności |
+| 60–80% | Wysoka obecność |
+| 80–100% | Górny zakres widoczności |
+
+Interpretacja jest propozycją analityczną, a nie oficjalną oceną jakości Google.
+
+Wynik 30% zostanie przedstawiony jako przedział 20–40%.
+
+Wskaźnik jest dostępny dla grup z odpowiednią liczbą wyświetleń. Funkcja jest wdrażana stopniowo.
+
+Nie należy traktować środka przedziału jako dokładnego wyniku ani utożsamiać udziału z pozycją w wyszukiwarce.
+
+#### Schemat 2. AI Impression Share
+
+Dane demonstracyjne: 1000 odpowiedzi generatywnych.
+
+30%70%
+
+- Odpowiedzi z linkiem: 300 (30%).
+
+- Odpowiedzi bez linku: 700 (70%).
+
+Przedziały Google
+
+1. 0–20%
+2. **20–40%**
+3. 40–60%
+4. 60–80%
+5. 80–100%
+
+1000 odpowiedzi generatywnych:
+
+- 300 odpowiedzi zawiera link do zasobu.
+
+- 700 odpowiedzi nie zawiera linku.
+
+- Przykładowy udział: 30%.
+
+- Przedział Search Console: 20–40%.
+
+### 7. Web Multimodal i wyszukiwanie wizualne
+
+Użytkownicy coraz częściej wyszukują informacje za pomocą zdjęć, zrzutów ekranu i obiektów widocznych na ekranie.
+
+Web Multimodal pozwala analizować odpowiedni segment wyszukiwania internetowego, obejmujący między innymi Google Lens i Circle to Search.
+
+Raport należy odróżniać od Generative AI Performance Report. Wyszukiwanie multimodalne nie zawsze prowadzi do odpowiedzi generatywnej.
+
+| Branża | Potencjalnie wartościowe materiały |
+| --- | --- |
+| Serwis techniczny | Zdjęcia urządzeń i usterek |
+| Motoryzacja | Dokumentacja napraw przed i po |
+| E-commerce | Oryginalne zdjęcia produktów |
+| Edukacja | Schematy i materiały dydaktyczne |
+| Kosmetologia | Urządzenia i objaśnienia technologii |
+
+Zdjęcia powinny posiadać trafne opisy ALT, podpisy i odpowiedni kontekst tekstowy.
+
+Kontekst pomaga zrozumieć, co przedstawia materiał i dlaczego jest przydatny.
+
+### 8. Widoczność AI nie jest równoznaczna z ruchem
+
+Duża liczba wyświetleń nie gwarantuje dużej liczby klientów.
+
+| Wskaźnik | Witryna A | Witryna B |
+| --- | --- | --- |
+| Wyświetlenia AI | 50 000 | 10 000 |
+| Kliknięcia AI | 250 | 300 |
+| AI CTR | 0,5% | 3% |
+| Konwersje | 5 | 15 |
+
+Witryna A uzyskała większy zasięg, natomiast witryna B pozyskała więcej odwiedzających i konwersji.
+
+Są to dane hipotetyczne.
+
+Ocena skuteczności powinna zależeć od celów biznesowych. Dla lokalnej firmy usługowej jakość zapytań klientów może być ważniejsza niż szeroki zasięg informacyjny.
+
+### 9. Jak zwiększać widoczność w wyszukiwaniu generatywnym?
+
+W grudniowych zaleceniach Google podkreślono znaczenie treści prezentujących własne doświadczenie i wiedzę ekspercką.
+
+Wartościowe materiały mogą obejmować rzeczywiste realizacje, własne badania, pomiary, porównania produktów, zdjęcia wykonanych prac, demonstracje wideo oraz aktualne dane techniczne i ceny.
+
+Podstawą pozostaje techniczne SEO.
+
+Dostępność stron, przejrzysta architektura, poprawne adresy kanoniczne, linkowanie wewnętrzne, dostosowanie mobilne i odpowiednie dane strukturalne wspierają jakość infrastruktury wyszukiwania.
+
+Żaden pojedynczy plik ani typ danych strukturalnych nie gwarantuje jednak obecności w AI Overviews lub AI Mode.
+
+### 10. Metodologia Raccoon SEO Studio
+
+Proponujemy cztery poziomy analizy skuteczności AI SEO.
+
+| Poziom | Wskaźniki |
+| --- | --- |
+| Visibility | AI Impressions, Impression Share |
+| Engagement | AI Clicks, AI CTR |
+| Website performance | Sesje, interakcje, kluczowe zdarzenia |
+| Business impact | Zapytania, połączenia, sprzedaż |
+
+#### Schemat 3. Raccoon AI Search Analytics Framework
+
+1. **Widoczność**
+AI Impressions, Impression Share
+2. **Zaangażowanie**
+AI Clicks, AI CTR
+3. **Zachowanie w witrynie**
+Sesje, interakcje, kluczowe zdarzenia
+4. **Wynik biznesowy**
+Zapytania, połączenia, sprzedaż
+
+Widoczność → Zaangażowanie → Zachowanie w witrynie → Wynik biznesowy.
+
+Podstawowy okres porównania może obejmować 28 dni względem poprzednich 28 dni.
+
+W branżach sezonowych warto dodatkowo uwzględniać analogiczny okres poprzedniego roku.
+
+| Sytuacja | Zalecane działanie |
+| --- | --- |
+| Wzrost wyświetleń bez wzrostu kliknięć | Analiza intencji i wartości wizyty |
+| Niski Impression Share | Identyfikacja luk tematycznych |
+| Wysoki CTR | Analiza skutecznych stron |
+| Spadek wyświetleń | Analiza aktualności, popytu i indeksacji |
+| Kliknięcia bez konwersji | Optymalizacja stron docelowych |
+| Wzrost wyszukiwania multimodalnego | Rozwój treści wizualnych |
+
+Zmiana wskaźnika po aktualizacji witryny nie dowodzi automatycznie związku przyczynowego.
+
+Należy uwzględniać sezonowość, zmiany popytu oraz aktualizacje systemów Google.
+
+### 11. Media społecznościowe i wspólna analityka
+
+Google rozszerza raportowanie dla zweryfikowanych usług YouTube, Instagram, TikTok i X.
+
+Property Groups umożliwiają analizę powiązanych usług w ramach szerszej obecności cyfrowej marki.
+
+Artykuł ekspercki może stanowić podstawę filmu, krótkiego materiału edukacyjnego i dyskusji branżowej.
+
+Każdy format powinien jednak dostarczać samodzielnej wartości.
+
+Google Favorites może wspierać budowanie stałej publiczności. Spersonalizowana widoczność nie gwarantuje jednak poprawy ogólnych pozycji organicznych.
+
+### 12. Automatyzacja analityki za pomocą n8n
+
+Regularne zbieranie danych z wielu witryn wymaga czasu.
+
+W Raccoon SEO Studio rozważamy automatyzację tego procesu za pomocą n8n.
+
+#### Schemat 4. AI Visibility Monitor
+
+**Źródła**
+
+Google Search ConsoleGA4eksport raportów AI
+
+**Przetwarzanie**
+
+n8nnormalizacja danychGoogle Sheets
+
+**Wynik**
+
+raport analitycznyTelegram
+
+Google Search Console + GA4 + eksport raportów AI → n8n → normalizacja danych → Google Sheets → raport analityczny → Telegram.
+
+Taka architektura może wspierać porównywanie okresów, przechowywanie historii, wykrywanie anomalii, identyfikację luk tematycznych i tworzenie rekomendacji dotyczących treści.
+
+Dostępność nowych wskaźników w oficjalnym Search Console API wymaga osobnego potwierdzenia.
+
+Jeżeli określone dane nie są dostępne przez API, można wykorzystać obsługiwany eksport.
+
+Przedstawiona architektura jest koncepcją, a nie deklaracją wdrożenia gotowego produktu.
+
+### 13. Ograniczenia raportowania
+
+Nowa analityka nie rozwiązuje wszystkich problemów pomiaru GEO.
+
+Należy uwzględniać ograniczenia szczegółowości zapytań, przedziały Impression Share, różnice agregacji, stopniowe wdrażanie funkcji oraz ograniczenia atrybucji konwersji.
+
+Search Console nie mierzy automatycznie widoczności w ChatGPT, Perplexity ani innych niezależnych systemach AI.
+
+Kliknięcia z funkcji generatywnych są już uwzględniane w odpowiednich ogólnych statystykach wyszukiwania. Nie należy dodawać ich ponownie.
+
+### Podsumowanie
+
+Rozwój Generative AI Performance Report jest istotnym etapem ewolucji analityki wyszukiwania.
+
+Specjaliści SEO mogą dokładniej badać widoczność generatywną, zasięg tematyczny oraz ruch.
+
+Podstawowe zasady pozostają jednak niezmienne: użyteczna treść, rzeczywiste doświadczenie, aktualność informacji i techniczna dostępność witryny.
+
+W Raccoon SEO Studio traktujemy AI SEO jako rozwinięcie technicznego i semantycznego SEO, uzupełnione o nowe formaty treści oraz analitykę.
+
+Najważniejszym kryterium skuteczności pozostaje wpływ działań na rozwój biznesu.
+
+### FAQ
+
+#### Czym jest Generative AI Performance Report?
+
+To raport Google Search Console dotyczący skuteczności treści w funkcjach generatywnych Google.
+
+#### Czy można mierzyć kliknięcia z AI Overviews i AI Mode?
+
+Tak. Aktualizacja z grudnia 2026 roku dodała kliknięcia oraz CTR do raportów generatywnych.
+
+#### Czym jest AI Impression Share?
+
+To udział odpowiedzi generatywnych w grupie zapytań, które zawierały link do zasobu.
+
+#### Dlaczego Impression Share jest przedstawiany jako przedział?
+
+Google wykorzystuje pięć przedziałów zamiast dokładnych wartości procentowych.
+
+#### Czy wysoki Impression Share gwarantuje więcej klientów?
+
+Nie. Wynik biznesowy zależy również od kliknięć, jakości ruchu i konwersji.
+
+#### Czy llms.txt jest wymagany do obecności w AI Overviews?
+
+Nie. Google nie określa go jako obowiązkowego warunku widoczności generatywnej.
+
+#### Czy Search Console mierzy widoczność w ChatGPT?
+
+Nie. Raport dotyczy odpowiednich funkcji generatywnych Google.
+
+#### Czy analizę widoczności AI można zautomatyzować?
+
+Tak, korzystając z dostępnych API i eksportu danych. Obsługę poszczególnych wskaźników należy potwierdzić osobno.
+
+### Źródła i dokumentacja Google.
+
+- [Google Search Central — Dokładniejsza analiza wyszukiwania generatywnego i grup usług, 01.12.2026](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights)
+
+- [Pomoc Google Search Console — Raport skuteczności generatywnej AI](https://support.google.com/webmasters/answer/16984139)
+
+- [Pomoc Google Search Console — Raport Insights](https://support.google.com/webmasters/answer/16308503)
+
+- [Google Search Central — Optymalizacja pod kątem funkcji generatywnej AI](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)
+
+- [Google Search Central — Jak być słyszanym w rozmowie z wyszukiwaniem AI](https://developers.google.com/search/blog/2026/12/the-ai-search-conversation)
+
+- [Google Search Central — Analiza treści społecznościowych i wideo](https://developers.google.com/search/docs/monitor-debug/analyze-social-video-content)
+
+- [Google Search Central — Wprowadzenie raportów generatywnej AI w Search Console](https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports)
+
+### O autorze
+
+![Oleksandr Padalko](https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp)
+
+Oleksandr Padalko
+
+Frontend Developer & SEO Engineer
+
+Raccoon SEO Studio
+
+Planujesz uruchomienie nowej strony lub chcesz sprawdzić, dlaczego obecna witryna nie zdobywa ruchu? Raccoon SEO Studio zajmuje się technicznym SEO, tworzeniem i optymalizacją stron internetowych.
+
+[Usługi studia](https://raccoon-studio.com.ua/pl/#services)
+
+### Powiązane artykuły
+
+![Szop Raccoon SEO Studio analizuje graf semantyczny, encje i powiązania tematyczne strony internetowej.](https://raccoon-studio.com.ua/images/blog/semantic-seo-entities-topical-authority.webp)
+
+SEO · Sztuczna inteligencja · Automatyzacja
+
+#### [SEO semantyczne w latach 2026–2027: dlaczego same słowa kluczowe nie wystarczą do skutecznego pozycjonowania firmy](https://raccoon-studio.com.ua/pl/blog/seo-semantyczne-encje-topical-authority/)
+
+Dlaczego optymalizacja słów kluczowych już nie wystarcza, jak zbudować strukturę semantyczną strony i przygotować firmę do wyszukiwania w Google oraz systemach AI.
+
+Oleksandr Padalko · 02.12.2026 · 19 min czytania
 
 ---
 

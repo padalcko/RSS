@@ -8,6 +8,16 @@ Canonical HTML page: https://raccoon-studio.com.ua/en/blog/
 
 SEO, AI, web development and automation. We write about what we actually test.
 
+![Raccoon SEO Studio mascot analyzing the Generative AI report in Google Search Console.](https://raccoon-studio.com.ua/images/blog/google-search-console-generative-ai-report.webp)
+
+SEO · Artificial Intelligence
+
+## [Google Search Console: How to Measure Visibility in AI Overviews and AI Mode](https://raccoon-studio.com.ua/en/blog/google-search-console-generative-ai-report/)
+
+Google is expanding generative search analytics. Explore new metrics, query groups, impression share and practical methods for measuring AI SEO performance.
+
+Oleksandr Padalko · 08/12/2026 · 10 min read
+
 ![A raccoon demonstrates an n8n AI agent workflow with a dedicated knowledge base](https://raccoon-studio.com.ua/images/blog/n8n-ai-agent-knowledge-base.webp)
 
 Artificial Intelligence · Automation

@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="uk"><head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-WJBB3K4Q');</script>
+<!-- End Google Tag Manager -->
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Google Search Console: новий звіт AI Overviews та AI Mode</title><meta name="description" content="Як вимірювати AI-видимість сайту в Google Search Console: Generative AI Report, AI Impression Share, кліки, CTR, групи запитів та практична аналітика GEO.">
+<meta name="author" content="Олександр Падалко"><meta name="robots" content="index, follow">
+<link rel="canonical" href="https://raccoon-studio.com.ua/blog/google-search-console-generative-ai-report/"><link rel="alternate" hreflang="uk" href="https://raccoon-studio.com.ua/blog/google-search-console-generative-ai-report/">
+<link rel="alternate" hreflang="pl" href="https://raccoon-studio.com.ua/pl/blog/google-search-console-raport-generatywnej-ai/">
+<link rel="alternate" hreflang="en" href="https://raccoon-studio.com.ua/en/blog/google-search-console-generative-ai-report/">
+<link rel="alternate" hreflang="x-default" href="https://raccoon-studio.com.ua/blog/google-search-console-generative-ai-report/">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Raccoon SEO Studio"><meta property="og:locale" content="uk_UA"><meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:title" content="Google Search Console: новий звіт AI Overviews та AI Mode"><meta property="og:description" content="Як вимірювати AI-видимість сайту в Google Search Console: Generative AI Report, AI Impression Share, кліки, CTR, групи запитів та практична аналітика GEO."><meta property="og:url" content="https://raccoon-studio.com.ua/blog/google-search-console-generative-ai-report/"><meta property="og:image" content="https://raccoon-studio.com.ua/images/blog/google-search-console-generative-ai-report.webp"><meta property="og:image:width" content="1672"><meta property="og:image:height" content="941"><meta property="og:image:alt" content="Єнот Raccoon SEO Studio аналізує звіт Generative AI у Google Search Console.">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Google Search Console: новий звіт AI Overviews та AI Mode"><meta name="twitter:description" content="Як вимірювати AI-видимість сайту в Google Search Console: Generative AI Report, AI Impression Share, кліки, CTR, групи запитів та практична аналітика GEO."><meta name="twitter:image" content="https://raccoon-studio.com.ua/images/blog/google-search-console-generative-ai-report.webp"><meta name="twitter:image:alt" content="Єнот Raccoon SEO Studio аналізує звіт Generative AI у Google Search Console.">
+<link
+    rel="preconnect"
+    href="https://fonts.googleapis.com"
+  />
+<link
+    rel="preconnect"
+    href="https://fonts.gstatic.com"
+    crossorigin
+  />
+<link
+    href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700;800&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap"
+    rel="stylesheet"
+  />
+<link
+    rel="stylesheet"
+    href="/styles/style.css"
+  />
+<link rel="manifest" href="/site.webmanifest" />
+<link rel="icon" href="/images/brand/raccoon-icon-32.png" type="image/png" sizes="32x32" />
+<link rel="icon" href="/images/brand/raccoon-icon-64.png" type="image/png" sizes="64x64" />
+<link rel="shortcut icon" href="/images/brand/raccoon-favicon.ico" />
+<link rel="apple-touch-icon" href="/images/brand/raccoon-icon-180.png" sizes="180x180" />
+<link rel="stylesheet" href="/styles/blog.css"><meta name="theme-color" content="#4D5AE5">
+<link rel="stylesheet" href="/styles/gsc-ai-report.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://raccoon-studio.com.ua/#organization", "name": "Raccoon SEO Studio", "url": "https://raccoon-studio.com.ua/", "logo": {"@type": "ImageObject", "url": "https://raccoon-studio.com.ua/images/brand/raccoon-icon-512.png"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Головна", "item": "https://raccoon-studio.com.ua/"}, {"@type": "ListItem", "position": 2, "name": "Блог SEO-Єнота", "item": "https://raccoon-studio.com.ua/blog/"}, {"@type": "ListItem", "position": 3, "name": "Google Search Console: як вимірювати видимість сайту в AI Overviews та AI Mode", "item": "https://raccoon-studio.com.ua/blog/google-search-console-generative-ai-report/"}]}, {"@type": "BlogPosting", "@id": "https://raccoon-studio.com.ua/blog/google-search-console-generative-ai-report/#article", "url": "https://raccoon-studio.com.ua/blog/google-search-console-generative-ai-report/", "name": "Google Search Console: новий звіт AI Overviews та AI Mode", "description": "Як вимірювати AI-видимість сайту в Google Search Console: Generative AI Report, AI Impression Share, кліки, CTR, групи запитів та практична аналітика GEO.", "inLanguage": "uk", "publisher": {"@id": "https://raccoon-studio.com.ua/#organization"}, "headline": "Google Search Console: як вимірювати видимість сайту в AI Overviews та AI Mode", "author": {"@type": "Person", "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko", "name": "Олександр Падалко", "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp", "jobTitle": "Frontend Developer & SEO Engineer", "worksFor": {"@id": "https://raccoon-studio.com.ua/#organization"}}, "datePublished": "2026-12-08", "dateModified": "2026-12-08", "image": "https://raccoon-studio.com.ua/images/blog/google-search-console-generative-ai-report.webp", "wordCount": 1924, "articleSection": ["SEO", "Штучний інтелект"], "mainEntityOfPage": {"@type": "WebPage", "@id": "https://raccoon-studio.com.ua/blog/google-search-console-generative-ai-report/"}, "isPartOf": {"@type": "Blog", "@id": "https://raccoon-studio.com.ua/blog/#blog", "name": "Блог SEO-Єнота"}, "citation": ["https://developers.google.com/search/blog/2026/12/search-generative-ai-insights", "https://support.google.com/webmasters/answer/16984139", "https://support.google.com/webmasters/answer/16308503", "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide", "https://developers.google.com/search/blog/2026/12/the-ai-search-conversation", "https://developers.google.com/search/docs/monitor-debug/analyze-social-video-content", "https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports"]}, {"@type": "FAQPage", "@id": "https://raccoon-studio.com.ua/blog/google-search-console-generative-ai-report/#faq", "url": "https://raccoon-studio.com.ua/blog/google-search-console-generative-ai-report/", "mainEntity": [{"@type": "Question", "name": "Що таке Generative AI Performance Report?", "acceptedAnswer": {"@type": "Answer", "text": "Це спеціалізований звіт Google Search Console для аналізу ефективності контенту в генеративних функціях Google."}}, {"@type": "Question", "name": "Чи можна вимірювати кліки з AI Overviews та AI Mode?", "acceptedAnswer": {"@type": "Answer", "text": "Так. Грудневе оновлення 2026 року додало показники кліків та CTR до генеративних звітів."}}, {"@type": "Question", "name": "Що означає AI Impression Share?", "acceptedAnswer": {"@type": "Answer", "text": "Це частка генеративних відповідей у певній групі запитів, які містили посилання на ресурс."}}, {"@type": "Question", "name": "Чому Impression Share відображається діапазоном?", "acceptedAnswer": {"@type": "Answer", "text": "Google використовує п'ять діапазонів для представлення цього показника замість точного відсоткового значення."}}, {"@type": "Question", "name": "Чи гарантує високий Impression Share більше клієнтів?", "acceptedAnswer": {"@type": "Answer", "text": "Ні. Комерційний результат залежить від кліків, якості аудиторії, посадкових сторінок та конверсій."}}, {"@type": "Question", "name": "Чи потрібен llms.txt для появи в AI Overviews?", "acceptedAnswer": {"@type": "Answer", "text": "Google не встановлює llms.txt як обов'язкову умову присутності в генеративному пошуку."}}, {"@type": "Question", "name": "Чи показує Search Console видимість у ChatGPT?", "acceptedAnswer": {"@type": "Answer", "text": "Ні. Звіт охоплює відповідні генеративні функції Google."}}, {"@type": "Question", "name": "Чи можна автоматизувати аналіз AI-видимості?", "acceptedAnswer": {"@type": "Answer", "text": "Так, використовуючи доступні API та експорт даних. Підтримку конкретних AI-метрик необхідно перевіряти окремо."}}]}]}</script>
+</head><body class="studio-v5 blog-page">
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WJBB3K4Q"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<a class="skip-link" href="#main-content">Перейти до вмісту</a>
+<header class="header header--studio">
+    <div class="container header-container">
+
+        <a
+          href="/"
+          class="logo"
+          aria-label="Raccoon SEO Studio"
+        >
+          RACCOON<span class="logo-dark">STUDIO</span>
+        </a>
+
+      <div class="header-right">
+
+      <nav
+        class="nav"
+        aria-label="Головна навігація"
+      >
+
+
+        <ul class="nav-list" id="site-navigation"><li><a class="nav-link" href="/">Головна</a></li><li><a class="nav-link" href="/services/">Послуги</a></li><li><a class="nav-link" href="/portfolio/">Портфоліо</a></li><li><a class="nav-link" href="/#team">Команда</a></li><li><a class="nav-link" href="/#contacts">Контакти</a></li><li><a class="nav-link active" href="/blog/" aria-current="true">Блог</a></li><li><button type="button" class="nav-cta js-open-modal">Обговорити проєкт</button></li></ul>
+
+      </nav>
+
+        <div class="language-switch"><button type="button" class="language-toggle" aria-expanded="false" aria-controls="language-options" aria-label="Мова сайту: Українська"><span aria-hidden="true">🇺🇦</span><span>UA</span><span class="language-chevron" aria-hidden="true">⌄</span></button><div class="language-options" id="language-options" hidden><a href="/blog/google-search-console-generative-ai-report/" class="language-link" lang="uk" hreflang="uk" aria-current="page"><span aria-hidden="true">🇺🇦</span><span>Українська</span><span class="language-check" aria-hidden="true">✓</span></a><a href="/pl/blog/google-search-console-raport-generatywnej-ai/" class="language-link" lang="pl" hreflang="pl"><span aria-hidden="true">🇵🇱</span><span>Polski</span><span class="language-check" aria-hidden="true"></span></a><a href="/en/blog/google-search-console-generative-ai-report/" class="language-link" lang="en" hreflang="en"><span aria-hidden="true">🇬🇧</span><span>English</span><span class="language-check" aria-hidden="true"></span></a></div></div>
+
+        <button
+          class="burger"
+          type="button"
+          aria-label="Відкрити меню"
+          aria-expanded="false"
+          aria-controls="site-navigation"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+      </div>
+
+      <ul class="contacts-list">
+
+        <li>
+          <a
+            href="mailto:seoraccoonstudio@gmail.com"
+            class="contact-link"
+          >
+            seoraccoonstudio@gmail.com
+          </a>
+        </li>
+
+        <li>
+          <a
+            href="tel:+48793121665"
+            class="contact-link"
+          >
+            +48 793-121-665
+          </a>
+        </li>
+
+      </ul>
+
+    </div>
+  </header>
+<main id="main-content" tabindex="-1"><div class="container blog-article-container"><nav class="blog-breadcrumbs" aria-label="Навігаційний шлях"><ol><li><a href="/">Головна</a></li><li><a href="/blog/">Блог SEO-Єнота</a></li><li><span aria-current="page">Google Search Console: як вимірювати видимість сайту в AI Overviews та AI Mode</span></li></ol></nav><article><header class="blog-article-heading"><p class="blog-category">SEO · Штучний інтелект</p><h1>Google Search Console: як вимірювати видимість сайту в AI Overviews та AI Mode</h1><p class="blog-intro" data-article-intro>Протягом останніх років SEO-індустрія активно обговорює оптимізацію сайтів під генеративний пошук. З&#x27;явилися терміни AEO, GEO, AI SEO, нові методики підготовки контенту та різноманітні інструменти моніторингу.</p><div class="blog-meta"><span>Олександр Падалко</span><time datetime="2026-12-08">08.12.2026</time><span>10 хв читання</span></div></header><img class="blog-article-image" src="/images/blog/google-search-console-generative-ai-report.webp" alt="Єнот Raccoon SEO Studio аналізує звіт Generative AI у Google Search Console." width="1672" height="941" fetchpriority="high" decoding="async"><div class="blog-prose" data-article-body><details class="blog-semantic-toc"><summary>Зміст статті</summary><ol><li><a href="#gsc-section-1">Коротко про головне</a></li><li><a href="#gsc-section-2">1. Що таке Generative AI Performance Report</a></li><li><a href="#gsc-section-3">2. Як Google зараховує покази в генеративних відповідях</a></li><li><a href="#gsc-section-4">3. AI Clicks та AI CTR</a></li><li><a href="#gsc-section-5">4. Чому дані графіка і таблиці можуть відрізнятися</a></li><li><a href="#gsc-section-6">5. AI Query Groups та семантичне SEO</a></li><li><a href="#gsc-section-7">6. AI Impression Share: новий спосіб оцінювання тематичної видимості</a></li><li><a href="#gsc-section-8">7. Web Multimodal та візуальний пошук</a></li><li><a href="#gsc-section-9">8. AI-видимість не дорівнює трафіку</a></li><li><a href="#gsc-section-10">9. Як покращувати присутність у генеративному пошуку</a></li><li><a href="#gsc-section-11">10. Практична методологія Raccoon SEO Studio</a></li><li><a href="#gsc-section-12">11. Соціальні мережі та об&#x27;єднана аналітика</a></li><li><a href="#gsc-section-13">12. Автоматизація аналітики через n8n</a></li><li><a href="#gsc-section-14">13. Обмеження нової аналітики</a></li><li><a href="#gsc-section-15">Висновок</a></li><li><a href="#gsc-section-16">FAQ</a></li></ol></details><p>Проте тривалий час залишалося відкритим принципове питання: як вимірювати результати цієї роботи?</p>
+<p>Класична пошукова аналітика дозволяє оцінювати покази, кліки, CTR, позиції та конверсії. Генеративні відповіді змінюють цю модель, оскільки користувач може отримати необхідну інформацію без переходу на сайт.</p>
+<p>Поява спеціалізованих звітів Google Search Console дозволяє поступово перейти від припущень щодо AI-видимості до аналізу вимірюваних показників.</p>
+<p>1 грудня 2026 року Google представив чергове розширення цієї системи. Для SEO-фахівців це важлива подія, оскільки тепер можна детальніше досліджувати не лише присутність сайту в генеративних відповідях, але й отриманий трафік та тематичне охоплення.</p>
+<h2 id="gsc-section-1">Коротко про головне</h2>
+<ul><li>Generative AI Performance Report дозволяє аналізувати присутність контенту в генеративних функціях Google.</li><li>AI Clicks та AI CTR допомагають оцінювати переходи на сайт.</li><li>AI Query Groups об&#x27;єднують семантично близькі пошукові запити.</li><li>AI Impression Share показує частку генеративних відповідей, що містять посилання на ресурс.</li><li>Web Multimodal допомагає досліджувати візуальний пошук.</li><li>AI-видимість необхідно аналізувати разом із трафіком, конверсіями та бізнес-результатами.</li></ul>
+<h2 id="gsc-section-2">1. Що таке Generative AI Performance Report</h2>
+<p>Generative AI Performance Report — спеціалізований звіт Google Search Console, призначений для аналізу ефективності контенту в генеративних функціях Google.</p>
+<p>Перші спеціалізовані звіти Google представив 3 червня 2026 року. Наприкінці серпня їх розгортання було поширено на ресурси по всьому світу.</p>
+<p>Грудневе оновлення розширило набір доступних показників.</p>
+<figure class="blog-table-scroll"><table><thead><tr><th scope="col">Метрика</th><th scope="col">Що вимірює</th></tr></thead><tbody><tr><td>AI Impressions</td><td>Покази посилань у генеративних функціях</td></tr><tr><td>AI Clicks</td><td>Переходи з генеративних функцій</td></tr><tr><td>AI CTR</td><td>Співвідношення кліків і показів</td></tr><tr><td>AI Query Groups</td><td>Тематичні групи пошукових запитів</td></tr><tr><td>AI Impression Share</td><td>Частку генеративних відповідей із посиланням на ресурс</td></tr><tr><td>Property Groups</td><td>Сукупну ефективність пов&#x27;язаних ресурсів</td></tr></tbody></table></figure>
+<p>Важливо розуміти, що новий звіт не замінює класичну пошукову аналітику. Він деталізує окрему частину пошукової екосистеми Google.</p>
+<h2 id="gsc-section-3">2. Як Google зараховує покази в генеративних відповідях</h2>
+<p>Наявність посилання всередині генеративної відповіді не завжди означає, що користувач фактично його побачив.</p>
+<p>Для елементів, які необхідно розгорнути або прокрутити, застосовуються відповідні правила видимості. Посилання, приховане в згорнутому блоці, може не отримати показ до моменту його відкриття користувачем.</p>
+<p>Таким чином, необхідно розрізняти три події:</p>
+<ol><li>Посилання включено до генеративної відповіді.</li><li>Посилання отримало показ відповідно до правил Google.</li><li>Користувач перейшов на сайт.</li></ol>
+<p>Ці події не є тотожними.</p>
+<h3>Схема 1. Від генеративної відповіді до конверсії</h3>
+<figure class="blog-semantic-figure gsc-report-diagram" aria-label="Схема 1. Від генеративної відповіді до конверсії"><ol class="gsc-funnel"><li><span class="web-ai-step">Пошуковий запит</span></li><li><span class="web-ai-step">Генеративна відповідь</span></li><li><span class="web-ai-step">Посилання на джерело</span></li><li><span class="web-ai-step">Зарахований показ</span></li><li><span class="web-ai-step">Клік</span></li><li><span class="web-ai-step">Відвідування сайту</span></li><li><span class="web-ai-step">Конверсія</span></li></ol><figcaption>Пошуковий запит → Генеративна відповідь → Посилання на джерело → Зарахований показ → Клік → Відвідування сайту → Конверсія.</figcaption></figure>
+<p>Кожен етап може мати власний рівень втрат аудиторії.</p>
+<p>Для бізнесу важливо розуміти не лише кількість появ у відповідях, але й те, наскільки ці появи допомагають залучати потенційних клієнтів.</p>
+<h2 id="gsc-section-4">3. AI Clicks та AI CTR</h2>
+<p>Покази характеризують видимість, тоді як кліки дозволяють оцінити фактичну зацікавленість користувачів у переході до першоджерела.</p>
+<p>CTR розраховується за стандартною формулою:</p>
+<p>CTR = кліки / покази × 100%.</p>
+<p>Розглянемо умовний приклад.</p>
+<figure class="blog-table-scroll"><table><thead><tr><th scope="col">Показник</th><th scope="col">Значення</th></tr></thead><tbody><tr><td>AI-покази</td><td>10 000</td></tr><tr><td>AI-кліки</td><td>180</td></tr><tr><td>AI CTR</td><td>1,8%</td></tr></tbody></table></figure>
+<p>Це демонстраційні дані, а не статистика конкретного сайту.</p>
+<p>Низький CTR не завжди свідчить про погану оптимізацію. Генеративна відповідь може повністю задовольнити інформаційну потребу користувача.</p>
+<p>Водночас сторінки з калькуляторами, інтерактивними інструментами, детальними дослідженнями, актуальними цінами та практичними прикладами можуть створювати додаткову мотивацію для переходу.</p>
+<p>Завдання SEO-фахівця полягає не в приховуванні корисної інформації, а у створенні цінності, яка виходить за межі короткої відповіді.</p>
+<h2 id="gsc-section-5">4. Чому дані графіка і таблиці можуть відрізнятися</h2>
+<p>Однією з особливостей Search Console є різні рівні агрегації даних.</p>
+<p>Графік може відображати статистику ресурсу загалом, тоді як таблиця групує дані за окремими URL.</p>
+<p>Припустимо, генеративна відповідь містить посилання на дві сторінки одного сайту.</p>
+<p>На рівні ресурсу така поява може враховуватися як один показ, тоді як на рівні сторінок кожна URL може отримати власний показ відповідно до правил обліку.</p>
+<figure class="blog-table-scroll"><table><thead><tr><th scope="col">Рівень агрегації</th><th scope="col">Умовна кількість показів</th></tr></thead><tbody><tr><td>Ресурс загалом</td><td>1</td></tr><tr><td>Сторінка A</td><td>1</td></tr><tr><td>Сторінка B</td><td>1</td></tr><tr><td>Сума рядків таблиці</td><td>2</td></tr></tbody></table></figure>
+<p>Тому механічне підсумовування всіх рядків таблиці не завжди дає результат, ідентичний загальному показнику ресурсу.</p>
+<p>Цю особливість необхідно враховувати при створенні автоматизованих звітів та аналітичних дашбордів.</p>
+<h2 id="gsc-section-6">5. AI Query Groups та семантичне SEO</h2>
+<p>Генеративний пошук дозволяє користувачам формулювати складніші запити природною мовою.</p>
+<p>Замість короткого запиту «ремонт лазера» людина може детально описати модель обладнання, симптоми несправності, місто та бажаний результат.</p>
+<p>Через різноманітність таких формулювань аналіз кожної окремої фрази стає менш практичним.</p>
+<p>AI Query Groups об&#x27;єднують семантично близькі запити в тематичні групи.</p>
+<p>Для SEO-фахівців це створює можливість оцінювати охоплення цілих напрямків, а не лише окремих ключових слів.</p>
+<h3>Приклад тематичного кластера</h3>
+<p>Основна сутність: ремонт косметологічних лазерів.</p>
+<p>Пов&#x27;язані тематики:</p>
+<ul><li>діагностика несправностей;</li><li>коди помилок;</li><li>системи охолодження;</li><li>ремонт маніпул;</li><li>технічне обслуговування;</li><li>вартість ремонту.</li></ul>
+<p>Цей підхід добре поєднується із семантичним SEO та концепцією Topical Authority.</p>
+<p>У Raccoon SEO Studio ми розглядаємо тематичну структуру сайту як систему взаємопов&#x27;язаних матеріалів, сутностей, послуг та експертного досвіду.</p>
+<p>Докладніше цей підхід описано в нашій статті про <a href="/blog/semantychne-seo-sutnosti-topical-authority/">семантичне SEO, сутності та Topical Authority</a>.</p>
+<h2 id="gsc-section-7">6. AI Impression Share: новий спосіб оцінювання тематичної видимості</h2>
+<p>AI Impression Share показує частку генеративних відповідей Google у певній групі запитів, які містили хоча б одне посилання на відповідний ресурс.</p>
+<p>Формула для пояснення принципу:</p>
+<p>AI Impression Share = кількість генеративних відповідей із посиланням на ресурс / загальна кількість генеративних відповідей у групі × 100%.</p>
+<p>Припустимо, у певній тематичній групі було сформовано 1000 генеративних відповідей. У 300 із них містилося посилання на сайт.</p>
+<p>Умовна частка становитиме 30%.</p>
+<p>Google відображає показник діапазонами:</p>
+<figure class="blog-table-scroll"><table><thead><tr><th scope="col">Діапазон</th><th scope="col">Інтерпретація</th></tr></thead><tbody><tr><td>0–20%</td><td>Нижній діапазон охоплення</td></tr><tr><td>20–40%</td><td>Обмежена або помірна присутність</td></tr><tr><td>40–60%</td><td>Середній діапазон охоплення</td></tr><tr><td>60–80%</td><td>Висока присутність</td></tr><tr><td>80–100%</td><td>Верхній діапазон охоплення</td></tr></tbody></table></figure>
+<p>Наведена інтерпретація є робочою аналітичною класифікацією, а не офіційною шкалою якості Google.</p>
+<p>Для умовного результату 30% буде показано діапазон 20–40%.</p>
+<p>Показник доступний лише для тематичних груп із достатньою кількістю показів. Розгортання нової функціональності відбувається поступово.</p>
+<p>Не слід використовувати середину діапазону як точне виміряне значення або трактувати Impression Share як позицію сайту в пошуковій видачі.</p>
+<h3>Схема 2. AI Impression Share</h3>
+<figure class="blog-semantic-figure gsc-report-diagram" aria-label="Схема 2. AI Impression Share"><p>Демонстраційні дані: 1000 генеративних відповідей.</p><div class="gsc-share-bar" role="img" aria-label="Відповіді з посиланням: 30%; Відповіді без посилання: 70%"><span>30%</span><span>70%</span></div><ul><li>Відповіді з посиланням: 300 (30%).</li><li>Відповіді без посилання: 700 (70%).</li></ul><p>Діапазони Google</p><ol class="gsc-share-ranges"><li>0–20%</li><li class="gsc-share-selected"><strong>20–40%</strong></li><li>40–60%</li><li>60–80%</li><li>80–100%</li></ol><figcaption>1000 генеративних відповідей:</figcaption></figure>
+<ul><li>300 містять посилання на ресурс.</li><li>700 не містять посилання на ресурс.</li><li>Умовний результат: 30%.</li><li>Діапазон Search Console: 20–40%.</li></ul>
+<h2 id="gsc-section-8">7. Web Multimodal та візуальний пошук</h2>
+<p>Пошукова поведінка поступово виходить за межі текстових запитів.</p>
+<p>Користувачі можуть шукати інформацію за фотографіями, скриншотами, об&#x27;єктами на екрані та іншими візуальними матеріалами.</p>
+<p>Web Multimodal дозволяє аналізувати відповідний сегмент вебпошуку, зокрема переходи, пов&#x27;язані з Google Lens та Circle to Search.</p>
+<p>Цей звіт необхідно розглядати окремо від Generative AI Performance Report. Мультимодальний пошук не завжди передбачає генеративну відповідь.</p>
+<p>Для бізнесу це створює додаткові можливості:</p>
+<figure class="blog-table-scroll"><table><thead><tr><th scope="col">Галузь</th><th scope="col">Потенційно корисний контент</th></tr></thead><tbody><tr><td>Технічний сервіс</td><td>Фотографії несправностей та обладнання</td></tr><tr><td>Автосервіс</td><td>Пошкодження автомобілів до та після ремонту</td></tr><tr><td>Інтернет-магазини</td><td>Реальні фотографії товарів</td></tr><tr><td>Освіта</td><td>Навчальні схеми та візуальні матеріали</td></tr><tr><td>Косметологія</td><td>Обладнання та пояснення технологій</td></tr></tbody></table></figure>
+<p>Зображення необхідно супроводжувати точними ALT-описами, змістовними підписами та релевантним текстовим контекстом.</p>
+<p>Саме контекст допомагає пояснити, що зображено на фотографії та чому це важливо для користувача.</p>
+<h2 id="gsc-section-9">8. AI-видимість не дорівнює трафіку</h2>
+<p>Одна з найбільших помилок при оцінюванні GEO полягає в ототожненні видимості з комерційним результатом.</p>
+<p>Розглянемо два умовні сайти.</p>
+<figure class="blog-table-scroll"><table><thead><tr><th scope="col">Показник</th><th scope="col">Сайт A</th><th scope="col">Сайт B</th></tr></thead><tbody><tr><td>AI-покази</td><td>50 000</td><td>10 000</td></tr><tr><td>AI-кліки</td><td>250</td><td>300</td></tr><tr><td>AI CTR</td><td>0,5%</td><td>3%</td></tr><tr><td>Конверсії</td><td>5</td><td>15</td></tr></tbody></table></figure>
+<p>Сайт A отримав значно більше показів. Проте сайт B залучив більше відвідувачів і конверсій.</p>
+<p>Висновок залежить від бізнес-цілей.</p>
+<p>Для інформаційного ресурсу важливим може бути широке охоплення. Для локального сервісного бізнесу пріоритетом часто є кількість якісних звернень.</p>
+<p>Необхідно оцінювати весь шлях користувача, а не один показник.</p>
+<h2 id="gsc-section-10">9. Як покращувати присутність у генеративному пошуку</h2>
+<p>У грудневих рекомендаціях Google окрему увагу приділено матеріалам, які демонструють власний досвід та експертизу.</p>
+<p>На практиці це означає необхідність створення контенту, який містить самостійну інформаційну цінність.</p>
+<p>Для бізнесу такими матеріалами можуть бути:</p>
+<ul><li>реальні кейси;</li><li>власні дослідження;</li><li>результати вимірювань;</li><li>порівняння продуктів;</li><li>фотографії виконаних робіт;</li><li>відеодемонстрації;</li><li>пояснення спеціалістів;</li><li>актуальні технічні характеристики та ціни.</li></ul>
+<p>Класичне технічне SEO залишається фундаментом цієї роботи.</p>
+<p>Доступність сторінок для пошукових систем, зрозуміла архітектура, коректні canonical, внутрішня перелінковка, мобільна адаптація та структуровані дані допомагають підтримувати якісну пошукову інфраструктуру.</p>
+<p>Водночас жоден окремий технічний файл або тип структурованих даних не гарантує появу в AI Overviews чи AI Mode.</p>
+<h2 id="gsc-section-11">10. Практична методологія Raccoon SEO Studio</h2>
+<p>Для оцінювання ефективності AI SEO ми пропонуємо використовувати чотири рівні аналітики.</p>
+<figure class="blog-table-scroll"><table><thead><tr><th scope="col">Рівень</th><th scope="col">Основні показники</th></tr></thead><tbody><tr><td>Visibility</td><td>AI Impressions, Impression Share</td></tr><tr><td>Engagement</td><td>AI Clicks, AI CTR</td></tr><tr><td>Website performance</td><td>Сеанси, взаємодії, ключові події</td></tr><tr><td>Business impact</td><td>Заявки, дзвінки, продажі</td></tr></tbody></table></figure>
+<h3>Схема 3. Raccoon AI Search Analytics Framework</h3>
+<figure class="blog-semantic-figure gsc-report-diagram" aria-label="Схема 3. Raccoon AI Search Analytics Framework"><ol class="gsc-framework"><li><span class="web-ai-step"><strong>Видимість</strong><br>AI Impressions, Impression Share</span></li><li><span class="web-ai-step"><strong>Залучення</strong><br>AI Clicks, AI CTR</span></li><li><span class="web-ai-step"><strong>Поведінка на сайті</strong><br>Сеанси, взаємодії, ключові події</span></li><li><span class="web-ai-step"><strong>Бізнес-результат</strong><br>Заявки, дзвінки, продажі</span></li></ol><figcaption>Видимість → Залучення → Поведінка на сайті → Бізнес-результат.</figcaption></figure>
+<p>Рекомендований базовий період порівняння — 28 днів проти попередніх 28 днів.</p>
+<p>Для сезонних галузей додатково варто використовувати порівняння з аналогічним періодом попереднього року, якщо дані доступні.</p>
+<figure class="blog-table-scroll"><table><thead><tr><th scope="col">Ситуація</th><th scope="col">Рекомендована дія</th></tr></thead><tbody><tr><td>Покази зростають, кліки не зростають</td><td>Аналізувати намір користувача та цінність переходу</td></tr><tr><td>Низький Impression Share</td><td>Досліджувати тематичні прогалини</td></tr><tr><td>Високий CTR</td><td>Вивчати успішні сторінки</td></tr><tr><td>Зниження показів</td><td>Перевіряти актуальність, попит та індексацію</td></tr><tr><td>Кліки без конверсій</td><td>Аналізувати посадкові сторінки</td></tr><tr><td>Зростання мультимодального пошуку</td><td>Розвивати візуальний контент</td></tr></tbody></table></figure>
+<p>Зміна показника після оновлення сайту не доводить автоматично причинно-наслідкового зв&#x27;язку. Необхідно враховувати сезонність, зміни попиту, оновлення Google та інші фактори.</p>
+<h2 id="gsc-section-12">11. Соціальні мережі та об&#x27;єднана аналітика</h2>
+<p>Google розширює можливості Search Console для підтверджених ресурсів YouTube, Instagram, TikTok та X.</p>
+<p>Property Groups дозволяють аналізувати пов&#x27;язані ресурси в межах ширшої цифрової присутності бренду.</p>
+<p>Це створює можливість досліджувати, які формати контенту краще відповідають потребам аудиторії.</p>
+<p>Одна експертна стаття може бути основою для відеодемонстрації, короткого пояснення в соціальних мережах та тематичного обговорення.</p>
+<p>При цьому кожна публікація повинна мати власну цінність, а не бути механічною копією іншого матеріалу.</p>
+<p>Google Favorites також може допомагати формувати постійну аудиторію. Проте персоналізована присутність у пошуку не є гарантією підвищення загальних органічних позицій.</p>
+<h2 id="gsc-section-13">12. Автоматизація аналітики через n8n</h2>
+<p>Регулярне збирання статистики з декількох сайтів може потребувати значного часу.</p>
+<p>У Raccoon SEO Studio ми розглядаємо можливість автоматизації цього процесу за допомогою n8n.</p>
+<h3>Схема 4. Архітектура AI Visibility Monitor</h3>
+<figure class="blog-semantic-figure gsc-report-diagram" aria-label="Схема 4. Архітектура AI Visibility Monitor"><div class="gsc-monitor-grid"><div class="web-ai-flow"><p><strong>Джерела</strong></p><span class="web-ai-step">Google Search Console</span><span class="web-ai-down" aria-hidden="true">+</span><span class="web-ai-step">GA4</span><span class="web-ai-down" aria-hidden="true">+</span><span class="web-ai-step">експорт AI-звітів</span></div><div class="web-ai-flow"><p><strong>Обробка</strong></p><div class="web-ai-flow-steps"><span class="web-ai-step">n8n</span><span class="web-ai-down" aria-hidden="true">↓</span><span class="web-ai-step">нормалізація даних</span><span class="web-ai-down" aria-hidden="true">↓</span><span class="web-ai-step">Google Sheets</span></div></div><div class="web-ai-flow"><p><strong>Результат</strong></p><div class="web-ai-flow-steps"><span class="web-ai-step">аналітичний звіт</span><span class="web-ai-down" aria-hidden="true">↓</span><span class="web-ai-step">Telegram</span></div></div></div><figcaption>Google Search Console + GA4 + експорт AI-звітів → n8n → нормалізація даних → Google Sheets → аналітичний звіт → Telegram.</figcaption></figure>
+<p>Така система може допомагати:</p>
+<ul><li>зберігати історію показників;</li><li>порівнювати періоди;</li><li>знаходити тематичні прогалини;</li><li>виявляти аномалії;</li><li>формувати рекомендації для контент-плану;</li><li>створювати регулярні звіти.</li></ul>
+<p>Доступність окремих нових AI-метрик через офіційний Search Console API необхідно перевіряти за актуальною документацією.</p>
+<p>Якщо програмний доступ до певного показника відсутній, можна використовувати доступний експорт даних.</p>
+<p>Описана архітектура є концепцією автоматизації, а не заявою про вже реалізований продукт.</p>
+<h2 id="gsc-section-14">13. Обмеження нової аналітики</h2>
+<p>Нові звіти Google створюють додаткові можливості, але не вирішують усіх проблем вимірювання GEO.</p>
+<p>Необхідно враховувати:</p>
+<ul><li>обмеження деталізації пошукових запитів;</li><li>відображення Impression Share діапазонами;</li><li>поступове розгортання функцій;</li><li>різні рівні агрегації;</li><li>відсутність гарантії прямої атрибуції кожної конверсії до AI-відповіді;</li><li>охоплення лише відповідних сервісів Google.</li></ul>
+<p>Дані Search Console не дозволяють автоматично визначити присутність сайту в ChatGPT, Perplexity або інших незалежних AI-системах.</p>
+<p>Крім того, AI-кліки вже враховуються у відповідній загальній пошуковій статистиці. Їх не потрібно повторно додавати до загального органічного трафіку.</p>
+<h2 id="gsc-section-15">Висновок</h2>
+<p>Розвиток Generative AI Performance Report є важливим етапом еволюції пошукової аналітики.</p>
+<p>SEO-фахівці отримують можливість детальніше досліджувати присутність сайтів у генеративному пошуку, аналізувати тематичне охоплення та оцінювати переходи.</p>
+<p>Проте фундаментальні принципи роботи залишаються незмінними.</p>
+<p>Необхідно створювати корисний контент, демонструвати реальний досвід, підтримувати актуальність інформації та забезпечувати технічну доступність сайту.</p>
+<p>У Raccoon SEO Studio ми розглядаємо AI SEO як продовження технічного та семантичного SEO, доповнене новими форматами контенту й аналітики.</p>
+<p>Головним критерієм ефективності залишається не кількість технологій, інтегрованих у сайт, а їхній внесок у розвиток бізнесу.</p>
+<h2 id="gsc-section-16">FAQ</h2>
+<h3>Що таке Generative AI Performance Report?</h3>
+<p>Це спеціалізований звіт Google Search Console для аналізу ефективності контенту в генеративних функціях Google.</p>
+<h3>Чи можна вимірювати кліки з AI Overviews та AI Mode?</h3>
+<p>Так. Грудневе оновлення 2026 року додало показники кліків та CTR до генеративних звітів.</p>
+<h3>Що означає AI Impression Share?</h3>
+<p>Це частка генеративних відповідей у певній групі запитів, які містили посилання на ресурс.</p>
+<h3>Чому Impression Share відображається діапазоном?</h3>
+<p>Google використовує п&#x27;ять діапазонів для представлення цього показника замість точного відсоткового значення.</p>
+<h3>Чи гарантує високий Impression Share більше клієнтів?</h3>
+<p>Ні. Комерційний результат залежить від кліків, якості аудиторії, посадкових сторінок та конверсій.</p>
+<h3>Чи потрібен llms.txt для появи в AI Overviews?</h3>
+<p>Google не встановлює llms.txt як обов&#x27;язкову умову присутності в генеративному пошуку.</p>
+<h3>Чи показує Search Console видимість у ChatGPT?</h3>
+<p>Ні. Звіт охоплює відповідні генеративні функції Google.</p>
+<h3>Чи можна автоматизувати аналіз AI-видимості?</h3>
+<p>Так, використовуючи доступні API та експорт даних. Підтримку конкретних AI-метрик необхідно перевіряти окремо.</p></div><section class="blog-prose blog-sources"><h2>Джерела та документація Google.</h2><ul><li><a href="https://developers.google.com/search/blog/2026/12/search-generative-ai-insights">Google Search Central — Детальніша аналітика генеративного пошуку та груп ресурсів, 01.12.2026</a></li><li><a href="https://support.google.com/webmasters/answer/16984139">Довідка Google Search Console — Звіт про ефективність генеративного AI</a></li><li><a href="https://support.google.com/webmasters/answer/16308503">Довідка Google Search Console — Звіт Insights</a></li><li><a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide">Google Search Central — Оптимізація для генеративних AI-функцій</a></li><li><a href="https://developers.google.com/search/blog/2026/12/the-ai-search-conversation">Google Search Central — Як бути почутим у розмові AI-пошуку</a></li><li><a href="https://developers.google.com/search/docs/monitor-debug/analyze-social-video-content">Google Search Central — Аналіз соціального та відеоконтенту</a></li><li><a href="https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports">Google Search Central — Представлення звітів про генеративний AI у Search Console</a></li></ul></section><aside class="blog-author"><h2>Про автора</h2><img class="blog-author-photo" src="/images/optimized/oleksandr-400.webp" width="96" height="96" alt="Олександр Падалко" loading="lazy" decoding="async"><p>Олександр Падалко</p><p>Frontend Developer &amp; SEO Engineer</p><p>Raccoon SEO Studio</p></aside></article><aside class="blog-cta"><p>Плануєте запуск нового сайту або хочете зрозуміти, чому чинний сайт не отримує трафіку? Raccoon SEO Studio допомагає з технічним SEO, розробкою та оптимізацією сайтів.</p><div><button type="button" class="nav-cta js-open-modal">Обговорити проєкт</button><a href="/#services">Послуги студії</a></div></aside><section class="blog-related"><h2>Пов’язані статті</h2><ul class="blog-grid"><li class="blog-card" data-category="seo ai automation" data-search="Семантичне SEO у 2026–2027 роках: чому ключових слів більше недостатньо для просування бізнесу Чому оптимізації під ключові слова вже недостатньо, як побудувати семантичну структуру сайту та підготувати бізнес до пошуку в Google і системах штучного інтелекту."><article><a href="/blog/semantychne-seo-sutnosti-topical-authority/"><img src="/images/blog/semantic-seo-entities-topical-authority.webp" alt="Фірмовий єнот Raccoon SEO Studio аналізує семантичний граф, сутності та тематичні зв&#x27;язки сайту." width="1672" height="941" loading="lazy" decoding="async"><div class="blog-card-copy"><span class="blog-category">SEO · Штучний інтелект · Автоматизація</span><h3>Семантичне SEO у 2026–2027 роках: чому ключових слів більше недостатньо для просування бізнесу</h3><p>Чому оптимізації під ключові слова вже недостатньо, як побудувати семантичну структуру сайту та підготувати бізнес до пошуку в Google і системах штучного інтелекту.</p><p class="blog-meta"><span>Олександр Падалко</span><time datetime="2026-12-02">02.12.2026</time><span>19 хв читання</span></p><span class="blog-read">Читати статтю <span aria-hidden="true">↗</span></span></div></a></article></li></ul></section></div></main>
+<footer
+    id="contacts"
+    class="footer"
+  >
+
+    <div class="container footer-container">
+
+      <div class="footer-info">
+
+        <a
+          href="/"
+          class="logo logo-footer"
+        >RACCOON<span class="logo-accent">STUDIO</span></a>
+
+        <p class="footer-text">
+          Розробка сайтів, SEO, GEO, AEO та AI-автоматизація для бізнесу у Вроцлаві, Польщі та Європі.
+        </p>
+
+      </div>
+
+
+      <nav class="footer-links" aria-labelledby="footer-navigation-title">
+        <p class="footer-subtitle" id="footer-navigation-title">Навігація</p>
+        <a href="/">Головна</a>
+        <a href="/services/">Послуги</a>
+        <a href="/portfolio/">Портфоліо</a>
+        <a href="/#team">Команда</a>
+        <a href="/blog/">Блог</a>
+        <a href="/#contacts">Контакти</a>
+      </nav>
+
+
+      <div class="footer-contact">
+
+        <p class="footer-subtitle">
+          Контакти
+        </p>
+
+        <a href="tel:+48793121665">
+          +48 793-121-665
+        </a>
+
+        <a href="mailto:seoraccoonstudio@gmail.com">
+          seoraccoonstudio@gmail.com
+        </a>
+
+      </div>
+
+
+      <div class="footer-cta"><p class="footer-subtitle">Маєте ідею або проєкт?</p><p>Обговорімо, як перетворити вашу ідею на ефективне онлайн-рішення.</p><button type="button" class="modal-btn js-open-modal">Обговорити проєкт</button></div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+      Created by Raccoon Studio © 2026
+      <span class="footer-signature" aria-hidden="true">
+        <img src="/images/brand/raccoon-dhvaja.webp" alt="" width="780" height="230" loading="lazy" decoding="async" style="width:min(100%,260px);height:auto;margin-inline:auto">
+      </span>
+    </div>
+
+  </footer>
+  <div class="js-backdrop is-hidden">
+
+    <div
+      class="modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-title"
+    >
+
+      <button
+        class="js-close-modal modal-close"
+        type="button"
+        aria-label="Закрити"
+      >
+        ×
+      </button>
+
+      <h2
+        class="modal-title"
+        id="modal-title"
+      >
+        Обговоримо ваш проєкт
+      </h2>
+
+
+      <form class="modal-form js-lead-form">
+
+        <label class="modal-field" for="modal-name">Ім’я</label><input
+          type="text"
+          id="modal-name" name="name" autocomplete="name"
+          class="modal-input"
+          placeholder="Ваше імʼя"
+          required
+        />
+
+        <label class="modal-field" for="modal-phone">Телефон</label><input
+          type="tel"
+          id="modal-phone" name="phone" autocomplete="tel"
+          class="modal-input"
+          placeholder="+48 000 000 000"
+          required
+        />
+
+        <label class="modal-field" for="modal-email">Email</label><input
+          type="email"
+          id="modal-email" name="email" autocomplete="email"
+          class="modal-input"
+          placeholder="Email"
+          required
+        />
+
+        <label class="modal-field" for="modal-company">Компанія</label><input
+          type="text"
+          id="modal-company" name="company"
+          class="modal-input"
+          placeholder="Назва компанії"
+        />
+
+        <label class="modal-field" for="modal-service">Послуга</label><select
+          id="modal-service" name="service"
+          class="modal-input"
+        >
+
+          <option value="">
+            Оберіть послугу
+          </option>
+
+          <option value="SEO просування">
+            SEO просування
+          </option>
+
+          <option value="Створення сайту">
+            Створення сайту
+          </option>
+
+          <option value="AI агент для сайту">
+            AI агент для сайту
+          </option>
+
+          <option value="n8n автоматизація">
+            n8n автоматизація
+          </option>
+
+          <option value="Комплексне рішення">
+            Комплексне рішення
+          </option>
+
+        </select>
+
+        <label class="modal-field" for="modal-comment">Повідомлення</label><textarea
+          id="modal-comment" name="comment"
+          class="modal-textarea"
+          placeholder="Коротко опишіть задачу"
+        ></textarea>
+
+        <label class="modal-check">
+
+          <input
+            type="checkbox"
+            required
+          />
+
+          Я приймаю умови Політики конфіденційності
+
+        </label>
+
+        <button
+          type="submit"
+          class="modal-btn"
+        >
+          Відправити
+        </button>
+
+        <p
+          class="form-status js-form-status"
+          aria-live="polite"
+        ></p>
+
+      </form>
+
+    </div>
+
+  </div>
+
+
+
+<script src="/script/script.js" defer></script>
+
+</body></html>

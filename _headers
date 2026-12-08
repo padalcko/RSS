@@ -46,6 +46,11 @@
   Link: <https://raccoon-studio.com.ua/blog/geo-prosuvannia-chatgpt-google-ai/>; rel="canonical"
   X-Robots-Tag: noindex
 
+/blog/google-search-console-generative-ai-report/index.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://raccoon-studio.com.ua/blog/google-search-console-generative-ai-report/>; rel="canonical"
+  X-Robots-Tag: noindex
+
 /blog/maibutnie-seo-2027/index.md
   Content-Type: text/markdown; charset=utf-8
   Link: <https://raccoon-studio.com.ua/blog/maibutnie-seo-2027/>; rel="canonical"
@@ -181,6 +186,11 @@
   Link: <https://raccoon-studio.com.ua/en/blog/geo-optimization-europe-ai-search/>; rel="canonical"
   X-Robots-Tag: noindex
 
+/en/blog/google-search-console-generative-ai-report/index.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://raccoon-studio.com.ua/en/blog/google-search-console-generative-ai-report/>; rel="canonical"
+  X-Robots-Tag: noindex
+
 /en/blog/how-ai-agents-work/index.md
   Content-Type: text/markdown; charset=utf-8
   Link: <https://raccoon-studio.com.ua/en/blog/how-ai-agents-work/>; rel="canonical"
@@ -309,6 +319,11 @@
 /pl/blog/falszywy-ruch-seo/index.md
   Content-Type: text/markdown; charset=utf-8
   Link: <https://raccoon-studio.com.ua/pl/blog/falszywy-ruch-seo/>; rel="canonical"
+  X-Robots-Tag: noindex
+
+/pl/blog/google-search-console-raport-generatywnej-ai/index.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://raccoon-studio.com.ua/pl/blog/google-search-console-raport-generatywnej-ai/>; rel="canonical"
   X-Robots-Tag: noindex
 
 /pl/blog/jak-dzialaja-agenci-ai/index.md

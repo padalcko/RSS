@@ -8,6 +8,16 @@
 
 SEO, AI, розробка сайтів та автоматизація. Пишемо про те, що перевіряємо на практиці.
 
+![Єнот Raccoon SEO Studio аналізує звіт Generative AI у Google Search Console.](https://raccoon-studio.com.ua/images/blog/google-search-console-generative-ai-report.webp)
+
+SEO · Штучний інтелект
+
+## [Google Search Console: як вимірювати видимість сайту в AI Overviews та AI Mode](https://raccoon-studio.com.ua/blog/google-search-console-generative-ai-report/)
+
+Google розширив аналітику генеративного пошуку. Розбираємо нові метрики, тематичні групи запитів, частку AI-показів та методологію оцінювання ефективності AI SEO.
+
+Олександр Падалко · 08.12.2026 · 10 хв читання
+
 ![Єнот показує workflow AI-агента n8n із власною базою знань](https://raccoon-studio.com.ua/images/blog/n8n-ai-agent-knowledge-base.webp)
 
 Штучний інтелект · Автоматизація

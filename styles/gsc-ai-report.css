@@ -1,0 +1,25 @@
+/* This article reuses the established blog figure and workflow components. */
+.gsc-report-diagram { min-width: 0; }
+.gsc-report-diagram figcaption { margin-top: 16px; }
+.gsc-funnel, .gsc-framework, .gsc-share-ranges { display: grid; gap: 8px; padding: 0; list-style: none; }
+.gsc-funnel li, .gsc-framework li, .gsc-monitor-grid > div { position: relative; min-width: 0; }
+.gsc-funnel li + li::before, .gsc-framework li + li::before { display: block; content: '↓'; color: var(--primary-color); text-align: center; }
+.gsc-funnel .web-ai-step, .gsc-framework .web-ai-step { display: block; overflow-wrap: anywhere; }
+.gsc-share-bar { display: flex; overflow: hidden; border-radius: 6px; background: var(--white); }
+.gsc-share-bar span { padding: 14px 0; text-align: center; font-weight: 700; }
+.gsc-share-bar span:first-child { width: 30%; color: var(--white); background: var(--primary-color); }
+.gsc-share-bar span:last-child { width: 70%; color: var(--heading-color); background: var(--white); }
+.gsc-share-ranges { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; font-size: clamp(10px, 2.5vw, 14px); }
+.gsc-share-ranges li { padding: 8px 2px; border: 1px solid var(--border-color); border-radius: 6px; text-align: center; }
+.gsc-share-ranges .gsc-share-selected { border-color: var(--primary-color); background: var(--white); color: var(--primary-color); }
+.gsc-monitor-grid { display: grid; gap: 16px; }
+.gsc-monitor-grid > div + div::before { display: block; content: '↓'; color: var(--primary-color); text-align: center; }
+@media (min-width: 700px) {
+  .gsc-funnel { grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 14px; }
+  .gsc-funnel .web-ai-step { height: 100%; padding: 8px 4px; font-size: 13px; }
+  .gsc-framework { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+  .gsc-framework .web-ai-step { height: 100%; }
+  .gsc-funnel li + li::before, .gsc-framework li + li::before { position: absolute; top: 50%; left: -13px; content: '→'; transform: translateY(-50%); }
+  .gsc-monitor-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .gsc-monitor-grid > div + div::before { content: none; }
+}

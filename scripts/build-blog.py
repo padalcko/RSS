@@ -137,6 +137,9 @@ def article_body(article,lang):
  if article.get('returnHtml'):
   from return_html_article import enhance
   body=enhance(body,lang,article)
+ if article.get('gscReport'):
+  from gsc_ai_report import enhance
+  body=enhance(body,t['gsc'])
  cta_button=(f"<a class=\"nav-cta\" style=\"color: var(--white)\" href=\"{home(lang)}#contacts\">{e(t.get('button',c['button']))}</a>" if article.get('contactLink') else f"<button type=\"button\" class=\"nav-cta js-open-modal\">{e(t.get('button',c['button']))}</button>")
  cta_heading=f"<h2>{e(t['ctaTitle'])}</h2>" if t.get('ctaTitle') else ''
  cta_html=f'<aside class="blog-cta">{cta_heading}<p>{e(t.get("cta",c["cta"]))}</p><div>{cta_button}<a href="{home(lang)}#services">{c["services"]}</a></div></aside>' if article.get('showCta',True) else ''
@@ -208,7 +211,10 @@ def build_page(lang,article=None):
   schema['mentions']={'@id':extra[1]['@id']}
   graph.extend(extra)
  if article and article.get('faqSchema'):
-  if article.get('knowledgeBase'):
+  if article.get('gscReport'):
+   from gsc_ai_report import faq_schema
+   graph.append(faq_schema(source(article,lang),url))
+  elif article.get('knowledgeBase'):
    from knowledge_base_article import faq_schema
    graph.append(faq_schema(source(article,lang),url))
   elif article.get('returnHtml'):
@@ -235,6 +241,7 @@ def build_page(lang,article=None):
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{e(title,quote=True)}"><meta name="twitter:description" content="{e(description,quote=True)}"><meta name="twitter:image" content="{social}"><meta name="twitter:image:alt" content="{e(image_alt)}">
 {common}
 <link rel="stylesheet" href="/styles/blog.css"><meta name="theme-color" content="#4D5AE5">
+{'<link rel="stylesheet" href="/styles/gsc-ai-report.css">' if article and article.get('gscReport') else ''}
 <script type="application/ld+json">{json.dumps({'@context':'https://schema.org','@graph':graph},ensure_ascii=False)}</script>
 </head><body class="studio-v5 blog-page">
 {skip}

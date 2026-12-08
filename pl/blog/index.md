@@ -8,6 +8,16 @@ Kanoniczna strona HTML: https://raccoon-studio.com.ua/pl/blog/
 
 SEO, AI, tworzenie stron i automatyzacja. Piszemy o tym, co sprawdzamy w praktyce.
 
+![Szop Raccoon SEO Studio analizujący raport Generative AI w Google Search Console.](https://raccoon-studio.com.ua/images/blog/google-search-console-generative-ai-report.webp)
+
+SEO · Sztuczna inteligencja
+
+## [Google Search Console: jak mierzyć widoczność strony w AI Overviews i AI Mode](https://raccoon-studio.com.ua/pl/blog/google-search-console-raport-generatywnej-ai/)
+
+Google rozszerza analitykę wyszukiwania generatywnego. Omawiamy nowe wskaźniki, grupy zapytań i metody oceny skuteczności AI SEO.
+
+Oleksandr Padalko · 08.12.2026 · 9 min czytania
+
 ![Szop pokazuje workflow agenta AI n8n z własną bazą wiedzy](https://raccoon-studio.com.ua/images/blog/n8n-ai-agent-knowledge-base.webp)
 
 Sztuczna inteligencja · Automatyzacja

@@ -228,6 +228,24 @@
       "image": "https://raccoon-studio.com.ua/images/blog/geo-raccoon-studio.png"
     },
     {
+      "name": "Google Search Console: як вимірювати видимість сайту в AI Overviews та AI Mode",
+      "description": "Як вимірювати AI-видимість сайту в Google Search Console: Generative AI Report, AI Impression Share, кліки, CTR, групи запитів та практична аналітика GEO.",
+      "language": "uk",
+      "url": "https://raccoon-studio.com.ua/blog/google-search-console-generative-ai-report/",
+      "markdown": "https://raccoon-studio.com.ua/blog/google-search-console-generative-ai-report/index.md",
+      "author": {
+        "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
+        "name": "Олександр Падалко",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Frontend Developer & SEO Engineer",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/google-search-console-generative-ai-report.webp"
+    },
+    {
       "name": "Куди рухається SEO у 2027 році і чи є майбутнє у звичайних сайтів?",
       "description": "Авторські роздуми про майбутнє SEO у 2027 році, автоматизацію контенту в n8n, розвиток штучного інтелекту та перспективи сайтів малого бізнесу.",
       "language": "uk",
@@ -760,6 +778,24 @@
       "image": "https://raccoon-studio.com.ua/images/blog/geo-raccoon-studio.png"
     },
     {
+      "name": "Google Search Console: How to Measure Visibility in AI Overviews and AI Mode",
+      "description": "Learn how to measure AI search visibility using Google Search Console, Generative AI reports, impression share, query groups, clicks, CTR and GEO analytics.",
+      "language": "en",
+      "url": "https://raccoon-studio.com.ua/en/blog/google-search-console-generative-ai-report/",
+      "markdown": "https://raccoon-studio.com.ua/en/blog/google-search-console-generative-ai-report/index.md",
+      "author": {
+        "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
+        "name": "Oleksandr Padalko",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Frontend Developer & SEO Engineer",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/google-search-console-generative-ai-report.webp"
+    },
+    {
       "name": "Anatomy of an AI Agent: How AI Agents Really Work",
       "description": "Learn how AI agents work, what they are made of, why they make mistakes and how they automate business tasks. Explained by a developer in plain language.",
       "language": "en",
@@ -1235,6 +1271,24 @@
         }
       },
       "image": "https://raccoon-studio.com.ua/images/blog/raccoon-seo-fake-traffic-detection.webp"
+    },
+    {
+      "name": "Google Search Console: jak mierzyć widoczność strony w AI Overviews i AI Mode",
+      "description": "Jak mierzyć widoczność strony w AI Overviews i AI Mode? Generative AI Report, AI Impression Share, kliknięcia, CTR oraz praktyczna analityka GEO.",
+      "language": "pl",
+      "url": "https://raccoon-studio.com.ua/pl/blog/google-search-console-raport-generatywnej-ai/",
+      "markdown": "https://raccoon-studio.com.ua/pl/blog/google-search-console-raport-generatywnej-ai/index.md",
+      "author": {
+        "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
+        "name": "Oleksandr Padalko",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Frontend Developer & SEO Engineer",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/google-search-console-generative-ai-report.webp"
     },
     {
       "name": "Anatomia agenta AI: jak naprawdę działają agenci sztucznej inteligencji",
@@ -1748,6 +1802,13 @@
       "language": "uk",
       "url": "https://raccoon-studio.com.ua/blog/geo-prosuvannia-chatgpt-google-ai/",
       "markdown": "https://raccoon-studio.com.ua/blog/geo-prosuvannia-chatgpt-google-ai/index.md"
+    },
+    {
+      "name": "Google Search Console: як вимірювати видимість сайту в AI Overviews та AI Mode",
+      "description": "Як вимірювати AI-видимість сайту в Google Search Console: Generative AI Report, AI Impression Share, кліки, CTR, групи запитів та практична аналітика GEO.",
+      "language": "uk",
+      "url": "https://raccoon-studio.com.ua/blog/google-search-console-generative-ai-report/",
+      "markdown": "https://raccoon-studio.com.ua/blog/google-search-console-generative-ai-report/index.md"
     },
     {
       "name": "Куди рухається SEO у 2027 році і чи є майбутнє у звичайних сайтів?",
@@ -2466,6 +2527,13 @@
       "language": "en",
       "url": "https://raccoon-studio.com.ua/en/blog/geo-optimization-europe-ai-search/",
       "markdown": "https://raccoon-studio.com.ua/en/blog/geo-optimization-europe-ai-search/index.md"
+    },
+    {
+      "name": "Google Search Console: How to Measure Visibility in AI Overviews and AI Mode",
+      "description": "Learn how to measure AI search visibility using Google Search Console, Generative AI reports, impression share, query groups, clicks, CTR and GEO analytics.",
+      "language": "en",
+      "url": "https://raccoon-studio.com.ua/en/blog/google-search-console-generative-ai-report/",
+      "markdown": "https://raccoon-studio.com.ua/en/blog/google-search-console-generative-ai-report/index.md"
     },
     {
       "name": "Anatomy of an AI Agent: How AI Agents Really Work",
@@ -3234,6 +3302,13 @@
       "language": "pl",
       "url": "https://raccoon-studio.com.ua/pl/blog/falszywy-ruch-seo/",
       "markdown": "https://raccoon-studio.com.ua/pl/blog/falszywy-ruch-seo/index.md"
+    },
+    {
+      "name": "Google Search Console: jak mierzyć widoczność strony w AI Overviews i AI Mode",
+      "description": "Jak mierzyć widoczność strony w AI Overviews i AI Mode? Generative AI Report, AI Impression Share, kliknięcia, CTR oraz praktyczna analityka GEO.",
+      "language": "pl",
+      "url": "https://raccoon-studio.com.ua/pl/blog/google-search-console-raport-generatywnej-ai/",
+      "markdown": "https://raccoon-studio.com.ua/pl/blog/google-search-console-raport-generatywnej-ai/index.md"
     },
     {
       "name": "Anatomia agenta AI: jak naprawdę działają agenci sztucznej inteligencji",

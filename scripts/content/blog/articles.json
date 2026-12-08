@@ -1,5 +1,244 @@
 [
   {
+    "id": "google-search-console-generative-ai-report",
+    "category": "seo",
+    "categories": [
+      "seo",
+      "ai"
+    ],
+    "authorId": "oleksandr-padalko",
+    "published": "2026-12-08",
+    "modified": "2026-12-08",
+    "image": "/images/blog/google-search-console-generative-ai-report.webp",
+    "socialImage": "/images/blog/google-search-console-generative-ai-report.webp",
+    "tables": true,
+    "orderedLists": true,
+    "unorderedLists": true,
+    "inlineStrong": true,
+    "gscReport": true,
+    "faqSchema": true,
+    "sources": [
+      "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights",
+      "https://support.google.com/webmasters/answer/16984139",
+      "https://support.google.com/webmasters/answer/16308503",
+      "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+      "https://developers.google.com/search/blog/2026/12/the-ai-search-conversation",
+      "https://developers.google.com/search/docs/monitor-debug/analyze-social-video-content",
+      "https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports"
+    ],
+    "relatedIds": [
+      "semantic-seo-entities-topical-authority"
+    ],
+    "translations": {
+      "uk": {
+        "slug": "google-search-console-generative-ai-report",
+        "title": "Google Search Console: як вимірювати видимість сайту в AI Overviews та AI Mode",
+        "seoTitle": "Google Search Console: новий звіт AI Overviews та AI Mode",
+        "description": "Як вимірювати AI-видимість сайту в Google Search Console: Generative AI Report, AI Impression Share, кліки, CTR, групи запитів та практична аналітика GEO.",
+        "excerpt": "Google розширив аналітику генеративного пошуку. Розбираємо нові метрики, тематичні групи запитів, частку AI-показів та методологію оцінювання ефективності AI SEO.",
+        "imageAlt": "Єнот Raccoon SEO Studio аналізує звіт Generative AI у Google Search Console.",
+        "source": "gsc-generative-ai-report-uk.md",
+        "inlineLinks": [
+          {
+            "text": "семантичне SEO, сутності та Topical Authority",
+            "href": "/blog/semantychne-seo-sutnosti-topical-authority/"
+          }
+        ],
+        "sourcesHeading": "Джерела та документація Google.",
+        "sourceLabels": [
+          "Google Search Central — Детальніша аналітика генеративного пошуку та груп ресурсів, 01.12.2026",
+          "Довідка Google Search Console — Звіт про ефективність генеративного AI",
+          "Довідка Google Search Console — Звіт Insights",
+          "Google Search Central — Оптимізація для генеративних AI-функцій",
+          "Google Search Central — Як бути почутим у розмові AI-пошуку",
+          "Google Search Central — Аналіз соціального та відеоконтенту",
+          "Google Search Central — Представлення звітів про генеративний AI у Search Console"
+        ],
+        "gsc": {
+          "toc": "Зміст статті",
+          "sourcesHeading": "Джерела та документація Google.",
+          "demo": "Демонстраційні дані: 1000 генеративних відповідей.",
+          "withLink": "Відповіді з посиланням",
+          "withoutLink": "Відповіді без посилання",
+          "range": "Діапазони Google",
+          "framework": [
+            "Видимість",
+            "Залучення",
+            "Поведінка на сайті",
+            "Бізнес-результат"
+          ],
+          "metrics": [
+            "AI Impressions, Impression Share",
+            "AI Clicks, AI CTR",
+            "Сеанси, взаємодії, ключові події",
+            "Заявки, дзвінки, продажі"
+          ],
+          "diagrams": [
+            {
+              "heading": "Схема 1. Від генеративної відповіді до конверсії",
+              "text": "Пошуковий запит → Генеративна відповідь → Посилання на джерело → Зарахований показ → Клік → Відвідування сайту → Конверсія."
+            },
+            {
+              "heading": "Схема 2. AI Impression Share",
+              "text": "1000 генеративних відповідей:"
+            },
+            {
+              "heading": "Схема 3. Raccoon AI Search Analytics Framework",
+              "text": "Видимість → Залучення → Поведінка на сайті → Бізнес-результат."
+            },
+            {
+              "heading": "Схема 4. Архітектура AI Visibility Monitor",
+              "text": "Google Search Console + GA4 + експорт AI-звітів → n8n → нормалізація даних → Google Sheets → аналітичний звіт → Telegram."
+            }
+          ],
+          "stages": [
+            "Джерела",
+            "Обробка",
+            "Результат"
+          ]
+        }
+      },
+      "pl": {
+        "slug": "google-search-console-raport-generatywnej-ai",
+        "title": "Google Search Console: jak mierzyć widoczność strony w AI Overviews i AI Mode",
+        "seoTitle": "Google Search Console – raport AI Overviews i AI Mode",
+        "description": "Jak mierzyć widoczność strony w AI Overviews i AI Mode? Generative AI Report, AI Impression Share, kliknięcia, CTR oraz praktyczna analityka GEO.",
+        "excerpt": "Google rozszerza analitykę wyszukiwania generatywnego. Omawiamy nowe wskaźniki, grupy zapytań i metody oceny skuteczności AI SEO.",
+        "imageAlt": "Szop Raccoon SEO Studio analizujący raport Generative AI w Google Search Console.",
+        "source": "gsc-generative-ai-report-pl.md",
+        "inlineLinks": [
+          {
+            "text": "semantycznym SEO, encjach i Topical Authority",
+            "href": "/pl/blog/seo-semantyczne-encje-topical-authority/"
+          }
+        ],
+        "sourcesHeading": "Źródła i dokumentacja Google.",
+        "sourceLabels": [
+          "Google Search Central — Dokładniejsza analiza wyszukiwania generatywnego i grup usług, 01.12.2026",
+          "Pomoc Google Search Console — Raport skuteczności generatywnej AI",
+          "Pomoc Google Search Console — Raport Insights",
+          "Google Search Central — Optymalizacja pod kątem funkcji generatywnej AI",
+          "Google Search Central — Jak być słyszanym w rozmowie z wyszukiwaniem AI",
+          "Google Search Central — Analiza treści społecznościowych i wideo",
+          "Google Search Central — Wprowadzenie raportów generatywnej AI w Search Console"
+        ],
+        "gsc": {
+          "toc": "Spis treści",
+          "sourcesHeading": "Źródła i dokumentacja Google.",
+          "demo": "Dane demonstracyjne: 1000 odpowiedzi generatywnych.",
+          "withLink": "Odpowiedzi z linkiem",
+          "withoutLink": "Odpowiedzi bez linku",
+          "range": "Przedziały Google",
+          "framework": [
+            "Widoczność",
+            "Zaangażowanie",
+            "Zachowanie w witrynie",
+            "Wynik biznesowy"
+          ],
+          "metrics": [
+            "AI Impressions, Impression Share",
+            "AI Clicks, AI CTR",
+            "Sesje, interakcje, kluczowe zdarzenia",
+            "Zapytania, połączenia, sprzedaż"
+          ],
+          "diagrams": [
+            {
+              "heading": "Schemat 1. Od odpowiedzi AI do konwersji",
+              "text": "Zapytanie → Odpowiedź generatywna → Link do źródła → Wyświetlenie → Kliknięcie → Wizyta → Konwersja."
+            },
+            {
+              "heading": "Schemat 2. AI Impression Share",
+              "text": "1000 odpowiedzi generatywnych:"
+            },
+            {
+              "heading": "Schemat 3. Raccoon AI Search Analytics Framework",
+              "text": "Widoczność → Zaangażowanie → Zachowanie w witrynie → Wynik biznesowy."
+            },
+            {
+              "heading": "Schemat 4. AI Visibility Monitor",
+              "text": "Google Search Console + GA4 + eksport raportów AI → n8n → normalizacja danych → Google Sheets → raport analityczny → Telegram."
+            }
+          ],
+          "stages": [
+            "Źródła",
+            "Przetwarzanie",
+            "Wynik"
+          ]
+        }
+      },
+      "en": {
+        "slug": "google-search-console-generative-ai-report",
+        "title": "Google Search Console: How to Measure Visibility in AI Overviews and AI Mode",
+        "seoTitle": "Google Search Console: AI Overviews and AI Mode Report",
+        "description": "Learn how to measure AI search visibility using Google Search Console, Generative AI reports, impression share, query groups, clicks, CTR and GEO analytics.",
+        "excerpt": "Google is expanding generative search analytics. Explore new metrics, query groups, impression share and practical methods for measuring AI SEO performance.",
+        "imageAlt": "Raccoon SEO Studio mascot analyzing the Generative AI report in Google Search Console.",
+        "source": "gsc-generative-ai-report-en.md",
+        "inlineLinks": [
+          {
+            "text": "semantic SEO, entities and topical authority",
+            "href": "/en/blog/semantic-seo-entities-topical-authority/"
+          }
+        ],
+        "sourcesHeading": "Sources and Google documentation.",
+        "sourceLabels": [
+          "Google Search Central — Deeper insights into your Search generative AI and property group performance in Search Console, 01.12.2026",
+          "Google Search Console Help — Generative AI performance report",
+          "Google Search Console Help — Insights report",
+          "Google Search Central — Google’s guide to optimizing for generative AI features",
+          "Google Search Central — How to be heard within the AI search conversation",
+          "Google Search Central — Analyze social and video content in Search Console",
+          "Google Search Central — Introducing Search Generative AI performance reports in Search Console"
+        ],
+        "gsc": {
+          "toc": "Contents",
+          "sourcesHeading": "Sources and Google documentation.",
+          "demo": "Demonstration data: 1,000 generative responses.",
+          "withLink": "Responses with a link",
+          "withoutLink": "Responses without a link",
+          "range": "Google ranges",
+          "framework": [
+            "Visibility",
+            "Engagement",
+            "Website behavior",
+            "Business outcome"
+          ],
+          "metrics": [
+            "AI Impressions, Impression Share",
+            "AI Clicks, AI CTR",
+            "Sessions, interactions, key events",
+            "Inquiries, calls, sales"
+          ],
+          "diagrams": [
+            {
+              "heading": "Diagram 1. From a generative answer to a conversion",
+              "text": "Search query → Generative response → Source link → Recorded impression → Click → Website visit → Conversion."
+            },
+            {
+              "heading": "Diagram 2. AI Impression Share",
+              "text": "1,000 generative responses:"
+            },
+            {
+              "heading": "Diagram 3. Raccoon AI Search Analytics Framework",
+              "text": "Visibility → Engagement → Website behavior → Business outcome."
+            },
+            {
+              "heading": "Diagram 4. AI Visibility Monitor architecture",
+              "text": "Google Search Console + GA4 + AI report exports → n8n → Data normalization → Google Sheets → Analytical report → Telegram."
+            }
+          ],
+          "stages": [
+            "Sources",
+            "Processing",
+            "Output"
+          ]
+        }
+      }
+    },
+    "imageWidth": 1672,
+    "imageHeight": 941
+  },
+  {
     "id": "n8n-ai-agent-knowledge-base",
     "category": "automation",
     "categories": [
