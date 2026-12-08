@@ -338,8 +338,6 @@ There is no universal timeframe. Visibility depends on competition, website qual
 
 ## About the author
 
-Raccoon SEO Studio
-
-Frontend Developer / SEO Engineer
+![Raccoon SEO Studio](https://raccoon-studio.com.ua/images/brand/raccoon-icon-512.png)
 
 Raccoon SEO Studio

@@ -237,7 +237,7 @@ Nie. AI może prezentować informacje o firmie we własnym interfejsie, ale desi
 
 ## O autorze
 
-![Oleksandr Padalko, Frontend Developer & SEO Engineer](https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp)
+![Oleksandr Padalko](https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp)
 
 Oleksandr Padalko
 

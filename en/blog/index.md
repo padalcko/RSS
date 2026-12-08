@@ -8,6 +8,16 @@ Canonical HTML page: https://raccoon-studio.com.ua/en/blog/
 
 SEO, AI, web development and automation. We write about what we actually test.
 
+![A raccoon demonstrates an n8n AI agent workflow with a dedicated knowledge base](https://raccoon-studio.com.ua/images/blog/n8n-ai-agent-knowledge-base.webp)
+
+Artificial Intelligence · Automation
+
+## [How to Build an n8n AI Agent with a Knowledge Base: Complete Step-by-Step Tutorial](https://raccoon-studio.com.ua/en/blog/n8n-ai-agent-knowledge-base/)
+
+Build an n8n AI agent with Data Tables, OpenAI, memory and retrieval tools. Learn how to automate questions, save time and reduce operating costs.
+
+Oleksandr Padalko · 08/12/2026 · 19 min read
+
 ![Raccoon SEO Studio mascot reflecting on semantic HTML and the evolution of web development in the AI era.](https://raccoon-studio.com.ua/images/blog/return-to-html-ai-era.webp)
 
 Web Development · SEO · Artificial Intelligence
@@ -146,7 +156,7 @@ Automation
 
 Website enquiries, spreadsheets, messages and reports often involve unnecessary manual work. Here is how n8n connects business tools into practical automated workflows.
 
-Олександр Падалко · 19/11/2026 · 7 min read
+Oleksandr Padalko · 19/11/2026 · 7 min read
 
 ![SEO Raccoon analyzing multi-regional website optimization across Europe](https://raccoon-studio.com.ua/images/blog/multi-regional-seo-raccoon-studio.webp)
 

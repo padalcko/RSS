@@ -194,11 +194,13 @@ Podczas gdy klienci uczą się ufać agentom, sprzedawcy i operatorzy płatnośc
 
 ## O autorze
 
+![Oleksandr Padalko](https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp)
+
 Oleksandr Padalko
 
-Raccoon SEO Studio
+Frontend Developer & SEO Engineer
 
-Wrocław, 2026
+Raccoon SEO Studio
 
 ## Powiązane artykuły
 

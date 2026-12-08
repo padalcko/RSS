@@ -10,7 +10,7 @@ Automation
 
 One thing I regularly notice when working with business websites is how much time people spend moving information between applications.
 
-Олександр Падалко · 19/11/2026 · 7 min read
+Oleksandr Padalko · 19/11/2026 · 7 min read
 
 ![SEO Raccoon illustrating n8n business workflow automation](https://raccoon-studio.com.ua/images/blog/n8n-business-automation-raccoon-studio.webp)
 
@@ -238,9 +238,11 @@ Which specific task do we want to stop doing manually?
 
 ## About the author
 
-Олександр Падалко
+![Oleksandr Padalko](https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp)
 
-Frontend Developer / SEO Engineer
+Oleksandr Padalko
+
+Frontend Developer & SEO Engineer
 
 Raccoon SEO Studio
 

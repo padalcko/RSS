@@ -10,7 +10,7 @@ Automatyzacja
 
 W wielu firmach sporo czasu zajmuje nie sama obsługa klienta, lecz przenoszenie informacji pomiędzy różnymi narzędziami.
 
-Олександр Падалко · 19.11.2026 · 5 min czytania
+Oleksandr Padalko · 19.11.2026 · 5 min czytania
 
 ![Szop SEO przedstawia automatyzację procesów biznesowych za pomocą n8n](https://raccoon-studio.com.ua/images/blog/n8n-business-automation-raccoon-studio.webp)
 
@@ -222,9 +222,11 @@ Którą czynność naprawdę chcemy przestać wykonywać ręcznie?
 
 ## O autorze
 
-Олександр Падалко
+![Oleksandr Padalko](https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp)
 
-Frontend Developer / SEO Engineer
+Oleksandr Padalko
+
+Frontend Developer & SEO Engineer
 
 Raccoon SEO Studio
 

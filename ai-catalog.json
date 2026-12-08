@@ -162,8 +162,10 @@
       "markdown": "https://raccoon-studio.com.ua/blog/3-pomylky-seo/index.md",
       "author": {
         "@type": "Person",
-        "name": "Oleksandr Padalko",
-        "jobTitle": "Frontend Developer / SEO Engineer",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
+        "name": "Олександр Падалко",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -178,8 +180,10 @@
       "markdown": "https://raccoon-studio.com.ua/blog/5-lazy-seo-techniques/index.md",
       "author": {
         "@type": "Person",
-        "name": "Oleksandr Padalko",
-        "jobTitle": "Frontend Developer / SEO Engineer",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
+        "name": "Олександр Падалко",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -194,8 +198,10 @@
       "markdown": "https://raccoon-studio.com.ua/blog/black-friday-2026-ai-agenty-pokupky/index.md",
       "author": {
         "@type": "Person",
-        "name": "Oleksandr Padalko",
-        "jobTitle": "Frontend Developer / SEO Engineer",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
+        "name": "Олександр Падалко",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -216,7 +222,8 @@
         "logo": {
           "@type": "ImageObject",
           "url": "https://raccoon-studio.com.ua/images/brand/raccoon-icon-512.png"
-        }
+        },
+        "image": "https://raccoon-studio.com.ua/images/brand/raccoon-icon-512.png"
       },
       "image": "https://raccoon-studio.com.ua/images/blog/geo-raccoon-studio.png"
     },
@@ -228,8 +235,10 @@
       "markdown": "https://raccoon-studio.com.ua/blog/maibutnie-seo-2027/index.md",
       "author": {
         "@type": "Person",
-        "name": "Oleksandr Padalko",
-        "jobTitle": "Frontend Developer / SEO Engineer",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
+        "name": "Олександр Падалко",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -244,13 +253,33 @@
       "markdown": "https://raccoon-studio.com.ua/blog/multirehionalne-seo/index.md",
       "author": {
         "@type": "Person",
-        "name": "Oleksandr Padalko",
-        "jobTitle": "Frontend Developer / SEO Engineer",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
+        "name": "Олександр Падалко",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
       },
       "image": "https://raccoon-studio.com.ua/images/blog/multi-regional-seo-raccoon-studio.webp"
+    },
+    {
+      "name": "Як створити AI-агента в n8n із власною базою знань: покроковий посібник",
+      "description": "Покрокове створення AI-агента в n8n із власною базою знань. Data Tables, OpenAI, workflow, системні промпти, економія часу та безпека.",
+      "language": "uk",
+      "url": "https://raccoon-studio.com.ua/blog/n8n-ai-agent-baza-znan/",
+      "markdown": "https://raccoon-studio.com.ua/blog/n8n-ai-agent-baza-znan/index.md",
+      "author": {
+        "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
+        "name": "Олександр Падалко",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Frontend Developer & SEO Engineer",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/n8n-ai-agent-knowledge-base.webp"
     },
     {
       "name": "n8n: як автоматизувати бізнес-процеси без зайвої рутини",
@@ -260,8 +289,10 @@
       "markdown": "https://raccoon-studio.com.ua/blog/n8n-avtomatyzatsiia-biznesu/index.md",
       "author": {
         "@type": "Person",
-        "name": "Oleksandr Padalko",
-        "jobTitle": "Frontend Developer / SEO Engineer",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
+        "name": "Олександр Падалко",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -276,8 +307,10 @@
       "markdown": "https://raccoon-studio.com.ua/blog/nakrutka-faktoriv-povedinky-korystuvacha/index.md",
       "author": {
         "@type": "Person",
-        "name": "Oleksandr Padalko",
-        "jobTitle": "Frontend Developer / SEO Engineer",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
+        "name": "Олександр Падалко",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -292,8 +325,10 @@
       "markdown": "https://raccoon-studio.com.ua/blog/nakrutka-seo-trafiku/index.md",
       "author": {
         "@type": "Person",
-        "name": "Oleksandr Padalko",
-        "jobTitle": "Frontend Developer / SEO Engineer",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
+        "name": "Олександр Падалко",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -309,9 +344,9 @@
       "author": {
         "@type": "Person",
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
-        "name": "Oleksandr Padalko",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "name": "Олександр Падалко",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -402,8 +437,10 @@
       "markdown": "https://raccoon-studio.com.ua/blog/semantychne-seo-sutnosti-topical-authority/index.md",
       "author": {
         "@type": "Person",
-        "name": "Oleksandr Padalko",
-        "jobTitle": "Frontend Developer / SEO Engineer",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
+        "name": "Олександр Падалко",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -418,8 +455,10 @@
       "markdown": "https://raccoon-studio.com.ua/blog/seo-2026-google-ai-search/index.md",
       "author": {
         "@type": "Person",
-        "name": "Oleksandr Padalko",
-        "jobTitle": "Frontend Developer / SEO Engineer",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
+        "name": "Олександр Падалко",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -434,8 +473,10 @@
       "markdown": "https://raccoon-studio.com.ua/blog/try-pravyla-seo/index.md",
       "author": {
         "@type": "Person",
-        "name": "Oleksandr Padalko",
-        "jobTitle": "Frontend Developer / SEO Engineer",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
+        "name": "Олександр Падалко",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -451,9 +492,9 @@
       "author": {
         "@type": "Person",
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
-        "name": "Oleksandr Padalko",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "name": "Олександр Падалко",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -468,8 +509,10 @@
       "markdown": "https://raccoon-studio.com.ua/blog/yak-pratsiuiut-ai-ahenty/index.md",
       "author": {
         "@type": "Person",
-        "name": "Oleksandr Padalko",
-        "jobTitle": "Frontend Developer / SEO Engineer",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
+        "name": "Олександр Падалко",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -484,8 +527,10 @@
       "markdown": "https://raccoon-studio.com.ua/blog/yak-stvoryty-ai-agenta-n8n/index.md",
       "author": {
         "@type": "Person",
-        "name": "Oleksandr Padalko",
-        "jobTitle": "Frontend Developer / SEO Engineer",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
+        "name": "Олександр Падалко",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -500,8 +545,10 @@
       "markdown": "https://raccoon-studio.com.ua/blog/zapusk-novoho-saitu-seo/index.md",
       "author": {
         "@type": "Person",
-        "name": "Oleksandr Padalko",
-        "jobTitle": "Frontend Developer / SEO Engineer",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
+        "name": "Олександр Падалко",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -611,8 +658,10 @@
       "markdown": "https://raccoon-studio.com.ua/en/blog/3-seo-mistakes/index.md",
       "author": {
         "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
-        "jobTitle": "Frontend Developer / SEO Engineer",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -627,8 +676,10 @@
       "markdown": "https://raccoon-studio.com.ua/en/blog/5-lazy-seo-techniques/index.md",
       "author": {
         "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
-        "jobTitle": "Frontend Developer / SEO Engineer",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -643,8 +694,10 @@
       "markdown": "https://raccoon-studio.com.ua/en/blog/black-friday-2026-ai-shopping-agents/index.md",
       "author": {
         "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
-        "jobTitle": "Frontend Developer / SEO Engineer",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -659,8 +712,10 @@
       "markdown": "https://raccoon-studio.com.ua/en/blog/fake-seo-traffic/index.md",
       "author": {
         "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
-        "jobTitle": "Frontend Developer / SEO Engineer",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -675,8 +730,10 @@
       "markdown": "https://raccoon-studio.com.ua/en/blog/future-of-seo-2027/index.md",
       "author": {
         "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
-        "jobTitle": "Frontend Developer / SEO Engineer",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -697,7 +754,8 @@
         "logo": {
           "@type": "ImageObject",
           "url": "https://raccoon-studio.com.ua/images/brand/raccoon-icon-512.png"
-        }
+        },
+        "image": "https://raccoon-studio.com.ua/images/brand/raccoon-icon-512.png"
       },
       "image": "https://raccoon-studio.com.ua/images/blog/geo-raccoon-studio.png"
     },
@@ -709,8 +767,10 @@
       "markdown": "https://raccoon-studio.com.ua/en/blog/how-ai-agents-work/index.md",
       "author": {
         "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
-        "jobTitle": "Frontend Developer / SEO Engineer",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -725,8 +785,10 @@
       "markdown": "https://raccoon-studio.com.ua/en/blog/how-to-build-ai-agent-n8n/index.md",
       "author": {
         "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
-        "jobTitle": "Frontend Developer / SEO Engineer",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -741,13 +803,33 @@
       "markdown": "https://raccoon-studio.com.ua/en/blog/multi-regional-seo/index.md",
       "author": {
         "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
-        "jobTitle": "Frontend Developer / SEO Engineer",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
       },
       "image": "https://raccoon-studio.com.ua/images/blog/multi-regional-seo-raccoon-studio.webp"
+    },
+    {
+      "name": "How to Build an n8n AI Agent with a Knowledge Base: Complete Step-by-Step Tutorial",
+      "description": "Build an n8n AI agent with Data Tables, OpenAI, memory and retrieval tools. Learn how to automate questions, save time and reduce operating costs.",
+      "language": "en",
+      "url": "https://raccoon-studio.com.ua/en/blog/n8n-ai-agent-knowledge-base/",
+      "markdown": "https://raccoon-studio.com.ua/en/blog/n8n-ai-agent-knowledge-base/index.md",
+      "author": {
+        "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
+        "name": "Oleksandr Padalko",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Frontend Developer & SEO Engineer",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/n8n-ai-agent-knowledge-base.webp"
     },
     {
       "name": "n8n: How to Automate Business Workflows and Reduce Repetitive Work",
@@ -757,8 +839,10 @@
       "markdown": "https://raccoon-studio.com.ua/en/blog/n8n-business-automation/index.md",
       "author": {
         "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
-        "jobTitle": "Frontend Developer / SEO Engineer",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -773,8 +857,10 @@
       "markdown": "https://raccoon-studio.com.ua/en/blog/new-website-seo-launch/index.md",
       "author": {
         "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
-        "jobTitle": "Frontend Developer / SEO Engineer",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -791,8 +877,8 @@
         "@type": "Person",
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
-        "jobTitle": "Frontend Developer & SEO Engineer",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -883,8 +969,10 @@
       "markdown": "https://raccoon-studio.com.ua/en/blog/semantic-seo-entities-topical-authority/index.md",
       "author": {
         "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
-        "jobTitle": "Frontend Developer / SEO Engineer",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -899,8 +987,10 @@
       "markdown": "https://raccoon-studio.com.ua/en/blog/seo-2026-google-ai-search/index.md",
       "author": {
         "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
-        "jobTitle": "Frontend Developer / SEO Engineer",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -915,8 +1005,10 @@
       "markdown": "https://raccoon-studio.com.ua/en/blog/three-seo-rules/index.md",
       "author": {
         "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
-        "jobTitle": "Frontend Developer / SEO Engineer",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -931,8 +1023,10 @@
       "markdown": "https://raccoon-studio.com.ua/en/blog/user-behavior-manipulation/index.md",
       "author": {
         "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
-        "jobTitle": "Frontend Developer / SEO Engineer",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -949,8 +1043,8 @@
         "@type": "Person",
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
-        "jobTitle": "Frontend Developer & SEO Engineer",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -1060,8 +1154,10 @@
       "markdown": "https://raccoon-studio.com.ua/pl/blog/3-bledy-seo/index.md",
       "author": {
         "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
-        "jobTitle": "Frontend Developer / SEO Engineer",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -1076,8 +1172,10 @@
       "markdown": "https://raccoon-studio.com.ua/pl/blog/5-lazy-seo-techniques/index.md",
       "author": {
         "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
-        "jobTitle": "Frontend Developer / SEO Engineer",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -1092,8 +1190,10 @@
       "markdown": "https://raccoon-studio.com.ua/pl/blog/automatyzacja-biznesu-n8n/index.md",
       "author": {
         "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
-        "jobTitle": "Frontend Developer / SEO Engineer",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -1108,8 +1208,10 @@
       "markdown": "https://raccoon-studio.com.ua/pl/blog/black-friday-2026-agenci-ai-zakupy/index.md",
       "author": {
         "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
-        "jobTitle": "Frontend Developer / SEO Engineer",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -1124,8 +1226,10 @@
       "markdown": "https://raccoon-studio.com.ua/pl/blog/falszywy-ruch-seo/index.md",
       "author": {
         "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
-        "jobTitle": "Frontend Developer / SEO Engineer",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -1140,8 +1244,10 @@
       "markdown": "https://raccoon-studio.com.ua/pl/blog/jak-dzialaja-agenci-ai/index.md",
       "author": {
         "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
-        "jobTitle": "Frontend Developer / SEO Engineer",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -1156,8 +1262,10 @@
       "markdown": "https://raccoon-studio.com.ua/pl/blog/jak-stworzyc-agenta-ai-n8n/index.md",
       "author": {
         "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
-        "jobTitle": "Frontend Developer / SEO Engineer",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -1172,13 +1280,33 @@
       "markdown": "https://raccoon-studio.com.ua/pl/blog/manipulacja-czynnikami-behawioralnymi/index.md",
       "author": {
         "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
-        "jobTitle": "Frontend Developer / SEO Engineer",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
       },
       "image": "https://raccoon-studio.com.ua/images/blog/user-behavior-manipulation.webp"
+    },
+    {
+      "name": "Jak stworzyć agenta AI w n8n z własną bazą wiedzy – poradnik krok po kroku",
+      "description": "Jak stworzyć agenta AI w n8n z własną bazą wiedzy? Data Tables, OpenAI, workflow, oszczędność czasu, koszty i bezpieczeństwo.",
+      "language": "pl",
+      "url": "https://raccoon-studio.com.ua/pl/blog/n8n-ai-agent-baza-wiedzy/",
+      "markdown": "https://raccoon-studio.com.ua/pl/blog/n8n-ai-agent-baza-wiedzy/index.md",
+      "author": {
+        "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
+        "name": "Oleksandr Padalko",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Frontend Developer & SEO Engineer",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/n8n-ai-agent-knowledge-base.webp"
     },
     {
       "name": "Powrót do HTML: dlaczego sztuczna inteligencja przypomina nam o podstawach tworzenia stron internetowych",
@@ -1190,8 +1318,8 @@
         "@type": "Person",
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
-        "jobTitle": "Frontend Developer & SEO Engineer",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -1288,7 +1416,8 @@
         "logo": {
           "@type": "ImageObject",
           "url": "https://raccoon-studio.com.ua/images/brand/raccoon-icon-512.png"
-        }
+        },
+        "image": "https://raccoon-studio.com.ua/images/brand/raccoon-icon-512.png"
       },
       "image": "https://raccoon-studio.com.ua/images/blog/geo-raccoon-studio.png"
     },
@@ -1300,8 +1429,10 @@
       "markdown": "https://raccoon-studio.com.ua/pl/blog/przyszlosc-seo-2027/index.md",
       "author": {
         "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
-        "jobTitle": "Frontend Developer / SEO Engineer",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -1316,8 +1447,10 @@
       "markdown": "https://raccoon-studio.com.ua/pl/blog/seo-2026-google-ai-search/index.md",
       "author": {
         "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
-        "jobTitle": "Frontend Developer / SEO Engineer",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -1332,8 +1465,10 @@
       "markdown": "https://raccoon-studio.com.ua/pl/blog/seo-semantyczne-encje-topical-authority/index.md",
       "author": {
         "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
-        "jobTitle": "Frontend Developer / SEO Engineer",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -1348,8 +1483,10 @@
       "markdown": "https://raccoon-studio.com.ua/pl/blog/seo-wieloregionalne/index.md",
       "author": {
         "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
-        "jobTitle": "Frontend Developer / SEO Engineer",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -1364,8 +1501,10 @@
       "markdown": "https://raccoon-studio.com.ua/pl/blog/start-nowej-strony-seo/index.md",
       "author": {
         "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
-        "jobTitle": "Frontend Developer / SEO Engineer",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -1380,8 +1519,10 @@
       "markdown": "https://raccoon-studio.com.ua/pl/blog/trzy-zasady-seo/index.md",
       "author": {
         "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
-        "jobTitle": "Frontend Developer / SEO Engineer",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -1398,8 +1539,8 @@
         "@type": "Person",
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
-        "jobTitle": "Frontend Developer & SEO Engineer",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -1621,6 +1762,13 @@
       "language": "uk",
       "url": "https://raccoon-studio.com.ua/blog/multirehionalne-seo/",
       "markdown": "https://raccoon-studio.com.ua/blog/multirehionalne-seo/index.md"
+    },
+    {
+      "name": "Як створити AI-агента в n8n із власною базою знань: покроковий посібник",
+      "description": "Покрокове створення AI-агента в n8n із власною базою знань. Data Tables, OpenAI, workflow, системні промпти, економія часу та безпека.",
+      "language": "uk",
+      "url": "https://raccoon-studio.com.ua/blog/n8n-ai-agent-baza-znan/",
+      "markdown": "https://raccoon-studio.com.ua/blog/n8n-ai-agent-baza-znan/index.md"
     },
     {
       "name": "n8n: як автоматизувати бізнес-процеси без зайвої рутини",
@@ -2339,6 +2487,13 @@
       "language": "en",
       "url": "https://raccoon-studio.com.ua/en/blog/multi-regional-seo/",
       "markdown": "https://raccoon-studio.com.ua/en/blog/multi-regional-seo/index.md"
+    },
+    {
+      "name": "How to Build an n8n AI Agent with a Knowledge Base: Complete Step-by-Step Tutorial",
+      "description": "Build an n8n AI agent with Data Tables, OpenAI, memory and retrieval tools. Learn how to automate questions, save time and reduce operating costs.",
+      "language": "en",
+      "url": "https://raccoon-studio.com.ua/en/blog/n8n-ai-agent-knowledge-base/",
+      "markdown": "https://raccoon-studio.com.ua/en/blog/n8n-ai-agent-knowledge-base/index.md"
     },
     {
       "name": "n8n: How to Automate Business Workflows and Reduce Repetitive Work",
@@ -3100,6 +3255,13 @@
       "language": "pl",
       "url": "https://raccoon-studio.com.ua/pl/blog/manipulacja-czynnikami-behawioralnymi/",
       "markdown": "https://raccoon-studio.com.ua/pl/blog/manipulacja-czynnikami-behawioralnymi/index.md"
+    },
+    {
+      "name": "Jak stworzyć agenta AI w n8n z własną bazą wiedzy – poradnik krok po kroku",
+      "description": "Jak stworzyć agenta AI w n8n z własną bazą wiedzy? Data Tables, OpenAI, workflow, oszczędność czasu, koszty i bezpieczeństwo.",
+      "language": "pl",
+      "url": "https://raccoon-studio.com.ua/pl/blog/n8n-ai-agent-baza-wiedzy/",
+      "markdown": "https://raccoon-studio.com.ua/pl/blog/n8n-ai-agent-baza-wiedzy/index.md"
     },
     {
       "name": "Powrót do HTML: dlaczego sztuczna inteligencja przypomina nam o podstawach tworzenia stron internetowych",

@@ -8,6 +8,9 @@ Run after editing shared home page chrome. No runtime dependencies or CMS.
 from pathlib import Path
 from gtm import inject_gtm
 from site_header import render_header
+from blog_authors import (name as author_name, schema as author_schema,
+                          component as author_component, reference as author_reference,
+                          author as author_data, update_page as update_author_page)
 from html import escape as e
 import json, math, re
 
@@ -16,9 +19,9 @@ CONTENT = ROOT / 'scripts/content/blog'
 BASE = 'https://raccoon-studio.com.ua'
 ARTICLES = sorted(json.loads((CONTENT / 'articles.json').read_text()), key=lambda a: a['published'], reverse=True)
 COPY = {
- 'uk': dict(name='Блог SEO-Єнота', subtitle='SEO, AI, розробка сайтів та автоматизація. Пишемо про те, що перевіряємо на практиці.', categories=['Усі статті','SEO','Штучний інтелект','Автоматизація','Розробка сайтів','Кейси'], search='Пошук статей...', empty='Статей не знайдено. Спробуйте інший запит або категорію.', home='Головна', crumbs='Навігаційний шлях', read='Читати статтю', minutes='хв читання', author='Олександр Падалко', authorLabel='Про автора', cta='Плануєте запуск нового сайту або хочете зрозуміти, чому чинний сайт не отримує трафіку? Raccoon SEO Studio допомагає з технічним SEO, розробкою та оптимізацією сайтів.', button='Обговорити проєкт', services='Послуги студії', image='Ілюстрація запуску сайту: структура сторінки, аналітика та перевірка індексації', mascot='Фірмовий єнот Raccoon SEO Studio в технологічній композиції', pagination='Сторінки блогу', previous='Попередня', next='Наступна', results='Знайдено статей', related='Пов’язані статті'),
- 'pl': dict(name='Blog SEO Szopa', subtitle='SEO, AI, tworzenie stron i automatyzacja. Piszemy o tym, co sprawdzamy w praktyce.', categories=['Wszystkie artykuły','SEO','Sztuczna inteligencja','Automatyzacja','Tworzenie stron','Realizacje'], search='Szukaj artykułów...', empty='Nie znaleziono artykułów. Spróbuj innego zapytania lub kategorii.', home='Strona główna', crumbs='Ścieżka nawigacji', read='Czytaj artykuł', minutes='min czytania', author='Oleksandr Padalko', authorLabel='O autorze', cta='Planujesz uruchomienie nowej strony lub chcesz sprawdzić, dlaczego obecna witryna nie zdobywa ruchu? Raccoon SEO Studio zajmuje się technicznym SEO, tworzeniem i optymalizacją stron internetowych.', button='Porozmawiajmy o projekcie', services='Usługi studia', image='Ilustracja uruchomienia strony: struktura strony, analityka i kontrola indeksowania', mascot='Firmowy szop Raccoon SEO Studio w technologicznej kompozycji', pagination='Strony bloga', previous='Poprzednia', next='Następna', results='Znalezione artykuły', related='Powiązane artykuły'),
- 'en': dict(name="SEO Raccoon's Blog", subtitle='SEO, AI, web development and automation. We write about what we actually test.', categories=['All articles','SEO','Artificial Intelligence','Automation','Web Development','Case Studies'], search='Search articles...', empty='No articles found. Try another search or category.', home='Home', crumbs='Breadcrumbs', read='Read article', minutes='min read', author='Oleksandr Padalko', authorLabel='About the author', cta='Planning a new website or trying to understand why your existing site gets little organic traffic? Raccoon SEO Studio works with technical SEO, web development and website optimization.', button='Discuss Your Project', services='Studio services', image='Website launch illustration: page structure, analytics and indexing checks', mascot='The Raccoon SEO Studio brand raccoon in a technology composition', pagination='Blog pages', previous='Previous', next='Next', results='Articles found', related='Related articles')
+ 'uk': dict(name='Блог SEO-Єнота', subtitle='SEO, AI, розробка сайтів та автоматизація. Пишемо про те, що перевіряємо на практиці.', categories=['Усі статті','SEO','Штучний інтелект','Автоматизація','Розробка сайтів','Кейси'], search='Пошук статей...', empty='Статей не знайдено. Спробуйте інший запит або категорію.', home='Головна', crumbs='Навігаційний шлях', read='Читати статтю', minutes='хв читання', cta='Плануєте запуск нового сайту або хочете зрозуміти, чому чинний сайт не отримує трафіку? Raccoon SEO Studio допомагає з технічним SEO, розробкою та оптимізацією сайтів.', button='Обговорити проєкт', services='Послуги студії', image='Ілюстрація запуску сайту: структура сторінки, аналітика та перевірка індексації', mascot='Фірмовий єнот Raccoon SEO Studio в технологічній композиції', pagination='Сторінки блогу', previous='Попередня', next='Наступна', results='Знайдено статей', related='Пов’язані статті'),
+ 'pl': dict(name='Blog SEO Szopa', subtitle='SEO, AI, tworzenie stron i automatyzacja. Piszemy o tym, co sprawdzamy w praktyce.', categories=['Wszystkie artykuły','SEO','Sztuczna inteligencja','Automatyzacja','Tworzenie stron','Realizacje'], search='Szukaj artykułów...', empty='Nie znaleziono artykułów. Spróbuj innego zapytania lub kategorii.', home='Strona główna', crumbs='Ścieżka nawigacji', read='Czytaj artykuł', minutes='min czytania', cta='Planujesz uruchomienie nowej strony lub chcesz sprawdzić, dlaczego obecna witryna nie zdobywa ruchu? Raccoon SEO Studio zajmuje się technicznym SEO, tworzeniem i optymalizacją stron internetowych.', button='Porozmawiajmy o projekcie', services='Usługi studia', image='Ilustracja uruchomienia strony: struktura strony, analityka i kontrola indeksowania', mascot='Firmowy szop Raccoon SEO Studio w technologicznej kompozycji', pagination='Strony bloga', previous='Poprzednia', next='Następna', results='Znalezione artykuły', related='Powiązane artykuły'),
+ 'en': dict(name="SEO Raccoon's Blog", subtitle='SEO, AI, web development and automation. We write about what we actually test.', categories=['All articles','SEO','Artificial Intelligence','Automation','Web Development','Case Studies'], search='Search articles...', empty='No articles found. Try another search or category.', home='Home', crumbs='Breadcrumbs', read='Read article', minutes='min read', cta='Planning a new website or trying to understand why your existing site gets little organic traffic? Raccoon SEO Studio works with technical SEO, web development and website optimization.', button='Discuss Your Project', services='Studio services', image='Website launch illustration: page structure, analytics and indexing checks', mascot='The Raccoon SEO Studio brand raccoon in a technology composition', pagination='Blog pages', previous='Previous', next='Next', results='Articles found', related='Related articles')
 }
 KEYS = ['all','seo','ai','automation','development','cases']
 
@@ -55,7 +58,7 @@ def localized_visual(article, lang):
 
 def card(article,lang,link_title=None):
  article=localized_visual(article,lang)
- t=article['translations'][lang]; c={**COPY[lang], 'author':t.get('author',COPY[lang]['author'])}
+ t=article['translations'][lang]; c={**COPY[lang], 'author':author_name(article,lang)}
  excerpt=t.get('excerpt',t['description'])
  author=f"<span>{c['author']}</span>"
  html=f'''<li class="blog-card" data-category="{' '.join(categories(article))}" data-search="{e(t['title']+' '+excerpt,quote=True)}"><a href="{route(lang,article)}"><img src="{article['image']}" alt="{e(t.get('imageAlt',c['image']))}" width="{article.get('imageWidth',1200)}" height="{article.get('imageHeight',675)}" loading="lazy" decoding="async"><div class="blog-card-copy"><span class="blog-category">{category_label(article,lang)}</span><h2>{e(link_title or t['title'])}</h2><p>{e(excerpt)}</p><p class="blog-meta">{author}<time datetime="{article['published']}">{date_label(article['published'],lang)}</time><span>{minutes(article,lang)} {c['minutes']}</span></p><span class="blog-read">{c['read']} <span aria-hidden="true">↗</span></span></div></a></li>'''
@@ -70,7 +73,7 @@ def listing(lang):
 
 def article_body(article,lang):
  article=localized_visual(article,lang)
- t=article['translations'][lang]; c={**COPY[lang], 'author':t.get('author',COPY[lang]['author'])}; bc,_=breadcrumbs(lang,article)
+ t=article['translations'][lang]; c={**COPY[lang], 'author':author_name(article,lang)}; bc,_=breadcrumbs(lang,article)
  blocks=source(article,lang).split('\n\n')
  intro=blocks.pop(0)
  intro=re.sub(r"^#\s+", "", intro)
@@ -85,6 +88,9 @@ def article_body(article,lang):
    assert signature==[c['author'],'Raccoon SEO Studio','Wrocław, 2026'], (article['id'],lang,signature)
    blocks=blocks[:-3]
  body='\n'.join(table_html(b) if article.get('tables') and b.startswith('| ') else f'<h3>{e(b[4:])}</h3>' if b.startswith('### ') else f'<h2>{e(b[3:])}</h2>' if b.startswith('## ') else f'<p>{e(b)}</p>' for b in blocks)
+ if article.get('knowledgeBase'):
+  from knowledge_base_article import render
+  body=render('\n\n'.join(blocks),t['knowledgeFigures'],table_html)
  if article.get('inlineFigures'):
   figures={'N8N_WORKFLOW':('n8n-email-assistant-workflow.webp',2172,724,'blog-figure'), 'TELEGRAM_REPORT':('ai-email-assistant-telegram-report.webp',1192,1320,'blog-figure blog-figure--telegram')}
   def figure(m):
@@ -139,9 +145,10 @@ def article_body(article,lang):
   text=e(t['serviceLinkText'])
   body=body.replace(text, f'<a href="{home(lang)}#services">{text}</a>', 1)
  sources_html=('<section class="blog-prose blog-sources"><h2>'+e(t['sourcesHeading'])+'</h2><ul>'+''.join(f'<li><a href="{e(url,quote=True)}">{e(label)}</a></li>' for url,label in zip(article['sources'],t['sourceLabels']))+'</ul></section>') if article.get('sources') else ''
- author_html=(f'<aside class="blog-author"><h2>{c["authorLabel"]}</h2>'+''.join(f'<p>{e(line)}</p>' for line in signature)+'</aside>') if signature else (f'<aside class="blog-author"><h2>{c["authorLabel"]}</h2>'+ (f'<img class="blog-author-photo" src="/images/optimized/oleksandr-400.webp" width="96" height="96" alt="{e(t.get("authorPhotoAlt",c["author"]))}" loading="lazy" decoding="async">' if article.get('authorPhoto') else '') +f'<p>{c["author"]}</p><p>{e(t.get("authorRole","Frontend Developer / SEO Engineer"))}</p><p>Raccoon SEO Studio</p></aside>' if article.get('showAuthorBox',True) else '')
+ author_html=author_component(article,lang)
  html=f'''<div class="container blog-article-container">{bc}<article><header class="blog-article-heading"><p class="blog-category">{category_label(article,lang)}</p><h1>{e(t['title'])}</h1><p class="blog-intro" data-article-intro>{e(intro)}</p><div class="blog-meta"><span>{c['author']}</span><time datetime="{article['published']}">{date_label(article['published'],lang)}</time><span>{minutes(article,lang)} {c['minutes']}</span></div></header><img class="blog-article-image" src="{article['image']}" alt="{e(t.get('imageAlt',c['image']))}" width="{article.get('imageWidth',1200)}" height="{article.get('imageHeight',675)}" fetchpriority="high" decoding="async"><div class="blog-prose" data-article-body>{body}</div>{sources_html}{author_html}</article>{cta_html}{related_html}</div>'''
 
+ if article.get('knowledgeBase'): html=html.replace('class="blog-prose" data-article-body','class="blog-prose blog-knowledge-base" data-article-body')
  return re.sub(r'<img class="blog-article-image"[^>]*>', '', html) if not article['image'] else html
 
 def semantic_html(html):
@@ -176,11 +183,12 @@ def build_page(lang,article=None):
  # Keep existing font, CSS, favicon and manifest declarations from the source page.
  common='\n'.join(re.findall(r'<link\b(?=[^>]*(?:rel="(?:stylesheet|preconnect|icon|shortcut icon|apple-touch-icon|manifest)"))[^>]*>',original,re.S))
  publisher={'@type':'Organization','@id':BASE+'/#organization','name':'Raccoon SEO Studio','url':BASE+'/','logo':{'@type':'ImageObject','url':BASE+'/images/brand/raccoon-icon-512.png'}}
+ if article and author_data(article)['type']=='Organization': publisher.update(author_schema(article,lang,BASE))
  _,bc=breadcrumbs(lang,article)
- author={'@type':'Organization','name':t.get('author','Oleksandr Padalko'),'@id':BASE+'/#organization'} if article and t.get('author')=='Raccoon SEO Studio' else {'@type':'Person','@id':BASE+'/#oleksandr-padalko','name':'Oleksandr Padalko','jobTitle':t.get('authorRole','Frontend Developer / SEO Engineer') if article else 'Frontend Developer / SEO Engineer','image':BASE+'/images/optimized/oleksandr-400.webp','worksFor':{'@id':BASE+'/#organization'}}
+ author=(author_schema(article,lang,BASE) if author_data(article)['type']=='Person' else author_reference(article,BASE)) if article else None
  schema={'@type':'BlogPosting' if article else 'Blog','@id':url+'#'+('article' if article else 'blog'),'url':url,'name':title,'description':description,'inLanguage':lang,'publisher':{'@id':BASE+'/#organization'}}
  if article: schema.update(headline=t['title'],author=author,datePublished=article['published'],dateModified=article['modified'],image=social,wordCount=words(article,lang),articleSection=[c['categories'][KEYS.index(key)] for key in categories(article)] if article.get('categories') else c['categories'][KEYS.index(article['category'])],mainEntityOfPage={'@type':'WebPage','@id':url},isPartOf={'@type':'Blog','@id':BASE+route(lang)+'#blog','name':c['name']})
- else: schema['blogPost']=[{'@type':'BlogPosting','headline':a['translations'][lang]['title'],'url':BASE+route(lang,a),'author':author,'datePublished':a['published'],'dateModified':a['modified'],**({'image':BASE+localized_visual(a,lang)['socialImage']} if localized_visual(a,lang)['socialImage'] else {})} for a in ARTICLES if lang in a['translations']]
+ else: schema['blogPost']=[{'@type':'BlogPosting','headline':a['translations'][lang]['title'],'url':BASE+route(lang,a),'author':author_reference(a,BASE),'datePublished':a['published'],'dateModified':a['modified'],**({'image':BASE+localized_visual(a,lang)['socialImage']} if localized_visual(a,lang)['socialImage'] else {})} for a in ARTICLES if lang in a['translations']]
  if article and t.get('keywords'): schema['keywords']=t['keywords']
  if article and article.get('webDesignAI'):
   schema['about']=[{'@type':'Thing','name':name} for name in article['about']]
@@ -191,13 +199,19 @@ def build_page(lang,article=None):
   audio=t['audio']
   schema['associatedMedia']={'@type':'AudioObject','name':audio['name'],'description':audio['description'],'encodingFormat':'audio/mp4','inLanguage':lang,'contentUrl':BASE+audio['src'],**({'duration':audio['duration']} if audio.get('duration') else {})}
  graph=[publisher,bc,schema]
+ if not article:
+  authors={a['authorId']:a for a in ARTICLES if lang in a['translations'] and author_data(a)['type']=='Person'}
+  graph.extend(author_schema(a,lang,BASE) for a in authors.values())
  if article and article.get('semanticGuide'):
   from semantic_blog import guide_schema
   extra=guide_schema(source(article,lang),t['guide'],url,BASE,article['downloadPath'])
   schema['mentions']={'@id':extra[1]['@id']}
   graph.extend(extra)
  if article and article.get('faqSchema'):
-  if article.get('returnHtml'):
+  if article.get('knowledgeBase'):
+   from knowledge_base_article import faq_schema
+   graph.append(faq_schema(source(article,lang),url))
+  elif article.get('returnHtml'):
    from return_html_article import faq_schema
    graph.append(faq_schema(lang,url,article))
   else:
@@ -214,7 +228,7 @@ def build_page(lang,article=None):
 <html lang="{lang}"><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(title)}</title><meta name="description" content="{e(description,quote=True)}">
-<meta name="author" content="Oleksandr Padalko"><meta name="robots" content="index, follow">
+<meta name="author" content="{e(author_name(article or {'authorId':'raccoon-seo-studio'},lang),quote=True)}"><meta name="robots" content="index, follow">
 <link rel="canonical" href="{url}">{alternates}
 <meta property="og:type" content="{'article' if article else 'website'}"><meta property="og:site_name" content="Raccoon SEO Studio"><meta property="og:locale" content="{locale[lang]}">{og_locales}
 <meta property="og:title" content="{e(title,quote=True)}"><meta property="og:description" content="{e(description,quote=True)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{social}"><meta property="og:image:width" content="{visual.get('imageWidth',1200)}"><meta property="og:image:height" content="{visual.get('imageHeight',675)}"><meta property="og:image:alt" content="{e(image_alt)}">
@@ -240,6 +254,13 @@ def build_page(lang,article=None):
 
 def build():
  import sys
+ if '--authors-only' in sys.argv:
+  for lang in COPY:
+   for article in [None]+ARTICLES:
+    path=ROOT/route(lang,article).strip('/')/'index.html'
+    path.write_text(update_author_page(path.read_text(),lang,BASE,article,ARTICLES))
+  print('Updated centralized authors on',sum(len(a['translations']) for a in ARTICLES),'article pages and 3 blog indexes.')
+  return
  if '--semantics' in sys.argv:
   for lang in COPY:
    for path in (ROOT/route(lang).strip('/')).rglob('*.html'):
@@ -261,10 +282,10 @@ def build():
      data=json.loads(m[1])
      for item in data.get('@graph',[]):
       if item.get('@type')=='Blog':
-       item['blogPost'].insert(0,{'@type':'BlogPosting','headline':selected['translations'][lang]['title'],'url':BASE+route(lang,selected),'author':{'@type':'Person','name':'Oleksandr Padalko'},'datePublished':selected['published'],'dateModified':selected['modified'],**({'image':BASE+localized_visual(selected,lang)['socialImage']} if localized_visual(selected,lang)['socialImage'] else {})})
+       item['blogPost'].insert(0,{'@type':'BlogPosting','headline':selected['translations'][lang]['title'],'url':BASE+route(lang,selected),'author':author_reference(selected,BASE),'datePublished':selected['published'],'dateModified':selected['modified'],**({'image':BASE+localized_visual(selected,lang)['socialImage']} if localized_visual(selected,lang)['socialImage'] else {})})
      return '<script type="application/ld+json">'+json.dumps(data,ensure_ascii=False)+'</script>'
     existing=re.sub(r'<script type="application/ld\+json">(.*?)</script>',add_schema,existing,flags=re.S)
-    path.write_text(semantic_html(existing))
+    path.write_text(update_author_page(semantic_html(existing),lang,BASE,articles=ARTICLES))
    build_page(lang,selected)
   else:
    build_page(lang)

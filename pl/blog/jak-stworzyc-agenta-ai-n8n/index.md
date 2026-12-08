@@ -200,9 +200,11 @@ Największą korzyścią nie jest samo korzystanie ze sztucznej inteligencji. Je
 
 ## O autorze
 
+![Oleksandr Padalko](https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp)
+
 Oleksandr Padalko
 
-Frontend Developer / SEO Engineer
+Frontend Developer & SEO Engineer
 
 Raccoon SEO Studio
 
@@ -216,4 +218,4 @@ Automatyzacja
 
 Formularze, wiadomości, arkusze i raporty nie muszą wymagać ciągłego ręcznego przepisywania danych. Sprawdź, jak n8n łączy narzędzia w jeden proces.
 
-Олександр Падалко · 19.11.2026 · 5 min czytania
+Oleksandr Padalko · 19.11.2026 · 5 min czytania

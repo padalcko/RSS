@@ -250,8 +250,10 @@ SEO давно не зводиться до того, скільки разів 
 
 ## Про автора
 
+![Олександр Падалко](https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp)
+
 Олександр Падалко
 
-Frontend Developer / SEO Engineer
+Frontend Developer & SEO Engineer
 
 Raccoon SEO Studio

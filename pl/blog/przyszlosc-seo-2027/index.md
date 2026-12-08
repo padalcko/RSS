@@ -163,8 +163,10 @@ Moim zdaniem właśnie to powinno stanowić podstawę długoterminowej strategii
 
 ## O autorze
 
+![Oleksandr Padalko](https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp)
+
 Oleksandr Padalko
 
-Frontend Developer / SEO Engineer
+Frontend Developer & SEO Engineer
 
 Raccoon SEO Studio

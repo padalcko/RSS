@@ -725,9 +725,13 @@ ZIP · Workflow n8n · Версія 1.0 · UA / PL / EN · 5631 B
 
 ## Про автора
 
+![Олександр Падалко](https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp)
+
 Олександр Падалко
 
-Frontend Developer & SEO Engineer | Raccoon SEO Studio
+Frontend Developer & SEO Engineer
+
+Raccoon SEO Studio
 
 ## Ваш сайт готовий до семантичного та AI-пошуку?
 

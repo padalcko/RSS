@@ -1,0 +1,31 @@
+{
+  "labels": {
+    "uk": "Про автора",
+    "pl": "O autorze",
+    "en": "About the author"
+  },
+  "authors": {
+    "oleksandr-padalko": {
+      "type": "Person",
+      "id": "/#oleksandr-padalko",
+      "names": {
+        "uk": "Олександр Падалко",
+        "pl": "Oleksandr Padalko",
+        "en": "Oleksandr Padalko"
+      },
+      "jobTitle": "Frontend Developer & SEO Engineer",
+      "image": "/images/optimized/oleksandr-400.webp",
+      "organization": "raccoon-seo-studio"
+    },
+    "raccoon-seo-studio": {
+      "type": "Organization",
+      "id": "/#organization",
+      "names": {
+        "uk": "Raccoon SEO Studio",
+        "pl": "Raccoon SEO Studio",
+        "en": "Raccoon SEO Studio"
+      },
+      "image": "/images/brand/raccoon-icon-512.png"
+    }
+  }
+}

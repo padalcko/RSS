@@ -244,9 +244,11 @@ Ultimately, the effectiveness of SEO should still be measured by the customers i
 
 ## About the author
 
+![Oleksandr Padalko](https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp)
+
 Oleksandr Padalko
 
-Frontend Developer / SEO Engineer
+Frontend Developer & SEO Engineer
 
 Raccoon SEO Studio
 

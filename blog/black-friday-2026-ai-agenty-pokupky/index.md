@@ -194,11 +194,13 @@ Black Friday 2026 показує, що агентна комерція вже п
 
 ## Про автора
 
+![Олександр Падалко](https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp)
+
 Олександр Падалко
 
-Raccoon SEO Studio
+Frontend Developer & SEO Engineer
 
-Wrocław, 2026
+Raccoon SEO Studio
 
 ## Пов’язані статті
 

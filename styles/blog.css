@@ -258,6 +258,8 @@
 .blog-return-html-structure { min-width: 0; padding: 16px; border: 1px solid var(--border-color); border-radius: 8px; background: var(--white); }
 .blog-return-html-structure h3 { margin: 0 0 12px; color: var(--heading-color); font-size: 17px; }
 .blog-return-html-structure pre { max-width: 100%; margin: 0; padding: 14px; overflow-x: auto; border-radius: 6px; background: var(--cloud); color: var(--heading-color); font: 14px/1.6 ui-monospace, SFMono-Regular, Menlo, monospace; white-space: pre; }
+.blog-knowledge-base pre { max-width: 100%; margin: 0 0 22px; padding: 14px; overflow-x: auto; border-radius: 6px; background: var(--cloud); color: var(--heading-color); font: 14px/1.6 ui-monospace, SFMono-Regular, Menlo, monospace; white-space: pre; }
+.blog-knowledge-base :is(p, li) code { overflow-wrap: anywhere; }
 @media (max-width: 640px) {
   .blog-return-html-flow { justify-content: flex-start; }
   .blog-return-html-compare { grid-template-columns: 1fr; }

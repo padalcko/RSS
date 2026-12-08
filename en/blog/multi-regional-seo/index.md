@@ -242,9 +242,11 @@ A company should not expand its SEO architecture faster than it can genuinely se
 
 ## About the author
 
+![Oleksandr Padalko](https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp)
+
 Oleksandr Padalko
 
-Frontend Developer / SEO Engineer
+Frontend Developer & SEO Engineer
 
 Raccoon SEO Studio
 

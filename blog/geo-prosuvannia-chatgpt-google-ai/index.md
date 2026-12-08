@@ -290,8 +290,6 @@ GEO не скасовує потреби в технічному аудиті, �
 
 ## Про автора
 
-Raccoon SEO Studio
-
-Frontend Developer / SEO Engineer
+![Raccoon SEO Studio](https://raccoon-studio.com.ua/images/brand/raccoon-icon-512.png)
 
 Raccoon SEO Studio

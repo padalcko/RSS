@@ -56,6 +56,11 @@
   Link: <https://raccoon-studio.com.ua/blog/multirehionalne-seo/>; rel="canonical"
   X-Robots-Tag: noindex
 
+/blog/n8n-ai-agent-baza-znan/index.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://raccoon-studio.com.ua/blog/n8n-ai-agent-baza-znan/>; rel="canonical"
+  X-Robots-Tag: noindex
+
 /blog/n8n-avtomatyzatsiia-biznesu/index.md
   Content-Type: text/markdown; charset=utf-8
   Link: <https://raccoon-studio.com.ua/blog/n8n-avtomatyzatsiia-biznesu/>; rel="canonical"
@@ -191,6 +196,11 @@
   Link: <https://raccoon-studio.com.ua/en/blog/multi-regional-seo/>; rel="canonical"
   X-Robots-Tag: noindex
 
+/en/blog/n8n-ai-agent-knowledge-base/index.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://raccoon-studio.com.ua/en/blog/n8n-ai-agent-knowledge-base/>; rel="canonical"
+  X-Robots-Tag: noindex
+
 /en/blog/n8n-business-automation/index.md
   Content-Type: text/markdown; charset=utf-8
   Link: <https://raccoon-studio.com.ua/en/blog/n8n-business-automation/>; rel="canonical"
@@ -314,6 +324,11 @@
 /pl/blog/manipulacja-czynnikami-behawioralnymi/index.md
   Content-Type: text/markdown; charset=utf-8
   Link: <https://raccoon-studio.com.ua/pl/blog/manipulacja-czynnikami-behawioralnymi/>; rel="canonical"
+  X-Robots-Tag: noindex
+
+/pl/blog/n8n-ai-agent-baza-wiedzy/index.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://raccoon-studio.com.ua/pl/blog/n8n-ai-agent-baza-wiedzy/>; rel="canonical"
   X-Robots-Tag: noindex
 
 /pl/blog/powrot-do-html/index.md

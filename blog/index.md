@@ -8,6 +8,16 @@
 
 SEO, AI, розробка сайтів та автоматизація. Пишемо про те, що перевіряємо на практиці.
 
+![Єнот показує workflow AI-агента n8n із власною базою знань](https://raccoon-studio.com.ua/images/blog/n8n-ai-agent-knowledge-base.webp)
+
+Штучний інтелект · Автоматизація
+
+## [Як створити AI-агента в n8n із власною базою знань: покроковий посібник](https://raccoon-studio.com.ua/blog/n8n-ai-agent-baza-znan/)
+
+Покрокове створення AI-агента в n8n із власною базою знань. Data Tables, OpenAI, workflow, системні промпти, економія часу та безпека.
+
+Олександр Падалко · 08.12.2026 · 18 хв читання
+
 ![Фірмовий єнот Raccoon SEO Studio розмірковує над семантичним HTML та розвитком веброзробки в епоху штучного інтелекту.](https://raccoon-studio.com.ua/images/blog/return-to-html-ai-era.webp)
 
 Розробка сайтів · SEO · Штучний інтелект

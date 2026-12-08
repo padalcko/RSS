@@ -163,8 +163,10 @@ In my opinion, these should form the foundation of a long-term SEO strategy for 
 
 ## About the author
 
+![Oleksandr Padalko](https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp)
+
 Oleksandr Padalko
 
-Frontend Developer / SEO Engineer
+Frontend Developer & SEO Engineer
 
 Raccoon SEO Studio

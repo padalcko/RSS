@@ -238,8 +238,10 @@ Celem jest dotarcie do osób, które naprawdę potrzebują Twoich usług.
 
 ## O autorze
 
+![Oleksandr Padalko](https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp)
+
 Oleksandr Padalko
 
-Frontend Developer / SEO Engineer
+Frontend Developer & SEO Engineer
 
 Raccoon SEO Studio

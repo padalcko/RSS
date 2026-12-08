@@ -112,9 +112,11 @@ Google не зобов'язаний показувати новий ресурс
 
 ## Про автора
 
+![Олександр Падалко](https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp)
+
 Олександр Падалко
 
-Frontend Developer / SEO Engineer
+Frontend Developer & SEO Engineer
 
 Raccoon SEO Studio
 

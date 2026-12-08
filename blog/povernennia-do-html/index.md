@@ -237,7 +237,7 @@ Google прямо зазначає, що для його генеративни�
 
 ## Про автора
 
-![Олександр Падалко, Frontend Developer & SEO Engineer](https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp)
+![Олександр Падалко](https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp)
 
 Олександр Падалко
 

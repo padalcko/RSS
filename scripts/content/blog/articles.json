@@ -1,5 +1,205 @@
 [
   {
+    "id": "n8n-ai-agent-knowledge-base",
+    "category": "automation",
+    "categories": [
+      "ai",
+      "automation"
+    ],
+    "published": "2026-12-08",
+    "modified": "2026-12-08",
+    "image": "/images/blog/n8n-ai-agent-knowledge-base.webp",
+    "socialImage": "/images/blog/n8n-ai-agent-knowledge-base.webp",
+    "imageWidth": 1672,
+    "imageHeight": 941,
+    "knowledgeBase": true,
+    "faqSchema": true,
+    "showCta": false,
+    "relatedIds": [
+      "n8n-ai-agent-guide"
+    ],
+    "translations": {
+      "uk": {
+        "slug": "n8n-ai-agent-baza-znan",
+        "title": "Як створити AI-агента в n8n із власною базою знань: покроковий посібник",
+        "seoTitle": "Як створити AI-агента в n8n із базою знань | Посібник",
+        "description": "Покрокове створення AI-агента в n8n із власною базою знань. Data Tables, OpenAI, workflow, системні промпти, економія часу та безпека.",
+        "source": "n8n-knowledge-base-uk.md",
+        "imageAlt": "Єнот показує workflow AI-агента n8n із власною базою знань",
+        "knowledgeFigures": {
+          "1": {
+            "src": "/images/blog/n8n-ai-agent-knowledge-base/n8n-knowledge-base-architecture.svg",
+            "width": 960,
+            "height": 270,
+            "alt": "Архітектура AI-агента n8n із двома незалежними workflow та спільною базою знань",
+            "caption": "QA Upload наповнює базу знань, QA AI Agent використовує затверджені записи для відповідей."
+          },
+          "2": {
+            "src": "/images/blog/n8n-ai-agent-knowledge-base/n8n-qa-upload-workflow.svg",
+            "width": 960,
+            "height": 670,
+            "alt": "Послідовність вузлів workflow QA Upload у n8n",
+            "caption": "Конвеєр QA Upload: форма, маршрутизація, метадані, тегування та збереження записів."
+          },
+          "3": {
+            "src": "/images/blog/n8n-ai-agent-knowledge-base/n8n-data-table-structure.svg",
+            "width": 960,
+            "height": 370,
+            "alt": "Структура таблиці qa_knowledge_base у n8n Data Tables",
+            "caption": "Структурована база запитань і відповідей із тегами, джерелами та статусом публікації."
+          },
+          "4": {
+            "src": "/images/blog/n8n-ai-agent-knowledge-base/n8n-qa-ai-agent-workflow.svg",
+            "width": 960,
+            "height": 470,
+            "alt": "Workflow QA AI Agent із Chat Model, пам’яттю та інструментом пошуку",
+            "caption": "QA AI Agent поєднує чат, мовну модель, контекст розмови та пошук у базі знань."
+          },
+          "5": {
+            "src": "/images/blog/n8n-ai-agent-knowledge-base/n8n-agent-retrieval-flow.svg",
+            "width": 960,
+            "height": 470,
+            "alt": "Пошук затверджених записів для відповіді AI-агента",
+            "caption": "Агент отримує релевантну інформацію та повідомляє про відсутність достатніх даних."
+          },
+          "6": {
+            "src": "/images/blog/n8n-ai-agent-knowledge-base/n8n-ai-agent-security.svg",
+            "width": 960,
+            "height": 570,
+            "alt": "Захист AI-агента та бази знань від небезпечних запитів і даних",
+            "caption": "Перевірка джерел, контроль доступу та ізоляція сесій доповнюють системний промпт."
+          },
+          "7": {
+            "src": "/images/blog/n8n-ai-agent-knowledge-base/n8n-ai-agent-scaling.svg",
+            "width": 960,
+            "height": 270,
+            "alt": "Варіанти масштабування AI-агента n8n",
+            "caption": "Масштабування може включати зовнішню пам’ять, черги, PostgreSQL та семантичний пошук."
+          }
+        }
+      },
+      "pl": {
+        "slug": "n8n-ai-agent-baza-wiedzy",
+        "title": "Jak stworzyć agenta AI w n8n z własną bazą wiedzy – poradnik krok po kroku",
+        "seoTitle": "Agent AI w n8n z bazą wiedzy – poradnik krok po kroku",
+        "description": "Jak stworzyć agenta AI w n8n z własną bazą wiedzy? Data Tables, OpenAI, workflow, oszczędność czasu, koszty i bezpieczeństwo.",
+        "source": "n8n-knowledge-base-pl.md",
+        "imageAlt": "Szop pokazuje workflow agenta AI n8n z własną bazą wiedzy",
+        "knowledgeFigures": {
+          "1": {
+            "src": "/images/blog/n8n-ai-agent-knowledge-base/n8n-knowledge-base-architecture.svg",
+            "width": 960,
+            "height": 270,
+            "alt": "Architektura agenta AI n8n z dwoma niezależnymi workflow i wspólną bazą wiedzy",
+            "caption": "QA Upload uzupełnia bazę wiedzy, a QA AI Agent korzysta z zatwierdzonych rekordów."
+          },
+          "2": {
+            "src": "/images/blog/n8n-ai-agent-knowledge-base/n8n-qa-upload-workflow.svg",
+            "width": 960,
+            "height": 670,
+            "alt": "Kolejność węzłów workflow QA Upload w n8n",
+            "caption": "QA Upload: formularz, rozgałęzienia, metadane, tagowanie i zapisywanie rekordów."
+          },
+          "3": {
+            "src": "/images/blog/n8n-ai-agent-knowledge-base/n8n-data-table-structure.svg",
+            "width": 960,
+            "height": 370,
+            "alt": "Struktura tabeli qa_knowledge_base w n8n Data Tables",
+            "caption": "Uporządkowane pytania i odpowiedzi z tagami, źródłami i statusem publikacji."
+          },
+          "4": {
+            "src": "/images/blog/n8n-ai-agent-knowledge-base/n8n-qa-ai-agent-workflow.svg",
+            "width": 960,
+            "height": 470,
+            "alt": "Workflow QA AI Agent z Chat Model, pamięcią i narzędziem wyszukiwania",
+            "caption": "QA AI Agent łączy czat, model językowy, kontekst rozmowy i wyszukiwanie w bazie wiedzy."
+          },
+          "5": {
+            "src": "/images/blog/n8n-ai-agent-knowledge-base/n8n-agent-retrieval-flow.svg",
+            "width": 960,
+            "height": 470,
+            "alt": "Wyszukiwanie zatwierdzonych rekordów do odpowiedzi agenta AI",
+            "caption": "Agent pobiera odpowiednie informacje i sygnalizuje brak wystarczających danych."
+          },
+          "6": {
+            "src": "/images/blog/n8n-ai-agent-knowledge-base/n8n-ai-agent-security.svg",
+            "width": 960,
+            "height": 570,
+            "alt": "Ochrona agenta AI i bazy wiedzy przed niebezpiecznymi zapytaniami i danymi",
+            "caption": "Weryfikacja źródeł, kontrola dostępu i izolacja sesji uzupełniają System Prompt."
+          },
+          "7": {
+            "src": "/images/blog/n8n-ai-agent-knowledge-base/n8n-ai-agent-scaling.svg",
+            "width": 960,
+            "height": 270,
+            "alt": "Możliwości skalowania agenta AI w n8n",
+            "caption": "Skalowanie może obejmować zewnętrzną pamięć, kolejki, PostgreSQL i wyszukiwanie semantyczne."
+          }
+        }
+      },
+      "en": {
+        "slug": "n8n-ai-agent-knowledge-base",
+        "title": "How to Build an n8n AI Agent with a Knowledge Base: Complete Step-by-Step Tutorial",
+        "seoTitle": "n8n AI Agent with a Knowledge Base: Step-by-Step Tutorial",
+        "description": "Build an n8n AI agent with Data Tables, OpenAI, memory and retrieval tools. Learn how to automate questions, save time and reduce operating costs.",
+        "source": "n8n-knowledge-base-en.md",
+        "imageAlt": "A raccoon demonstrates an n8n AI agent workflow with a dedicated knowledge base",
+        "knowledgeFigures": {
+          "1": {
+            "src": "/images/blog/n8n-ai-agent-knowledge-base/n8n-knowledge-base-architecture.svg",
+            "width": 960,
+            "height": 270,
+            "alt": "n8n AI agent architecture with two independent workflows and a shared knowledge base",
+            "caption": "QA Upload populates the knowledge base; QA AI Agent uses approved records to answer questions."
+          },
+          "2": {
+            "src": "/images/blog/n8n-ai-agent-knowledge-base/n8n-qa-upload-workflow.svg",
+            "width": 960,
+            "height": 670,
+            "alt": "Node sequence in the n8n QA Upload workflow",
+            "caption": "QA Upload: form input, routing, metadata, tagging and record storage."
+          },
+          "3": {
+            "src": "/images/blog/n8n-ai-agent-knowledge-base/n8n-data-table-structure.svg",
+            "width": 960,
+            "height": 370,
+            "alt": "Structure of the qa_knowledge_base table in n8n Data Tables",
+            "caption": "Structured questions and answers with tags, sources and publication status."
+          },
+          "4": {
+            "src": "/images/blog/n8n-ai-agent-knowledge-base/n8n-qa-ai-agent-workflow.svg",
+            "width": 960,
+            "height": 470,
+            "alt": "QA AI Agent workflow with Chat Model, memory and a retrieval tool",
+            "caption": "QA AI Agent connects chat, a language model, conversation context and knowledge retrieval."
+          },
+          "5": {
+            "src": "/images/blog/n8n-ai-agent-knowledge-base/n8n-agent-retrieval-flow.svg",
+            "width": 960,
+            "height": 470,
+            "alt": "Retrieving approved knowledge records for an AI agent answer",
+            "caption": "The agent retrieves relevant information and reports when sufficient data is unavailable."
+          },
+          "6": {
+            "src": "/images/blog/n8n-ai-agent-knowledge-base/n8n-ai-agent-security.svg",
+            "width": 960,
+            "height": 570,
+            "alt": "Protecting an AI agent and its knowledge base from unsafe requests and data",
+            "caption": "Source verification, access controls and session isolation complement the system prompt."
+          },
+          "7": {
+            "src": "/images/blog/n8n-ai-agent-knowledge-base/n8n-ai-agent-scaling.svg",
+            "width": 960,
+            "height": 270,
+            "alt": "Options for scaling an n8n AI agent",
+            "caption": "Scaling may include external memory, queues, PostgreSQL and semantic retrieval."
+          }
+        }
+      }
+    },
+    "authorId": "oleksandr-padalko"
+  },
+  {
     "id": "return-to-html",
     "category": "development",
     "categories": [
@@ -19,8 +219,6 @@
     "inlineStrong": true,
     "inlineEmphasis": true,
     "showCta": true,
-    "showAuthorBox": true,
-    "authorPhoto": true,
     "faqSchema": true,
     "returnHtml": true,
     "xDefaultLang": "uk",
@@ -215,9 +413,6 @@
         "seoTitle": "Повернення до HTML: веброзробка в епоху AI | Raccoon SEO Studio",
         "description": "Авторські роздуми Олександра Падалко про семантичний HTML, навчання в GoIT, відмову від CMS та значення фундаментальних принципів веброзробки для SEO і GEO.",
         "imageAlt": "Фірмовий єнот Raccoon SEO Studio розмірковує над семантичним HTML та розвитком веброзробки в епоху штучного інтелекту.",
-        "author": "Олександр Падалко",
-        "authorPhotoAlt": "Олександр Падалко, Frontend Developer & SEO Engineer",
-        "authorRole": "Frontend Developer & SEO Engineer",
         "sourceHeading": "Джерела",
         "toc": "Зміст статті",
         "faqTitle": "Поширені запитання",
@@ -284,9 +479,6 @@
         "seoTitle": "Powrót do HTML: tworzenie stron w erze AI | Raccoon SEO Studio",
         "description": "Autorskie przemyślenia Oleksandra Padalko o semantycznym HTML, nauce w GoIT, rezygnacji z CMS oraz znaczeniu fundamentów web developmentu dla SEO i GEO.",
         "imageAlt": "Szop Raccoon SEO Studio rozważa znaczenie semantycznego HTML i rozwoju stron internetowych w erze sztucznej inteligencji.",
-        "author": "Oleksandr Padalko",
-        "authorPhotoAlt": "Oleksandr Padalko, Frontend Developer & SEO Engineer",
-        "authorRole": "Frontend Developer & SEO Engineer",
         "sourceHeading": "Źródła",
         "toc": "Spis treści",
         "faqTitle": "Najczęstsze pytania",
@@ -353,9 +545,6 @@
         "seoTitle": "The Return to HTML: Web Development in the AI Era | Raccoon SEO Studio",
         "description": "Oleksandr Padalko reflects on semantic HTML, studying at GoIT, moving beyond traditional CMS platforms, and the foundations of SEO and GEO in the AI era.",
         "imageAlt": "Raccoon SEO Studio mascot reflecting on semantic HTML and the evolution of web development in the AI era.",
-        "author": "Oleksandr Padalko",
-        "authorPhotoAlt": "Oleksandr Padalko, Frontend Developer & SEO Engineer",
-        "authorRole": "Frontend Developer & SEO Engineer",
         "sourceHeading": "Sources",
         "toc": "Table of contents",
         "faqTitle": "Frequently asked questions",
@@ -416,7 +605,8 @@
           "en": "/en/blog/return-to-html/"
         }
       }
-    }
+    },
+    "authorId": "oleksandr-padalko"
   },
   {
     "id": "web-design-ai-era",
@@ -437,8 +627,6 @@
     "inlineStrong": true,
     "inlineEmphasis": true,
     "showCta": true,
-    "showAuthorBox": true,
-    "authorPhoto": true,
     "faqSchema": true,
     "webDesignAI": true,
     "xDefaultLang": "uk",
@@ -638,9 +826,6 @@
         "excerpt": "Авторські роздуми про те, як штучний інтелект змінює роль вебдизайну та чому інформація може стати важливішою за спосіб її візуального представлення.",
         "source": "web-design-ai-era-uk.md",
         "imageAlt": "Єнот Raccoon SEO Studio медитує між візуальним дизайном та структурованими даними.",
-        "author": "Олександр Падалко",
-        "authorRole": "Frontend Developer & SEO Engineer",
-        "authorPhotoAlt": "Олександр Падалко, Frontend Developer & SEO Engineer",
         "keywords": [
           "вебдизайн",
           "штучний інтелект",
@@ -693,9 +878,6 @@
         "excerpt": "Autorskie refleksje o tym, jak sztuczna inteligencja zmienia rolę web designu i dlaczego informacja może stać się ważniejsza niż sposób jej wizualnej prezentacji.",
         "source": "web-design-ai-era-pl.md",
         "imageAlt": "Szop Raccoon SEO Studio medytuje pomiędzy projektowaniem interfejsów a uporządkowanymi danymi.",
-        "author": "Oleksandr Padalko",
-        "authorRole": "Frontend Developer & SEO Engineer",
-        "authorPhotoAlt": "Oleksandr Padalko, Frontend Developer & SEO Engineer",
         "keywords": [
           "web design",
           "sztuczna inteligencja",
@@ -748,9 +930,6 @@
         "excerpt": "Personal reflections on how artificial intelligence is changing the role of web design and why information may become more important than its visual presentation.",
         "source": "web-design-ai-era-en.md",
         "imageAlt": "Raccoon SEO Studio mascot meditating between interface design and structured information.",
-        "author": "Oleksandr Padalko",
-        "authorRole": "Frontend Developer & SEO Engineer",
-        "authorPhotoAlt": "Oleksandr Padalko, Frontend Developer & SEO Engineer",
         "keywords": [
           "web design",
           "artificial intelligence",
@@ -795,7 +974,8 @@
           "en": "/en/blog/web-design-in-the-ai-era/"
         }
       }
-    }
+    },
+    "authorId": "oleksandr-padalko"
   },
   {
     "id": "semantic-seo-entities-topical-authority",
@@ -1286,7 +1466,8 @@
         }
       }
     },
-    "downloadPath": "/assets/downloads/raccoon-semantic-seo-agent-v1.zip"
+    "downloadPath": "/assets/downloads/raccoon-semantic-seo-agent-v1.zip",
+    "authorId": "oleksandr-padalko"
   },
   {
     "id": "black-friday-2026-agentic-commerce",
@@ -1615,7 +1796,8 @@
           ]
         }
       }
-    }
+    },
+    "authorId": "oleksandr-padalko"
   },
   {
     "id": "seo-2026-google-ai-search",
@@ -1722,7 +1904,8 @@
           }
         ]
       }
-    }
+    },
+    "authorId": "oleksandr-padalko"
   },
   {
     "id": "ai-agents-work",
@@ -1792,7 +1975,8 @@
           }
         ]
       }
-    }
+    },
+    "authorId": "oleksandr-padalko"
   },
   {
     "id": "user-behavior-manipulation",
@@ -1903,7 +2087,8 @@
           }
         ]
       }
-    }
+    },
+    "authorId": "oleksandr-padalko"
   },
   {
     "id": "seo-future-2027",
@@ -2007,7 +2192,8 @@
           }
         ]
       }
-    }
+    },
+    "authorId": "oleksandr-padalko"
   },
   {
     "id": "geo-optimization-europe",
@@ -2029,7 +2215,6 @@
         "description": "Як працює GEO-просування у 2026 році? Дізнайтеся, як підвищувати видимість бізнесу в ChatGPT, Google AI та Perplexity в Україні та Європі.",
         "excerpt": "Як зробити інформацію про бізнес зрозумілою та доступною для систем AI-пошуку? Практичний огляд GEO для компаній в Україні та Європі.",
         "source": "geo-uk.md",
-        "author": "Raccoon SEO Studio",
         "imageAlt": "Єнот Raccoon SEO Studio розповідає про GEO та видимість бізнесу в ChatGPT, Google AI і Perplexity.",
         "audio": {
           "src": "/assets/audio/geo-prosuvannia-chatgpt-google-ai.m4a",
@@ -2047,7 +2232,6 @@
         "description": "Dowiedz się, czym jest pozycjonowanie GEO w Polsce i jak zwiększać widoczność firmy w ChatGPT, Google AI i Perplexity. Praktyczny poradnik.",
         "excerpt": "Jak zwiększać widoczność firmy w ChatGPT, Google AI i Perplexity? Praktyczny przewodnik po GEO dla polskiego rynku.",
         "source": "geo-pl.md",
-        "author": "Raccoon SEO Studio",
         "imageAlt": "Maskotka Raccoon SEO Studio omawia GEO i widoczność firmy w ChatGPT, Google AI oraz Perplexity.",
         "audio": {
           "src": "/assets/audio/geo-pozycjonowanie-w-polsce.m4a",
@@ -2065,10 +2249,10 @@
         "description": "Learn how GEO optimization works in Europe in 2026. Improve your business visibility in ChatGPT, Google AI and Perplexity with practical SEO strategies.",
         "excerpt": "Learn how European businesses can make accurate, useful information easier for AI-powered search systems to discover and understand.",
         "source": "geo-en.md",
-        "author": "Raccoon SEO Studio",
         "imageAlt": "Raccoon SEO Studio mascot exploring GEO and business visibility in ChatGPT, Google AI and Perplexity."
       }
-    }
+    },
+    "authorId": "raccoon-seo-studio"
   },
   {
     "id": "three-seo-mistakes",
@@ -2118,7 +2302,8 @@
         "source": "three-seo-mistakes-en.md",
         "imageAlt": "Raccoon SEO Studio mascot reviewing three common website SEO problems"
       }
-    }
+    },
+    "authorId": "oleksandr-padalko"
   },
   {
     "id": "5-lazy-seo-techniques",
@@ -2163,7 +2348,8 @@
         "serviceLinkText": "technical audit",
         "imageAlt": "Raccoon relaxing with a laptop in a purple office beside a list of five SEO techniques."
       }
-    }
+    },
+    "authorId": "oleksandr-padalko"
   },
   {
     "id": "fake-seo-traffic",
@@ -2202,7 +2388,8 @@
         "source": "fake-seo-traffic-en.md",
         "imageAlt": "Raccoon SEO analyst investigating suspicious website traffic, GA4, Google Search Console, leads and sales."
       }
-    }
+    },
+    "authorId": "oleksandr-padalko"
   },
   {
     "id": "n8n-ai-agent-guide",
@@ -2242,7 +2429,8 @@
         "source": "n8n-ai-agent-en.md",
         "imageAlt": "AI agent built with n8n automating email, messages, spreadsheets and calendar tasks."
       }
-    }
+    },
+    "authorId": "oleksandr-padalko"
   },
   {
     "id": "n8n-business-automation",
@@ -2267,7 +2455,6 @@
         "description": "Що таке n8n і як автоматизувати заявки, Telegram, Google Sheets, SEO-звіти та AI-агентів. Практичний погляд на автоматизацію малого бізнесу.",
         "excerpt": "Заявки, таблиці, повідомлення, звіти та десятки повторюваних дій. Розбираю, як n8n допомагає зв'язати різні сервіси в одну систему й позбутися частини ручної роботи.",
         "source": "n8n-uk.md",
-        "author": "Олександр Падалко",
         "ctaTitle": "Хочете автоматизувати роботу свого бізнесу?",
         "cta": "Raccoon SEO Studio допомагає інтегрувати сайти з n8n, налаштовувати автоматичну обробку заявок, сповіщення, звіти та AI-інструменти.",
         "button": "Обговорити проєкт",
@@ -2280,7 +2467,6 @@
         "description": "Jak wykorzystać n8n do automatyzacji formularzy, Telegrama, Google Sheets, raportów SEO i agentów AI? Praktyczny poradnik dla firm.",
         "excerpt": "Formularze, wiadomości, arkusze i raporty nie muszą wymagać ciągłego ręcznego przepisywania danych. Sprawdź, jak n8n łączy narzędzia w jeden proces.",
         "source": "n8n-pl.md",
-        "author": "Олександр Падалко",
         "ctaTitle": "Chcesz zautomatyzować procesy w swojej firmie?",
         "cta": "Raccoon SEO Studio pomaga integrować strony internetowe z n8n, automatyzować obsługę zgłoszeń, powiadomienia, raporty i narzędzia AI.",
         "button": "Porozmawiajmy o projekcie",
@@ -2293,13 +2479,13 @@
         "description": "Learn how n8n connects website forms, Telegram, Google Sheets, SEO reporting, AI agents and monitoring into practical business workflows.",
         "excerpt": "Website enquiries, spreadsheets, messages and reports often involve unnecessary manual work. Here is how n8n connects business tools into practical automated workflows.",
         "source": "n8n-en.md",
-        "author": "Олександр Падалко",
         "ctaTitle": "Want to Automate Your Business Workflows?",
         "cta": "Raccoon SEO Studio helps connect websites with n8n and automate enquiries, notifications, reporting and AI-powered workflows.",
         "button": "Discuss Your Project",
         "imageAlt": "SEO Raccoon illustrating n8n business workflow automation"
       }
-    }
+    },
+    "authorId": "oleksandr-padalko"
   },
   {
     "id": "multi-regional-seo",
@@ -2354,7 +2540,8 @@
         "button": "Discuss Your Project",
         "imageAlt": "SEO Raccoon analyzing multi-regional website optimization across Europe"
       }
-    }
+    },
+    "authorId": "oleksandr-padalko"
   },
   {
     "id": "three-seo-rules",
@@ -2411,7 +2598,8 @@
       "website-launch"
     ],
     "imageWidth": 1672,
-    "imageHeight": 941
+    "imageHeight": 941,
+    "authorId": "oleksandr-padalko"
   },
   {
     "id": "website-launch",
@@ -2444,6 +2632,7 @@
       "three-seo-rules"
     ],
     "imageWidth": 1671,
-    "imageHeight": 941
+    "imageHeight": 941,
+    "authorId": "oleksandr-padalko"
   }
 ]

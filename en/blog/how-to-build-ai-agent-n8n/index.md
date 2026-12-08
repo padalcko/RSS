@@ -218,9 +218,11 @@ The real value of AI automation is not the technology itself. It is the time you
 
 ## About the author
 
+![Oleksandr Padalko](https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp)
+
 Oleksandr Padalko
 
-Frontend Developer / SEO Engineer
+Frontend Developer & SEO Engineer
 
 Raccoon SEO Studio
 
@@ -234,4 +236,4 @@ Automation
 
 Website enquiries, spreadsheets, messages and reports often involve unnecessary manual work. Here is how n8n connects business tools into practical automated workflows.
 
-Олександр Падалко · 19/11/2026 · 7 min read
+Oleksandr Padalko · 19/11/2026 · 7 min read

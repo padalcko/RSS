@@ -237,7 +237,7 @@ No. AI can present business information through its own interface, but website d
 
 ## About the author
 
-![Oleksandr Padalko, Frontend Developer & SEO Engineer](https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp)
+![Oleksandr Padalko](https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp)
 
 Oleksandr Padalko
 

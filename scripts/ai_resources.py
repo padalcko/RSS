@@ -112,6 +112,16 @@ def render(node, page, images=None):
     if node.has('faq-question'): return '\n\n### '+node.text()+'\n\n'
     if excluded(node) or node.tag=='h1': return ''
     if not node.tag: return re.sub(r'\s+',' ',node.data)
+    if node.tag in ('pre', 'code'):
+        ancestor = node.parent
+        while ancestor and not ancestor.has('blog-knowledge-base'):
+            ancestor = ancestor.parent
+        if ancestor:
+            if node.tag == 'pre':
+                code = next(node.all('code'))
+                language = code.attrs.get('class', '').removeprefix('language-')
+                return '\n\n```'+language+'\n'+code.raw()+'\n```\n\n'
+            return '`'+node.raw()+'`'
     if node.tag=='img':
         src,alt=node.attrs.get('src',''),node.attrs.get('alt','')
         if not src or not alt or src in images: return ''
@@ -169,9 +179,13 @@ def render(node, page, images=None):
 
 
 def clean(text):
-    text=re.sub(r'[ \t]+\n','\n',text)
-    text=re.sub(r'\n[ \t]+(?![ \t]|- )','\n',text)
-    return re.sub(r'\n{3,}','\n\n',text).strip()
+    # Keep tutorial prompts, expressions and JSON whitespace intact inside fences.
+    parts=re.split(r'(```[^\n]*\n.*?\n```)',text,flags=re.S)
+    for i in range(0,len(parts),2):
+        value=re.sub(r'[ \t]+\n','\n',parts[i])
+        value=re.sub(r'\n[ \t]+(?![ \t]|- )','\n',value)
+        parts[i]=re.sub(r'\n{3,}','\n\n',value)
+    return ''.join(parts).strip()
 
 
 

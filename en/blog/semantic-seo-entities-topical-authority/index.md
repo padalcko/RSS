@@ -727,9 +727,13 @@ No. Local search queries, terminology, commercial conditions, customer expectati
 
 ## About the author
 
+![Oleksandr Padalko](https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp)
+
 Oleksandr Padalko
 
-Frontend Developer & SEO Engineer | Raccoon SEO Studio
+Frontend Developer & SEO Engineer
+
+Raccoon SEO Studio
 
 ## Is your website ready for semantic and AI-powered search?
 

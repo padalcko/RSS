@@ -246,7 +246,7 @@ W serwisie technicznym najważniejsze są dokładność, kompletność i dostęp
 
 ## O autorze
 
-![Oleksandr Padalko, Frontend Developer & SEO Engineer](https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp)
+![Oleksandr Padalko](https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp)
 
 Oleksandr Padalko
 

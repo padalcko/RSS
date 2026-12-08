@@ -194,11 +194,13 @@ As shoppers learn to trust agents, retailers and payment providers are developin
 
 ## About the author
 
+![Oleksandr Padalko](https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp)
+
 Oleksandr Padalko
 
-Raccoon SEO Studio
+Frontend Developer & SEO Engineer
 
-Wrocław, 2026
+Raccoon SEO Studio
 
 ## Related articles
 

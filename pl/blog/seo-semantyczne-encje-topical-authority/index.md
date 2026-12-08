@@ -725,9 +725,13 @@ Nie. Należy uwzględnić lokalne zapytania, terminologię, warunki handlowe, oc
 
 ## O autorze
 
+![Oleksandr Padalko](https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp)
+
 Oleksandr Padalko
 
-Frontend Developer & SEO Engineer | Raccoon SEO Studio
+Frontend Developer & SEO Engineer
+
+Raccoon SEO Studio
 
 ## Czy Twoja strona jest gotowa na wyszukiwanie semantyczne i AI?
 

@@ -8,6 +8,16 @@ Kanoniczna strona HTML: https://raccoon-studio.com.ua/pl/blog/
 
 SEO, AI, tworzenie stron i automatyzacja. Piszemy o tym, co sprawdzamy w praktyce.
 
+![Szop pokazuje workflow agenta AI n8n z własną bazą wiedzy](https://raccoon-studio.com.ua/images/blog/n8n-ai-agent-knowledge-base.webp)
+
+Sztuczna inteligencja · Automatyzacja
+
+## [Jak stworzyć agenta AI w n8n z własną bazą wiedzy – poradnik krok po kroku](https://raccoon-studio.com.ua/pl/blog/n8n-ai-agent-baza-wiedzy/)
+
+Jak stworzyć agenta AI w n8n z własną bazą wiedzy? Data Tables, OpenAI, workflow, oszczędność czasu, koszty i bezpieczeństwo.
+
+Oleksandr Padalko · 08.12.2026 · 16 min czytania
+
 ![Szop Raccoon SEO Studio rozważa znaczenie semantycznego HTML i rozwoju stron internetowych w erze sztucznej inteligencji.](https://raccoon-studio.com.ua/images/blog/return-to-html-ai-era.webp)
 
 Tworzenie stron · SEO · Sztuczna inteligencja
@@ -146,7 +156,7 @@ Automatyzacja
 
 Formularze, wiadomości, arkusze i raporty nie muszą wymagać ciągłego ręcznego przepisywania danych. Sprawdź, jak n8n łączy narzędzia w jeden proces.
 
-Олександр Падалко · 19.11.2026 · 5 min czytania
+Oleksandr Padalko · 19.11.2026 · 5 min czytania
 
 ![Szop SEO analizuje pozycjonowanie stron w Polsce i innych krajach Europy](https://raccoon-studio.com.ua/images/blog/multi-regional-seo-raccoon-studio.webp)
 

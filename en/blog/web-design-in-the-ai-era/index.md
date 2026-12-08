@@ -246,7 +246,7 @@ Accuracy, completeness and accessibility of information are primary consideratio
 
 ## About the author
 
-![Oleksandr Padalko, Frontend Developer & SEO Engineer](https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp)
+![Oleksandr Padalko](https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp)
 
 Oleksandr Padalko
 
