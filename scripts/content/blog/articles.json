@@ -1,5 +1,148 @@
 [
   {
+    "id": "state-of-ai-2026",
+    "category": "ai",
+    "categories": [
+      "ai",
+      "seo",
+      "automation"
+    ],
+    "authorId": "yurii-chystiakov",
+    "published": "2026-12-09",
+    "modified": "2026-12-09",
+    "image": "/images/blog/state-of-ai-2026-raccoon.webp",
+    "socialImage": "/images/blog/state-of-ai-2026-raccoon.webp",
+    "imageWidth": 1672,
+    "imageHeight": 941,
+    "orderedLists": true,
+    "unorderedLists": true,
+    "tables": true,
+    "inlineStrong": true,
+    "inlineCode": true,
+    "stateAi2026": true,
+    "faqSchema": true,
+    "sources": [
+      "https://openrouter.ai/state-of-ai/2026",
+      "https://openrouter.ai/state-of-ai-2026.json",
+      "https://openrouter.ai/state-of-ai/2026/llms.txt"
+    ],
+    "relatedIds": [
+      "semantic-seo-entities-topical-authority",
+      "n8n-ai-agent-knowledge-base",
+      "seo-2026-google-ai-search"
+    ],
+    "translations": {
+      "uk": {
+        "slug": "state-of-ai-2026-ai-agenty-ekonomika",
+        "title": "State of AI 2026: від чат-ботів до AI-агентів та нової економіки бізнесу",
+        "seoTitle": "State of AI 2026: AI-агенти, економіка та прогнози на 2027",
+        "description": "Аналіз OpenRouter State of AI 2026: розвиток AI-агентів, вартість токенів, автоматизація бізнесу, SEO, GEO та прогнози на 2027 рік.",
+        "excerpt": "Що показує звіт OpenRouter про агентні системи, токенну економіку, моделі з відкритими вагами та автоматизацію бізнесу.",
+        "imageAlt": "Обкладинка State of AI 2026: фірмовий єнот Raccoon SEO Studio та мережа AI-агентів.",
+        "source": "state-of-ai-2026-uk.md",
+        "sourcesHeading": "Джерела OpenRouter",
+        "sourceLabels": [
+          "OpenRouter. State of AI 2026. Грудень 2026.",
+          "Дані графіків OpenRouter State of AI 2026 у форматі JSON.",
+          "Машиночитаний путівник OpenRouter State of AI 2026."
+        ],
+        "inlineLinks": [
+          {
+            "text": "технічне SEO",
+            "href": "/blog/semantychne-seo-sutnosti-topical-authority/"
+          },
+          {
+            "text": "корпоративні бази знань",
+            "href": "/blog/n8n-ai-agent-baza-znan/"
+          },
+          {
+            "text": "AI-консультант школи польської мови Expres Polish",
+            "href": "/cases/expres-polish/"
+          },
+          {
+            "text": "технічний AI-консультант Laser Tech Service",
+            "href": "/cases/laser-tech-service/"
+          }
+        ],
+        "ctaTitle": "Обговорити AI-автоматизацію бізнесу",
+        "button": "Обговорити AI-автоматизацію бізнесу",
+        "relatedTitles": {}
+      },
+      "pl": {
+        "slug": "state-of-ai-2026-agenci-ai-ekonomia",
+        "title": "State of AI 2026: od chatbotów do agentów AI i nowej ekonomii biznesu",
+        "seoTitle": "State of AI 2026: agenci AI, ekonomia i prognozy na 2027",
+        "description": "Analiza raportu OpenRouter State of AI 2026: agenci AI, koszty tokenów, automatyzacja biznesu, SEO, GEO i prognozy na 2027 rok.",
+        "excerpt": "Co raport OpenRouter mówi o agentach AI, ekonomii tokenów, modelach z otwartymi wagami i automatyzacji biznesu.",
+        "imageAlt": "Okładka State of AI 2026: firmowy szop Raccoon SEO Studio i sieć agentów AI.",
+        "source": "state-of-ai-2026-pl.md",
+        "sourcesHeading": "Źródła OpenRouter",
+        "sourceLabels": [
+          "OpenRouter. State of AI 2026. Grudzień 2026.",
+          "Dane wykresów OpenRouter State of AI 2026 w formacie JSON.",
+          "Przewodnik OpenRouter State of AI 2026 dla systemów AI."
+        ],
+        "inlineLinks": [
+          {
+            "text": "Techniczne SEO",
+            "href": "/pl/blog/seo-semantyczne-encje-topical-authority/"
+          },
+          {
+            "text": "bazy wiedzy",
+            "href": "/pl/blog/n8n-ai-agent-baza-wiedzy/"
+          },
+          {
+            "text": "szkoły językowej Expres Polish",
+            "href": "/pl/cases/expres-polish/"
+          },
+          {
+            "text": "Laser Tech Service",
+            "href": "/pl/cases/laser-tech-service/"
+          }
+        ],
+        "ctaTitle": "Porozmawiajmy o automatyzacji AI w Twojej firmie",
+        "button": "Porozmawiajmy o automatyzacji AI w Twojej firmie",
+        "relatedTitles": {}
+      },
+      "en": {
+        "slug": "state-of-ai-2026-ai-agents-economics",
+        "title": "State of AI 2026: From Chatbots to AI Agents and a New Business Economy",
+        "seoTitle": "State of AI 2026: AI Agents, Economics and 2027 Outlook",
+        "description": "Analysis of OpenRouter's State of AI 2026 report: AI agents, token economics, business automation, SEO, GEO and predictions for 2027.",
+        "excerpt": "What OpenRouter’s report reveals about agentic systems, token economics, open-weight models and business automation.",
+        "imageAlt": "State of AI 2026 cover: the Raccoon SEO Studio mascot and a network of AI agents.",
+        "source": "state-of-ai-2026-en.md",
+        "sourcesHeading": "OpenRouter sources",
+        "sourceLabels": [
+          "OpenRouter. State of AI 2026. December 2026.",
+          "OpenRouter State of AI 2026 chart data in JSON format.",
+          "OpenRouter State of AI 2026 machine-readable reading guide."
+        ],
+        "inlineLinks": [
+          {
+            "text": "Technical SEO",
+            "href": "/en/blog/semantic-seo-entities-topical-authority/"
+          },
+          {
+            "text": "corporate knowledge bases",
+            "href": "/en/blog/n8n-ai-agent-knowledge-base/"
+          },
+          {
+            "text": "AI consultants developed for Expres Polish",
+            "href": "/en/cases/expres-polish/"
+          },
+          {
+            "text": "Laser Tech Service",
+            "href": "/en/cases/laser-tech-service/"
+          }
+        ],
+        "ctaTitle": "Discuss AI automation for your business",
+        "button": "Discuss AI automation for your business",
+        "relatedTitles": {}
+      }
+    }
+  },
+  {
     "id": "google-search-console-generative-ai-report",
     "category": "seo",
     "categories": [

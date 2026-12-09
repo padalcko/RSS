@@ -140,6 +140,9 @@ def article_body(article,lang):
  if article.get('gscReport'):
   from gsc_ai_report import enhance
   body=enhance(body,t['gsc'])
+ if article.get('stateAi2026'):
+  from state_ai_2026 import enhance
+  body=enhance(body,lang)
  cta_button=(f"<a class=\"nav-cta\" style=\"color: var(--white)\" href=\"{home(lang)}#contacts\">{e(t.get('button',c['button']))}</a>" if article.get('contactLink') else f"<button type=\"button\" class=\"nav-cta js-open-modal\">{e(t.get('button',c['button']))}</button>")
  cta_heading=f"<h2>{e(t['ctaTitle'])}</h2>" if t.get('ctaTitle') else ''
  cta_html=f'<aside class="blog-cta">{cta_heading}<p>{e(t.get("cta",c["cta"]))}</p><div>{cta_button}<a href="{home(lang)}#services">{c["services"]}</a></div></aside>' if article.get('showCta',True) else ''
@@ -211,7 +214,10 @@ def build_page(lang,article=None):
   schema['mentions']={'@id':extra[1]['@id']}
   graph.extend(extra)
  if article and article.get('faqSchema'):
-  if article.get('gscReport'):
+  if article.get('stateAi2026'):
+   from state_ai_2026 import faq_schema
+   graph.append(faq_schema(lang,url))
+  elif article.get('gscReport'):
    from gsc_ai_report import faq_schema
    graph.append(faq_schema(source(article,lang),url))
   elif article.get('knowledgeBase'):
@@ -250,6 +256,7 @@ def build_page(lang,article=None):
 {footer}
 {modal}
 <script src="/script/script.js" defer></script>
+{'<script src="/script/state-ai-2026-calculator.js" defer></script>' if article and article.get('stateAi2026') else ''}
 {'' if article else '<script src="/script/blog.js" defer></script>'}
 </body></html>
 '''

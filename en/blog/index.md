@@ -8,6 +8,16 @@ Canonical HTML page: https://raccoon-studio.com.ua/en/blog/
 
 SEO, AI, web development and automation. We write about what we actually test.
 
+![State of AI 2026 cover: the Raccoon SEO Studio mascot and a network of AI agents.](https://raccoon-studio.com.ua/images/blog/state-of-ai-2026-raccoon.webp)
+
+Artificial Intelligence · SEO · Automation
+
+## [State of AI 2026: From Chatbots to AI Agents and a New Business Economy](https://raccoon-studio.com.ua/en/blog/state-of-ai-2026-ai-agents-economics/)
+
+What OpenRouter’s report reveals about agentic systems, token economics, open-weight models and business automation.
+
+Yurii Chystiakov · 09/12/2026 · 5 min read
+
 ![Raccoon SEO Studio mascot analyzing the Generative AI report in Google Search Console.](https://raccoon-studio.com.ua/images/blog/google-search-console-generative-ai-report.webp)
 
 SEO · Artificial Intelligence

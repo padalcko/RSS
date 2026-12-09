@@ -96,6 +96,11 @@
   Link: <https://raccoon-studio.com.ua/blog/seo-2026-google-ai-search/>; rel="canonical"
   X-Robots-Tag: noindex
 
+/blog/state-of-ai-2026-ai-agenty-ekonomika/index.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://raccoon-studio.com.ua/blog/state-of-ai-2026-ai-agenty-ekonomika/>; rel="canonical"
+  X-Robots-Tag: noindex
+
 /blog/try-pravyla-seo/index.md
   Content-Type: text/markdown; charset=utf-8
   Link: <https://raccoon-studio.com.ua/blog/try-pravyla-seo/>; rel="canonical"
@@ -234,6 +239,11 @@
 /en/blog/seo-2026-google-ai-search/index.md
   Content-Type: text/markdown; charset=utf-8
   Link: <https://raccoon-studio.com.ua/en/blog/seo-2026-google-ai-search/>; rel="canonical"
+  X-Robots-Tag: noindex
+
+/en/blog/state-of-ai-2026-ai-agents-economics/index.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://raccoon-studio.com.ua/en/blog/state-of-ai-2026-ai-agents-economics/>; rel="canonical"
   X-Robots-Tag: noindex
 
 /en/blog/three-seo-rules/index.md
@@ -379,6 +389,11 @@
 /pl/blog/start-nowej-strony-seo/index.md
   Content-Type: text/markdown; charset=utf-8
   Link: <https://raccoon-studio.com.ua/pl/blog/start-nowej-strony-seo/>; rel="canonical"
+  X-Robots-Tag: noindex
+
+/pl/blog/state-of-ai-2026-agenci-ai-ekonomia/index.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://raccoon-studio.com.ua/pl/blog/state-of-ai-2026-agenci-ai-ekonomia/>; rel="canonical"
   X-Robots-Tag: noindex
 
 /pl/blog/trzy-zasady-seo/index.md

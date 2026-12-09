@@ -484,6 +484,24 @@
       "image": "https://raccoon-studio.com.ua/images/blog/seo-2026-google-ai-search.webp"
     },
     {
+      "name": "State of AI 2026: від чат-ботів до AI-агентів та нової економіки бізнесу",
+      "description": "Аналіз OpenRouter State of AI 2026: розвиток AI-агентів, вартість токенів, автоматизація бізнесу, SEO, GEO та прогнози на 2027 рік.",
+      "language": "uk",
+      "url": "https://raccoon-studio.com.ua/blog/state-of-ai-2026-ai-agenty-ekonomika/",
+      "markdown": "https://raccoon-studio.com.ua/blog/state-of-ai-2026-ai-agenty-ekonomika/index.md",
+      "author": {
+        "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#yurii-chystiakov",
+        "name": "Юрій Чистяков",
+        "image": "https://raccoon-studio.com.ua/images/optimized/yuriy-400.webp",
+        "jobTitle": "SEO Specialist",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/state-of-ai-2026-raccoon.webp"
+    },
+    {
       "name": "Три правила SEO, які я не раджу порушувати",
       "description": "Чому не варто бездумно змінювати URL, переробляти успішні сторінки та копіювати конкурентів. Три практичні правила технічного SEO.",
       "language": "uk",
@@ -1034,6 +1052,24 @@
       "image": "https://raccoon-studio.com.ua/images/blog/seo-2026-google-ai-search.webp"
     },
     {
+      "name": "State of AI 2026: From Chatbots to AI Agents and a New Business Economy",
+      "description": "Analysis of OpenRouter's State of AI 2026 report: AI agents, token economics, business automation, SEO, GEO and predictions for 2027.",
+      "language": "en",
+      "url": "https://raccoon-studio.com.ua/en/blog/state-of-ai-2026-ai-agents-economics/",
+      "markdown": "https://raccoon-studio.com.ua/en/blog/state-of-ai-2026-ai-agents-economics/index.md",
+      "author": {
+        "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#yurii-chystiakov",
+        "name": "Yurii Chystiakov",
+        "image": "https://raccoon-studio.com.ua/images/optimized/yuriy-400.webp",
+        "jobTitle": "SEO Specialist",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/state-of-ai-2026-raccoon.webp"
+    },
+    {
       "name": "Three SEO Rules I Would Not Ignore",
       "description": "Changing URLs, rewriting successful pages and copying competitors can damage organic visibility. Three practical rules for safer SEO decisions.",
       "language": "en",
@@ -1566,6 +1602,24 @@
       "image": "https://raccoon-studio.com.ua/images/blog/website-launch.png"
     },
     {
+      "name": "State of AI 2026: od chatbotów do agentów AI i nowej ekonomii biznesu",
+      "description": "Analiza raportu OpenRouter State of AI 2026: agenci AI, koszty tokenów, automatyzacja biznesu, SEO, GEO i prognozy na 2027 rok.",
+      "language": "pl",
+      "url": "https://raccoon-studio.com.ua/pl/blog/state-of-ai-2026-agenci-ai-ekonomia/",
+      "markdown": "https://raccoon-studio.com.ua/pl/blog/state-of-ai-2026-agenci-ai-ekonomia/index.md",
+      "author": {
+        "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#yurii-chystiakov",
+        "name": "Jurij Czystiakow",
+        "image": "https://raccoon-studio.com.ua/images/optimized/yuriy-400.webp",
+        "jobTitle": "SEO Specialist",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/state-of-ai-2026-raccoon.webp"
+    },
+    {
       "name": "Trzy zasady SEO, których nie warto łamać",
       "description": "Zmiana adresów URL, przebudowa działających stron i kopiowanie konkurencji mogą zaszkodzić SEO. Poznaj trzy praktyczne zasady.",
       "language": "pl",
@@ -1872,6 +1926,13 @@
       "language": "uk",
       "url": "https://raccoon-studio.com.ua/blog/seo-2026-google-ai-search/",
       "markdown": "https://raccoon-studio.com.ua/blog/seo-2026-google-ai-search/index.md"
+    },
+    {
+      "name": "State of AI 2026: від чат-ботів до AI-агентів та нової економіки бізнесу",
+      "description": "Аналіз OpenRouter State of AI 2026: розвиток AI-агентів, вартість токенів, автоматизація бізнесу, SEO, GEO та прогнози на 2027 рік.",
+      "language": "uk",
+      "url": "https://raccoon-studio.com.ua/blog/state-of-ai-2026-ai-agenty-ekonomika/",
+      "markdown": "https://raccoon-studio.com.ua/blog/state-of-ai-2026-ai-agenty-ekonomika/index.md"
     },
     {
       "name": "Три правила SEO, які я не раджу порушувати",
@@ -2597,6 +2658,13 @@
       "language": "en",
       "url": "https://raccoon-studio.com.ua/en/blog/seo-2026-google-ai-search/",
       "markdown": "https://raccoon-studio.com.ua/en/blog/seo-2026-google-ai-search/index.md"
+    },
+    {
+      "name": "State of AI 2026: From Chatbots to AI Agents and a New Business Economy",
+      "description": "Analysis of OpenRouter's State of AI 2026 report: AI agents, token economics, business automation, SEO, GEO and predictions for 2027.",
+      "language": "en",
+      "url": "https://raccoon-studio.com.ua/en/blog/state-of-ai-2026-ai-agents-economics/",
+      "markdown": "https://raccoon-studio.com.ua/en/blog/state-of-ai-2026-ai-agents-economics/index.md"
     },
     {
       "name": "Three SEO Rules I Would Not Ignore",
@@ -3386,6 +3454,13 @@
       "language": "pl",
       "url": "https://raccoon-studio.com.ua/pl/blog/start-nowej-strony-seo/",
       "markdown": "https://raccoon-studio.com.ua/pl/blog/start-nowej-strony-seo/index.md"
+    },
+    {
+      "name": "State of AI 2026: od chatbotów do agentów AI i nowej ekonomii biznesu",
+      "description": "Analiza raportu OpenRouter State of AI 2026: agenci AI, koszty tokenów, automatyzacja biznesu, SEO, GEO i prognozy na 2027 rok.",
+      "language": "pl",
+      "url": "https://raccoon-studio.com.ua/pl/blog/state-of-ai-2026-agenci-ai-ekonomia/",
+      "markdown": "https://raccoon-studio.com.ua/pl/blog/state-of-ai-2026-agenci-ai-ekonomia/index.md"
     },
     {
       "name": "Trzy zasady SEO, których nie warto łamać",

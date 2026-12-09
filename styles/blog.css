@@ -264,3 +264,34 @@
   .blog-return-html-flow { justify-content: flex-start; }
   .blog-return-html-compare { grid-template-columns: 1fr; }
 }
+
+.state-ai-figure { margin: 0 0 28px; }
+.state-ai-figure img { display: block; width: 100%; height: auto; }
+.state-ai-figure figcaption { margin-top: 9px; font-size: 15px; line-height: 1.55; text-align: center; }
+.state-ai-source-kind { font-weight: 700; }
+.state-ai-calculator { margin: 28px 0; padding: 22px; border: 1px solid var(--border-color); border-radius: 14px; }
+.state-ai-calculator h3 { margin-top: 0; }
+.state-ai-fields { display: grid; grid-template-columns: minmax(0, 1fr); align-items: stretch; gap: 14px; }
+.state-ai-fields label { display: flex; min-width: 0; flex-direction: column; align-items: stretch; gap: 8px; font-weight: 600; }
+.state-ai-fields label span { display: block; }
+.state-ai-fields input { box-sizing: border-box; width: 100%; height: 48px; min-height: 48px; margin-top: auto; padding: 8px 10px; border: 1px solid var(--border-color); border-radius: 7px; color: inherit; background: var(--white); font: inherit; }
+.state-ai-results { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); align-items: stretch; gap: 12px; margin: 20px 0 10px; }
+.state-ai-result { display: flex; min-width: 0; flex-direction: column; grid-column: span 2; padding: 16px; border: 1px solid var(--border-color); border-radius: 10px; background: var(--cloud); }
+.state-ai-result--3, .state-ai-result--4 { grid-column: span 3; }
+.state-ai-result dt { line-height: 1.4; }
+.state-ai-result dd { margin: auto 0 0; padding-top: 14px; font-size: 1.15em; font-weight: 700; font-variant-numeric: tabular-nums; }
+.state-ai-result dd > span { display: block; }
+.state-ai-result small { display: block; margin-top: 5px; font-size: .82em; font-weight: 400; line-height: 1.4; }
+.state-ai-note { margin-bottom: 0; font-size: .92em; }
+@media (min-width: 577px) {
+  .state-ai-fields { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 1200px) {
+  .state-ai-fields { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+@media (max-width: 576px) {
+  .state-ai-calculator { padding: 16px; }
+  .state-ai-results { grid-template-columns: minmax(0, 1fr); }
+  .state-ai-result, .state-ai-result--3, .state-ai-result--4 { grid-column: 1; }
+}
+.state-ai-faq { margin-top: 32px; }

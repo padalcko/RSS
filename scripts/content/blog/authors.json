@@ -26,6 +26,18 @@
         "en": "Raccoon SEO Studio"
       },
       "image": "/images/brand/raccoon-icon-512.png"
+    },
+    "yurii-chystiakov": {
+      "type": "Person",
+      "id": "/#yurii-chystiakov",
+      "names": {
+        "uk": "Юрій Чистяков",
+        "pl": "Jurij Czystiakow",
+        "en": "Yurii Chystiakov"
+      },
+      "jobTitle": "SEO Specialist",
+      "image": "/images/optimized/yuriy-400.webp",
+      "organization": "raccoon-seo-studio"
     }
   }
 }

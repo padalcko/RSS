@@ -8,6 +8,16 @@
 
 SEO, AI, розробка сайтів та автоматизація. Пишемо про те, що перевіряємо на практиці.
 
+![Обкладинка State of AI 2026: фірмовий єнот Raccoon SEO Studio та мережа AI-агентів.](https://raccoon-studio.com.ua/images/blog/state-of-ai-2026-raccoon.webp)
+
+Штучний інтелект · SEO · Автоматизація
+
+## [State of AI 2026: від чат-ботів до AI-агентів та нової економіки бізнесу](https://raccoon-studio.com.ua/blog/state-of-ai-2026-ai-agenty-ekonomika/)
+
+Що показує звіт OpenRouter про агентні системи, токенну економіку, моделі з відкритими вагами та автоматизацію бізнесу.
+
+Юрій Чистяков · 09.12.2026 · 6 хв читання
+
 ![Єнот Raccoon SEO Studio аналізує звіт Generative AI у Google Search Console.](https://raccoon-studio.com.ua/images/blog/google-search-console-generative-ai-report.webp)
 
 SEO · Штучний інтелект
