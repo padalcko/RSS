@@ -8,6 +8,16 @@
 
 SEO, AI, розробка сайтів та автоматизація. Пишемо про те, що перевіряємо на практиці.
 
+![Єнот Raccoon SEO Studio перевіряє доставку заявок і аналітичні події Google Analytics за допомогою n8n.](https://raccoon-studio.com.ua/images/blog/ga4-lead-reconciliation-raccoon.webp)
+
+SEO · Автоматизація
+
+## [Форма відправилась, а GA4 мовчить: як контролювати заявки за допомогою n8n](https://raccoon-studio.com.ua/blog/ga4-kontrol-zaiavok-n8n/)
+
+Практичне спостереження про доставлену заявку без видимої події GA4 та демонстраційний workflow n8n для звірки бізнес-даних з аналітикою.
+
+Олександр Падалко · 14.12.2026 · 7 хв читання
+
 ![Обкладинка State of AI 2026: фірмовий єнот Raccoon SEO Studio та мережа AI-агентів.](https://raccoon-studio.com.ua/images/blog/state-of-ai-2026-raccoon.webp)
 
 Штучний інтелект · SEO · Автоматизація

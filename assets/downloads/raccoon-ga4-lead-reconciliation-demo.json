@@ -1,0 +1,72 @@
+{
+  "name": "Raccoon - GA4 lead reconciliation DEMO",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "ebda92d6-6025-4a29-bd20-d3af9fa6e7a9",
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Synthetic daily totals. No personal data, credentials, or network calls.\nreturn [{json: {\n  date: \"2026-12-10\", timezone: \"Europe/Warsaw\", source: \"website_contact\", event_name: \"generate_lead\",\n  unique_accepted: 120, analytics_eligible: 100, ga4_event_count: 93,\n  reporting_age_hours: 72, api_ok: true, comparable_scope: true\n}}];"
+      },
+      "id": "2e19d70c-ce24-4363-9b22-eaa8996278fb",
+      "name": "Synthetic daily totals",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        260,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "return $input.all().map(({json: d}) => {\n  const {unique_accepted: accepted, analytics_eligible: expected, ga4_event_count: observed} = d;\n  const valid = [accepted, expected, observed].every(n => Number.isSafeInteger(n) && n >= 0) && expected <= accepted;\n  if (!d.api_ok || !d.comparable_scope || !valid) return {json: {...d, status: \"data_unavailable\", gap: null, gap_pct: null}};\n  if (d.reporting_age_hours < 48) return {json: {...d, status: \"pending\", gap: null, gap_pct: null}};\n  const gap = expected - observed;\n  const gap_pct = expected === 0 ? null : Math.round(gap / expected * 10000) / 100;\n  return {json: {...d, gap, gap_pct, status: gap === 0 ? \"matched_totals\" : \"investigate\", note: \"Aggregate comparison only; not proof of missing individual leads.\"}};\n});"
+      },
+      "id": "e347f685-ee52-4d3a-acd5-03b9a02a1cd8",
+      "name": "Compare daily totals",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        520,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "Manual Trigger": {
+      "main": [
+        [
+          {
+            "node": "Synthetic daily totals",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Synthetic daily totals": {
+      "main": [
+        [
+          {
+            "node": "Compare daily totals",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Europe/Warsaw"
+  },
+  "pinData": {}
+}

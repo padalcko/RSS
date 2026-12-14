@@ -140,12 +140,15 @@ def article_body(article,lang):
  if article.get('gscReport'):
   from gsc_ai_report import enhance
   body=enhance(body,t['gsc'])
+ if article.get('ga4Reconciliation'):
+  from ga4_reconciliation_article import enhance
+  body=enhance(body,lang,t)
  if article.get('stateAi2026'):
   from state_ai_2026 import enhance
   body=enhance(body,lang)
  cta_button=(f"<a class=\"nav-cta\" style=\"color: var(--white)\" href=\"{home(lang)}#contacts\">{e(t.get('button',c['button']))}</a>" if article.get('contactLink') else f"<button type=\"button\" class=\"nav-cta js-open-modal\">{e(t.get('button',c['button']))}</button>")
  cta_heading=f"<h2>{e(t['ctaTitle'])}</h2>" if t.get('ctaTitle') else ''
- cta_html=f'<aside class="blog-cta">{cta_heading}<p>{e(t.get("cta",c["cta"]))}</p><div>{cta_button}<a href="{home(lang)}#services">{c["services"]}</a></div></aside>' if article.get('showCta',True) else ''
+ cta_html=f'<aside class="blog-cta">{cta_heading}<p>{e(t.get("cta",c["cta"]))}</p><div>{cta_button}<a href="{e(t.get("serviceHref",home(lang)+"#services"),quote=True)}">{e(t.get("serviceLinkLabel",c["services"]))}</a></div></aside>' if article.get('showCta',True) else ''
  related_html=f'<section class="blog-related"><h2>{c["related"]}</h2><ul class="blog-grid">'+''.join(card(a,lang,t.get('relatedTitles',{}).get(a['id'])) for a in related)+'</ul></section>' if related else ''
  if t.get('serviceLinkText'):
   text=e(t['serviceLinkText'])
@@ -196,6 +199,9 @@ def build_page(lang,article=None):
  if article: schema.update(headline=t['title'],author=author,datePublished=article['published'],dateModified=article['modified'],image=social,wordCount=words(article,lang),articleSection=[c['categories'][KEYS.index(key)] for key in categories(article)] if article.get('categories') else c['categories'][KEYS.index(article['category'])],mainEntityOfPage={'@type':'WebPage','@id':url},isPartOf={'@type':'Blog','@id':BASE+route(lang)+'#blog','name':c['name']})
  else: schema['blogPost']=[{'@type':'BlogPosting','headline':a['translations'][lang]['title'],'url':BASE+route(lang,a),'author':author_reference(a,BASE),'datePublished':a['published'],'dateModified':a['modified'],**({'image':BASE+localized_visual(a,lang)['socialImage']} if localized_visual(a,lang)['socialImage'] else {})} for a in ARTICLES if lang in a['translations']]
  if article and t.get('keywords'): schema['keywords']=t['keywords']
+ if article and article.get('semanticEntities'):
+  schema['about']=[{'@type':'Thing','name':name} for name in article['semanticEntities']['about']]
+  schema['mentions']=[{'@type':'Thing','name':name} for name in article['semanticEntities']['mentions']]
  if article and article.get('webDesignAI'):
   schema['about']=[{'@type':'Thing','name':name} for name in article['about']]
   schema['mentions']=[{'@type':'Organization' if name in ('Laser Tech Service','VELORA Studio') else 'Thing','name':name} for name in article['mentions']]
@@ -219,6 +225,9 @@ def build_page(lang,article=None):
    graph.append(faq_schema(lang,url))
   elif article.get('gscReport'):
    from gsc_ai_report import faq_schema
+   graph.append(faq_schema(source(article,lang),url))
+  elif article.get('ga4Reconciliation'):
+   from ga4_reconciliation_article import faq_schema
    graph.append(faq_schema(source(article,lang),url))
   elif article.get('knowledgeBase'):
    from knowledge_base_article import faq_schema

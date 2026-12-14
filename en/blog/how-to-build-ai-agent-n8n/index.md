@@ -66,7 +66,7 @@ Self-hosting offers greater control over infrastructure, although it also requir
 
 No. Many tasks are better handled by ordinary automation.
 
-If every contact form submission should simply create a new spreadsheet row, a standard workflow is usually sufficient.
+If every [contact form submission](https://raccoon-studio.com.ua/en/blog/ga4-lead-tracking-n8n/) should simply create a new spreadsheet row, a standard workflow is usually sufficient.
 
 An AI agent becomes useful when the system must interpret language or choose between different actions.
 

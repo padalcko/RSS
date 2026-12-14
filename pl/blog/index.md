@@ -8,6 +8,16 @@ Kanoniczna strona HTML: https://raccoon-studio.com.ua/pl/blog/
 
 SEO, AI, tworzenie stron i automatyzacja. Piszemy o tym, co sprawdzamy w praktyce.
 
+![Szop Raccoon SEO Studio monitoruje dostarczanie leadów i zdarzenia Google Analytics za pomocą n8n.](https://raccoon-studio.com.ua/images/blog/ga4-lead-reconciliation-raccoon.webp)
+
+SEO · Automatyzacja
+
+## [Formularz został wysłany, ale GA4 milczy. Jak monitorować leady za pomocą n8n?](https://raccoon-studio.com.ua/pl/blog/ga4-monitorowanie-leadow-n8n/)
+
+Praktyczna obserwacja dostarczonego zgłoszenia bez widocznego zdarzenia GA4 oraz demonstracyjny workflow n8n do uzgadniania danych biznesowych z analityką.
+
+Oleksandr Padalko · 14.12.2026 · 6 min czytania
+
 ![Okładka State of AI 2026: firmowy szop Raccoon SEO Studio i sieć agentów AI.](https://raccoon-studio.com.ua/images/blog/state-of-ai-2026-raccoon.webp)
 
 Sztuczna inteligencja · SEO · Automatyzacja

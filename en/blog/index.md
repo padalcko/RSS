@@ -8,6 +8,16 @@ Canonical HTML page: https://raccoon-studio.com.ua/en/blog/
 
 SEO, AI, web development and automation. We write about what we actually test.
 
+![Raccoon SEO Studio mascot monitoring website lead delivery and Google Analytics events using n8n.](https://raccoon-studio.com.ua/images/blog/ga4-lead-reconciliation-raccoon.webp)
+
+SEO · Automation
+
+## [Your Form Was Submitted, but GA4 Is Silent: How to Monitor Leads with n8n](https://raccoon-studio.com.ua/en/blog/ga4-lead-tracking-n8n/)
+
+A practical observation of a delivered enquiry with no visible GA4 event, plus a demonstration n8n workflow for reconciling business and analytics data.
+
+Oleksandr Padalko · 14/12/2026 · 7 min read
+
 ![State of AI 2026 cover: the Raccoon SEO Studio mascot and a network of AI agents.](https://raccoon-studio.com.ua/images/blog/state-of-ai-2026-raccoon.webp)
 
 Artificial Intelligence · SEO · Automation

@@ -58,7 +58,7 @@ Z n8n można korzystać w chmurze albo uruchomić platformę na własnym serwerz
 
 Nie każda automatyzacja wymaga sztucznej inteligencji.
 
-Jeżeli po wysłaniu formularza kontaktowego chcemy po prostu dodać nowy wiersz do arkusza, wystarczy standardowy workflow.
+Jeżeli [po wysłaniu formularza kontaktowego](https://raccoon-studio.com.ua/pl/blog/ga4-monitorowanie-leadow-n8n/) chcemy po prostu dodać nowy wiersz do arkusza, wystarczy standardowy workflow.
 
 Agent AI przydaje się wtedy, gdy trzeba zrozumieć treść wiadomości albo zdecydować, którego narzędzia użyć.
 

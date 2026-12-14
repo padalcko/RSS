@@ -1,5 +1,211 @@
 [
   {
+    "id": "ga4-lead-reconciliation",
+    "category": "automation",
+    "categories": [
+      "seo",
+      "automation"
+    ],
+    "authorId": "oleksandr-padalko",
+    "published": "2026-12-14",
+    "modified": "2026-12-14",
+    "image": "/images/blog/ga4-lead-reconciliation-raccoon.webp",
+    "socialImage": "/images/blog/ga4-lead-reconciliation-raccoon.webp",
+    "imageWidth": 1672,
+    "imageHeight": 941,
+    "tables": true,
+    "orderedLists": true,
+    "inlineCode": true,
+    "ga4Reconciliation": true,
+    "faqSchema": true,
+    "showCta": true,
+    "downloadPath": "/assets/downloads/raccoon-ga4-lead-reconciliation-demo.json",
+    "sources": [
+      "https://support.google.com/analytics/answer/9216061?hl=en",
+      "https://support.google.com/analytics/answer/9267735?hl=en",
+      "https://support.google.com/analytics/answer/11198161?hl=en",
+      "https://developers.google.com/analytics/devguides/collection/protocol/ga4/reference",
+      "https://developers.google.com/analytics/devguides/collection/protocol/ga4/validating-events",
+      "https://developers.google.com/analytics/devguides/reporting/data/v1",
+      "https://www.analyticsmania.com/post/google-tag-manager-form-tracking/",
+      "https://www.simoahava.com/analytics/track-form-engagement-with-google-tag-manager/",
+      "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.code/",
+      "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.scheduletrigger/",
+      "https://support.google.com/analytics/answer/6366371?hl=en"
+    ],
+    "relatedIds": [
+      "n8n-ai-agent-knowledge-base",
+      "ai-agents-work"
+    ],
+    "series": {
+      "name": "AI & Business Automation",
+      "position": 1
+    },
+    "semanticEntities": {
+      "about": [
+        "n8n",
+        "Google Analytics 4",
+        "Google Tag Manager",
+        "Google Sheets",
+        "Google Analytics Data API",
+        "Consent Mode",
+        "Lead Generation",
+        "Business Process Automation"
+      ],
+      "mentions": [
+        "Google Tag Manager",
+        "Google Sheets",
+        "Telegram",
+        "Consent Mode",
+        "Measurement Protocol",
+        "GA4 Data API",
+        "generate_lead"
+      ]
+    },
+    "translations": {
+      "uk": {
+        "slug": "ga4-kontrol-zaiavok-n8n",
+        "title": "Форма відправилась, а GA4 мовчить: як контролювати заявки за допомогою n8n",
+        "seoTitle": "GA4 не бачить заявки? Контроль конверсій через n8n",
+        "description": "Чому Google Analytics 4 не реєструє заявки, як перевірити їх доставку та автоматизувати контроль конверсій за допомогою n8n без AI.",
+        "excerpt": "Практичне спостереження про доставлену заявку без видимої події GA4 та демонстраційний workflow n8n для звірки бізнес-даних з аналітикою.",
+        "source": "ga4-lead-reconciliation-uk.md",
+        "imageAlt": "Єнот Raccoon SEO Studio перевіряє доставку заявок і аналітичні події Google Analytics за допомогою n8n.",
+        "keywords": [
+          "GA4 не відстежує заявки",
+          "налаштування конверсій GA4",
+          "автоматизація заявок n8n",
+          "відстеження форм Google Analytics",
+          "контроль бізнес-конверсій"
+        ],
+        "sourceLabels": [
+          "Google Analytics: події покращеного вимірювання",
+          "Google Analytics: рекомендовані події",
+          "Google Analytics: актуальність даних",
+          "Google Developers: Measurement Protocol Reference",
+          "Google Developers: перевірка подій",
+          "Google Developers: Google Analytics Data API",
+          "Analytics Mania: відстеження форм через Google Tag Manager і GA4",
+          "Simo Ahava: відстеження взаємодії з формами через Google Tag Manager",
+          "Документація n8n: вузол Code",
+          "Документація n8n: Schedule Trigger",
+          "Google Analytics: найкращі практики захисту персональних даних"
+        ],
+        "sourcesHeading": "Першоджерела та документація",
+        "inlineLinks": [
+          {
+            "text": "AI-агента",
+            "href": "/blog/yak-stvoryty-ai-agenta-n8n/"
+          },
+          {
+            "text": "Штучний інтелект може стати корисним",
+            "href": "/blog/yak-pratsiuiut-ai-ahenty/"
+          }
+        ],
+        "downloadButton": "Завантажити workflow для n8n",
+        "button": "Обговорити автоматизацію",
+        "cta": "Raccoon SEO Studio розробляє системи вебаналітики, контролю конверсій та автоматизації бізнес-процесів.",
+        "serviceHref": "/#ai-automation",
+        "serviceLinkLabel": "Послуги AI та автоматизації",
+        "faqSchema": true
+      },
+      "pl": {
+        "slug": "ga4-monitorowanie-leadow-n8n",
+        "title": "Formularz został wysłany, ale GA4 milczy. Jak monitorować leady za pomocą n8n?",
+        "seoTitle": "GA4 nie rejestruje leadów? Monitoring konwersji z n8n",
+        "description": "Sprawdź, dlaczego GA4 nie rejestruje formularzy i jak automatycznie monitorować leady za pomocą n8n, Google Sheets oraz Telegrama.",
+        "excerpt": "Praktyczna obserwacja dostarczonego zgłoszenia bez widocznego zdarzenia GA4 oraz demonstracyjny workflow n8n do uzgadniania danych biznesowych z analityką.",
+        "source": "ga4-lead-reconciliation-pl.md",
+        "imageAlt": "Szop Raccoon SEO Studio monitoruje dostarczanie leadów i zdarzenia Google Analytics za pomocą n8n.",
+        "keywords": [
+          "GA4 nie rejestruje formularzy",
+          "monitorowanie leadów GA4",
+          "śledzenie formularzy Google Analytics",
+          "automatyzacja leadów n8n",
+          "konfiguracja konwersji GA4"
+        ],
+        "sourceLabels": [
+          "Google Analytics: zdarzenia pomiaru zaawansowanego",
+          "Google Analytics: zalecane zdarzenia",
+          "Google Analytics: aktualność danych",
+          "Google Developers: Measurement Protocol Reference",
+          "Google Developers: weryfikowanie zdarzeń",
+          "Google Developers: Google Analytics Data API",
+          "Analytics Mania: śledzenie formularzy przez Google Tag Manager i GA4",
+          "Simo Ahava: śledzenie interakcji z formularzem przez Google Tag Manager",
+          "Dokumentacja n8n: węzeł Code",
+          "Dokumentacja n8n: Schedule Trigger",
+          "Google Analytics: dobre praktyki ochrony danych osobowych"
+        ],
+        "sourcesHeading": "Źródła i dokumentacja",
+        "inlineLinks": [
+          {
+            "text": "agenta AI",
+            "href": "/pl/blog/jak-stworzyc-agenta-ai-n8n/"
+          },
+          {
+            "text": "AI może być przydatne",
+            "href": "/pl/blog/jak-dzialaja-agenci-ai/"
+          }
+        ],
+        "downloadButton": "Pobierz workflow n8n",
+        "button": "Porozmawiajmy o automatyzacji",
+        "cta": "Raccoon SEO Studio projektuje systemy analityki internetowej, monitorowania konwersji oraz automatyzacji procesów biznesowych.",
+        "serviceHref": "/pl/#ai-automation",
+        "serviceLinkLabel": "Usługi AI i automatyzacji",
+        "faqSchema": true
+      },
+      "en": {
+        "slug": "ga4-lead-tracking-n8n",
+        "title": "Your Form Was Submitted, but GA4 Is Silent: How to Monitor Leads with n8n",
+        "seoTitle": "GA4 Not Tracking Form Submissions? Monitor Leads with n8n",
+        "description": "Learn why GA4 may miss form submissions and how to reconcile website leads, Google Sheets and analytics data using n8n without an AI model.",
+        "excerpt": "A practical observation of a delivered enquiry with no visible GA4 event, plus a demonstration n8n workflow for reconciling business and analytics data.",
+        "source": "ga4-lead-reconciliation-en.md",
+        "imageAlt": "Raccoon SEO Studio mascot monitoring website lead delivery and Google Analytics events using n8n.",
+        "keywords": [
+          "GA4 form submission not tracking",
+          "GA4 lead tracking",
+          "n8n lead automation",
+          "GA4 generate_lead event",
+          "n8n Google Analytics integration",
+          "website conversion monitoring",
+          "lead reconciliation workflow"
+        ],
+        "sourceLabels": [
+          "Google Analytics: Enhanced measurement events",
+          "Google Analytics: Recommended events",
+          "Google Analytics: Data freshness",
+          "Google Developers: Measurement Protocol Reference",
+          "Google Developers: Validate events",
+          "Google Developers: Google Analytics Data API",
+          "Analytics Mania: Google Tag Manager Form Tracking with GA4",
+          "Simo Ahava: Track Form Engagement With Google Tag Manager",
+          "n8n Documentation: Code node",
+          "n8n Documentation: Schedule Trigger",
+          "Google Analytics: Best practices to avoid sending personally identifiable information"
+        ],
+        "sourcesHeading": "Sources and documentation",
+        "inlineLinks": [
+          {
+            "text": "AI agent",
+            "href": "/en/blog/how-to-build-ai-agent-n8n/"
+          },
+          {
+            "text": "Artificial intelligence may become valuable",
+            "href": "/en/blog/how-ai-agents-work/"
+          }
+        ],
+        "downloadButton": "Download n8n Workflow",
+        "button": "Discuss Your Automation Project",
+        "cta": "Raccoon SEO Studio develops web analytics, conversion monitoring and business process automation systems.",
+        "serviceHref": "/en/#ai-automation",
+        "serviceLinkLabel": "AI and Automation Services",
+        "faqSchema": true
+      }
+    }
+  },
+  {
     "id": "state-of-ai-2026",
     "category": "ai",
     "categories": [
@@ -458,7 +664,8 @@
             "alt": "Варіанти масштабування AI-агента n8n",
             "caption": "Масштабування може включати зовнішню пам’ять, черги, PostgreSQL та семантичний пошук."
           }
-        }
+        },
+        "inlineLinks": []
       },
       "pl": {
         "slug": "n8n-ai-agent-baza-wiedzy",
@@ -517,7 +724,8 @@
             "alt": "Możliwości skalowania agenta AI w n8n",
             "caption": "Skalowanie może obejmować zewnętrzną pamięć, kolejki, PostgreSQL i wyszukiwanie semantyczne."
           }
-        }
+        },
+        "inlineLinks": []
       },
       "en": {
         "slug": "n8n-ai-agent-knowledge-base",
@@ -576,7 +784,8 @@
             "alt": "Options for scaling an n8n AI agent",
             "caption": "Scaling may include external memory, queues, PostgreSQL and semantic retrieval."
           }
-        }
+        },
+        "inlineLinks": []
       }
     },
     "authorId": "oleksandr-padalko"
@@ -2793,7 +3002,13 @@
         "seoTitle": "Як створити AI-агента в n8n без програмування: інструкція 2026",
         "description": "Дізнайтеся, як створити AI-агента в n8n без складного програмування. Покрокова інструкція, приклади автоматизації та поради для початківців.",
         "source": "n8n-ai-agent-uk.md",
-        "imageAlt": "AI агент на платформі n8n для автоматизації пошти, повідомлень, таблиць і календаря."
+        "imageAlt": "AI агент на платформі n8n для автоматизації пошти, повідомлень, таблиць і календаря.",
+        "inlineLinks": [
+          {
+            "text": "після заповнення контактної форми",
+            "href": "/blog/ga4-kontrol-zaiavok-n8n/"
+          }
+        ]
       },
       "pl": {
         "slug": "jak-stworzyc-agenta-ai-n8n",
@@ -2801,7 +3016,13 @@
         "seoTitle": "Jak stworzyć agenta AI w n8n? Poradnik krok po kroku 2026",
         "description": "Sprawdź, jak zbudować agenta AI w n8n. Praktyczny poradnik dla początkujących, konfiguracja krok po kroku i przykłady automatyzacji.",
         "source": "n8n-ai-agent-pl.md",
-        "imageAlt": "Agent AI w n8n automatyzujący pocztę, wiadomości, arkusze i kalendarz."
+        "imageAlt": "Agent AI w n8n automatyzujący pocztę, wiadomości, arkusze i kalendarz.",
+        "inlineLinks": [
+          {
+            "text": "po wysłaniu formularza kontaktowego",
+            "href": "/pl/blog/ga4-monitorowanie-leadow-n8n/"
+          }
+        ]
       },
       "en": {
         "slug": "how-to-build-ai-agent-n8n",
@@ -2809,7 +3030,13 @@
         "seoTitle": "How to Build an AI Agent with n8n: Beginner's Guide 2026",
         "description": "Learn how to build an AI agent with n8n. Follow a beginner-friendly tutorial with practical automation examples and setup instructions.",
         "source": "n8n-ai-agent-en.md",
-        "imageAlt": "AI agent built with n8n automating email, messages, spreadsheets and calendar tasks."
+        "imageAlt": "AI agent built with n8n automating email, messages, spreadsheets and calendar tasks.",
+        "inlineLinks": [
+          {
+            "text": "contact form submission",
+            "href": "/en/blog/ga4-lead-tracking-n8n/"
+          }
+        ]
       }
     },
     "authorId": "oleksandr-padalko"

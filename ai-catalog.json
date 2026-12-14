@@ -209,6 +209,24 @@
       "image": "https://raccoon-studio.com.ua/images/blog/black-friday-2026-agentic-commerce.webp"
     },
     {
+      "name": "Форма відправилась, а GA4 мовчить: як контролювати заявки за допомогою n8n",
+      "description": "Чому Google Analytics 4 не реєструє заявки, як перевірити їх доставку та автоматизувати контроль конверсій за допомогою n8n без AI.",
+      "language": "uk",
+      "url": "https://raccoon-studio.com.ua/blog/ga4-kontrol-zaiavok-n8n/",
+      "markdown": "https://raccoon-studio.com.ua/blog/ga4-kontrol-zaiavok-n8n/index.md",
+      "author": {
+        "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
+        "name": "Олександр Падалко",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Frontend Developer & SEO Engineer",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/ga4-lead-reconciliation-raccoon.webp"
+    },
+    {
       "name": "GEO-просування у 2026 році. Як зробити так, щоб ChatGPT і Google AI помітили ваш бізнес?",
       "description": "Як працює GEO-просування у 2026 році? Дізнайтеся, як підвищувати видимість бізнесу в ChatGPT, Google AI та Perplexity в Україні та Європі.",
       "language": "uk",
@@ -777,6 +795,24 @@
       "image": "https://raccoon-studio.com.ua/images/blog/seo-future-2027.webp"
     },
     {
+      "name": "Your Form Was Submitted, but GA4 Is Silent: How to Monitor Leads with n8n",
+      "description": "Learn why GA4 may miss form submissions and how to reconcile website leads, Google Sheets and analytics data using n8n without an AI model.",
+      "language": "en",
+      "url": "https://raccoon-studio.com.ua/en/blog/ga4-lead-tracking-n8n/",
+      "markdown": "https://raccoon-studio.com.ua/en/blog/ga4-lead-tracking-n8n/index.md",
+      "author": {
+        "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
+        "name": "Oleksandr Padalko",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Frontend Developer & SEO Engineer",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/ga4-lead-reconciliation-raccoon.webp"
+    },
+    {
       "name": "GEO in Europe: How to Make Your Business Visible in ChatGPT and Google AI",
       "description": "Learn how GEO optimization works in Europe in 2026. Improve your business visibility in ChatGPT, Google AI and Perplexity with practical SEO strategies.",
       "language": "en",
@@ -1307,6 +1343,24 @@
         }
       },
       "image": "https://raccoon-studio.com.ua/images/blog/raccoon-seo-fake-traffic-detection.webp"
+    },
+    {
+      "name": "Formularz został wysłany, ale GA4 milczy. Jak monitorować leady za pomocą n8n?",
+      "description": "Sprawdź, dlaczego GA4 nie rejestruje formularzy i jak automatycznie monitorować leady za pomocą n8n, Google Sheets oraz Telegrama.",
+      "language": "pl",
+      "url": "https://raccoon-studio.com.ua/pl/blog/ga4-monitorowanie-leadow-n8n/",
+      "markdown": "https://raccoon-studio.com.ua/pl/blog/ga4-monitorowanie-leadow-n8n/index.md",
+      "author": {
+        "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
+        "name": "Oleksandr Padalko",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Frontend Developer & SEO Engineer",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/ga4-lead-reconciliation-raccoon.webp"
     },
     {
       "name": "Google Search Console: jak mierzyć widoczność strony w AI Overviews i AI Mode",
@@ -1849,6 +1903,13 @@
       "language": "uk",
       "url": "https://raccoon-studio.com.ua/blog/black-friday-2026-ai-agenty-pokupky/",
       "markdown": "https://raccoon-studio.com.ua/blog/black-friday-2026-ai-agenty-pokupky/index.md"
+    },
+    {
+      "name": "Форма відправилась, а GA4 мовчить: як контролювати заявки за допомогою n8n",
+      "description": "Чому Google Analytics 4 не реєструє заявки, як перевірити їх доставку та автоматизувати контроль конверсій за допомогою n8n без AI.",
+      "language": "uk",
+      "url": "https://raccoon-studio.com.ua/blog/ga4-kontrol-zaiavok-n8n/",
+      "markdown": "https://raccoon-studio.com.ua/blog/ga4-kontrol-zaiavok-n8n/index.md"
     },
     {
       "name": "GEO-просування у 2026 році. Як зробити так, щоб ChatGPT і Google AI помітили ваш бізнес?",
@@ -2581,6 +2642,13 @@
       "language": "en",
       "url": "https://raccoon-studio.com.ua/en/blog/future-of-seo-2027/",
       "markdown": "https://raccoon-studio.com.ua/en/blog/future-of-seo-2027/index.md"
+    },
+    {
+      "name": "Your Form Was Submitted, but GA4 Is Silent: How to Monitor Leads with n8n",
+      "description": "Learn why GA4 may miss form submissions and how to reconcile website leads, Google Sheets and analytics data using n8n without an AI model.",
+      "language": "en",
+      "url": "https://raccoon-studio.com.ua/en/blog/ga4-lead-tracking-n8n/",
+      "markdown": "https://raccoon-studio.com.ua/en/blog/ga4-lead-tracking-n8n/index.md"
     },
     {
       "name": "GEO in Europe: How to Make Your Business Visible in ChatGPT and Google AI",
@@ -3370,6 +3438,13 @@
       "language": "pl",
       "url": "https://raccoon-studio.com.ua/pl/blog/falszywy-ruch-seo/",
       "markdown": "https://raccoon-studio.com.ua/pl/blog/falszywy-ruch-seo/index.md"
+    },
+    {
+      "name": "Formularz został wysłany, ale GA4 milczy. Jak monitorować leady za pomocą n8n?",
+      "description": "Sprawdź, dlaczego GA4 nie rejestruje formularzy i jak automatycznie monitorować leady za pomocą n8n, Google Sheets oraz Telegrama.",
+      "language": "pl",
+      "url": "https://raccoon-studio.com.ua/pl/blog/ga4-monitorowanie-leadow-n8n/",
+      "markdown": "https://raccoon-studio.com.ua/pl/blog/ga4-monitorowanie-leadow-n8n/index.md"
     },
     {
       "name": "Google Search Console: jak mierzyć widoczność strony w AI Overviews i AI Mode",
