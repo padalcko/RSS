@@ -252,6 +252,26 @@ Raccoon SEO Studio
 
 ## Пов’язані статті
 
+![Єнот Raccoon SEO Studio аналізує звіт Generative AI у Google Search Console.](https://raccoon-studio.com.ua/images/blog/google-search-console-generative-ai-report.webp)
+
+SEO · Штучний інтелект
+
+### [Google Search Console: як вимірювати видимість сайту в AI Overviews та AI Mode](https://raccoon-studio.com.ua/blog/google-search-console-generative-ai-report/)
+
+Google розширив аналітику генеративного пошуку. Розбираємо нові метрики, тематичні групи запитів, частку AI-показів та методологію оцінювання ефективності AI SEO.
+
+Олександр Падалко · 08.12.2026 · 10 хв читання
+
+![Фірмовий єнот Raccoon SEO Studio аналізує семантичний граф, сутності та тематичні зв'язки сайту.](https://raccoon-studio.com.ua/images/blog/semantic-seo-entities-topical-authority.webp)
+
+SEO · Штучний інтелект · Автоматизація
+
+### [Семантичне SEO у 2026–2027 роках: чому ключових слів більше недостатньо для просування бізнесу](https://raccoon-studio.com.ua/blog/semantychne-seo-sutnosti-topical-authority/)
+
+Чому оптимізації під ключові слова вже недостатньо, як побудувати семантичну структуру сайту та підготувати бізнес до пошуку в Google і системах штучного інтелекту.
+
+Олександр Падалко · 02.12.2026 · 19 хв читання
+
 ![Єнот аналізує накрутку поведінкових факторів і штучний трафік.](https://raccoon-studio.com.ua/images/blog/user-behavior-manipulation.webp)
 
 SEO
@@ -261,23 +281,3 @@ SEO
 Як накрутка факторів поведінки користувача спотворює аналітику, створює ризики для SEO та дозволяє підрядникам обманювати бізнес.
 
 Олександр Падалко · 24.11.2026 · 9 хв читання
-
-![Єнот за ноутбуком розмірковує про майбутнє SEO, масове створення сайтів та розвиток брендів](https://raccoon-studio.com.ua/images/blog/seo-future-2027.webp)
-
-SEO · Штучний інтелект · Автоматизація
-
-### [Куди рухається SEO у 2027 році і чи є майбутнє у звичайних сайтів?](https://raccoon-studio.com.ua/blog/maibutnie-seo-2027/)
-
-Створювати сайти та контент стає дедалі простіше. Як це змінює SEO, чому бізнесу варто розвивати власний бренд і на чому я б зосередився у 2027 році.
-
-Олександр Падалко · 24.11.2026 · 7 хв читання
-
-![Єнот Raccoon SEO Studio розповідає про GEO та видимість бізнесу в ChatGPT, Google AI і Perplexity.](https://raccoon-studio.com.ua/images/blog/geo-raccoon-studio.png)
-
-SEO
-
-### [GEO-просування у 2026 році. Як зробити так, щоб ChatGPT і Google AI помітили ваш бізнес?](https://raccoon-studio.com.ua/blog/geo-prosuvannia-chatgpt-google-ai/)
-
-Як зробити інформацію про бізнес зрозумілою та доступною для систем AI-пошуку? Практичний огляд GEO для компаній в Україні та Європі.
-
-Raccoon SEO Studio · 21.11.2026 · 9 хв читання

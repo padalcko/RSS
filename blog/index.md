@@ -8,6 +8,16 @@
 
 SEO, AI, розробка сайтів та автоматизація. Пишемо про те, що перевіряємо на практиці.
 
+![Фірмовий єнот Raccoon SEO Studio порівнює час ручної роботи та економічний ефект автоматизації n8n.](https://raccoon-studio.com.ua/images/blog/ai-agent-roi-n8n.webp)
+
+Штучний інтелект · Автоматизація
+
+## [Коли AI-агент окупається? Калькулятор ROI n8n](https://raccoon-studio.com.ua/blog/koly-ai-agent-okupaietsia/)
+
+Дізнайтеся, коли автоматизація з n8n вигідна бізнесу. Розрахуйте економію часу, витрати та окупність AI-агента у гривнях.
+
+Олександр Падалко · 15.12.2026 · 7 хв читання
+
 ![Єнот Raccoon SEO Studio перевіряє доставку заявок і аналітичні події Google Analytics за допомогою n8n.](https://raccoon-studio.com.ua/images/blog/ga4-lead-reconciliation-raccoon.webp)
 
 SEO · Автоматизація

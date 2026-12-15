@@ -295,3 +295,5 @@
   .state-ai-result, .state-ai-result--3, .state-ai-result--4 { grid-column: 1; }
 }
 .state-ai-faq { margin-top: 32px; }
+
+.roi-calculator{margin:2rem 0;padding:1.25rem;border:1px solid var(--border,#d9dce8);border-radius:1rem;background:var(--surface,#f7f8fc)}.roi-fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:.8rem}.roi-fields label{display:grid;gap:.35rem;font-weight:600}.roi-fields input{width:100%;min-height:2.75rem;padding:.55rem;border:1px solid #aeb4c5;border-radius:.5rem;font:inherit}.roi-presets{display:flex;gap:.6rem;margin:1rem 0}.roi-presets button{padding:.6rem 1rem;border:0;border-radius:.5rem;background:#4d5ae5;color:white;font:inherit;cursor:pointer}.roi-results{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:.25rem 1rem}.roi-results p{margin:.35rem 0}

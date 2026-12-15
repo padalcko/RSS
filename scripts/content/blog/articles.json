@@ -1,5 +1,134 @@
 [
   {
+    "id": "raccoon-ai-agent-roi",
+    "category": "automation",
+    "categories": [
+      "ai",
+      "automation"
+    ],
+    "authorId": "oleksandr-padalko",
+    "published": "2026-12-15",
+    "modified": "2026-12-15",
+    "image": "/images/blog/ai-agent-roi-n8n.webp",
+    "socialImage": "/images/blog/ai-agent-roi-n8n.webp",
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "tables": true,
+    "faqSchema": true,
+    "sources": [
+      "https://www.anthropic.com/research/building-effective-agents",
+      "https://www.mckinsey.com/capabilities/quantumblack/our-insights/where-ai-agents-pay-off-a-practical-guide-to-the-economics-of-agentic-workflows",
+      "https://n8n.io/pricing/"
+    ],
+    "relatedIds": [
+      "ga4-lead-reconciliation",
+      "n8n-ai-agent-knowledge-base"
+    ],
+    "series": {
+      "name": "AI & Business Automation",
+      "position": 2
+    },
+    "translations": {
+      "uk": {
+        "slug": "koly-ai-agent-okupaietsia",
+        "title": "Коли AI-агент окупається? Калькулятор ROI n8n",
+        "seoTitle": "Коли AI-агент окупається? Калькулятор ROI n8n",
+        "description": "Дізнайтеся, коли автоматизація з n8n вигідна бізнесу. Розрахуйте економію часу, витрати та окупність AI-агента у гривнях.",
+        "excerpt": "Дізнайтеся, коли автоматизація з n8n вигідна бізнесу. Розрахуйте економію часу, витрати та окупність AI-агента у гривнях.",
+        "source": "raccoon-ai-agent-roi-uk.md",
+        "imageAlt": "Фірмовий єнот Raccoon SEO Studio порівнює час ручної роботи та економічний ефект автоматизації n8n.",
+        "faqSchema": true,
+        "sourceLabels": [
+          "Anthropic: Building effective agents",
+          "McKinsey: Where AI agents pay off",
+          "n8n: Pricing"
+        ],
+        "sources": [
+          "https://www.anthropic.com/research/building-effective-agents",
+          "https://www.mckinsey.com/capabilities/quantumblack/our-insights/where-ai-agents-pay-off-a-practical-guide-to-the-economics-of-agentic-workflows",
+          "https://n8n.io/pricing/"
+        ],
+        "sourcesHeading": "Першоджерела",
+        "inlineLinks": [
+          {
+            "text": "контроль заявок у GA4 за допомогою n8n",
+            "href": "/blog/ga4-kontrol-zaiavok-n8n/"
+          }
+        ],
+        "serviceLinkText": "автоматизації бізнес-процесів",
+        "serviceLinkHref": "/#ai-automation",
+        "button": "Обговорити автоматизацію",
+        "cta": "Raccoon SEO Studio проєктує автоматизацію бізнес-процесів з урахуванням їхньої економіки.",
+        "serviceHref": "/#ai-automation"
+      },
+      "pl": {
+        "slug": "kiedy-agent-ai-sie-zwraca",
+        "title": "Kiedy agent AI się zwraca? Kalkulator ROI n8n",
+        "seoTitle": "Kiedy agent AI się zwraca? Kalkulator ROI n8n",
+        "description": "Sprawdź, kiedy automatyzacja n8n opłaca się firmie. Oblicz oszczędność czasu, koszty i zwrot z inwestycji w UAH.",
+        "excerpt": "Sprawdź, kiedy automatyzacja n8n opłaca się firmie. Oblicz oszczędność czasu, koszty i zwrot z inwestycji w UAH.",
+        "source": "raccoon-ai-agent-roi-pl.md",
+        "imageAlt": "Szop Raccoon SEO Studio porównuje czas pracy ręcznej i efekt ekonomiczny automatyzacji n8n.",
+        "faqSchema": true,
+        "sourceLabels": [
+          "Anthropic: Building effective agents",
+          "McKinsey: Where AI agents pay off",
+          "n8n: Pricing"
+        ],
+        "sources": [
+          "https://www.anthropic.com/research/building-effective-agents",
+          "https://www.mckinsey.com/capabilities/quantumblack/our-insights/where-ai-agents-pay-off-a-practical-guide-to-the-economics-of-agentic-workflows",
+          "https://n8n.io/pricing/"
+        ],
+        "sourcesHeading": "Źródła",
+        "inlineLinks": [
+          {
+            "text": "monitorowaniu leadów GA4 za pomocą n8n",
+            "href": "/pl/blog/ga4-monitorowanie-leadow-n8n/"
+          }
+        ],
+        "serviceLinkText": "automatyzacji procesów biznesowych",
+        "serviceLinkHref": "/#ai-automation",
+        "button": "Porozmawiajmy o automatyzacji",
+        "cta": "Raccoon SEO Studio projektuje automatyzację procesów biznesowych z uwzględnieniem ich ekonomiki.",
+        "serviceHref": "/#ai-automation"
+      },
+      "en": {
+        "slug": "when-does-an-ai-agent-pay-off",
+        "title": "When Does an AI Agent Pay Off? n8n ROI Calculator",
+        "seoTitle": "When Does an AI Agent Pay Off? n8n ROI Calculator",
+        "description": "Find out when n8n automation makes business sense. Estimate time savings, running costs and AI agent payback in UAH.",
+        "excerpt": "Find out when n8n automation makes business sense. Estimate time savings, running costs and AI agent payback in UAH.",
+        "source": "raccoon-ai-agent-roi-en.md",
+        "imageAlt": "Raccoon SEO Studio mascot comparing manual work time and the economic value of n8n automation.",
+        "faqSchema": true,
+        "sourceLabels": [
+          "Anthropic: Building effective agents",
+          "McKinsey: Where AI agents pay off",
+          "n8n: Pricing"
+        ],
+        "sources": [
+          "https://www.anthropic.com/research/building-effective-agents",
+          "https://www.mckinsey.com/capabilities/quantumblack/our-insights/where-ai-agents-pay-off-a-practical-guide-to-the-economics-of-agentic-workflows",
+          "https://n8n.io/pricing/"
+        ],
+        "sourcesHeading": "Sources",
+        "inlineLinks": [
+          {
+            "text": "monitoring leads in GA4 with n8n",
+            "href": "/en/blog/ga4-lead-tracking-n8n/"
+          }
+        ],
+        "serviceLinkText": "business process automation",
+        "serviceLinkHref": "/#ai-automation",
+        "button": "Discuss automation",
+        "cta": "Raccoon SEO Studio designs business process automation with its economics in mind.",
+        "serviceHref": "/#ai-automation"
+      }
+    },
+    "roiCalculator": true
+  },
+  {
     "id": "ga4-lead-reconciliation",
     "category": "automation",
     "categories": [
@@ -1445,14 +1574,6 @@
           {
             "text": "AI-асистент",
             "href": "/blog/yak-pratsiuiut-ai-ahenty/"
-          },
-          {
-            "text": "візуальну складову вебсайтів",
-            "href": "/blog/return-to-html/"
-          },
-          {
-            "text": "візуальну складову вебсайтів",
-            "href": "/blog/povernennia-do-html/"
           }
         ],
         "languageAlternates": {
@@ -2872,7 +2993,10 @@
           "src": "/assets/audio/seo-mistakes-audio-uk.m4a",
           "name": "Чому красиві сайти невидимі для алгоритмів",
           "description": "Аудіоматеріал Raccoon SEO Studio про SEO, структуру сторінок і видимість сайтів у Google.",
-          "duration": "PT21M47.490975S"
+          "duration": "PT21M47.490975S",
+          "heading": "Аудіоверсія статті",
+          "caption": "Прослухайте аудіоверсію матеріалу.",
+          "fallback": "Ваш браузер не підтримує аудіо."
         }
       },
       "pl": {

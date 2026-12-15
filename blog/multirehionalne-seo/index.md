@@ -238,22 +238,32 @@ Raccoon SEO Studio допомагає розробляти багатомовн�
 
 ## Пов’язані статті
 
-![Ілюстрація запуску сайту: структура сторінки, аналітика та перевірка індексації](https://raccoon-studio.com.ua/images/blog/three-seo-rules-raccoon-studio.png)
+![Єнот Raccoon SEO Studio аналізує звіт Generative AI у Google Search Console.](https://raccoon-studio.com.ua/images/blog/google-search-console-generative-ai-report.webp)
+
+SEO · Штучний інтелект
+
+### [Google Search Console: як вимірювати видимість сайту в AI Overviews та AI Mode](https://raccoon-studio.com.ua/blog/google-search-console-generative-ai-report/)
+
+Google розширив аналітику генеративного пошуку. Розбираємо нові метрики, тематичні групи запитів, частку AI-показів та методологію оцінювання ефективності AI SEO.
+
+Олександр Падалко · 08.12.2026 · 10 хв читання
+
+![Фірмовий єнот Raccoon SEO Studio аналізує семантичний граф, сутності та тематичні зв'язки сайту.](https://raccoon-studio.com.ua/images/blog/semantic-seo-entities-topical-authority.webp)
+
+SEO · Штучний інтелект · Автоматизація
+
+### [Семантичне SEO у 2026–2027 роках: чому ключових слів більше недостатньо для просування бізнесу](https://raccoon-studio.com.ua/blog/semantychne-seo-sutnosti-topical-authority/)
+
+Чому оптимізації під ключові слова вже недостатньо, як побудувати семантичну структуру сайту та підготувати бізнес до пошуку в Google і системах штучного інтелекту.
+
+Олександр Падалко · 02.12.2026 · 19 хв читання
+
+![Єнот аналізує результати Google та генеративного пошуку зі штучним інтелектом.](https://raccoon-studio.com.ua/images/blog/seo-2026-google-ai-search.webp)
 
 SEO
 
-### [Три правила SEO, які я не раджу порушувати](https://raccoon-studio.com.ua/blog/try-pravyla-seo/)
+### [SEO у 2026 році: як залучати клієнтів із Google та штучного інтелекту](https://raccoon-studio.com.ua/blog/seo-2026-google-ai-search/)
 
-Не кожна зміна робить сайт кращим. Розбираю три правила, які допомагають зберегти пошуковий трафік і не повторювати чужих помилок.
+Чому високі позиції в Google більше не гарантують стабільного трафіку, як штучний інтелект змінює пошук та що з цим робити власникам бізнесу.
 
-Олександр Падалко · 17.11.2026 · 5 хв читання
-
-![Ілюстрація запуску сайту: структура сторінки, аналітика та перевірка індексації](https://raccoon-studio.com.ua/images/blog/website-launch.png)
-
-SEO
-
-### [Запуск нового сайту: чому SEO потрібно продумати ще до публікації](https://raccoon-studio.com.ua/blog/zapusk-novoho-saitu-seo/)
-
-Чому новий сайт може місяцями не отримувати трафіку з Google? Розбираємо технічні помилки, індексацію, контент і правильний старт SEO.
-
-Олександр Падалко · 17.11.2026 · 4 хв читання
+Олександр Падалко · 25.11.2026 · 8 хв читання

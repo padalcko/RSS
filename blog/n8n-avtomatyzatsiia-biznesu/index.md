@@ -273,3 +273,35 @@ Raccoon SEO Studio
 Raccoon SEO Studio допомагає інтегрувати сайти з n8n, налаштовувати автоматичну обробку заявок, сповіщення, звіти та AI-інструменти.
 
 [Обговорити проєкт](https://raccoon-studio.com.ua/#contacts)[Послуги студії](https://raccoon-studio.com.ua/#services)
+
+## Пов’язані статті
+
+![Фірмовий єнот Raccoon SEO Studio порівнює час ручної роботи та економічний ефект автоматизації n8n.](https://raccoon-studio.com.ua/images/blog/ai-agent-roi-n8n.webp)
+
+Штучний інтелект · Автоматизація
+
+### [Коли AI-агент окупається? Калькулятор ROI n8n](https://raccoon-studio.com.ua/blog/koly-ai-agent-okupaietsia/)
+
+Дізнайтеся, коли автоматизація з n8n вигідна бізнесу. Розрахуйте економію часу, витрати та окупність AI-агента у гривнях.
+
+Олександр Падалко · 15.12.2026 · 7 хв читання
+
+![Єнот Raccoon SEO Studio перевіряє доставку заявок і аналітичні події Google Analytics за допомогою n8n.](https://raccoon-studio.com.ua/images/blog/ga4-lead-reconciliation-raccoon.webp)
+
+SEO · Автоматизація
+
+### [Форма відправилась, а GA4 мовчить: як контролювати заявки за допомогою n8n](https://raccoon-studio.com.ua/blog/ga4-kontrol-zaiavok-n8n/)
+
+Практичне спостереження про доставлену заявку без видимої події GA4 та демонстраційний workflow n8n для звірки бізнес-даних з аналітикою.
+
+Олександр Падалко · 14.12.2026 · 7 хв читання
+
+![Єнот показує workflow AI-агента n8n із власною базою знань](https://raccoon-studio.com.ua/images/blog/n8n-ai-agent-knowledge-base.webp)
+
+Штучний інтелект · Автоматизація
+
+### [Як створити AI-агента в n8n із власною базою знань: покроковий посібник](https://raccoon-studio.com.ua/blog/n8n-ai-agent-baza-znan/)
+
+Покрокове створення AI-агента в n8n із власною базою знань. Data Tables, OpenAI, workflow, системні промпти, економія часу та безпека.
+
+Олександр Падалко · 08.12.2026 · 18 хв читання

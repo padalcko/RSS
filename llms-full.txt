@@ -375,6 +375,16 @@ GA4, GTM, Search Console, відстеження конверсій та ана�
 
 SEO, AI, розробка сайтів та автоматизація. Пишемо про те, що перевіряємо на практиці.
 
+![Фірмовий єнот Raccoon SEO Studio порівнює час ручної роботи та економічний ефект автоматизації n8n.](https://raccoon-studio.com.ua/images/blog/ai-agent-roi-n8n.webp)
+
+Штучний інтелект · Автоматизація
+
+### [Коли AI-агент окупається? Калькулятор ROI n8n](https://raccoon-studio.com.ua/blog/koly-ai-agent-okupaietsia/)
+
+Дізнайтеся, коли автоматизація з n8n вигідна бізнесу. Розрахуйте економію часу, витрати та окупність AI-агента у гривнях.
+
+Олександр Падалко · 15.12.2026 · 7 хв читання
+
 ![Єнот Raccoon SEO Studio перевіряє доставку заявок і аналітичні події Google Analytics за допомогою n8n.](https://raccoon-studio.com.ua/images/blog/ga4-lead-reconciliation-raccoon.webp)
 
 SEO · Автоматизація
@@ -613,13 +623,13 @@ SEO
 
 Розберемо три помилки, які я рекомендую перевіряти ще до того, як витрачати гроші на додаткове просування.
 
-### Послухати аудіоматеріал
+### Аудіоверсія статті
 
 Чому красиві сайти невидимі для алгоритмів
 
-Немає часу читати? Увімкніть аудіо та послухайте матеріал про SEO, структуру сторінок і видимість сайтів у Google.
+Прослухайте аудіоверсію матеріалу.
 
-Ваш браузер не підтримує відтворення аудіо.
+Ваш браузер не підтримує аудіо.
 
 ### Помилка №1. Ви називаєте сторінку не так, як люди шукають вашу послугу
 
@@ -2920,25 +2930,35 @@ Raccoon SEO Studio допомагає розробляти багатомовн�
 
 ### Пов’язані статті
 
-![Ілюстрація запуску сайту: структура сторінки, аналітика та перевірка індексації](https://raccoon-studio.com.ua/images/blog/three-seo-rules-raccoon-studio.png)
+![Єнот Raccoon SEO Studio аналізує звіт Generative AI у Google Search Console.](https://raccoon-studio.com.ua/images/blog/google-search-console-generative-ai-report.webp)
+
+SEO · Штучний інтелект
+
+#### [Google Search Console: як вимірювати видимість сайту в AI Overviews та AI Mode](https://raccoon-studio.com.ua/blog/google-search-console-generative-ai-report/)
+
+Google розширив аналітику генеративного пошуку. Розбираємо нові метрики, тематичні групи запитів, частку AI-показів та методологію оцінювання ефективності AI SEO.
+
+Олександр Падалко · 08.12.2026 · 10 хв читання
+
+![Фірмовий єнот Raccoon SEO Studio аналізує семантичний граф, сутності та тематичні зв'язки сайту.](https://raccoon-studio.com.ua/images/blog/semantic-seo-entities-topical-authority.webp)
+
+SEO · Штучний інтелект · Автоматизація
+
+#### [Семантичне SEO у 2026–2027 роках: чому ключових слів більше недостатньо для просування бізнесу](https://raccoon-studio.com.ua/blog/semantychne-seo-sutnosti-topical-authority/)
+
+Чому оптимізації під ключові слова вже недостатньо, як побудувати семантичну структуру сайту та підготувати бізнес до пошуку в Google і системах штучного інтелекту.
+
+Олександр Падалко · 02.12.2026 · 19 хв читання
+
+![Єнот аналізує результати Google та генеративного пошуку зі штучним інтелектом.](https://raccoon-studio.com.ua/images/blog/seo-2026-google-ai-search.webp)
 
 SEO
 
-#### [Три правила SEO, які я не раджу порушувати](https://raccoon-studio.com.ua/blog/try-pravyla-seo/)
+#### [SEO у 2026 році: як залучати клієнтів із Google та штучного інтелекту](https://raccoon-studio.com.ua/blog/seo-2026-google-ai-search/)
 
-Не кожна зміна робить сайт кращим. Розбираю три правила, які допомагають зберегти пошуковий трафік і не повторювати чужих помилок.
+Чому високі позиції в Google більше не гарантують стабільного трафіку, як штучний інтелект змінює пошук та що з цим робити власникам бізнесу.
 
-Олександр Падалко · 17.11.2026 · 5 хв читання
-
-![Ілюстрація запуску сайту: структура сторінки, аналітика та перевірка індексації](https://raccoon-studio.com.ua/images/blog/website-launch.png)
-
-SEO
-
-#### [Запуск нового сайту: чому SEO потрібно продумати ще до публікації](https://raccoon-studio.com.ua/blog/zapusk-novoho-saitu-seo/)
-
-Чому новий сайт може місяцями не отримувати трафіку з Google? Розбираємо технічні помилки, індексацію, контент і правильний старт SEO.
-
-Олександр Падалко · 17.11.2026 · 4 хв читання
+Олександр Падалко · 25.11.2026 · 8 хв читання
 
 ---
 
@@ -4050,6 +4070,38 @@ Raccoon SEO Studio
 Raccoon SEO Studio допомагає інтегрувати сайти з n8n, налаштовувати автоматичну обробку заявок, сповіщення, звіти та AI-інструменти.
 
 [Обговорити проєкт](https://raccoon-studio.com.ua/#contacts)[Послуги студії](https://raccoon-studio.com.ua/#services)
+
+### Пов’язані статті
+
+![Фірмовий єнот Raccoon SEO Studio порівнює час ручної роботи та економічний ефект автоматизації n8n.](https://raccoon-studio.com.ua/images/blog/ai-agent-roi-n8n.webp)
+
+Штучний інтелект · Автоматизація
+
+#### [Коли AI-агент окупається? Калькулятор ROI n8n](https://raccoon-studio.com.ua/blog/koly-ai-agent-okupaietsia/)
+
+Дізнайтеся, коли автоматизація з n8n вигідна бізнесу. Розрахуйте економію часу, витрати та окупність AI-агента у гривнях.
+
+Олександр Падалко · 15.12.2026 · 7 хв читання
+
+![Єнот Raccoon SEO Studio перевіряє доставку заявок і аналітичні події Google Analytics за допомогою n8n.](https://raccoon-studio.com.ua/images/blog/ga4-lead-reconciliation-raccoon.webp)
+
+SEO · Автоматизація
+
+#### [Форма відправилась, а GA4 мовчить: як контролювати заявки за допомогою n8n](https://raccoon-studio.com.ua/blog/ga4-kontrol-zaiavok-n8n/)
+
+Практичне спостереження про доставлену заявку без видимої події GA4 та демонстраційний workflow n8n для звірки бізнес-даних з аналітикою.
+
+Олександр Падалко · 14.12.2026 · 7 хв читання
+
+![Єнот показує workflow AI-агента n8n із власною базою знань](https://raccoon-studio.com.ua/images/blog/n8n-ai-agent-knowledge-base.webp)
+
+Штучний інтелект · Автоматизація
+
+#### [Як створити AI-агента в n8n із власною базою знань: покроковий посібник](https://raccoon-studio.com.ua/blog/n8n-ai-agent-baza-znan/)
+
+Покрокове створення AI-агента в n8n із власною базою знань. Data Tables, OpenAI, workflow, системні промпти, економія часу та безпека.
+
+Олександр Падалко · 08.12.2026 · 18 хв читання
 
 ---
 
@@ -5893,6 +5945,26 @@ Raccoon SEO Studio
 
 ### Пов’язані статті
 
+![Єнот Raccoon SEO Studio аналізує звіт Generative AI у Google Search Console.](https://raccoon-studio.com.ua/images/blog/google-search-console-generative-ai-report.webp)
+
+SEO · Штучний інтелект
+
+#### [Google Search Console: як вимірювати видимість сайту в AI Overviews та AI Mode](https://raccoon-studio.com.ua/blog/google-search-console-generative-ai-report/)
+
+Google розширив аналітику генеративного пошуку. Розбираємо нові метрики, тематичні групи запитів, частку AI-показів та методологію оцінювання ефективності AI SEO.
+
+Олександр Падалко · 08.12.2026 · 10 хв читання
+
+![Фірмовий єнот Raccoon SEO Studio аналізує семантичний граф, сутності та тематичні зв'язки сайту.](https://raccoon-studio.com.ua/images/blog/semantic-seo-entities-topical-authority.webp)
+
+SEO · Штучний інтелект · Автоматизація
+
+#### [Семантичне SEO у 2026–2027 роках: чому ключових слів більше недостатньо для просування бізнесу](https://raccoon-studio.com.ua/blog/semantychne-seo-sutnosti-topical-authority/)
+
+Чому оптимізації під ключові слова вже недостатньо, як побудувати семантичну структуру сайту та підготувати бізнес до пошуку в Google і системах штучного інтелекту.
+
+Олександр Падалко · 02.12.2026 · 19 хв читання
+
 ![Єнот аналізує накрутку поведінкових факторів і штучний трафік.](https://raccoon-studio.com.ua/images/blog/user-behavior-manipulation.webp)
 
 SEO
@@ -5902,26 +5974,6 @@ SEO
 Як накрутка факторів поведінки користувача спотворює аналітику, створює ризики для SEO та дозволяє підрядникам обманювати бізнес.
 
 Олександр Падалко · 24.11.2026 · 9 хв читання
-
-![Єнот за ноутбуком розмірковує про майбутнє SEO, масове створення сайтів та розвиток брендів](https://raccoon-studio.com.ua/images/blog/seo-future-2027.webp)
-
-SEO · Штучний інтелект · Автоматизація
-
-#### [Куди рухається SEO у 2027 році і чи є майбутнє у звичайних сайтів?](https://raccoon-studio.com.ua/blog/maibutnie-seo-2027/)
-
-Створювати сайти та контент стає дедалі простіше. Як це змінює SEO, чому бізнесу варто розвивати власний бренд і на чому я б зосередився у 2027 році.
-
-Олександр Падалко · 24.11.2026 · 7 хв читання
-
-![Єнот Raccoon SEO Studio розповідає про GEO та видимість бізнесу в ChatGPT, Google AI і Perplexity.](https://raccoon-studio.com.ua/images/blog/geo-raccoon-studio.png)
-
-SEO
-
-#### [GEO-просування у 2026 році. Як зробити так, щоб ChatGPT і Google AI помітили ваш бізнес?](https://raccoon-studio.com.ua/blog/geo-prosuvannia-chatgpt-google-ai/)
-
-Як зробити інформацію про бізнес зрозумілою та доступною для систем AI-пошуку? Практичний огляд GEO для компаній в Україні та Європі.
-
-Raccoon SEO Studio · 21.11.2026 · 9 хв читання
 
 ---
 
@@ -6499,7 +6551,7 @@ SEO
 
 Штучний інтелект · SEO · Розробка сайтів
 
-Останнім часом я багато думаю про те, наскільки виправданим є час, який я витрачаю на [візуальну складову вебсайтів](https://raccoon-studio.com.ua/blog/povernennia-do-html/). Пропорції блоків, розташування кнопок, послідовність карток, відступи між елементами, розміщення тексту. Як усе це виглядатиме на великому моніторі, ноутбуці чи телефоні.
+Останнім часом я багато думаю про те, наскільки виправданим є час, який я витрачаю на візуальну складову вебсайтів. Пропорції блоків, розташування кнопок, послідовність карток, відступи між елементами, розміщення тексту. Як усе це виглядатиме на великому моніторі, ноутбуці чи телефоні.
 
 Олександр Падалко · 08.12.2026 · 7 хв читання
 
@@ -7188,6 +7240,28 @@ Raccoon SEO Studio
 Плануєте запуск нового сайту або хочете зрозуміти, чому чинний сайт не отримує трафіку? Raccoon SEO Studio допомагає з технічним SEO, розробкою та оптимізацією сайтів.
 
 [Послуги студії](https://raccoon-studio.com.ua/#services)
+
+### Пов’язані статті
+
+![AI агент на платформі n8n для автоматизації пошти, повідомлень, таблиць і календаря.](https://raccoon-studio.com.ua/images/blog/n8n-ai-agent-automation-2026.webp)
+
+Автоматизація
+
+#### [Як створити власного AI-агента на n8n і позбутися щоденної рутини](https://raccoon-studio.com.ua/blog/yak-stvoryty-ai-agenta-n8n/)
+
+Дізнайтеся, як створити AI-агента в n8n без складного програмування. Покрокова інструкція, приклади автоматизації та поради для початківців.
+
+Олександр Падалко · 19.11.2026 · 6 хв читання
+
+![SEO-Єнот працює з n8n та автоматизацією бізнес-процесів](https://raccoon-studio.com.ua/images/blog/n8n-business-automation-raccoon-studio.webp)
+
+Автоматизація
+
+#### [n8n: як автоматизувати бізнес-процеси без зайвої рутини](https://raccoon-studio.com.ua/blog/n8n-avtomatyzatsiia-biznesu/)
+
+Заявки, таблиці, повідомлення, звіти та десятки повторюваних дій. Розбираю, як n8n допомагає зв'язати різні сервіси в одну систему й позбутися частини ручної роботи.
+
+Олександр Падалко · 19.11.2026 · 7 хв читання
 
 ---
 
@@ -16948,6 +17022,16 @@ Kanoniczna strona HTML: https://raccoon-studio.com.ua/pl/blog/
 > SEO, AI, tworzenie stron i automatyzacja. Piszemy o tym, co sprawdzamy w praktyce.
 
 SEO, AI, tworzenie stron i automatyzacja. Piszemy o tym, co sprawdzamy w praktyce.
+
+![Szop Raccoon SEO Studio porównuje czas pracy ręcznej i efekt ekonomiczny automatyzacji n8n.](https://raccoon-studio.com.ua/images/blog/ai-agent-roi-n8n.webp)
+
+Sztuczna inteligencja · Automatyzacja
+
+### [Kiedy agent AI się zwraca? Kalkulator ROI n8n](https://raccoon-studio.com.ua/pl/blog/kiedy-agent-ai-sie-zwraca/)
+
+Sprawdź, kiedy automatyzacja n8n opłaca się firmie. Oblicz oszczędność czasu, koszty i zwrot z inwestycji w UAH.
+
+Oleksandr Padalko · 15.12.2026 · 7 min czytania
 
 ![Szop Raccoon SEO Studio monitoruje dostarczanie leadów i zdarzenia Google Analytics za pomocą n8n.](https://raccoon-studio.com.ua/images/blog/ga4-lead-reconciliation-raccoon.webp)
 

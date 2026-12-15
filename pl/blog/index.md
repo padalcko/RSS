@@ -8,6 +8,16 @@ Kanoniczna strona HTML: https://raccoon-studio.com.ua/pl/blog/
 
 SEO, AI, tworzenie stron i automatyzacja. Piszemy o tym, co sprawdzamy w praktyce.
 
+![Szop Raccoon SEO Studio porównuje czas pracy ręcznej i efekt ekonomiczny automatyzacji n8n.](https://raccoon-studio.com.ua/images/blog/ai-agent-roi-n8n.webp)
+
+Sztuczna inteligencja · Automatyzacja
+
+## [Kiedy agent AI się zwraca? Kalkulator ROI n8n](https://raccoon-studio.com.ua/pl/blog/kiedy-agent-ai-sie-zwraca/)
+
+Sprawdź, kiedy automatyzacja n8n opłaca się firmie. Oblicz oszczędność czasu, koszty i zwrot z inwestycji w UAH.
+
+Oleksandr Padalko · 15.12.2026 · 7 min czytania
+
 ![Szop Raccoon SEO Studio monitoruje dostarczanie leadów i zdarzenia Google Analytics za pomocą n8n.](https://raccoon-studio.com.ua/images/blog/ga4-lead-reconciliation-raccoon.webp)
 
 SEO · Automatyzacja
