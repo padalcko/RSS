@@ -254,6 +254,26 @@ Raccoon SEO Studio
 
 ## Powiązane artykuły
 
+![Szop Raccoon SEO Studio analizujący raport Generative AI w Google Search Console.](https://raccoon-studio.com.ua/images/blog/google-search-console-generative-ai-report.webp)
+
+SEO · Sztuczna inteligencja
+
+### [Google Search Console: jak mierzyć widoczność strony w AI Overviews i AI Mode](https://raccoon-studio.com.ua/pl/blog/google-search-console-raport-generatywnej-ai/)
+
+Google rozszerza analitykę wyszukiwania generatywnego. Omawiamy nowe wskaźniki, grupy zapytań i metody oceny skuteczności AI SEO.
+
+Oleksandr Padalko · 08.12.2026 · 9 min czytania
+
+![Szop Raccoon SEO Studio analizuje graf semantyczny, encje i powiązania tematyczne strony internetowej.](https://raccoon-studio.com.ua/images/blog/semantic-seo-entities-topical-authority.webp)
+
+SEO · Sztuczna inteligencja · Automatyzacja
+
+### [SEO semantyczne w latach 2026–2027: dlaczego same słowa kluczowe nie wystarczą do skutecznego pozycjonowania firmy](https://raccoon-studio.com.ua/pl/blog/seo-semantyczne-encje-topical-authority/)
+
+Dlaczego optymalizacja słów kluczowych już nie wystarcza, jak zbudować strukturę semantyczną strony i przygotować firmę do wyszukiwania w Google oraz systemach AI.
+
+Oleksandr Padalko · 02.12.2026 · 19 min czytania
+
 ![Szop analizujący manipulację czynnikami behawioralnymi i sztuczny ruch internetowy.](https://raccoon-studio.com.ua/images/blog/user-behavior-manipulation.webp)
 
 SEO
@@ -263,23 +283,3 @@ SEO
 Jak sztuczny ruch i manipulacja zachowaniem użytkowników zniekształcają analitykę, wpływają na SEO i narażają firmy na straty.
 
 Oleksandr Padalko · 24.11.2026 · 9 min czytania
-
-![Szop przy laptopie rozważa przyszłość SEO, masowe tworzenie stron internetowych i rozwój marek](https://raccoon-studio.com.ua/images/blog/seo-future-2027.webp)
-
-SEO · Sztuczna inteligencja · Automatyzacja
-
-### [Dokąd zmierza SEO w 2027 roku i czy zwykłe strony internetowe mają przyszłość?](https://raccoon-studio.com.ua/pl/blog/przyszlosc-seo-2027/)
-
-Tworzenie stron internetowych i treści staje się coraz prostsze. Jak zmienia to SEO, dlaczego warto rozwijać własną markę i na czym skupiłbym się w 2027 roku.
-
-Oleksandr Padalko · 24.11.2026 · 7 min czytania
-
-![Maskotka Raccoon SEO Studio omawia GEO i widoczność firmy w ChatGPT, Google AI oraz Perplexity.](https://raccoon-studio.com.ua/images/blog/geo-raccoon-studio.png)
-
-SEO
-
-### [GEO w Polsce. Jak sprawić, żeby ChatGPT i Google AI zauważyły Twoją firmę?](https://raccoon-studio.com.ua/pl/blog/pozycjonowanie-geo-w-polsce/)
-
-Jak zwiększać widoczność firmy w ChatGPT, Google AI i Perplexity? Praktyczny przewodnik po GEO dla polskiego rynku.
-
-Raccoon SEO Studio · 21.11.2026 · 12 min czytania

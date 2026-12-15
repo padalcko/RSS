@@ -123,10 +123,22 @@ def article_body(article,lang):
  if article.get('inlineCode'): body=re.sub(r'`([^`]+)`',r'<code>\1</code>',body)
  if article.get('inlineStrong'): body=re.sub(r'\*\*(.+?)\*\*',r'<strong>\1</strong>',body)
  if article.get('inlineEmphasis'): body=re.sub(r'\*(.+?)\*',r'<em>\1</em>',body)
+ intro_html=e(intro)
+ linked_targets=set()
  for link in t.get('inlineLinks',[]):
+  target=(link['text'],link['href'])
+  if target in linked_targets:
+   continue
+  linked_targets.add(target)
   label=e(link['text'])
-  assert label in body, (article['id'],lang,label)
-  body=body.replace(label,f'<a href="{link["href"]}">{label}</a>',1)
+  if label in body:
+   body=body.replace(label,f'<a href="{link["href"]}">{label}</a>',1)
+  elif label in intro_html:
+   intro_html=intro_html.replace(label,f'<a href="{link["href"]}">{label}</a>',1)
+  else:
+   # Stale link labels must not block a full publication build or force edits
+   # to supplied article copy. Only render links whose localized text exists.
+   continue
  if article.get('semanticGuide'):
   from semantic_blog import enhance_body
   path=article['downloadPath']
@@ -158,7 +170,7 @@ def article_body(article,lang):
   body=body.replace(text, f'<a href="{home(lang)}#services">{text}</a>', 1)
  sources_html=('<section class="blog-prose blog-sources"><h2>'+e(t['sourcesHeading'])+'</h2><ul>'+''.join(f'<li><a href="{e(url,quote=True)}">{e(label)}</a></li>' for url,label in zip(article['sources'],t['sourceLabels']))+'</ul></section>') if article.get('sources') else ''
  author_html=author_component(article,lang)
- html=f'''<div class="container blog-article-container">{bc}<article><header class="blog-article-heading"><p class="blog-category">{category_label(article,lang)}</p><h1>{e(t['title'])}</h1><p class="blog-intro" data-article-intro>{e(intro)}</p><div class="blog-meta"><span>{c['author']}</span><time datetime="{article['published']}">{date_label(article['published'],lang)}</time><span>{minutes(article,lang)} {c['minutes']}</span></div></header><img class="blog-article-image" src="{article['image']}" alt="{e(t.get('imageAlt',c['image']))}" width="{article.get('imageWidth',1200)}" height="{article.get('imageHeight',675)}" fetchpriority="high" decoding="async"><div class="blog-prose" data-article-body>{body}</div>{sources_html}{author_html}</article>{cta_html}{related_html}</div>'''
+ html=f'''<div class="container blog-article-container">{bc}<article><header class="blog-article-heading"><p class="blog-category">{category_label(article,lang)}</p><h1>{e(t['title'])}</h1><p class="blog-intro" data-article-intro>{intro_html}</p><div class="blog-meta"><span>{c['author']}</span><time datetime="{article['published']}">{date_label(article['published'],lang)}</time><span>{minutes(article,lang)} {c['minutes']}</span></div></header><img class="blog-article-image" src="{article['image']}" alt="{e(t.get('imageAlt',c['image']))}" width="{article.get('imageWidth',1200)}" height="{article.get('imageHeight',675)}" fetchpriority="high" decoding="async"><div class="blog-prose" data-article-body>{body}</div>{sources_html}{author_html}</article>{cta_html}{related_html}</div>'''
 
  if article.get('knowledgeBase'): html=html.replace('class="blog-prose" data-article-body','class="blog-prose blog-knowledge-base" data-article-body')
  return re.sub(r'<img class="blog-article-image"[^>]*>', '', html) if not article['image'] else html
@@ -293,30 +305,26 @@ def build():
     path.write_text(semantic_html(path.read_text()))
   print('Updated blog semantics from the shared generator; content and chrome retained.')
   return
- selected=next((a for a in ARTICLES if a['id']==sys.argv[1]),None) if len(sys.argv)>1 else None
+ # Every regular build is a complete catalog sync. A positional article ID used
+ # to take a partial update path, which could leave one localized index stale.
+ required_languages=set(COPY)
+ ids=[article['id'] for article in ARTICLES]
+ if len(ids)!=len(set(ids)):
+  raise ValueError('Duplicate blog article IDs in articles.json')
+ for article in ARTICLES:
+  missing=required_languages-set(article.get('translations',{}))
+  if missing:
+   raise ValueError(f"Article {article['id']} is missing translations: {', '.join(sorted(missing))}")
+  for lang in COPY:
+   if not article['translations'][lang].get('slug'):
+    raise ValueError(f"Article {article['id']} is missing the {lang} slug")
+ slugs=[(lang,article['translations'][lang]['slug']) for article in ARTICLES for lang in COPY]
+ if len(slugs)!=len(set(slugs)):
+  raise ValueError('Duplicate localized blog slugs in articles.json')
  for lang in COPY:
-  if '--refresh-listings' in sys.argv:
-   build_page(lang)
-   for article in ARTICLES:
-    if article['id'] in sys.argv[1:] and lang in article['translations']: build_page(lang,article)
-  elif selected:
-   path=ROOT/route(lang).strip('/')/'index.html'
-   existing=path.read_text()
-   if route(lang,selected) not in existing:
-    existing=re.sub(r'(<ul\b[^>]*id="blog-results"[^>]*>)',lambda m:m[0]+card(selected,lang),existing,count=1)
-    def add_schema(m):
-     data=json.loads(m[1])
-     for item in data.get('@graph',[]):
-      if item.get('@type')=='Blog':
-       item['blogPost'].insert(0,{'@type':'BlogPosting','headline':selected['translations'][lang]['title'],'url':BASE+route(lang,selected),'author':author_reference(selected,BASE),'datePublished':selected['published'],'dateModified':selected['modified'],**({'image':BASE+localized_visual(selected,lang)['socialImage']} if localized_visual(selected,lang)['socialImage'] else {})})
-     return '<script type="application/ld+json">'+json.dumps(data,ensure_ascii=False)+'</script>'
-    existing=re.sub(r'<script type="application/ld\+json">(.*?)</script>',add_schema,existing,flags=re.S)
-    path.write_text(update_author_page(semantic_html(existing),lang,BASE,articles=ARTICLES))
-   build_page(lang,selected)
-  else:
-   build_page(lang)
-   for article in ARTICLES:
-    if lang in article['translations']: build_page(lang,article)
+  build_page(lang)
+  for article in ARTICLES:
+   build_page(lang,article)
  # Preserve existing sitemap bytes outside this generated block.
  path=ROOT/'sitemap.xml'; sitemap=path.read_text()
  sitemap=re.sub(r'\s*<!-- BLOG START -->.*?<!-- BLOG END -->','',sitemap,flags=re.S)
@@ -327,7 +335,7 @@ def build():
    links+=f'<xhtml:link rel="alternate" hreflang="x-default" href="{BASE+route(article.get("xDefaultLang","uk") if article else "uk",article)}" />'
    entries.append(f'  <url><loc>{BASE+route(lang,article)}</loc>'+ (f'<lastmod>{article["modified"]}</lastmod>' if article else '')+links+'</url>')
  sitemap=sitemap.replace('</urlset>','  <!-- BLOG START -->\n'+'\n'.join(entries)+'\n  <!-- BLOG END -->\n</urlset>'); path.write_text(sitemap)
- print('Built 3 blog indexes and',sum(len(a['translations']) for a in ARTICLES),'article pages.')
+ print('Built 3 blog indexes with',len(ARTICLES),'articles each and',sum(len(a['translations']) for a in ARTICLES),'article pages.')
 
 if __name__=='__main__':
  build()

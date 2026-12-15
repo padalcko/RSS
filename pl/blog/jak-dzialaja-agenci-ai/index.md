@@ -401,3 +401,25 @@ Raccoon SEO Studio
 Planujesz uruchomienie nowej strony lub chcesz sprawdzić, dlaczego obecna witryna nie zdobywa ruchu? Raccoon SEO Studio zajmuje się technicznym SEO, tworzeniem i optymalizacją stron internetowych.
 
 [Usługi studia](https://raccoon-studio.com.ua/pl/#services)
+
+## Powiązane artykuły
+
+![Agent AI w n8n automatyzujący pocztę, wiadomości, arkusze i kalendarz.](https://raccoon-studio.com.ua/images/blog/n8n-ai-agent-automation-2026.webp)
+
+Automatyzacja
+
+### [Jak zbudować własnego agenta AI w n8n i ograniczyć codzienne obowiązki](https://raccoon-studio.com.ua/pl/blog/jak-stworzyc-agenta-ai-n8n/)
+
+Sprawdź, jak zbudować agenta AI w n8n. Praktyczny poradnik dla początkujących, konfiguracja krok po kroku i przykłady automatyzacji.
+
+Oleksandr Padalko · 19.11.2026 · 6 min czytania
+
+![Szop SEO przedstawia automatyzację procesów biznesowych za pomocą n8n](https://raccoon-studio.com.ua/images/blog/n8n-business-automation-raccoon-studio.webp)
+
+Automatyzacja
+
+### [n8n: jak automatyzować procesy biznesowe i ograniczyć rutynę](https://raccoon-studio.com.ua/pl/blog/automatyzacja-biznesu-n8n/)
+
+Formularze, wiadomości, arkusze i raporty nie muszą wymagać ciągłego ręcznego przepisywania danych. Sprawdź, jak n8n łączy narzędzia w jeden proces.
+
+Oleksandr Padalko · 19.11.2026 · 5 min czytania

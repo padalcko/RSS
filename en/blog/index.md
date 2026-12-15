@@ -8,6 +8,16 @@ Canonical HTML page: https://raccoon-studio.com.ua/en/blog/
 
 SEO, AI, web development and automation. We write about what we actually test.
 
+![Raccoon SEO Studio mascot comparing manual work time and the economic value of n8n automation.](https://raccoon-studio.com.ua/images/blog/ai-agent-roi-n8n.webp)
+
+Artificial Intelligence · Automation
+
+## [When Does an AI Agent Pay Off? n8n ROI Calculator](https://raccoon-studio.com.ua/en/blog/when-does-an-ai-agent-pay-off/)
+
+Find out when n8n automation makes business sense. Estimate time savings, running costs and AI agent payback in UAH.
+
+Oleksandr Padalko · 15/12/2026 · 8 min read
+
 ![Raccoon SEO Studio mascot monitoring website lead delivery and Google Analytics events using n8n.](https://raccoon-studio.com.ua/images/blog/ga4-lead-reconciliation-raccoon.webp)
 
 SEO · Automation

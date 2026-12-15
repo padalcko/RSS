@@ -254,6 +254,26 @@ Raccoon SEO Studio
 
 ## Related articles
 
+![Raccoon SEO Studio mascot analyzing the Generative AI report in Google Search Console.](https://raccoon-studio.com.ua/images/blog/google-search-console-generative-ai-report.webp)
+
+SEO · Artificial Intelligence
+
+### [Google Search Console: How to Measure Visibility in AI Overviews and AI Mode](https://raccoon-studio.com.ua/en/blog/google-search-console-generative-ai-report/)
+
+Google is expanding generative search analytics. Explore new metrics, query groups, impression share and practical methods for measuring AI SEO performance.
+
+Oleksandr Padalko · 08/12/2026 · 10 min read
+
+![Raccoon SEO Studio mascot analysing a semantic graph, entities and topical relationships within a website.](https://raccoon-studio.com.ua/images/blog/semantic-seo-entities-topical-authority.webp)
+
+SEO · Artificial Intelligence · Automation
+
+### [Semantic SEO in 2026–2027: Why Keywords Alone Are No Longer Enough for Business Visibility](https://raccoon-studio.com.ua/en/blog/semantic-seo-entities-topical-authority/)
+
+Why keyword optimisation alone is no longer enough, how to build a semantic website structure and prepare a business for traditional and AI-powered search.
+
+Oleksandr Padalko · 02/12/2026 · 21 min read
+
 ![Raccoon analyzing user behavior manipulation and artificial website traffic.](https://raccoon-studio.com.ua/images/blog/user-behavior-manipulation.webp)
 
 SEO
@@ -263,23 +283,3 @@ SEO
 Learn how artificial traffic and user behavior manipulation distort analytics, create SEO risks and mislead business owners.
 
 Oleksandr Padalko · 24/11/2026 · 10 min read
-
-![Raccoon at a laptop reflecting on the future of SEO, mass website production and brand development](https://raccoon-studio.com.ua/images/blog/seo-future-2027.webp)
-
-SEO · Artificial Intelligence · Automation
-
-### [Where is SEO heading in 2027, and do ordinary websites have a future?](https://raccoon-studio.com.ua/en/blog/future-of-seo-2027/)
-
-Creating websites and content is becoming easier. How does this change SEO, why should businesses develop their brands, and what would I focus on in 2027?
-
-Oleksandr Padalko · 24/11/2026 · 9 min read
-
-![Raccoon SEO Studio mascot exploring GEO and business visibility in ChatGPT, Google AI and Perplexity.](https://raccoon-studio.com.ua/images/blog/geo-raccoon-studio.png)
-
-SEO
-
-### [GEO in Europe: How to Make Your Business Visible in ChatGPT and Google AI](https://raccoon-studio.com.ua/en/blog/geo-optimization-europe-ai-search/)
-
-Learn how European businesses can make accurate, useful information easier for AI-powered search systems to discover and understand.
-
-Raccoon SEO Studio · 21/11/2026 · 12 min read

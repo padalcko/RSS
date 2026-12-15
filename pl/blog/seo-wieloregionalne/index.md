@@ -238,22 +238,32 @@ Raccoon SEO Studio pomaga tworzyć wielojęzyczne strony internetowe, planować 
 
 ## Powiązane artykuły
 
-![Ilustracja uruchomienia strony: struktura strony, analityka i kontrola indeksowania](https://raccoon-studio.com.ua/images/blog/three-seo-rules-raccoon-studio.png)
+![Szop Raccoon SEO Studio analizujący raport Generative AI w Google Search Console.](https://raccoon-studio.com.ua/images/blog/google-search-console-generative-ai-report.webp)
+
+SEO · Sztuczna inteligencja
+
+### [Google Search Console: jak mierzyć widoczność strony w AI Overviews i AI Mode](https://raccoon-studio.com.ua/pl/blog/google-search-console-raport-generatywnej-ai/)
+
+Google rozszerza analitykę wyszukiwania generatywnego. Omawiamy nowe wskaźniki, grupy zapytań i metody oceny skuteczności AI SEO.
+
+Oleksandr Padalko · 08.12.2026 · 9 min czytania
+
+![Szop Raccoon SEO Studio analizuje graf semantyczny, encje i powiązania tematyczne strony internetowej.](https://raccoon-studio.com.ua/images/blog/semantic-seo-entities-topical-authority.webp)
+
+SEO · Sztuczna inteligencja · Automatyzacja
+
+### [SEO semantyczne w latach 2026–2027: dlaczego same słowa kluczowe nie wystarczą do skutecznego pozycjonowania firmy](https://raccoon-studio.com.ua/pl/blog/seo-semantyczne-encje-topical-authority/)
+
+Dlaczego optymalizacja słów kluczowych już nie wystarcza, jak zbudować strukturę semantyczną strony i przygotować firmę do wyszukiwania w Google oraz systemach AI.
+
+Oleksandr Padalko · 02.12.2026 · 19 min czytania
+
+![Szop analizuje wyniki wyszukiwania Google i wyszukiwania generatywnego AI.](https://raccoon-studio.com.ua/images/blog/seo-2026-google-ai-search.webp)
 
 SEO
 
-### [Trzy zasady SEO, których nie warto łamać](https://raccoon-studio.com.ua/pl/blog/trzy-zasady-seo/)
+### [SEO w 2026 roku: jak pozyskiwać klientów z Google i sztucznej inteligencji](https://raccoon-studio.com.ua/pl/blog/seo-2026-google-ai-search/)
 
-Nie każda zmiana poprawia wyniki strony. Trzy zasady, które pomagają chronić ruch organiczny i unikać niepotrzebnego ryzyka.
+Dlaczego wysokie pozycje w Google nie gwarantują już stabilnego ruchu, jak AI zmienia wyszukiwanie i co mogą zrobić właściciele firm.
 
-Oleksandr Padalko · 17.11.2026 · 4 min czytania
-
-![Ilustracja uruchomienia strony: struktura strony, analityka i kontrola indeksowania](https://raccoon-studio.com.ua/images/blog/website-launch.png)
-
-SEO
-
-### [Start nowej strony internetowej. Dlaczego SEO warto zaplanować przed publikacją?](https://raccoon-studio.com.ua/pl/blog/start-nowej-strony-seo/)
-
-Nowa strona nie zdobywa ruchu z Google? Sprawdź, jakie błędy techniczne i problemy z treścią mogą utrudniać jej rozwój.
-
-Oleksandr Padalko · 17.11.2026 · 4 min czytania
+Oleksandr Padalko · 25.11.2026 · 7 min czytania

@@ -399,3 +399,25 @@ Raccoon SEO Studio
 Planning a new website or trying to understand why your existing site gets little organic traffic? Raccoon SEO Studio works with technical SEO, web development and website optimization.
 
 [Studio services](https://raccoon-studio.com.ua/en/#services)
+
+## Related articles
+
+![AI agent built with n8n automating email, messages, spreadsheets and calendar tasks.](https://raccoon-studio.com.ua/images/blog/n8n-ai-agent-automation-2026.webp)
+
+Automation
+
+### [How to Build Your Own AI Agent with n8n and Automate Everyday Tasks](https://raccoon-studio.com.ua/en/blog/how-to-build-ai-agent-n8n/)
+
+Learn how to build an AI agent with n8n. Follow a beginner-friendly tutorial with practical automation examples and setup instructions.
+
+Oleksandr Padalko · 19/11/2026 · 7 min read
+
+![SEO Raccoon illustrating n8n business workflow automation](https://raccoon-studio.com.ua/images/blog/n8n-business-automation-raccoon-studio.webp)
+
+Automation
+
+### [n8n: How to Automate Business Workflows and Reduce Repetitive Work](https://raccoon-studio.com.ua/en/blog/n8n-business-automation/)
+
+Website enquiries, spreadsheets, messages and reports often involve unnecessary manual work. Here is how n8n connects business tools into practical automated workflows.
+
+Oleksandr Padalko · 19/11/2026 · 7 min read

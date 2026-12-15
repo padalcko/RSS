@@ -258,22 +258,32 @@ Raccoon SEO Studio helps businesses develop multilingual websites, plan regional
 
 ## Related articles
 
-![Website launch illustration: page structure, analytics and indexing checks](https://raccoon-studio.com.ua/images/blog/three-seo-rules-raccoon-studio.png)
+![Raccoon SEO Studio mascot analyzing the Generative AI report in Google Search Console.](https://raccoon-studio.com.ua/images/blog/google-search-console-generative-ai-report.webp)
+
+SEO · Artificial Intelligence
+
+### [Google Search Console: How to Measure Visibility in AI Overviews and AI Mode](https://raccoon-studio.com.ua/en/blog/google-search-console-generative-ai-report/)
+
+Google is expanding generative search analytics. Explore new metrics, query groups, impression share and practical methods for measuring AI SEO performance.
+
+Oleksandr Padalko · 08/12/2026 · 10 min read
+
+![Raccoon SEO Studio mascot analysing a semantic graph, entities and topical relationships within a website.](https://raccoon-studio.com.ua/images/blog/semantic-seo-entities-topical-authority.webp)
+
+SEO · Artificial Intelligence · Automation
+
+### [Semantic SEO in 2026–2027: Why Keywords Alone Are No Longer Enough for Business Visibility](https://raccoon-studio.com.ua/en/blog/semantic-seo-entities-topical-authority/)
+
+Why keyword optimisation alone is no longer enough, how to build a semantic website structure and prepare a business for traditional and AI-powered search.
+
+Oleksandr Padalko · 02/12/2026 · 21 min read
+
+![Raccoon analysing Google search results and AI-powered search.](https://raccoon-studio.com.ua/images/blog/seo-2026-google-ai-search.webp)
 
 SEO
 
-### [Three SEO Rules I Would Not Ignore](https://raccoon-studio.com.ua/en/blog/three-seo-rules/)
+### [SEO in 2026: How to Attract Customers Through Google and AI Search](https://raccoon-studio.com.ua/en/blog/seo-2026-google-ai-search/)
 
-Not every website improvement leads to better results. Three practical principles for protecting organic traffic and avoiding unnecessary SEO risks.
+Why high Google rankings no longer guarantee stable traffic, how AI is changing search behaviour, and what businesses can do about it.
 
-Oleksandr Padalko · 17/11/2026 · 5 min read
-
-![Website launch illustration: page structure, analytics and indexing checks](https://raccoon-studio.com.ua/images/blog/website-launch.png)
-
-SEO
-
-### [Launching a New Website: Why SEO Should Start Before Publication](https://raccoon-studio.com.ua/en/blog/new-website-seo-launch/)
-
-Why do some new websites struggle to attract Google traffic? Learn how technical SEO, indexing, content and site structure affect a new launch.
-
-Oleksandr Padalko · 17/11/2026 · 4 min read
+Oleksandr Padalko · 25/11/2026 · 8 min read

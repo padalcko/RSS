@@ -251,3 +251,35 @@ Raccoon SEO Studio
 Raccoon SEO Studio helps connect websites with n8n and automate enquiries, notifications, reporting and AI-powered workflows.
 
 [Discuss Your Project](https://raccoon-studio.com.ua/en/#contacts)[Studio services](https://raccoon-studio.com.ua/en/#services)
+
+## Related articles
+
+![Raccoon SEO Studio mascot comparing manual work time and the economic value of n8n automation.](https://raccoon-studio.com.ua/images/blog/ai-agent-roi-n8n.webp)
+
+Artificial Intelligence · Automation
+
+### [When Does an AI Agent Pay Off? n8n ROI Calculator](https://raccoon-studio.com.ua/en/blog/when-does-an-ai-agent-pay-off/)
+
+Find out when n8n automation makes business sense. Estimate time savings, running costs and AI agent payback in UAH.
+
+Oleksandr Padalko · 15/12/2026 · 8 min read
+
+![Raccoon SEO Studio mascot monitoring website lead delivery and Google Analytics events using n8n.](https://raccoon-studio.com.ua/images/blog/ga4-lead-reconciliation-raccoon.webp)
+
+SEO · Automation
+
+### [Your Form Was Submitted, but GA4 Is Silent: How to Monitor Leads with n8n](https://raccoon-studio.com.ua/en/blog/ga4-lead-tracking-n8n/)
+
+A practical observation of a delivered enquiry with no visible GA4 event, plus a demonstration n8n workflow for reconciling business and analytics data.
+
+Oleksandr Padalko · 14/12/2026 · 7 min read
+
+![A raccoon demonstrates an n8n AI agent workflow with a dedicated knowledge base](https://raccoon-studio.com.ua/images/blog/n8n-ai-agent-knowledge-base.webp)
+
+Artificial Intelligence · Automation
+
+### [How to Build an n8n AI Agent with a Knowledge Base: Complete Step-by-Step Tutorial](https://raccoon-studio.com.ua/en/blog/n8n-ai-agent-knowledge-base/)
+
+Build an n8n AI agent with Data Tables, OpenAI, memory and retrieval tools. Learn how to automate questions, save time and reduce operating costs.
+
+Oleksandr Padalko · 08/12/2026 · 19 min read
