@@ -131,14 +131,7 @@ ol {
   text-decoration: none;
 }
 
-.logo::before {
-  content: "";
-  width: 32px;
-  height: 32px;
-  flex: 0 0 32px;
-  margin-right: 10px;
-  background: url("/images/brand/raccoon-logo.webp") center / contain no-repeat;
-}
+.logo .brand-mark { width: 60px; height: 60px; flex: 0 0 60px; margin-right: 10px; object-fit: contain; }
 
 .logo-dark {
   color: var(--navy-blue);
@@ -4917,6 +4910,30 @@ a:focus-visible, .burger:focus-visible {
 .studio-v5 .team-content { display: grid; grid-template-rows: 52px 48px; gap: 8px; padding: 24px 16px; min-height: 156px; }
 .studio-v5 .team-name { align-self: center; margin: 0; }
 .studio-v5 .team-role { margin: 0; line-height: 24px; }
+
+/* Official transparent brand mark, sized within the existing header and footer. */
+.logo::before { content: none; }
+.logo .brand-mark { width: 60px; height: 60px; flex: 0 0 60px; margin-right: 10px; object-fit: contain; }
+.logo-footer .brand-mark {
+  width: 80px;
+  height: 80px;
+  flex: 0 0 80px;
+  margin-right: 10px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  object-fit: contain;
+  filter: drop-shadow(0 0 0.75px #E7E9FC);
+}
+@media (min-width: 600px) and (max-width: 1100px) {
+  :is(.studio-v5, .header--studio) .logo .brand-mark { width: 52px; height: 56px; flex-basis: 52px; }
+  .studio-v5 .logo-footer .brand-mark { width: 68px; height: 68px; flex-basis: 68px; }
+}
+@media (max-width: 599px) {
+  :is(.studio-v5, .header--studio) .logo .brand-mark { width: 44px; height: 48px; flex-basis: 44px; margin-right: 7px; }
+  .studio-v5 .logo-footer .brand-mark { width: 60px; height: 60px; flex-basis: 60px; }
+}
 
 .services-home-link { display: flex; justify-content: center; margin-top: 28px; }
 .services-home-link a { display: inline-flex; align-items: center; justify-content: center; text-decoration: none; }

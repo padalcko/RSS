@@ -8,6 +8,7 @@ Run after editing shared home page chrome. No runtime dependencies or CMS.
 from pathlib import Path
 from gtm import inject_gtm
 from site_header import render_header
+from blog_hero import render as render_blog_hero
 from blog_authors import (name as author_name, schema as author_schema,
                           component as author_component, reference as author_reference,
                           author as author_data, update_page as update_author_page)
@@ -68,7 +69,7 @@ def card(article,lang,link_title=None):
 def listing(lang):
  c=COPY[lang]; bc,_=breadcrumbs(lang)
  filters=''.join(f'<button type="button" data-category="{key}" aria-pressed="{str(i==0).lower()}">{e(label)}</button>' for i,(key,label) in enumerate(zip(KEYS,c['categories'])))
- return f'''<section class="blog-hero"><div class="container">{bc}<div class="blog-hero-grid"><div><p class="blog-eyebrow">RACCOON SEO STUDIO</p><h1>{e(c['name'])}</h1><p class="blog-subtitle">{e(c['subtitle'])}</p></div><div class="blog-scene"><div class="blog-window" aria-hidden="true"><span>● ● ●</span><div>&lt;seo /&gt;<br>↗</div></div><img src="/images/blog/raccoon-blog-mascot.webp" width="463" height="512" alt="{c['mascot']}" fetchpriority="high" decoding="async"></div></div></div></section>
+ return f'''{render_blog_hero(lang,c,bc)}
 <section class="section blog-listing"><div class="container" data-blog><div class="blog-tools" hidden><label class="blog-search"><span>{c['search']}</span><input type="search" placeholder="{c['search']}" aria-controls="blog-results" autocomplete="off"></label><div class="blog-filters" role="group" aria-label="{e(c['categories'][0])}">{filters}</div></div><p class="blog-count" aria-live="polite" data-label="{c['results']}"></p><ul id="blog-results" class="blog-grid">{''.join(card(a,lang) for a in ARTICLES if lang in a['translations'])}</ul><p class="blog-empty" hidden>{c['empty']}</p><nav class="blog-pagination" aria-label="{c['pagination']}" hidden><button type="button" data-page="previous">{c['previous']}</button><span aria-live="polite"></span><button type="button" data-page="next">{c['next']}</button></nav></div></section>'''
 
 def article_body(article,lang):
@@ -206,7 +207,7 @@ def build_page(lang,article=None):
  skip=re.search(r'<a[^>]*class="skip-link".*?</a>',original,re.S)[0]
  # Keep existing font, CSS, favicon and manifest declarations from the source page.
  common='\n'.join(re.findall(r'<link\b(?=[^>]*(?:rel="(?:stylesheet|preconnect|icon|shortcut icon|apple-touch-icon|manifest)"))[^>]*>',original,re.S))
- publisher={'@type':'Organization','@id':BASE+'/#organization','name':'Raccoon SEO Studio','url':BASE+'/','logo':{'@type':'ImageObject','url':BASE+'/images/brand/raccoon-icon-512.png'}}
+ publisher={'@type':'Organization','@id':BASE+'/#organization','name':'Raccoon SEO Studio','url':BASE+'/','logo':{'@type':'ImageObject','url':BASE+'/images/brand/raccoon-icon-512.png','width':512,'height':512}}
  if article and author_data(article)['type']=='Organization': publisher.update(author_schema(article,lang,BASE))
  _,bc=breadcrumbs(lang,article)
  author=(author_schema(article,lang,BASE) if author_data(article)['type']=='Person' else author_reference(article,BASE)) if article else None
