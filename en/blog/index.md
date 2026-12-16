@@ -8,6 +8,16 @@ Canonical HTML page: https://raccoon-studio.com.ua/en/blog/
 
 SEO, AI, web development and automation. We write about what we actually test.
 
+![Raccoon SEO Studio mascot comparing a simple workflow with a more complex AI agent system.](https://raccoon-studio.com.ua/images/blog/ai-agent-vs-workflow.webp)
+
+Artificial Intelligence · Automation
+
+## [AI Agent vs n8n Workflow: What Does Your Business Need?](https://raccoon-studio.com.ua/en/blog/does-your-business-need-an-ai-agent/)
+
+Learn when an n8n workflow is enough, when to add a language model and when an AI agent makes sense. A practical decision matrix for businesses.
+
+Oleksandr Padalko · 16/12/2026 · 10 min read
+
 ![Raccoon SEO Studio mascot comparing manual work time and the economic value of n8n automation.](https://raccoon-studio.com.ua/images/blog/ai-agent-roi-n8n.webp)
 
 Artificial Intelligence · Automation

@@ -1,5 +1,7 @@
 # Your Form Was Submitted, but GA4 Is Silent: How to Monitor Leads with n8n
 
+For the next step, consider how to choose between a workflow and an AI agent.
+
 Google Analytics 4 may fail to display a contact form submission even when the business has successfully received the enquiry. Possible reasons include Google Tag Manager configuration, JavaScript form behaviour, analytics consent settings, blocked scripts and reporting delays.
 
 Monitoring these situations does not necessarily require an AI agent. A conventional n8n workflow can compare data from different sources and flag discrepancies using deterministic rules.

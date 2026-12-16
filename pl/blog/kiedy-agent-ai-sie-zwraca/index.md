@@ -39,6 +39,8 @@ W firmie usługowej, sklepie internetowym, szkole lub małej agencji możliwośc
 
 n8n umożliwia połączenie stron internetowych, poczty, CRM, arkuszy oraz API. Gdy proces ma jednoznaczne reguły, często wystarczy zwykły workflow. Jeśli potrzebna jest interpretacja dowolnych tekstów, wyszukiwanie informacji albo wybieranie kolejnego działania zależnie od sytuacji, przydatny może być model językowy lub agent.
 
+Osobno przyjrzyjmy się temu, [kiedy firma naprawdę potrzebuje agenta](https://raccoon-studio.com.ua/pl/blog/czy-firma-potrzebuje-agenta-ai/).
+
 Inżynierowie Anthropic w publikacji Building effective agents zalecają rozpoczynanie od prostych rozwiązań i zwiększanie złożoności tylko wtedy, gdy jest to uzasadnione [1]. Dla małych firm jest to szczególnie istotne: bardziej złożony system powinien uzasadniać dodatkowe koszty.
 
 ## Dwie firmy, ta sama automatyzacja, różne wyniki

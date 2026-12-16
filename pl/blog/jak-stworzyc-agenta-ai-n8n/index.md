@@ -14,6 +14,8 @@ Oleksandr Padalko · 19.11.2026 · 6 min czytania
 
 ![Agent AI w n8n automatyzujący pocztę, wiadomości, arkusze i kalendarz.](https://raccoon-studio.com.ua/images/blog/n8n-ai-agent-automation-2026.webp)
 
+Przed wdrożeniem technicznym warto ustalić, [czy Twoja firma potrzebuje agenta AI](https://raccoon-studio.com.ua/pl/blog/czy-firma-potrzebuje-agenta-ai/).
+
 Niektóre z nich można przekazać agentowi AI. Taki program potrafi analizować wiadomości, korzystać z podłączonych narzędzi i wykonywać określone zadania.
 
 Co ważne, nie trzeba od razu zatrudniać programisty. Platforma n8n pozwala tworzyć wiele automatyzacji w edytorze wizualnym.

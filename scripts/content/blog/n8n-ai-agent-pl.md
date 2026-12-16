@@ -1,5 +1,7 @@
 Sprawdzanie poczty, odpowiadanie na wiadomości, przepisywanie danych klientów do arkusza czy przygotowywanie raportów. Każda z tych czynności zajmuje kilka minut, ale w ciągu tygodnia potrafią pochłonąć sporą część dnia pracy.
 
+Przed wdrożeniem technicznym warto ustalić, czy Twoja firma potrzebuje agenta AI.
+
 Niektóre z nich można przekazać agentowi AI. Taki program potrafi analizować wiadomości, korzystać z podłączonych narzędzi i wykonywać określone zadania.
 
 Co ważne, nie trzeba od razu zatrudniać programisty. Platforma n8n pozwala tworzyć wiele automatyzacji w edytorze wizualnym.

@@ -28,6 +28,8 @@ SEO · Автоматизація
 10. [Висновок](https://raccoon-studio.com.ua/blog/ga4-kontrol-zaiavok-n8n/#section-10)
 11. [FAQ](https://raccoon-studio.com.ua/blog/ga4-kontrol-zaiavok-n8n/#section-11)
 
+Для наступного кроку — [як обрати між workflow та AI-агентом](https://raccoon-studio.com.ua/blog/chy-potriben-biznesu-ai-agent/).
+
 Google Analytics 4 може не показувати відправлення контактної форми, навіть якщо заявка успішно надійшла до компанії. Причиною можуть бути налаштування Google Tag Manager, особливості JavaScript-форми, відсутність згоди на аналітику, блокування скриптів або затримка обробки даних.
 
 Для контролю таких ситуацій не обов'язково створювати [AI-агента](https://raccoon-studio.com.ua/blog/yak-stvoryty-ai-agenta-n8n/). У багатьох випадках достатньо звичайного workflow в n8n, який порівнюватиме дані з різних джерел і повідомлятиме про розбіжності.

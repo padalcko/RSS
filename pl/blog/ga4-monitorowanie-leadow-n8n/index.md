@@ -28,6 +28,8 @@ Oleksandr Padalko · 14.12.2026 · 6 min czytania
 10. [Podsumowanie](https://raccoon-studio.com.ua/pl/blog/ga4-monitorowanie-leadow-n8n/#section-10)
 11. [FAQ](https://raccoon-studio.com.ua/pl/blog/ga4-monitorowanie-leadow-n8n/#section-11)
 
+Przy wyborze kolejnego kroku pomocne będzie: [jak wybrać między workflow a agentem AI](https://raccoon-studio.com.ua/pl/blog/czy-firma-potrzebuje-agenta-ai/).
+
 Google Analytics 4 może nie zarejestrować wysłania formularza kontaktowego, mimo że zapytanie klienta zostało skutecznie dostarczone do firmy. Przyczyną mogą być ustawienia Google Tag Managera, sposób działania formularza JavaScript, brak zgody na analitykę, blokowanie skryptów lub opóźnienie przetwarzania danych.
 
 Do monitorowania takich sytuacji nie trzeba od razu tworzyć [agenta AI](https://raccoon-studio.com.ua/pl/blog/jak-stworzyc-agenta-ai-n8n/). W wielu przypadkach wystarczy zwykły workflow n8n, który porównuje dane z różnych źródeł i informuje o rozbieżnościach.

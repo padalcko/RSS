@@ -39,6 +39,8 @@ For a service company, online shop, school or small agency, the division of work
 
 n8n can connect websites, email, CRM systems, spreadsheets and APIs. If a process has explicit rules, an ordinary workflow is often enough. If it requires interpreting unstructured text, researching information or deciding what to do next depending on the situation, a language model or agent may be useful.
 
+A separate question is [when a business actually needs an agent](https://raccoon-studio.com.ua/en/blog/does-your-business-need-an-ai-agent/).
+
 Anthropic's engineering article Building effective agents recommends starting with simple solutions and adding architectural complexity only when justified [1]. For small businesses, this is especially important: a more complicated system should justify its additional cost.
 
 ## Two businesses, the same automation, different results

@@ -41,6 +41,13 @@ def route(lang, article=None): return home(lang)+'blog/'+(article['translations'
 def language_tag(lang,article=None): return (article or {}).get('hreflang',{}).get(lang,lang)
 def source(article,lang): return (CONTENT/article['translations'][lang]['source']).read_text().strip()
 def words(article,lang): return len(re.findall(r"[^\W_]+(?:[’'’-][^\W_]+)*", source(article,lang)))
+def link_first_plain_text(html,label,href):
+ parts=re.split(r'(<a\b[^>]*>.*?</a>)',html,flags=re.S)
+ for i in range(0,len(parts),2):
+  if label in parts[i]:
+   parts[i]=parts[i].replace(label,f'<a href="{e(href,quote=True)}">{label}</a>',1)
+   break
+ return ''.join(parts)
 def minutes(article,lang): return max(1,math.ceil(words(article,lang)/200))
 def date_label(date,lang):
  y,m,d=date.split('-')
@@ -89,6 +96,20 @@ def article_body(article,lang):
    assert signature==[c['author'],'Raccoon SEO Studio','Wrocław, 2026'], (article['id'],lang,signature)
    blocks=blocks[:-3]
  body='\n'.join(table_html(b) if article.get('tables') and b.startswith('| ') else f'<h3>{e(b[4:])}</h3>' if b.startswith('### ') else f'<h2>{e(b[3:])}</h2>' if b.startswith('## ') else f'<p>{e(b)}</p>' for b in blocks)
+ if article.get('decisionMap'):
+  labels=article['decisionMap'][lang]
+  decision_map=(f'<figure class="blog-decision-map"><figcaption>{e(labels["caption"])}</figcaption>'
+   f'<ol><li>{e(labels["start"])}<ul><li>{e(labels["noProcess"])}'
+   f'<ul><li>{e(labels["human"])}. {e(labels["control"])}</li></ul></li>'
+   f'<li>{e(labels["fixedPath"])}<ul><li>{e(labels["yes"])} — {e(labels["interpretation"])}'
+   f'<ul><li>{e(labels["no"])} — {e(labels["workflow"])}</li>'
+   f'<li>{e(labels["yes"])} — {e(labels["llm"])}</li></ul></li>'
+   f'<li>{e(labels["no"])} — {e(labels["agentCriterion"])}'
+   f'<ul><li>{e(labels["yes"])} — {e(labels["agent"])}</li>'
+   f'<li>{e(labels["no"])} — {e(labels["human"])}. {e(labels["control"])}</li></ul></li></ul></li></ul></li></ol></figure>')
+  body=body.replace('<p>[DECISION_MAP]</p>',decision_map)
+ if article.get('sources'):
+  body=body.replace('<p>[SOURCES]</p>','')
  if article.get('knowledgeBase'):
   from knowledge_base_article import render
   body=render('\n\n'.join(blocks),t['knowledgeFigures'],table_html)
@@ -132,14 +153,17 @@ def article_body(article,lang):
    continue
   linked_targets.add(target)
   label=e(link['text'])
-  if label in body:
-   body=body.replace(label,f'<a href="{link["href"]}">{label}</a>',1)
-  elif label in intro_html:
-   intro_html=intro_html.replace(label,f'<a href="{link["href"]}">{label}</a>',1)
+  updated=link_first_plain_text(body,label,link['href'])
+  if updated!=body:
+   body=updated
   else:
-   # Stale link labels must not block a full publication build or force edits
-   # to supplied article copy. Only render links whose localized text exists.
-   continue
+   updated_intro=link_first_plain_text(intro_html,label,link['href'])
+   if updated_intro!=intro_html:
+    intro_html=updated_intro
+   else:
+    # Stale link labels must not block a full publication build or force edits
+    # to supplied article copy. Only render links whose localized text exists.
+    continue
  if article.get('semanticGuide'):
   from semantic_blog import enhance_body
   path=article['downloadPath']
@@ -236,7 +260,18 @@ def build_page(lang,article=None):
   schema['mentions']={'@id':extra[1]['@id']}
   graph.extend(extra)
  if article and article.get('faqSchema'):
-  if article.get('stateAi2026'):
+  if article.get('genericFaqSchema'):
+   faq_source=source(article,lang)
+   faq_section=re.search(r'^## FAQ\s*\n(.*?)(?=^## |\Z)',faq_source,re.S|re.M)
+   questions=[]
+   if faq_section:
+    entries=re.split(r'(?=^### )',faq_section[1],flags=re.M)
+    for entry in entries:
+     match=re.match(r'^### (.+?)\n\n(.+?)(?=\n\n### |\Z)',entry,re.S)
+     if match:
+      questions.append({'@type':'Question','name':match[1].strip(),'acceptedAnswer':{'@type':'Answer','text':re.sub(r'\s+',' ',match[2]).strip()}})
+   graph.append({'@type':'FAQPage','mainEntity':questions})
+  elif article.get('stateAi2026'):
    from state_ai_2026 import faq_schema
    graph.append(faq_schema(lang,url))
   elif article.get('gscReport'):

@@ -1,5 +1,233 @@
 [
   {
+    "id": "raccoon-ai-agent-workflow-choice",
+    "category": "automation",
+    "categories": [
+      "ai",
+      "automation"
+    ],
+    "authorId": "oleksandr-padalko",
+    "published": "2026-12-16",
+    "modified": "2026-12-16",
+    "image": "/images/blog/ai-agent-vs-workflow.webp",
+    "socialImage": "/images/blog/ai-agent-vs-workflow.webp",
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "tables": true,
+    "faqSchema": true,
+    "genericFaqSchema": true,
+    "inlineEmphasis": true,
+    "decisionMap": {
+      "uk": {
+        "caption": "Як вибрати достатній рівень автоматизації",
+        "start": "Процес і критерій успіху визначені?",
+        "noProcess": "Спочатку опишіть процес",
+        "fixedPath": "Кроки можна визначити наперед?",
+        "interpretation": "Потрібна інтерпретація даних?",
+        "workflow": "Workflow без AI",
+        "llm": "Workflow з AI-етапом",
+        "agentCriterion": "Потрібен змінний вибір інструментів і результат можна перевірити?",
+        "agent": "Пілот обмеженого агента",
+        "human": "Передайте завдання людині",
+        "control": "Важливі та незворотні дії — під контролем людини",
+        "yes": "Так",
+        "no": "Ні"
+      },
+      "pl": {
+        "caption": "Jak wybrać wystarczający poziom automatyzacji",
+        "start": "Czy proces i kryterium sukcesu są jasne?",
+        "noProcess": "Najpierw opisz proces",
+        "fixedPath": "Czy kroki można ustalić z góry?",
+        "interpretation": "Czy potrzebna jest interpretacja danych?",
+        "workflow": "Workflow bez AI",
+        "llm": "Workflow z etapem AI",
+        "agentCriterion": "Czy potrzebny jest zmienny dobór narzędzi i można zweryfikować wynik?",
+        "agent": "Pilotaż ograniczonego agenta",
+        "human": "Przekaż zadanie człowiekowi",
+        "control": "Istotne i nieodwracalne działania pod kontrolą człowieka",
+        "yes": "Tak",
+        "no": "Nie"
+      },
+      "en": {
+        "caption": "Choosing a sufficient level of automation",
+        "start": "Are the process and success criteria defined?",
+        "noProcess": "Define the process first",
+        "fixedPath": "Can the steps be defined in advance?",
+        "interpretation": "Is data interpretation needed?",
+        "workflow": "Workflow without AI",
+        "llm": "Workflow with an AI step",
+        "agentCriterion": "Is variable tool selection needed, and can the outcome be verified?",
+        "agent": "Constrained agent pilot",
+        "human": "Refer the task to a human",
+        "control": "Human oversight for important or irreversible actions",
+        "yes": "Yes",
+        "no": "No"
+      }
+    },
+    "sources": [
+      "https://www.anthropic.com/research/building-effective-agents",
+      "https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/",
+      "https://docs.n8n.io/build/integrate-ai/ai-examples/human-in-the-loop-for-tools"
+    ],
+    "series": {
+      "name": "AI & Business Automation",
+      "position": 3
+    },
+    "relatedIds": [
+      "ga4-lead-reconciliation",
+      "raccoon-ai-agent-roi",
+      "n8n-ai-agent-guide"
+    ],
+    "translations": {
+      "uk": {
+        "slug": "chy-potriben-biznesu-ai-agent",
+        "title": "AI-агент чи автоматизація n8n: що потрібно бізнесу?",
+        "seoTitle": "AI-агент чи автоматизація n8n: що потрібно бізнесу?",
+        "description": "Дізнайтеся, коли достатньо звичайної автоматизації n8n, коли потрібна мовна модель, а коли — AI-агент. Практичні приклади та матриця вибору для бізнесу.",
+        "excerpt": "Дізнайтеся, коли достатньо звичайної автоматизації n8n, коли потрібна мовна модель, а коли — AI-агент. Практичні приклади та матриця вибору для бізнесу.",
+        "source": "ai-agent-vs-workflow-uk.md",
+        "imageAlt": "Фірмовий єнот Raccoon SEO Studio порівнює простий workflow n8n зі складнішою агентною системою.",
+        "keywords": [
+          "AI-агент для бізнесу",
+          "AI-агент чи автоматизація",
+          "автоматизація n8n без AI",
+          "коли потрібен AI-агент",
+          "workflow n8n"
+        ],
+        "sourcesHeading": "Джерела",
+        "sourceLabels": [
+          "Anthropic Engineering — Building effective agents",
+          "OpenAI — A practical guide to building agents",
+          "n8n Docs — Human-in-the-loop for tools"
+        ],
+        "inlineLinks": [
+          {
+            "text": "статті про контроль заявок за допомогою n8n",
+            "href": "/blog/ga4-kontrol-zaiavok-n8n/"
+          },
+          {
+            "text": "калькуляторі окупності автоматизації",
+            "href": "/blog/koly-ai-agent-okupaietsia/"
+          },
+          {
+            "text": "гайді зі створення AI-агента в n8n",
+            "href": "/blog/yak-stvoryty-ai-agenta-n8n/"
+          },
+          {
+            "text": "Обговорити автоматизацію",
+            "href": "/#ai-automation"
+          },
+          {
+            "text": "гайді зі створення AI-агента в n8n",
+            "href": "/blog/yak-stvoryty-ai-agenta-n8n/"
+          },
+          {
+            "text": "Обговорити автоматизацію",
+            "href": "/#ai-automation"
+          }
+        ],
+        "faqSchema": true
+      },
+      "pl": {
+        "slug": "czy-firma-potrzebuje-agenta-ai",
+        "title": "Agent AI czy workflow n8n? Co wybrać dla firmy?",
+        "seoTitle": "Agent AI czy workflow n8n? Co wybrać dla firmy?",
+        "description": "Sprawdź, kiedy wystarczy workflow n8n, kiedy warto użyć modelu językowego, a kiedy potrzebny jest agent AI. Przykłady i matryca wyboru dla firm.",
+        "excerpt": "Sprawdź, kiedy wystarczy workflow n8n, kiedy warto użyć modelu językowego, a kiedy potrzebny jest agent AI. Przykłady i matryca wyboru dla firm.",
+        "source": "ai-agent-vs-workflow-pl.md",
+        "imageAlt": "Szop Raccoon SEO Studio porównuje prosty workflow n8n z bardziej złożonym systemem agentowym.",
+        "keywords": [
+          "agent AI dla firmy",
+          "agent AI a automatyzacja",
+          "workflow n8n bez AI",
+          "kiedy warto wdrożyć agenta AI"
+        ],
+        "sourcesHeading": "Źródła",
+        "sourceLabels": [
+          "Anthropic Engineering — Building effective agents",
+          "OpenAI — A practical guide to building agents",
+          "n8n Docs — Human-in-the-loop for tools"
+        ],
+        "inlineLinks": [
+          {
+            "text": "artykule o monitorowaniu leadów za pomocą n8n",
+            "href": "/pl/blog/ga4-monitorowanie-leadow-n8n/"
+          },
+          {
+            "text": "kalkulatorze zwrotu z automatyzacji",
+            "href": "/pl/blog/kiedy-agent-ai-sie-zwraca/"
+          },
+          {
+            "text": "poradniku tworzenia agenta AI w n8n",
+            "href": "/pl/blog/jak-stworzyc-agenta-ai-n8n/"
+          },
+          {
+            "text": "Porozmawiajmy o automatyzacji",
+            "href": "/pl/#ai-automation"
+          },
+          {
+            "text": "poradniku tworzenia agenta AI w n8n",
+            "href": "/pl/blog/jak-stworzyc-agenta-ai-n8n/"
+          },
+          {
+            "text": "Porozmawiajmy o automatyzacji",
+            "href": "/pl/#ai-automation"
+          }
+        ],
+        "faqSchema": true
+      },
+      "en": {
+        "slug": "does-your-business-need-an-ai-agent",
+        "title": "AI Agent vs n8n Workflow: What Does Your Business Need?",
+        "seoTitle": "AI Agent vs n8n Workflow: What Does Your Business Need?",
+        "description": "Learn when an n8n workflow is enough, when to add a language model and when an AI agent makes sense. A practical decision matrix for businesses.",
+        "excerpt": "Learn when an n8n workflow is enough, when to add a language model and when an AI agent makes sense. A practical decision matrix for businesses.",
+        "source": "ai-agent-vs-workflow-en.md",
+        "imageAlt": "Raccoon SEO Studio mascot comparing a simple workflow with a more complex AI agent system.",
+        "keywords": [
+          "AI agent vs workflow",
+          "AI agent vs automation",
+          "n8n workflow vs AI agent",
+          "when to use AI agents",
+          "business automation without AI"
+        ],
+        "sourcesHeading": "Sources",
+        "sourceLabels": [
+          "Anthropic Engineering — Building effective agents",
+          "OpenAI — A practical guide to building agents",
+          "n8n Docs — Human-in-the-loop for tools"
+        ],
+        "inlineLinks": [
+          {
+            "text": "article on monitoring leads with n8n",
+            "href": "/en/blog/ga4-lead-tracking-n8n/"
+          },
+          {
+            "text": "automation payback calculator",
+            "href": "/en/blog/when-does-an-ai-agent-pay-off/"
+          },
+          {
+            "text": "guide to building an AI agent with n8n",
+            "href": "/en/blog/how-to-build-ai-agent-n8n/"
+          },
+          {
+            "text": "Discuss your automation project",
+            "href": "/en/#ai-automation"
+          },
+          {
+            "text": "guide to building an AI agent with n8n",
+            "href": "/en/blog/how-to-build-ai-agent-n8n/"
+          },
+          {
+            "text": "Discuss your automation project",
+            "href": "/en/#ai-automation"
+          }
+        ],
+        "faqSchema": true
+      }
+    }
+  },
+  {
     "id": "raccoon-ai-agent-roi",
     "category": "automation",
     "categories": [
@@ -53,6 +281,10 @@
           {
             "text": "контроль заявок у GA4 за допомогою n8n",
             "href": "/blog/ga4-kontrol-zaiavok-n8n/"
+          },
+          {
+            "text": "коли бізнесу справді потрібен агент",
+            "href": "/blog/chy-potriben-biznesu-ai-agent/"
           }
         ],
         "serviceLinkText": "автоматизації бізнес-процесів",
@@ -85,6 +317,10 @@
           {
             "text": "monitorowaniu leadów GA4 za pomocą n8n",
             "href": "/pl/blog/ga4-monitorowanie-leadow-n8n/"
+          },
+          {
+            "text": "kiedy firma naprawdę potrzebuje agenta",
+            "href": "/pl/blog/czy-firma-potrzebuje-agenta-ai/"
           }
         ],
         "serviceLinkText": "automatyzacji procesów biznesowych",
@@ -117,6 +353,10 @@
           {
             "text": "monitoring leads in GA4 with n8n",
             "href": "/en/blog/ga4-lead-tracking-n8n/"
+          },
+          {
+            "text": "when a business actually needs an agent",
+            "href": "/en/blog/does-your-business-need-an-ai-agent/"
           }
         ],
         "serviceLinkText": "business process automation",
@@ -229,6 +469,10 @@
           {
             "text": "Штучний інтелект може стати корисним",
             "href": "/blog/yak-pratsiuiut-ai-ahenty/"
+          },
+          {
+            "text": "як обрати між workflow та AI-агентом",
+            "href": "/blog/chy-potriben-biznesu-ai-agent/"
           }
         ],
         "downloadButton": "Завантажити workflow для n8n",
@@ -275,6 +519,10 @@
           {
             "text": "AI może być przydatne",
             "href": "/pl/blog/jak-dzialaja-agenci-ai/"
+          },
+          {
+            "text": "jak wybrać między workflow a agentem AI",
+            "href": "/pl/blog/czy-firma-potrzebuje-agenta-ai/"
           }
         ],
         "downloadButton": "Pobierz workflow n8n",
@@ -323,6 +571,10 @@
           {
             "text": "Artificial intelligence may become valuable",
             "href": "/en/blog/how-ai-agents-work/"
+          },
+          {
+            "text": "how to choose between a workflow and an AI agent",
+            "href": "/en/blog/does-your-business-need-an-ai-agent/"
           }
         ],
         "downloadButton": "Download n8n Workflow",
@@ -3131,6 +3383,10 @@
           {
             "text": "після заповнення контактної форми",
             "href": "/blog/ga4-kontrol-zaiavok-n8n/"
+          },
+          {
+            "text": "чи потрібен вашому бізнесу AI-агент",
+            "href": "/blog/chy-potriben-biznesu-ai-agent/"
           }
         ]
       },
@@ -3145,6 +3401,10 @@
           {
             "text": "po wysłaniu formularza kontaktowego",
             "href": "/pl/blog/ga4-monitorowanie-leadow-n8n/"
+          },
+          {
+            "text": "czy Twoja firma potrzebuje agenta AI",
+            "href": "/pl/blog/czy-firma-potrzebuje-agenta-ai/"
           }
         ]
       },
@@ -3159,6 +3419,10 @@
           {
             "text": "contact form submission",
             "href": "/en/blog/ga4-lead-tracking-n8n/"
+          },
+          {
+            "text": "does your business need an AI agent",
+            "href": "/en/blog/does-your-business-need-an-ai-agent/"
           }
         ]
       }

@@ -14,6 +14,8 @@ Oleksandr Padalko · 19/11/2026 · 7 min read
 
 ![AI agent built with n8n automating email, messages, spreadsheets and calendar tasks.](https://raccoon-studio.com.ua/images/blog/n8n-ai-agent-automation-2026.webp)
 
+Before the technical implementation, consider [does your business need an AI agent](https://raccoon-studio.com.ua/en/blog/does-your-business-need-an-ai-agent/).
+
 Each task may take only a few minutes, but together they can consume a surprising amount of time.
 
 An AI agent can take over some of this repetitive work. It can interpret information, use connected applications and carry out specific actions.

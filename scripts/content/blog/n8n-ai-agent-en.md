@@ -1,5 +1,7 @@
 Checking email, replying to messages, copying customer details into spreadsheets and preparing reports are ordinary parts of daily work.
 
+Before the technical implementation, consider does your business need an AI agent.
+
 Each task may take only a few minutes, but together they can consume a surprising amount of time.
 
 An AI agent can take over some of this repetitive work. It can interpret information, use connected applications and carry out specific actions.
