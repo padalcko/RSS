@@ -8,6 +8,26 @@ Kanoniczna strona HTML: https://raccoon-studio.com.ua/pl/blog/
 
 SEO, AI, tworzenie stron i automatyzacja. Piszemy o tym, co sprawdzamy w praktyce.
 
+![Maskotka Raccoon SEO Studio weryfikuje wyniki agenta AI, kompletność danych i status wykonania zadań.](https://raccoon-studio.com.ua/images/blog/ai-agent-result-validation.webp)
+
+Sztuczna inteligencja · Automatyzacja
+
+## [Agent AI zgłosił wykonanie zadania. Dlaczego to nie wystarczy?](https://raccoon-studio.com.ua/pl/blog/jak-weryfikowac-wyniki-agenta-ai/)
+
+Dowiedz się, jak sprawdzać wyniki agentów AI, kompletność danych, błędy workflow n8n oraz rzeczywistą skuteczność automatyzacji biznesu.
+
+Oleksandr Padalko · 18.12.2026 · 7 min czytania
+
+![Maskotka Raccoon SEO Studio analizuje ukryte koszty agentów AI i automatyzacji biznesu.](https://raccoon-studio.com.ua/images/blog/hidden-costs-of-ai-agents.webp)
+
+Sztuczna inteligencja · Automatyzacja
+
+## [Ukryte koszty agentów AI: za co naprawdę płaci biznes?](https://raccoon-studio.com.ua/pl/blog/ukryte-koszty-agentow-ai/)
+
+Ile naprawdę kosztuje agent AI? Poznaj koszty API, ponownych uruchomień, utrzymania n8n, kontroli wyników i poprawiania błędów.
+
+Oleksandr Padalko · 17.12.2026 · 6 min czytania
+
 ![Szop Raccoon SEO Studio porównuje prosty workflow n8n z bardziej złożonym systemem agentowym.](https://raccoon-studio.com.ua/images/blog/ai-agent-vs-workflow.webp)
 
 Sztuczna inteligencja · Automatyzacja

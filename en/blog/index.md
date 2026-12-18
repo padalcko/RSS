@@ -8,6 +8,26 @@ Canonical HTML page: https://raccoon-studio.com.ua/en/blog/
 
 SEO, AI, web development and automation. We write about what we actually test.
 
+![Raccoon SEO Studio mascot verifying AI agent results, data completeness and task execution status.](https://raccoon-studio.com.ua/images/blog/ai-agent-result-validation.webp)
+
+Artificial Intelligence · Automation
+
+## [Your AI Agent Says the Task Is Complete. Why That Is Not Enough](https://raccoon-studio.com.ua/en/blog/how-to-verify-ai-agent-results/)
+
+Learn how to verify AI agent results, detect partial executions, validate business data and build reliable n8n automation with human oversight.
+
+Oleksandr Padalko · 18/12/2026 · 8 min read
+
+![Raccoon SEO Studio mascot analysing the hidden costs of AI agents and business automation.](https://raccoon-studio.com.ua/images/blog/hidden-costs-of-ai-agents.webp)
+
+Artificial Intelligence · Automation
+
+## [The Hidden Costs of AI Agents: What Businesses Really Pay For](https://raccoon-studio.com.ua/en/blog/hidden-costs-of-ai-agents/)
+
+Discover the true cost of AI agents, including API usage, retries, n8n infrastructure, human supervision, maintenance and failed executions.
+
+Oleksandr Padalko · 17/12/2026 · 7 min read
+
 ![Raccoon SEO Studio mascot comparing a simple workflow with a more complex AI agent system.](https://raccoon-studio.com.ua/images/blog/ai-agent-vs-workflow.webp)
 
 Artificial Intelligence · Automation

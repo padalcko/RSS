@@ -1,5 +1,350 @@
 [
   {
+    "id": "raccoon-ai-agent-validation",
+    "category": "automation",
+    "categories": [
+      "ai",
+      "automation"
+    ],
+    "authorId": "oleksandr-padalko",
+    "published": "2026-12-18",
+    "modified": "2026-12-18",
+    "image": "/images/blog/ai-agent-result-validation.webp",
+    "socialImage": "/images/blog/ai-agent-result-validation.webp",
+    "imageWidth": 1672,
+    "imageHeight": 941,
+    "tables": true,
+    "orderedLists": true,
+    "unorderedLists": true,
+    "faqSchema": true,
+    "genericFaqSchema": true,
+    "showCta": true,
+    "contactLink": true,
+    "sources": [
+      "https://www.anthropic.com/research/building-effective-agents",
+      "https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/",
+      "https://docs.n8n.io/flow-logic/error-handling/",
+      "https://docs.n8n.io/advanced-ai/evaluations/overview/",
+      "https://docs.n8n.io/workflows/executions/"
+    ],
+    "series": {
+      "name": "AI & Business Automation",
+      "position": 5
+    },
+    "translations": {
+      "uk": {
+        "slug": "yak-pereviryty-rezultat-ai-ahenta",
+        "title": "AI-агент повідомив, що завдання виконано. Чому цього недостатньо?",
+        "seoTitle": "Як перевірити результат AI-агента: контроль автоматизації",
+        "description": "Як перевіряти результати роботи AI-агентів, контролювати повноту даних, помилки workflow n8n та відрізняти виконання процесу від бізнес-результату.",
+        "excerpt": "Як перевіряти результати роботи AI-агентів, контролювати повноту даних, помилки workflow n8n та відрізняти виконання процесу від бізнес-результату.",
+        "keywords": [
+          "перевірка AI-агентів",
+          "контроль результатів AI",
+          "валідація AI-агента",
+          "надійність автоматизації",
+          "контроль виконання n8n",
+          "моніторинг AI-агентів",
+          "human in the loop"
+        ],
+        "source": "ai-agent-result-validation-uk.md",
+        "imageAlt": "Фірмовий єнот Raccoon SEO Studio перевіряє результати AI-агента, повноту даних та статус виконання завдань.",
+        "cta": "Raccoon SEO Studio розробляє системи автоматизації з контрольованими процесами, перевіркою результатів та прозорою логікою виконання.\n\nМи допомагаємо бізнесу впроваджувати AI не лише як інструмент генерації інформації, а як керований компонент цифрової інфраструктури.",
+        "button": "Обговорити розробку AI-агента",
+        "sourcesHeading": "Джерела",
+        "sourceLabels": [
+          "Anthropic Engineering — Building Effective Agents",
+          "OpenAI — A Practical Guide to Building AI Agents",
+          "n8n — Error Handling",
+          "n8n — Evaluations",
+          "n8n — Executions"
+        ],
+        "inlineLinks": [
+          {
+            "text": "приховані витрати AI-агентів",
+            "href": "/blog/prykhovani-vytraty-ai-ahentiv/"
+          },
+          {
+            "text": "Вибір між workflow та AI-агентом",
+            "href": "/blog/chy-potriben-biznesu-ai-agent/"
+          },
+          {
+            "text": "контролю заявок у GA4 через n8n",
+            "href": "/blog/ga4-kontrol-zaiavok-n8n/"
+          },
+          {
+            "text": "гайді зі створення AI-агента в n8n",
+            "href": "/blog/yak-stvoryty-ai-agenta-n8n/"
+          }
+        ]
+      },
+      "pl": {
+        "slug": "jak-weryfikowac-wyniki-agenta-ai",
+        "title": "Agent AI zgłosił wykonanie zadania. Dlaczego to nie wystarczy?",
+        "seoTitle": "Jak weryfikować wyniki agenta AI i automatyzacji n8n?",
+        "description": "Dowiedz się, jak sprawdzać wyniki agentów AI, kompletność danych, błędy workflow n8n oraz rzeczywistą skuteczność automatyzacji biznesu.",
+        "excerpt": "Dowiedz się, jak sprawdzać wyniki agentów AI, kompletność danych, błędy workflow n8n oraz rzeczywistą skuteczność automatyzacji biznesu.",
+        "keywords": [
+          "weryfikacja agentów AI",
+          "kontrola wyników AI",
+          "walidacja agenta AI",
+          "niezawodność automatyzacji",
+          "monitorowanie workflow n8n",
+          "human in the loop"
+        ],
+        "source": "ai-agent-result-validation-pl.md",
+        "imageAlt": "Maskotka Raccoon SEO Studio weryfikuje wyniki agenta AI, kompletność danych i status wykonania zadań.",
+        "cta": "Raccoon SEO Studio projektuje systemy automatyzacji z kontrolowanymi procesami, weryfikacją wyników i przejrzystą logiką wykonania.\n\nPomagamy przedsiębiorstwom wdrażać AI nie tylko jako narzędzie generowania informacji, ale również jako kontrolowany element infrastruktury cyfrowej.",
+        "button": "Porozmawiajmy o stworzeniu agenta AI",
+        "sourcesHeading": "Źródła",
+        "sourceLabels": [
+          "Anthropic Engineering — Building Effective Agents",
+          "OpenAI — A Practical Guide to Building AI Agents",
+          "n8n — Error Handling",
+          "n8n — Evaluations",
+          "n8n — Executions"
+        ],
+        "inlineLinks": [
+          {
+            "text": "ukryte koszty agentów AI",
+            "href": "/pl/blog/ukryte-koszty-agentow-ai/"
+          },
+          {
+            "text": "Wybór między workflow a agentem AI",
+            "href": "/pl/blog/czy-firma-potrzebuje-agenta-ai/"
+          },
+          {
+            "text": "monitorowania leadów w GA4 przez n8n",
+            "href": "/pl/blog/ga4-monitorowanie-leadow-n8n/"
+          },
+          {
+            "text": "poradniku tworzenia agenta AI w n8n",
+            "href": "/pl/blog/jak-stworzyc-agenta-ai-n8n/"
+          }
+        ]
+      },
+      "en": {
+        "slug": "how-to-verify-ai-agent-results",
+        "title": "Your AI Agent Says the Task Is Complete. Why That Is Not Enough",
+        "seoTitle": "How to Verify AI Agent Results: Reliability and Validation",
+        "description": "Learn how to verify AI agent results, detect partial executions, validate business data and build reliable n8n automation with human oversight.",
+        "excerpt": "Learn how to verify AI agent results, detect partial executions, validate business data and build reliable n8n automation with human oversight.",
+        "keywords": [
+          "AI agent validation",
+          "how to verify AI agent results",
+          "AI agent reliability",
+          "AI agent evaluation",
+          "n8n workflow monitoring",
+          "AI agent observability",
+          "human in the loop",
+          "deterministic validation",
+          "AI agent error handling"
+        ],
+        "source": "ai-agent-result-validation-en.md",
+        "imageAlt": "Raccoon SEO Studio mascot verifying AI agent results, data completeness and task execution status.",
+        "cta": "Raccoon SEO Studio develops automation systems with controlled processes, result verification and transparent execution logic.\n\nWe help businesses implement AI not merely as an information generation tool, but as a manageable component of their digital infrastructure.",
+        "button": "Discuss Your AI Agent Project",
+        "sourcesHeading": "Sources",
+        "sourceLabels": [
+          "Anthropic Engineering — Building Effective Agents",
+          "OpenAI — A Practical Guide to Building AI Agents",
+          "n8n — Error Handling",
+          "n8n — Evaluations",
+          "n8n — Executions"
+        ],
+        "inlineLinks": [
+          {
+            "text": "hidden costs of AI agents",
+            "href": "/en/blog/hidden-costs-of-ai-agents/"
+          },
+          {
+            "text": "Choosing between a workflow and an AI agent",
+            "href": "/en/blog/does-your-business-need-an-ai-agent/"
+          },
+          {
+            "text": "monitoring GA4 leads with n8n",
+            "href": "/en/blog/ga4-lead-tracking-n8n/"
+          },
+          {
+            "text": "guide to building an AI agent with n8n",
+            "href": "/en/blog/how-to-build-ai-agent-n8n/"
+          }
+        ]
+      }
+    },
+    "automationDiagrams": true
+  },
+  {
+    "id": "raccoon-ai-agent-hidden-costs",
+    "category": "automation",
+    "categories": [
+      "ai",
+      "automation"
+    ],
+    "authorId": "oleksandr-padalko",
+    "published": "2026-12-17",
+    "modified": "2026-12-17",
+    "image": "/images/blog/hidden-costs-of-ai-agents.webp",
+    "socialImage": "/images/blog/hidden-costs-of-ai-agents.webp",
+    "imageWidth": 1672,
+    "imageHeight": 941,
+    "tables": true,
+    "orderedLists": true,
+    "unorderedLists": true,
+    "faqSchema": true,
+    "genericFaqSchema": true,
+    "showCta": true,
+    "contactLink": true,
+    "sources": [
+      "https://www.anthropic.com/research/building-effective-agents",
+      "https://n8n.io/pricing/",
+      "https://openai.com/api/pricing/",
+      "https://docs.n8n.io/flow-logic/error-handling/"
+    ],
+    "series": {
+      "name": "AI & Business Automation",
+      "position": 4
+    },
+    "translations": {
+      "uk": {
+        "slug": "prykhovani-vytraty-ai-ahentiv",
+        "title": "Приховані витрати AI-агентів: за що насправді платить бізнес",
+        "seoTitle": "Приховані витрати AI-агентів: реальна вартість автоматизації",
+        "description": "Скільки насправді коштує AI-агент? Розбираємо витрати на API, повторні запуски, підтримку n8n, людський контроль та виправлення помилок.",
+        "excerpt": "Скільки насправді коштує AI-агент? Розбираємо витрати на API, повторні запуски, підтримку n8n, людський контроль та виправлення помилок.",
+        "keywords": [
+          "вартість AI-агента",
+          "приховані витрати AI",
+          "вартість автоматизації бізнесу",
+          "витрати n8n",
+          "вартість LLM API",
+          "підтримка AI-агентів",
+          "оптимізація витрат на штучний інтелект"
+        ],
+        "source": "hidden-costs-of-ai-agents-uk.md",
+        "imageAlt": "Фірмовий єнот Raccoon SEO Studio аналізує приховані витрати AI-агентів та автоматизації бізнесу.",
+        "cta": "Raccoon SEO Studio розробляє системи автоматизації, які враховують не лише технічні можливості штучного інтелекту, а й економічні потреби підприємства.\n\nМи допомагаємо визначити, де AI справді необхідний, а де звичайна автоматизація забезпечить кращий результат.",
+        "button": "Обговорити автоматизацію бізнесу",
+        "sourcesHeading": "Джерела",
+        "sourceLabels": [
+          "Anthropic Engineering — Building Effective Agents",
+          "n8n — Plans and Pricing",
+          "OpenAI — API Pricing",
+          "n8n — Error Handling"
+        ],
+        "inlineLinks": [
+          {
+            "text": "демонстраційний розрахунок",
+            "href": "/blog/koly-ai-agent-okupaietsia/"
+          },
+          {
+            "text": "кількість прийнятих результатів",
+            "href": "/blog/yak-pereviryty-rezultat-ai-ahenta/"
+          },
+          {
+            "text": "звичайного коду",
+            "href": "/blog/chy-potriben-biznesu-ai-agent/"
+          },
+          {
+            "text": "порівняти кількість заявок у CRM із кількістю аналітичних подій",
+            "href": "/blog/ga4-kontrol-zaiavok-n8n/"
+          }
+        ]
+      },
+      "pl": {
+        "slug": "ukryte-koszty-agentow-ai",
+        "title": "Ukryte koszty agentów AI: za co naprawdę płaci biznes?",
+        "seoTitle": "Ukryte koszty agentów AI i automatyzacji biznesu",
+        "description": "Ile naprawdę kosztuje agent AI? Poznaj koszty API, ponownych uruchomień, utrzymania n8n, kontroli wyników i poprawiania błędów.",
+        "excerpt": "Ile naprawdę kosztuje agent AI? Poznaj koszty API, ponownych uruchomień, utrzymania n8n, kontroli wyników i poprawiania błędów.",
+        "keywords": [
+          "koszt agenta AI",
+          "ukryte koszty AI",
+          "koszty automatyzacji biznesu",
+          "koszty n8n",
+          "utrzymanie agentów AI",
+          "optymalizacja kosztów AI"
+        ],
+        "source": "hidden-costs-of-ai-agents-pl.md",
+        "imageAlt": "Maskotka Raccoon SEO Studio analizuje ukryte koszty agentów AI i automatyzacji biznesu.",
+        "cta": "Raccoon SEO Studio projektuje systemy automatyzacji uwzględniające zarówno możliwości sztucznej inteligencji, jak i potrzeby ekonomiczne przedsiębiorstwa.\n\nPomagamy określić, gdzie AI jest rzeczywiście potrzebne, a gdzie zwykła automatyzacja zapewni lepszy rezultat.",
+        "button": "Porozmawiajmy o automatyzacji biznesu",
+        "sourcesHeading": "Źródła",
+        "sourceLabels": [
+          "Anthropic Engineering — Building Effective Agents",
+          "n8n — Plans and Pricing",
+          "OpenAI — API Pricing",
+          "n8n — Error Handling"
+        ],
+        "inlineLinks": [
+          {
+            "text": "obliczenia demonstracyjne",
+            "href": "/pl/blog/kiedy-agent-ai-sie-zwraca/"
+          },
+          {
+            "text": "liczba zaakceptowanych wyników",
+            "href": "/pl/blog/jak-weryfikowac-wyniki-agenta-ai/"
+          },
+          {
+            "text": "zwykły kod",
+            "href": "/pl/blog/czy-firma-potrzebuje-agenta-ai/"
+          },
+          {
+            "text": "Porównanie liczby leadów w CRM z liczbą zdarzeń analitycznych",
+            "href": "/pl/blog/ga4-monitorowanie-leadow-n8n/"
+          }
+        ]
+      },
+      "en": {
+        "slug": "hidden-costs-of-ai-agents",
+        "title": "The Hidden Costs of AI Agents: What Businesses Really Pay For",
+        "seoTitle": "Hidden Costs of AI Agents: The Real Cost of Automation",
+        "description": "Discover the true cost of AI agents, including API usage, retries, n8n infrastructure, human supervision, maintenance and failed executions.",
+        "excerpt": "Discover the true cost of AI agents, including API usage, retries, n8n infrastructure, human supervision, maintenance and failed executions.",
+        "keywords": [
+          "hidden costs of AI agents",
+          "AI agent cost",
+          "AI automation costs",
+          "n8n automation costs",
+          "LLM API costs",
+          "AI agent maintenance",
+          "cost per successful task",
+          "AI agent total cost of ownership"
+        ],
+        "source": "hidden-costs-of-ai-agents-en.md",
+        "imageAlt": "Raccoon SEO Studio mascot analysing the hidden costs of AI agents and business automation.",
+        "cta": "Raccoon SEO Studio develops automation systems that consider both the technical capabilities of artificial intelligence and the economic requirements of businesses.\n\nWe help determine where AI is genuinely necessary and where conventional automation can deliver a better result.",
+        "button": "Discuss Your Business Automation",
+        "sourcesHeading": "Sources",
+        "sourceLabels": [
+          "Anthropic Engineering — Building Effective Agents",
+          "n8n — Plans and Pricing",
+          "OpenAI — API Pricing",
+          "n8n — Error Handling"
+        ],
+        "inlineLinks": [
+          {
+            "text": "illustrative calculations",
+            "href": "/en/blog/when-does-an-ai-agent-pay-off/"
+          },
+          {
+            "text": "number of accepted results",
+            "href": "/en/blog/how-to-verify-ai-agent-results/"
+          },
+          {
+            "text": "conventional code",
+            "href": "/en/blog/does-your-business-need-an-ai-agent/"
+          },
+          {
+            "text": "Comparing the number of CRM leads with the number of analytics events",
+            "href": "/en/blog/ga4-lead-tracking-n8n/"
+          }
+        ]
+      }
+    },
+    "automationDiagrams": true
+  },
+  {
     "id": "raccoon-ai-agent-workflow-choice",
     "category": "automation",
     "categories": [
@@ -124,6 +469,10 @@
           {
             "text": "Обговорити автоматизацію",
             "href": "/#ai-automation"
+          },
+          {
+            "text": "як перевірити результат AI-агента",
+            "href": "/blog/yak-pereviryty-rezultat-ai-ahenta/"
           }
         ],
         "faqSchema": true
@@ -172,6 +521,10 @@
           {
             "text": "Porozmawiajmy o automatyzacji",
             "href": "/pl/#ai-automation"
+          },
+          {
+            "text": "jak weryfikować wyniki agenta AI",
+            "href": "/pl/blog/jak-weryfikowac-wyniki-agenta-ai/"
           }
         ],
         "faqSchema": true
@@ -221,6 +574,10 @@
           {
             "text": "Discuss your automation project",
             "href": "/en/#ai-automation"
+          },
+          {
+            "text": "how to verify AI agent results",
+            "href": "/en/blog/how-to-verify-ai-agent-results/"
           }
         ],
         "faqSchema": true
@@ -285,6 +642,10 @@
           {
             "text": "коли бізнесу справді потрібен агент",
             "href": "/blog/chy-potriben-biznesu-ai-agent/"
+          },
+          {
+            "text": "приховані витрати AI-агентів",
+            "href": "/blog/prykhovani-vytraty-ai-ahentiv/"
           }
         ],
         "serviceLinkText": "автоматизації бізнес-процесів",
@@ -321,6 +682,10 @@
           {
             "text": "kiedy firma naprawdę potrzebuje agenta",
             "href": "/pl/blog/czy-firma-potrzebuje-agenta-ai/"
+          },
+          {
+            "text": "ukrytych kosztach agentów AI",
+            "href": "/pl/blog/ukryte-koszty-agentow-ai/"
           }
         ],
         "serviceLinkText": "automatyzacji procesów biznesowych",
@@ -357,6 +722,10 @@
           {
             "text": "when a business actually needs an agent",
             "href": "/en/blog/does-your-business-need-an-ai-agent/"
+          },
+          {
+            "text": "hidden costs of AI agents",
+            "href": "/en/blog/hidden-costs-of-ai-agents/"
           }
         ],
         "serviceLinkText": "business process automation",

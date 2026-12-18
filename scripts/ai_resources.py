@@ -104,7 +104,7 @@ def excluded(node):
     classes = node.attrs.get('class','').split()
     return (node.tag in SKIP or node.attrs.get('aria-hidden')=='true' or 'hidden' in node.attrs
             or any('breadcrumb' in c for c in classes) or node.has('button')
-            or any(node.has(c) for c in ('blog-scene', 'blog-eyebrow', 'hero-label', 'blog-read', 'project-highlights')))
+            or any(node.has(c) for c in ('blog-scene', 'blog-eyebrow', 'hero-label', 'blog-read', 'project-highlights', 'home-lab')))
 
 
 def render(node, page, images=None):

@@ -114,6 +114,8 @@ W analizie McKinsey z 24 sierpnia 2026 r. dla konkretnego zastosowania agentów 
 
 Ceny płatnych planów n8n zależą od liczby wykonań workflow [3]. Osobno mogą być rozliczane modele AI, zewnętrzne API, serwery i utrzymanie. Należy więc oszacować koszt własnego procesu, a nie wyłącznie abonamentu platformy.
 
+Więcej o [ukrytych kosztach agentów AI](https://raccoon-studio.com.ua/pl/blog/ukryte-koszty-agentow-ai/) opisujemy w kolejnej części serii.
+
 ## Jak sprawdzić korzyść przed dużym wdrożeniem?
 
 Zacząłbym od jednego powtarzalnego procesu. Przez tydzień mierzyłbym obecny czas wykonania i liczbę błędów, a następnie uruchomił ograniczony pilotaż. Agent może przygotowywać odpowiedź roboczą, którą pracownik sprawdza i dopiero potem wysyła do klienta.

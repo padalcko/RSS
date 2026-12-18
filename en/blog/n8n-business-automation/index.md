@@ -254,6 +254,26 @@ Raccoon SEO Studio helps connect websites with n8n and automate enquiries, notif
 
 ## Related articles
 
+![Raccoon SEO Studio mascot verifying AI agent results, data completeness and task execution status.](https://raccoon-studio.com.ua/images/blog/ai-agent-result-validation.webp)
+
+Artificial Intelligence · Automation
+
+### [Your AI Agent Says the Task Is Complete. Why That Is Not Enough](https://raccoon-studio.com.ua/en/blog/how-to-verify-ai-agent-results/)
+
+Learn how to verify AI agent results, detect partial executions, validate business data and build reliable n8n automation with human oversight.
+
+Oleksandr Padalko · 18/12/2026 · 8 min read
+
+![Raccoon SEO Studio mascot analysing the hidden costs of AI agents and business automation.](https://raccoon-studio.com.ua/images/blog/hidden-costs-of-ai-agents.webp)
+
+Artificial Intelligence · Automation
+
+### [The Hidden Costs of AI Agents: What Businesses Really Pay For](https://raccoon-studio.com.ua/en/blog/hidden-costs-of-ai-agents/)
+
+Discover the true cost of AI agents, including API usage, retries, n8n infrastructure, human supervision, maintenance and failed executions.
+
+Oleksandr Padalko · 17/12/2026 · 7 min read
+
 ![Raccoon SEO Studio mascot comparing a simple workflow with a more complex AI agent system.](https://raccoon-studio.com.ua/images/blog/ai-agent-vs-workflow.webp)
 
 Artificial Intelligence · Automation
@@ -263,23 +283,3 @@ Artificial Intelligence · Automation
 Learn when an n8n workflow is enough, when to add a language model and when an AI agent makes sense. A practical decision matrix for businesses.
 
 Oleksandr Padalko · 16/12/2026 · 10 min read
-
-![Raccoon SEO Studio mascot comparing manual work time and the economic value of n8n automation.](https://raccoon-studio.com.ua/images/blog/ai-agent-roi-n8n.webp)
-
-Artificial Intelligence · Automation
-
-### [When Does an AI Agent Pay Off? n8n ROI Calculator](https://raccoon-studio.com.ua/en/blog/when-does-an-ai-agent-pay-off/)
-
-Find out when n8n automation makes business sense. Estimate time savings, running costs and AI agent payback in UAH.
-
-Oleksandr Padalko · 15/12/2026 · 8 min read
-
-![Raccoon SEO Studio mascot monitoring website lead delivery and Google Analytics events using n8n.](https://raccoon-studio.com.ua/images/blog/ga4-lead-reconciliation-raccoon.webp)
-
-SEO · Automation
-
-### [Your Form Was Submitted, but GA4 Is Silent: How to Monitor Leads with n8n](https://raccoon-studio.com.ua/en/blog/ga4-lead-tracking-n8n/)
-
-A practical observation of a delivered enquiry with no visible GA4 event, plus a demonstration n8n workflow for reconciling business and analytics data.
-
-Oleksandr Padalko · 14/12/2026 · 7 min read

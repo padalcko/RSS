@@ -113,6 +113,8 @@ When fixed rules cannot handle diverse inputs reliably, test AI at a bounded sta
 
 We explain the technical implementation of an agent system in our guide to building an AI agent with n8n.
 
+We also explain how to verify AI agent results after a task runs.
+
 ## FAQ
 
 ### How is an AI agent different from an ordinary workflow?

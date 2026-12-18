@@ -113,6 +113,8 @@ Gdy zwykłe reguły nie wystarczają do niezawodnego przetwarzania różnorodnyc
 
 Techniczne wdrożenie systemu agentowego opisaliśmy w poradniku tworzenia agenta AI w n8n.
 
+Osobno wyjaśniamy, jak weryfikować wyniki agenta AI po wykonaniu zadania.
+
 ## FAQ
 
 ### Czym agent AI różni się od zwykłego workflow?

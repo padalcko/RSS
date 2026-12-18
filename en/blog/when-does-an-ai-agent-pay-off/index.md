@@ -114,6 +114,8 @@ In its August 24, 2026 analysis of a particular banking customer-service agent s
 
 Paid n8n plans are priced by workflow execution volume [3]. AI models, external APIs, servers and maintenance may add separate costs. Estimate the cost of your particular business process rather than looking only at the platform subscription.
 
+We discuss the [hidden costs of AI agents](https://raccoon-studio.com.ua/en/blog/hidden-costs-of-ai-agents/) in the next article in this series.
+
 ## How to measure value before a full rollout
 
 I would start with a single repetitive process. Spend a week recording its current completion time and error count, then run a limited pilot. An agent could draft responses while an employee reviews them before anything is sent to customers.

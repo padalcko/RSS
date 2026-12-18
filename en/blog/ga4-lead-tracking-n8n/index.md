@@ -28,7 +28,7 @@ Oleksandr Padalko · 14/12/2026 · 7 min read
 10. [Conclusion](https://raccoon-studio.com.ua/en/blog/ga4-lead-tracking-n8n/#section-10)
 11. [FAQ](https://raccoon-studio.com.ua/en/blog/ga4-lead-tracking-n8n/#section-11)
 
-For the next step, consider [how to choose between a workflow and an AI agent](https://raccoon-studio.com.ua/en/blog/does-your-business-need-an-ai-agent/).
+For the next step, consider how to choose between a workflow and an [AI agent](https://raccoon-studio.com.ua/en/blog/how-to-build-ai-agent-n8n/).
 
 Google Analytics 4 may fail to display a contact form submission even when the business has successfully received the enquiry. Possible reasons include Google Tag Manager configuration, JavaScript form behaviour, analytics consent settings, blocked scripts and reporting delays.
 
