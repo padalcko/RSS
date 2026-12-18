@@ -316,6 +316,6 @@ Nie ma uniwersalnego terminu. Widoczność zależy między innymi od konkurencji
 
 ## O autorze
 
-![Raccoon SEO Studio](https://raccoon-studio.com.ua/images/brand/raccoon-icon-512.png)
+![Raccoon SEO Studio](https://raccoon-studio.com.ua/images/brand/raccoon-trishula-512.png)
 
 Raccoon SEO Studio

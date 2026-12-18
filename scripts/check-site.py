@@ -4,6 +4,8 @@ from collections import Counter
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit, unquote
+import hashlib
+import sys
 import json
 import re
 import xml.etree.ElementTree as ET
@@ -29,6 +31,61 @@ errors = []
 def check(condition, message):
     if not condition:
         errors.append(message)
+
+# Pin approved pixels even when an existing URL is overwritten.
+symbol = '/images/brand/raccoon-trishula.webp'
+schema_icon = '/images/brand/raccoon-trishula-512.png'
+approved = {
+    'images/brand/raccoon-trishula.webp': 'f491061e944fba9e6acc68eca851471c944fa9b963dbfe04394c538529ef3e20',
+    'images/brand/raccoon-trishula-512.png': '0cde92417884544898c6c70757767f318e483775b839d6106b9837823de49cc0',
+    'favicon.ico': 'da157c40b07deb4b9181e6b35ea5977278ba76c2ad9b7130ba037fbd47141a6b',
+    'images/brand/raccoon-favicon.ico': 'da157c40b07deb4b9181e6b35ea5977278ba76c2ad9b7130ba037fbd47141a6b',
+    'images/brand/raccoon-icon-16.png': '503abda1f665663cbbd2dd99326a8e80f2d6209c5315bf0b1b09e5aaa1458af2',
+    'images/brand/raccoon-icon-180.png': '94a5df056beff8a9a24e1702dc3f80bfbc887fd53e4ccd2abe51a1122f621dd2',
+    'images/brand/raccoon-icon-192.png': 'a8d82e3dcd973d68887891e738c7cc9fbc3f7d7f52d30e311dcdfc0b98032d45',
+    'images/brand/raccoon-icon-32.png': 'dad94ebc848b865ffbcf1206cda74e33a583a70a610b78df811a080d14e0b067',
+    'images/brand/raccoon-icon-48.png': 'd6200fa23f9a714dafc5117649fc8dd63cea8e60ee1cafd38befdb8830dd6bd4',
+    'images/brand/raccoon-icon-64.png': '668e0cb882999d648210b6aefdb9868c59feb2205c25847887c85113c94d2e0a',
+    'images/og-image.jpg': 'b56d34e27b7fef4fe790247b96f71a581e80a180802b173b7635a43bbcd2e755',
+    'images/blog/raccoon-workspace-v1.webp': 'd41a3789c366dbc5ea542f5083594ecd2bee11ad49e29c4976fe5f915c530b81',
+}
+for path, digest in approved.items():
+    asset = ROOT / path
+    check(asset.is_file() and hashlib.sha256(asset.read_bytes()).hexdigest() == digest,
+          f'Missing or changed brand asset: {path}')
+
+manifest = json.loads((ROOT / 'site.webmanifest').read_text())
+check({urlsplit(i['src']).path for i in manifest['icons']} ==
+      {'/images/brand/raccoon-icon-192.png', schema_icon}, 'Unexpected manifest icons')
+for file, page in pages.items():
+    marks = [i.get('src') for i in page.select('img') if 'brand-mark' in i.get('class', '').split()]
+    check(marks == [symbol, symbol], f'{file}: header/footer logo mismatch')
+    if file in ('index.html', 'pl/index.html', 'en/index.html') or file.endswith('404.html'):
+        check(len(page.select('img', src=symbol)) == 3, f'{file}: mascot mismatch')
+    if file in ('services/index.html', 'pl/uslugi/index.html', 'en/services/index.html'):
+        # Service pages reference the homepage entity instead of redeclaring it.
+        check(BASE + '#organization' in page.text, f'{file}: missing organization reference')
+    elif file in indexable:
+        logos = re.findall(r'"logo"\s*:\s*\{[^{}]*?"url"\s*:\s*"([^"]+)"', page.text)
+        check(set(logos) == {BASE.rstrip('/') + schema_icon}, f'{file}: organization logo mismatch')
+    icons = {urlsplit(i['href']).path for i in page.select('link')
+             if i.get('rel') in ('icon', 'apple-touch-icon')}
+    check(icons == {'/favicon.ico', '/images/brand/raccoon-icon-32.png',
+                    '/images/brand/raccoon-icon-48.png', '/images/brand/raccoon-icon-180.png'},
+          f'{file}: icon mismatch')
+
+retired = ('raccoon-logo.webp', 'raccoon-icon-512.png', 'raccoon-blog-mascot.webp')
+for path in ROOT.rglob('*'):
+    if path == Path(__file__).resolve() or '.git' in path.parts or not path.is_file():
+        continue
+    check(path.name not in retired, f'Restored retired asset: {path}')
+    if path.suffix in {'.html', '.css', '.js', '.py', '.svg', '.json', '.webmanifest', '.md', '.txt'}:
+        source = path.read_text()
+        check(not any(name in source for name in retired), f'Retired logo reference: {path}')
+
+if '--brand-only' in sys.argv:
+    print(json.dumps({'pages': len(pages), 'assets': len(approved), 'errors': errors}, indent=2))
+    raise SystemExit(bool(errors))
 
 def route(file):
     return '/' + file.removesuffix('index.html')
@@ -144,10 +201,6 @@ section_links = {BASE + prefix + '#' + section for prefix in ('', 'pl/', 'en/')
                  for section in ('services', 'contacts', 'ukraine-volunteer-support')}
 check(set(llms_urls) == set(locations) | expected_md | section_links |
       {BASE + 'llms-full.txt', BASE + 'ai-catalog.json'}, 'llms.txt canonical/Markdown/resource links mismatch')
-manifest = json.loads((ROOT / 'site.webmanifest').read_text())
-for icon in manifest['icons']:
-    check((ROOT / icon['src'].lstrip('/')).is_file(), 'Missing manifest icon')
-check((ROOT / 'images/brand/raccoon-favicon.ico').is_file(), 'Missing branded ICO favicon')
 css = (ROOT / 'styles/style.css').read_text()
 for url in re.findall(r'url\([\'"]?([^\)\'"]+)', css):
     target, _ = local_target(url, 'styles/style.css')

@@ -234,7 +234,7 @@ def build_page(lang,article=None):
  skip=re.search(r'<a[^>]*class="skip-link".*?</a>',original,re.S)[0]
  # Keep existing font, CSS, favicon and manifest declarations from the source page.
  common='\n'.join(re.findall(r'<link\b(?=[^>]*(?:rel="(?:stylesheet|preconnect|icon|shortcut icon|apple-touch-icon|manifest)"))[^>]*>',original,re.S))
- publisher={'@type':'Organization','@id':BASE+'/#organization','name':'Raccoon SEO Studio','url':BASE+'/','logo':{'@type':'ImageObject','url':BASE+'/images/brand/raccoon-icon-512.png','width':512,'height':512}}
+ publisher={'@type':'Organization','@id':BASE+'/#organization','name':'Raccoon SEO Studio','url':BASE+'/','logo':{'@type':'ImageObject','url':BASE+'/images/brand/raccoon-trishula-512.png','width':512,'height':512}}
  if article and author_data(article)['type']=='Organization': publisher.update(author_schema(article,lang,BASE))
  _,bc=breadcrumbs(lang,article)
  author=(author_schema(article,lang,BASE) if author_data(article)['type']=='Person' else author_reference(article,BASE)) if article else None

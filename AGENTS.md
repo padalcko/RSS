@@ -25,3 +25,15 @@ All author components must follow the existing mobile-first design system.
 - Preserve collective authorship as an Organization with its existing logo. Do not assign a person's identity, portrait or professional title to an organization.
 - Keep each author's stable `@id`. Add only verified existing profiles to `sameAs`.
 - Generate new articles through `scripts/build-blog.py`. For changes limited to author information, run `python3 scripts/build-blog.py --authors-only`; this preserves unrelated page HTML and refreshes Markdown and AI resources through the existing pipeline.
+
+## Фірмова символіка
+
+Єдиний затверджений логотип Raccoon SEO Studio — єнот, який медитує на горі, із золотим тризубом та павичевим пером.
+
+Використання, відновлення, повторна інтеграція або генерація застарілого логотипа з єнотом в окулярах у фіолетовій геометричній рамці категорично заборонені.
+
+Заборона поширюється на всі мовні версії, компоненти, генератори, метадані, favicon та резервні ресурси.
+
+Зміна затвердженого логотипа можлива виключно за прямою вказівкою власника проєкту.
+
+Канонічний ресурс — `/images/brand/raccoon-trishula.webp`. Для іконок дозволені лише технічні похідні цього символу.

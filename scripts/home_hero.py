@@ -84,7 +84,7 @@ def panel(t):
       </svg>
       <div class="lab-axis" aria-hidden="true"><span>00</span><span>01</span><span>02</span><span>03</span><span>04</span></div>
     </div>
-    <div class="lab-mascot" aria-hidden="true"><img src="/images/brand/raccoon-logo.webp" width="1024" height="1024" alt="" decoding="async"></div>
+    <div class="lab-mascot" aria-hidden="true"><img src="/images/brand/raccoon-trishula.webp" width="1024" height="1024" alt="" decoding="async"></div>
     <div class="lab-workflow-wrap">
       <span class="lab-workflow-title">{escape(t["workflow"])}</span>
       <div class="lab-workflow-visual">
