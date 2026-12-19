@@ -297,7 +297,7 @@ Tak. Zwykłe workflow nie wymagają modelu językowego, chociaż mogą generowa�
 
 Oleksandr Padalko
 
-Frontend Developer & SEO Engineer
+Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer
 
 Raccoon SEO Studio
 

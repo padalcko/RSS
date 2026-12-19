@@ -282,7 +282,7 @@ Z perspektywy biznesu to zupełnie różne rzeczy.
 
 Oleksandr Padalko
 
-Frontend Developer & SEO Engineer
+Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer
 
 Raccoon SEO Studio
 

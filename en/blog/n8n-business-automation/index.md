@@ -242,7 +242,7 @@ Which specific task do we want to stop doing manually?
 
 Oleksandr Padalko
 
-Frontend Developer & SEO Engineer
+Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer
 
 Raccoon SEO Studio
 
@@ -254,6 +254,26 @@ Raccoon SEO Studio helps connect websites with n8n and automate enquiries, notif
 
 ## Related articles
 
+![Meditating raccoon with a trident and peacock feather beside an n8n workflow, charts and a mountain landscape.](https://raccoon-studio.com.ua/images/blog/ai-productivity-paradox.webp)
+
+Artificial Intelligence · Automation
+
+### [The AI Productivity Paradox: When Artificial Intelligence Creates More Work Than It Completes](https://raccoon-studio.com.ua/en/blog/ai-productivity-paradox/)
+
+Why can AI increase costs and workload? Explore repeated iterations, AI errors, human oversight and the real economics of AI productivity.
+
+Oleksandr Padalko · 19/12/2026 · 7 min read
+
+![n8n business automation: meditating raccoon, workflow on a laptop and trident.](https://raccoon-studio.com.ua/images/blog/n8n-business-automation-examples.webp)
+
+Artificial Intelligence · Automation
+
+### [n8n Business Automation: 7 Practical Workflows That Save Time and Money](https://raccoon-studio.com.ua/en/blog/n8n-business-automation-examples/)
+
+Discover seven practical n8n business automation workflows for lead management, CRM, GA4, SEO, reporting, documents and task verification.
+
+Oleksandr Padalko · 19/12/2026 · 7 min read
+
 ![Raccoon SEO Studio mascot verifying AI agent results, data completeness and task execution status.](https://raccoon-studio.com.ua/images/blog/ai-agent-result-validation.webp)
 
 Artificial Intelligence · Automation
@@ -263,23 +283,3 @@ Artificial Intelligence · Automation
 Learn how to verify AI agent results, detect partial executions, validate business data and build reliable n8n automation with human oversight.
 
 Oleksandr Padalko · 18/12/2026 · 8 min read
-
-![Raccoon SEO Studio mascot analysing the hidden costs of AI agents and business automation.](https://raccoon-studio.com.ua/images/blog/hidden-costs-of-ai-agents.webp)
-
-Artificial Intelligence · Automation
-
-### [The Hidden Costs of AI Agents: What Businesses Really Pay For](https://raccoon-studio.com.ua/en/blog/hidden-costs-of-ai-agents/)
-
-Discover the true cost of AI agents, including API usage, retries, n8n infrastructure, human supervision, maintenance and failed executions.
-
-Oleksandr Padalko · 17/12/2026 · 7 min read
-
-![Raccoon SEO Studio mascot comparing a simple workflow with a more complex AI agent system.](https://raccoon-studio.com.ua/images/blog/ai-agent-vs-workflow.webp)
-
-Artificial Intelligence · Automation
-
-### [AI Agent vs n8n Workflow: What Does Your Business Need?](https://raccoon-studio.com.ua/en/blog/does-your-business-need-an-ai-agent/)
-
-Learn when an n8n workflow is enough, when to add a language model and when an AI agent makes sense. A practical decision matrix for businesses.
-
-Oleksandr Padalko · 16/12/2026 · 10 min read

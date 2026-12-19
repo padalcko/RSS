@@ -187,7 +187,7 @@ A separate validation stage can be introduced after the main data processing ope
 | Error Trigger | Handles technical workflow failures |
 | Notification | Informs the responsible employee |
 
-Error Trigger helps respond to workflow execution failures, but it does not independently detect every semantic error or incomplete business outcome.
+Error Trigger helps respond to [workflow execution](https://raccoon-studio.com.ua/en/blog/n8n-business-automation-examples/) failures, but it does not independently detect every semantic error or incomplete business outcome.
 
 Programmatic validation should therefore be a separate architectural component.
 
@@ -285,7 +285,7 @@ It depends on the nature of the task and the consequences of errors. Important b
 
 Oleksandr Padalko
 
-Frontend Developer & SEO Engineer
+Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer
 
 Raccoon SEO Studio
 
@@ -294,6 +294,26 @@ Raccoon SEO Studio develops automation systems with controlled processes, result
 [Discuss Your AI Agent Project](https://raccoon-studio.com.ua/en/#contacts)[Studio services](https://raccoon-studio.com.ua/en/#services)
 
 ## Related articles
+
+![Meditating raccoon with a trident and peacock feather beside an n8n workflow, charts and a mountain landscape.](https://raccoon-studio.com.ua/images/blog/ai-productivity-paradox.webp)
+
+Artificial Intelligence · Automation
+
+### [The AI Productivity Paradox: When Artificial Intelligence Creates More Work Than It Completes](https://raccoon-studio.com.ua/en/blog/ai-productivity-paradox/)
+
+Why can AI increase costs and workload? Explore repeated iterations, AI errors, human oversight and the real economics of AI productivity.
+
+Oleksandr Padalko · 19/12/2026 · 7 min read
+
+![n8n business automation: meditating raccoon, workflow on a laptop and trident.](https://raccoon-studio.com.ua/images/blog/n8n-business-automation-examples.webp)
+
+Artificial Intelligence · Automation
+
+### [n8n Business Automation: 7 Practical Workflows That Save Time and Money](https://raccoon-studio.com.ua/en/blog/n8n-business-automation-examples/)
+
+Discover seven practical n8n business automation workflows for lead management, CRM, GA4, SEO, reporting, documents and task verification.
+
+Oleksandr Padalko · 19/12/2026 · 7 min read
 
 ![Raccoon SEO Studio mascot analysing the hidden costs of AI agents and business automation.](https://raccoon-studio.com.ua/images/blog/hidden-costs-of-ai-agents.webp)
 
@@ -304,23 +324,3 @@ Artificial Intelligence · Automation
 Discover the true cost of AI agents, including API usage, retries, n8n infrastructure, human supervision, maintenance and failed executions.
 
 Oleksandr Padalko · 17/12/2026 · 7 min read
-
-![Raccoon SEO Studio mascot comparing a simple workflow with a more complex AI agent system.](https://raccoon-studio.com.ua/images/blog/ai-agent-vs-workflow.webp)
-
-Artificial Intelligence · Automation
-
-### [AI Agent vs n8n Workflow: What Does Your Business Need?](https://raccoon-studio.com.ua/en/blog/does-your-business-need-an-ai-agent/)
-
-Learn when an n8n workflow is enough, when to add a language model and when an AI agent makes sense. A practical decision matrix for businesses.
-
-Oleksandr Padalko · 16/12/2026 · 10 min read
-
-![Raccoon SEO Studio mascot comparing manual work time and the economic value of n8n automation.](https://raccoon-studio.com.ua/images/blog/ai-agent-roi-n8n.webp)
-
-Artificial Intelligence · Automation
-
-### [When Does an AI Agent Pay Off? n8n ROI Calculator](https://raccoon-studio.com.ua/en/blog/when-does-an-ai-agent-pay-off/)
-
-Find out when n8n automation makes business sense. Estimate time savings, running costs and AI agent payback in UAH.
-
-Oleksandr Padalko · 15/12/2026 · 8 min read

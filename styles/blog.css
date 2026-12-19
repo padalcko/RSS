@@ -196,6 +196,11 @@
   bottom: 100%;
   background: var(--hero-accent);
 }
+.blog-metric-figure ul { display: grid; gap: 12px; list-style: none; padding: 0; margin: 0; }
+.blog-metric-figure li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px 16px; align-items: center; }
+.blog-metric-figure li strong { color: var(--heading-color); }
+.blog-metric-bar { grid-column: 1 / -1; display: block; height: 8px; overflow: hidden; border-radius: 999px; background: rgba(110, 93, 220, .14); }
+.blog-metric-bar > span { display: block; height: 100%; border-radius: inherit; background: var(--violet, #7057e8); }
 .blog-semantic-similarity ul { display: grid; gap: 8px; }
 .blog-semantic-similarity li {
   display: grid;

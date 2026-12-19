@@ -152,7 +152,7 @@ Aspekty techniczne opisaliśmy w [poradniku tworzenia agenta AI w n8n][N8N_GUIDE
 
 Oleksandr Padalko
 
-Frontend Developer & SEO Engineer
+Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer
 
 Raccoon SEO Studio
 

@@ -8,6 +8,36 @@ Kanoniczna strona HTML: https://raccoon-studio.com.ua/pl/blog/
 
 SEO, AI, tworzenie stron i automatyzacja. Piszemy o tym, co sprawdzamy w praktyce.
 
+![Szop pracz z laptopem w Karpatach o świcie i ukraińska flaga na górskim szczycie — symbol filozofii Raccoon SEO Studio.](https://raccoon-studio.com.ua/images/blog/website-development-2026-raccoon-seo-studio.webp)
+
+Tworzenie stron
+
+## [W 2026 roku każdy może stworzyć stronę internetową. Ale czy każdy potrafi zapewnić jej sukces?](https://raccoon-studio.com.ua/pl/blog/tworzenie-stron-2026-filozofia-raccoon-seo-studio/)
+
+W 2026 roku niemal każdy może stworzyć stronę internetową. Przekształcenie jej w wartościowy zasób biznesowy to jednak zupełnie inne zadanie. Osobiste spojrzenie założyciela Raccoon SEO Studio na rozwój projektów od podstaw.
+
+Oleksandr Padalko · 19.12.2026 · 11 min czytania
+
+![Medytujący szop z trójzębem i pawim piórem obok workflow n8n, wykresów i górskiego krajobrazu.](https://raccoon-studio.com.ua/images/blog/ai-productivity-paradox.webp)
+
+Sztuczna inteligencja · Automatyzacja
+
+## [Paradoks produktywności sztucznej inteligencji: kiedy AI tworzy więcej pracy, niż wykonuje](https://raccoon-studio.com.ua/pl/blog/paradoks-produktywnosci-ai/)
+
+Dlaczego AI czasami zwiększa koszty i wydłuża pracę? Analiza błędów, ponownych iteracji, kontroli człowieka i rzeczywistej produktywności.
+
+Oleksandr Padalko · 19.12.2026 · 7 min czytania
+
+![Automatyzacja biznesu w n8n: medytujący szop, workflow na laptopie i trójząb.](https://raccoon-studio.com.ua/images/blog/n8n-business-automation-examples.webp)
+
+Sztuczna inteligencja · Automatyzacja
+
+## [Automatyzacja biznesu w n8n: 7 praktycznych scenariuszy, które oszczędzają czas i pieniądze](https://raccoon-studio.com.ua/pl/blog/automatyzacja-biznesu-n8n-przyklady/)
+
+Poznaj 7 praktycznych zastosowań n8n w biznesie: obsługa leadów, CRM, GA4, SEO, raportowanie, dokumenty i kontrola zadań.
+
+Oleksandr Padalko · 19.12.2026 · 6 min czytania
+
 ![Maskotka Raccoon SEO Studio weryfikuje wyniki agenta AI, kompletność danych i status wykonania zadań.](https://raccoon-studio.com.ua/images/blog/ai-agent-result-validation.webp)
 
 Sztuczna inteligencja · Automatyzacja

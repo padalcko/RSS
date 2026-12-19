@@ -8,6 +8,36 @@ Canonical HTML page: https://raccoon-studio.com.ua/en/blog/
 
 SEO, AI, web development and automation. We write about what we actually test.
 
+![A raccoon with a laptop in the Carpathian Mountains at sunrise, with a Ukrainian flag on the summit, symbolising the philosophy of Raccoon SEO Studio.](https://raccoon-studio.com.ua/images/blog/website-development-2026-raccoon-seo-studio.webp)
+
+Web Development
+
+## [In 2026, Anyone Can Build a Website. But Can Everyone Make It Successful?](https://raccoon-studio.com.ua/en/blog/website-development-2026-raccoon-seo-studio-philosophy/)
+
+In 2026, almost anyone can build a website. Turning it into a valuable business asset is an entirely different challenge. A personal perspective from the founder of Raccoon SEO Studio on web development, SEO, AI and building projects from scratch.
+
+Oleksandr Padalko · 19/12/2026 · 12 min read
+
+![Meditating raccoon with a trident and peacock feather beside an n8n workflow, charts and a mountain landscape.](https://raccoon-studio.com.ua/images/blog/ai-productivity-paradox.webp)
+
+Artificial Intelligence · Automation
+
+## [The AI Productivity Paradox: When Artificial Intelligence Creates More Work Than It Completes](https://raccoon-studio.com.ua/en/blog/ai-productivity-paradox/)
+
+Why can AI increase costs and workload? Explore repeated iterations, AI errors, human oversight and the real economics of AI productivity.
+
+Oleksandr Padalko · 19/12/2026 · 7 min read
+
+![n8n business automation: meditating raccoon, workflow on a laptop and trident.](https://raccoon-studio.com.ua/images/blog/n8n-business-automation-examples.webp)
+
+Artificial Intelligence · Automation
+
+## [n8n Business Automation: 7 Practical Workflows That Save Time and Money](https://raccoon-studio.com.ua/en/blog/n8n-business-automation-examples/)
+
+Discover seven practical n8n business automation workflows for lead management, CRM, GA4, SEO, reporting, documents and task verification.
+
+Oleksandr Padalko · 19/12/2026 · 7 min read
+
 ![Raccoon SEO Studio mascot verifying AI agent results, data completeness and task execution status.](https://raccoon-studio.com.ua/images/blog/ai-agent-result-validation.webp)
 
 Artificial Intelligence · Automation

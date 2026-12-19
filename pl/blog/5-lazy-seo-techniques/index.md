@@ -238,6 +238,6 @@ Dobry specjalista SEO nie musi wykonywać największej liczby zadań. Powinien w
 
 Oleksandr Padalko
 
-Frontend Developer & SEO Engineer
+Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer
 
 Raccoon SEO Studio

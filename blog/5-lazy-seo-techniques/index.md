@@ -254,6 +254,6 @@ SEO давно не зводиться до того, скільки разів 
 
 Олександр Падалко
 
-Frontend Developer & SEO Engineer
+Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer
 
 Raccoon SEO Studio

@@ -266,6 +266,6 @@ It's the person who understands which work is actually worth doing.
 
 Oleksandr Padalko
 
-Frontend Developer & SEO Engineer
+Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer
 
 Raccoon SEO Studio

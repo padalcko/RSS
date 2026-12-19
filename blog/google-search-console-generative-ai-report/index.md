@@ -505,7 +505,7 @@ Google не встановлює llms.txt як обов'язкову умову 
 
 Олександр Падалко
 
-Frontend Developer & SEO Engineer
+Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer
 
 Raccoon SEO Studio
 

@@ -15,12 +15,18 @@ def name(article, lang):
     return author(article)['names'][lang]
 
 
+def job_title(article, lang):
+    data = author(article)
+    return data.get('jobTitles', {}).get(lang, data.get('jobTitle'))
+
+
 def schema(article, lang, base):
     data = author(article)
     entity = {'@type': data['type'], '@id': base + data['id'],
               'name': data['names'][lang], 'image': base + data['image']}
-    if data.get('jobTitle'):
-        entity['jobTitle'] = data['jobTitle']
+    title = job_title(article, lang)
+    if title:
+        entity['jobTitle'] = title
     if data.get('organization'):
         entity['worksFor'] = {'@id': base + DATA['authors'][data['organization']]['id']}
     if data.get('sameAs'):
@@ -34,7 +40,8 @@ def reference(article, base):
 
 def component(article, lang):
     data = author(article)
-    title = '<p>' + escape(data['jobTitle']) + '</p>' if data.get('jobTitle') else ''
+    professional_title = job_title(article, lang)
+    title = '<p>' + escape(professional_title) + '</p>' if professional_title else ''
     organization = ('<p>' + escape(DATA['authors'][data['organization']]['names'][lang]) + '</p>') if data.get('organization') else ''
     return (f'<aside class="blog-author"><h2>{escape(DATA["labels"][lang])}</h2>'
             f'<img class="blog-author-photo" src="{escape(data["image"], quote=True)}" width="96" height="96" alt="{escape(data["names"][lang], quote=True)}" loading="lazy" decoding="async">'

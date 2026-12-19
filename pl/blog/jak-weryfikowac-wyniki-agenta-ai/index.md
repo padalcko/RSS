@@ -187,7 +187,7 @@ Można utworzyć oddzielny etap walidacji po głównym przetwarzaniu danych.
 | Error Trigger | Obsługa technicznych błędów workflow |
 | Notification | Powiadamianie odpowiedzialnego pracownika |
 
-Error Trigger pomaga reagować na błędy wykonania workflow, ale samodzielnie nie wykrywa wszystkich błędów semantycznych ani niekompletnych wyników biznesowych.
+Error Trigger pomaga reagować na błędy [wykonania workflow](https://raccoon-studio.com.ua/pl/blog/automatyzacja-biznesu-n8n-przyklady/), ale samodzielnie nie wykrywa wszystkich błędów semantycznych ani niekompletnych wyników biznesowych.
 
 Walidacja programistyczna powinna zatem stanowić osobny element architektury.
 
@@ -285,7 +285,7 @@ Zależy to od rodzaju zadania i konsekwencji błędu. Ważne decyzje biznesowe m
 
 Oleksandr Padalko
 
-Frontend Developer & SEO Engineer
+Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer
 
 Raccoon SEO Studio
 
@@ -294,6 +294,26 @@ Raccoon SEO Studio projektuje systemy automatyzacji z kontrolowanymi procesami, 
 [Porozmawiajmy o stworzeniu agenta AI](https://raccoon-studio.com.ua/pl/#contacts)[Usługi studia](https://raccoon-studio.com.ua/pl/#services)
 
 ## Powiązane artykuły
+
+![Medytujący szop z trójzębem i pawim piórem obok workflow n8n, wykresów i górskiego krajobrazu.](https://raccoon-studio.com.ua/images/blog/ai-productivity-paradox.webp)
+
+Sztuczna inteligencja · Automatyzacja
+
+### [Paradoks produktywności sztucznej inteligencji: kiedy AI tworzy więcej pracy, niż wykonuje](https://raccoon-studio.com.ua/pl/blog/paradoks-produktywnosci-ai/)
+
+Dlaczego AI czasami zwiększa koszty i wydłuża pracę? Analiza błędów, ponownych iteracji, kontroli człowieka i rzeczywistej produktywności.
+
+Oleksandr Padalko · 19.12.2026 · 7 min czytania
+
+![Automatyzacja biznesu w n8n: medytujący szop, workflow na laptopie i trójząb.](https://raccoon-studio.com.ua/images/blog/n8n-business-automation-examples.webp)
+
+Sztuczna inteligencja · Automatyzacja
+
+### [Automatyzacja biznesu w n8n: 7 praktycznych scenariuszy, które oszczędzają czas i pieniądze](https://raccoon-studio.com.ua/pl/blog/automatyzacja-biznesu-n8n-przyklady/)
+
+Poznaj 7 praktycznych zastosowań n8n w biznesie: obsługa leadów, CRM, GA4, SEO, raportowanie, dokumenty i kontrola zadań.
+
+Oleksandr Padalko · 19.12.2026 · 6 min czytania
 
 ![Maskotka Raccoon SEO Studio analizuje ukryte koszty agentów AI i automatyzacji biznesu.](https://raccoon-studio.com.ua/images/blog/hidden-costs-of-ai-agents.webp)
 
@@ -304,23 +324,3 @@ Sztuczna inteligencja · Automatyzacja
 Ile naprawdę kosztuje agent AI? Poznaj koszty API, ponownych uruchomień, utrzymania n8n, kontroli wyników i poprawiania błędów.
 
 Oleksandr Padalko · 17.12.2026 · 6 min czytania
-
-![Szop Raccoon SEO Studio porównuje prosty workflow n8n z bardziej złożonym systemem agentowym.](https://raccoon-studio.com.ua/images/blog/ai-agent-vs-workflow.webp)
-
-Sztuczna inteligencja · Automatyzacja
-
-### [Agent AI czy workflow n8n? Co wybrać dla firmy?](https://raccoon-studio.com.ua/pl/blog/czy-firma-potrzebuje-agenta-ai/)
-
-Sprawdź, kiedy wystarczy workflow n8n, kiedy warto użyć modelu językowego, a kiedy potrzebny jest agent AI. Przykłady i matryca wyboru dla firm.
-
-Oleksandr Padalko · 16.12.2026 · 8 min czytania
-
-![Szop Raccoon SEO Studio porównuje czas pracy ręcznej i efekt ekonomiczny automatyzacji n8n.](https://raccoon-studio.com.ua/images/blog/ai-agent-roi-n8n.webp)
-
-Sztuczna inteligencja · Automatyzacja
-
-### [Kiedy agent AI się zwraca? Kalkulator ROI n8n](https://raccoon-studio.com.ua/pl/blog/kiedy-agent-ai-sie-zwraca/)
-
-Sprawdź, kiedy automatyzacja n8n opłaca się firmie. Oblicz oszczędność czasu, koszty i zwrot z inwestycji w UAH.
-
-Oleksandr Padalko · 15.12.2026 · 7 min czytania

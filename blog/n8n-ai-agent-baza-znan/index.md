@@ -813,7 +813,7 @@ Model Context Protocol — протокол стандартизованого �
 
 Олександр Падалко
 
-Frontend Developer & SEO Engineer
+Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer
 
 Raccoon SEO Studio
 

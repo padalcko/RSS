@@ -313,7 +313,7 @@ Workflow не підключається до реальних Google Sheets, Go
 
 Олександр Падалко
 
-Frontend Developer & SEO Engineer
+Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer
 
 Raccoon SEO Studio
 

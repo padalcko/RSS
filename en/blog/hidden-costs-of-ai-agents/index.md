@@ -40,7 +40,7 @@ An inexpensive language model does not automatically make the entire system inex
 | Infrastructure | Hosting, servers and execution environments |
 | External APIs | Search, analytics, CRM and other services |
 | Data storage | Databases, documents and execution logs |
-| Retries | Reprocessing tasks after failures |
+| [Retries](https://raccoon-studio.com.ua/en/blog/ai-productivity-paradox/) | Reprocessing tasks after failures |
 | Human supervision | Reviewing and approving results |
 | Technical maintenance | Updates, fixes and system adaptation |
 | Consequences of errors | Correcting inaccurate or unusable outputs |
@@ -178,7 +178,7 @@ I do not believe businesses should automatically choose the cheapest AI agent or
 
 The objective is to build a system that delivers the required outcome at a justified cost.
 
-Sometimes a conventional workflow is sufficient. Sometimes a language model is necessary. More complex processes may justify an agent with access to several tools.
+Sometimes a [conventional workflow](https://raccoon-studio.com.ua/en/blog/n8n-business-automation-examples/) is sufficient. Sometimes a language model is necessary. More complex processes may justify an agent with access to several tools.
 
 Every solution should nevertheless be evaluated from a business perspective.
 
@@ -226,7 +226,7 @@ Compare total expenditure with the value of accepted results, including the time
 
 Oleksandr Padalko
 
-Frontend Developer & SEO Engineer
+Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer
 
 Raccoon SEO Studio
 
@@ -235,6 +235,26 @@ Raccoon SEO Studio develops automation systems that consider both the technical 
 [Discuss Your Business Automation](https://raccoon-studio.com.ua/en/#contacts)[Studio services](https://raccoon-studio.com.ua/en/#services)
 
 ## Related articles
+
+![Meditating raccoon with a trident and peacock feather beside an n8n workflow, charts and a mountain landscape.](https://raccoon-studio.com.ua/images/blog/ai-productivity-paradox.webp)
+
+Artificial Intelligence · Automation
+
+### [The AI Productivity Paradox: When Artificial Intelligence Creates More Work Than It Completes](https://raccoon-studio.com.ua/en/blog/ai-productivity-paradox/)
+
+Why can AI increase costs and workload? Explore repeated iterations, AI errors, human oversight and the real economics of AI productivity.
+
+Oleksandr Padalko · 19/12/2026 · 7 min read
+
+![n8n business automation: meditating raccoon, workflow on a laptop and trident.](https://raccoon-studio.com.ua/images/blog/n8n-business-automation-examples.webp)
+
+Artificial Intelligence · Automation
+
+### [n8n Business Automation: 7 Practical Workflows That Save Time and Money](https://raccoon-studio.com.ua/en/blog/n8n-business-automation-examples/)
+
+Discover seven practical n8n business automation workflows for lead management, CRM, GA4, SEO, reporting, documents and task verification.
+
+Oleksandr Padalko · 19/12/2026 · 7 min read
 
 ![Raccoon SEO Studio mascot verifying AI agent results, data completeness and task execution status.](https://raccoon-studio.com.ua/images/blog/ai-agent-result-validation.webp)
 
@@ -245,23 +265,3 @@ Artificial Intelligence · Automation
 Learn how to verify AI agent results, detect partial executions, validate business data and build reliable n8n automation with human oversight.
 
 Oleksandr Padalko · 18/12/2026 · 8 min read
-
-![Raccoon SEO Studio mascot comparing a simple workflow with a more complex AI agent system.](https://raccoon-studio.com.ua/images/blog/ai-agent-vs-workflow.webp)
-
-Artificial Intelligence · Automation
-
-### [AI Agent vs n8n Workflow: What Does Your Business Need?](https://raccoon-studio.com.ua/en/blog/does-your-business-need-an-ai-agent/)
-
-Learn when an n8n workflow is enough, when to add a language model and when an AI agent makes sense. A practical decision matrix for businesses.
-
-Oleksandr Padalko · 16/12/2026 · 10 min read
-
-![Raccoon SEO Studio mascot comparing manual work time and the economic value of n8n automation.](https://raccoon-studio.com.ua/images/blog/ai-agent-roi-n8n.webp)
-
-Artificial Intelligence · Automation
-
-### [When Does an AI Agent Pay Off? n8n ROI Calculator](https://raccoon-studio.com.ua/en/blog/when-does-an-ai-agent-pay-off/)
-
-Find out when n8n automation makes business sense. Estimate time savings, running costs and AI agent payback in UAH.
-
-Oleksandr Padalko · 15/12/2026 · 8 min read

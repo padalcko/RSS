@@ -8,7 +8,7 @@ Kanoniczna strona HTML: https://raccoon-studio.com.ua/pl/blog/ukryte-koszty-agen
 
 Sztuczna inteligencja · Automatyzacja
 
-Agent AI może kosztować przedsiębiorstwo znacznie więcej, niż wynika z rachunku za korzystanie z modelu językowego. Rzeczywisty koszt automatyzacji obejmuje również infrastrukturę, ponowne uruchomienia, utrzymanie systemu, kontrolę wyników oraz czas pracowników potrzebny na poprawianie błędów.
+Agent AI może kosztować przedsiębiorstwo znacznie więcej, niż wynika z rachunku za korzystanie z modelu językowego. Rzeczywisty koszt automatyzacji obejmuje również infrastrukturę, [ponowne uruchomienia](https://raccoon-studio.com.ua/pl/blog/paradoks-produktywnosci-ai/), utrzymanie systemu, kontrolę wyników oraz czas pracowników potrzebny na poprawianie błędów.
 
 Oleksandr Padalko · 17.12.2026 · 6 min czytania
 
@@ -178,7 +178,7 @@ Nie uważam, że przedsiębiorstwo powinno wybierać najtańszego agenta AI albo
 
 Celem jest stworzenie systemu, który zapewnia wymagany wynik przy uzasadnionych kosztach.
 
-Czasami wystarczy zwykły workflow. W innych sytuacjach potrzebny jest model językowy. Bardziej złożone procesy mogą uzasadniać wykorzystanie agenta z dostępem do kilku narzędzi.
+Czasami wystarczy [zwykły workflow](https://raccoon-studio.com.ua/pl/blog/automatyzacja-biznesu-n8n-przyklady/). W innych sytuacjach potrzebny jest model językowy. Bardziej złożone procesy mogą uzasadniać wykorzystanie agenta z dostępem do kilku narzędzi.
 
 Każde rozwiązanie powinno być jednak oceniane z perspektywy biznesowej.
 
@@ -226,7 +226,7 @@ Należy porównać całkowite koszty z wartością zaakceptowanych wyników, uwz
 
 Oleksandr Padalko
 
-Frontend Developer & SEO Engineer
+Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer
 
 Raccoon SEO Studio
 
@@ -235,6 +235,26 @@ Raccoon SEO Studio projektuje systemy automatyzacji uwzględniające zarówno mo
 [Porozmawiajmy o automatyzacji biznesu](https://raccoon-studio.com.ua/pl/#contacts)[Usługi studia](https://raccoon-studio.com.ua/pl/#services)
 
 ## Powiązane artykuły
+
+![Medytujący szop z trójzębem i pawim piórem obok workflow n8n, wykresów i górskiego krajobrazu.](https://raccoon-studio.com.ua/images/blog/ai-productivity-paradox.webp)
+
+Sztuczna inteligencja · Automatyzacja
+
+### [Paradoks produktywności sztucznej inteligencji: kiedy AI tworzy więcej pracy, niż wykonuje](https://raccoon-studio.com.ua/pl/blog/paradoks-produktywnosci-ai/)
+
+Dlaczego AI czasami zwiększa koszty i wydłuża pracę? Analiza błędów, ponownych iteracji, kontroli człowieka i rzeczywistej produktywności.
+
+Oleksandr Padalko · 19.12.2026 · 7 min czytania
+
+![Automatyzacja biznesu w n8n: medytujący szop, workflow na laptopie i trójząb.](https://raccoon-studio.com.ua/images/blog/n8n-business-automation-examples.webp)
+
+Sztuczna inteligencja · Automatyzacja
+
+### [Automatyzacja biznesu w n8n: 7 praktycznych scenariuszy, które oszczędzają czas i pieniądze](https://raccoon-studio.com.ua/pl/blog/automatyzacja-biznesu-n8n-przyklady/)
+
+Poznaj 7 praktycznych zastosowań n8n w biznesie: obsługa leadów, CRM, GA4, SEO, raportowanie, dokumenty i kontrola zadań.
+
+Oleksandr Padalko · 19.12.2026 · 6 min czytania
 
 ![Maskotka Raccoon SEO Studio weryfikuje wyniki agenta AI, kompletność danych i status wykonania zadań.](https://raccoon-studio.com.ua/images/blog/ai-agent-result-validation.webp)
 
@@ -245,23 +265,3 @@ Sztuczna inteligencja · Automatyzacja
 Dowiedz się, jak sprawdzać wyniki agentów AI, kompletność danych, błędy workflow n8n oraz rzeczywistą skuteczność automatyzacji biznesu.
 
 Oleksandr Padalko · 18.12.2026 · 7 min czytania
-
-![Szop Raccoon SEO Studio porównuje prosty workflow n8n z bardziej złożonym systemem agentowym.](https://raccoon-studio.com.ua/images/blog/ai-agent-vs-workflow.webp)
-
-Sztuczna inteligencja · Automatyzacja
-
-### [Agent AI czy workflow n8n? Co wybrać dla firmy?](https://raccoon-studio.com.ua/pl/blog/czy-firma-potrzebuje-agenta-ai/)
-
-Sprawdź, kiedy wystarczy workflow n8n, kiedy warto użyć modelu językowego, a kiedy potrzebny jest agent AI. Przykłady i matryca wyboru dla firm.
-
-Oleksandr Padalko · 16.12.2026 · 8 min czytania
-
-![Szop Raccoon SEO Studio porównuje czas pracy ręcznej i efekt ekonomiczny automatyzacji n8n.](https://raccoon-studio.com.ua/images/blog/ai-agent-roi-n8n.webp)
-
-Sztuczna inteligencja · Automatyzacja
-
-### [Kiedy agent AI się zwraca? Kalkulator ROI n8n](https://raccoon-studio.com.ua/pl/blog/kiedy-agent-ai-sie-zwraca/)
-
-Sprawdź, kiedy automatyzacja n8n opłaca się firmie. Oblicz oszczędność czasu, koszty i zwrot z inwestycji w UAH.
-
-Oleksandr Padalko · 15.12.2026 · 7 min czytania

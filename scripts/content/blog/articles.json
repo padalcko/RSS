@@ -1,5 +1,470 @@
 [
   {
+    "id": "raccoon-website-development-philosophy-2026",
+    "category": "development",
+    "authorId": "oleksandr-padalko",
+    "published": "2026-12-19",
+    "modified": "2026-12-19",
+    "image": "/images/blog/website-development-2026-raccoon-seo-studio.webp",
+    "socialImage": "/images/blog/website-development-2026-raccoon-seo-studio.webp",
+    "imageWidth": 1599,
+    "imageHeight": 900,
+    "unorderedLists": true,
+    "inlineStrong": true,
+    "relatedIds": [
+      "geo-optimization-europe",
+      "raccoon-ai-agent-roi",
+      "raccoon-ai-business-automation-examples"
+    ],
+    "translations": {
+      "uk": {
+        "slug": "stvorennia-saitiv-2026-filosofiia-raccoon-seo-studio",
+        "title": "У 2026 році створити сайт може кожен. Але чи кожен може зробити його успішним?",
+        "seoTitle": "Створення сайтів у 2026 році: SEO, AI та філософія RSS",
+        "description": "Авторська колонка Олександра Падалка про веброзробку у 2026 році, SEO, GEO, AEO, штучний інтелект та філософію створення Raccoon SEO Studio.",
+        "excerpt": "Створити сайт у 2026 році може практично кожен. Але перетворити його на актив бізнесу — зовсім інше завдання. Особистий погляд засновника Raccoon SEO Studio на веброзробку, SEO, штучний інтелект і розвиток проєктів із нуля.",
+        "source": "website-development-2026-raccoon-seo-studio-uk.md",
+        "imageAlt": "Єнот із ноутбуком у Карпатах на світанку, український прапор на гірській вершині — символ філософії Raccoon SEO Studio.",
+        "inlineLinks": [
+          {
+            "text": "веброзробка",
+            "href": "/services/#web-development"
+          },
+          {
+            "text": "пошукової оптимізації",
+            "href": "/services/#technical-seo"
+          },
+          {
+            "text": "автоматизацію бізнес-процесів",
+            "href": "/services/#ai-automation"
+          },
+          {
+            "text": "подальший супровід",
+            "href": "/#website-support"
+          },
+          {
+            "text": "виконані роботи",
+            "href": "/portfolio/"
+          },
+          {
+            "text": "волонтерських проєктів",
+            "href": "/#ukraine-volunteer-support"
+          }
+        ]
+      },
+      "pl": {
+        "slug": "tworzenie-stron-2026-filozofia-raccoon-seo-studio",
+        "title": "W 2026 roku każdy może stworzyć stronę internetową. Ale czy każdy potrafi zapewnić jej sukces?",
+        "seoTitle": "Tworzenie stron w 2026 roku: SEO, AI i filozofia RSS",
+        "description": "Autorski felieton Oleksandra Padalko o tworzeniu stron w 2026 roku, SEO, GEO, AEO, sztucznej inteligencji i filozofii Raccoon SEO Studio.",
+        "excerpt": "W 2026 roku niemal każdy może stworzyć stronę internetową. Przekształcenie jej w wartościowy zasób biznesowy to jednak zupełnie inne zadanie. Osobiste spojrzenie założyciela Raccoon SEO Studio na rozwój projektów od podstaw.",
+        "source": "website-development-2026-raccoon-seo-studio-pl.md",
+        "imageAlt": "Szop pracz z laptopem w Karpatach o świcie i ukraińska flaga na górskim szczycie — symbol filozofii Raccoon SEO Studio.",
+        "inlineLinks": [
+          {
+            "text": "tworzeniu stron internetowych",
+            "href": "/pl/uslugi/#web-development"
+          },
+          {
+            "text": "technicznego SEO",
+            "href": "/pl/uslugi/#technical-seo"
+          },
+          {
+            "text": "automatyzacji procesów biznesowych",
+            "href": "/pl/uslugi/#ai-automation"
+          },
+          {
+            "text": "dalszym wsparciu technicznym",
+            "href": "/pl/#website-support"
+          },
+          {
+            "text": "zrealizowane projekty",
+            "href": "/pl/portfolio/"
+          },
+          {
+            "text": "projektów wolontariackich",
+            "href": "/pl/#ukraine-volunteer-support"
+          }
+        ]
+      },
+      "en": {
+        "slug": "website-development-2026-raccoon-seo-studio-philosophy",
+        "title": "In 2026, Anyone Can Build a Website. But Can Everyone Make It Successful?",
+        "seoTitle": "Website Development in 2026: SEO, AI and RSS Philosophy",
+        "description": "Oleksandr Padalko shares his perspective on website development in 2026, SEO, GEO, AEO, artificial intelligence and the philosophy of Raccoon SEO Studio.",
+        "excerpt": "In 2026, almost anyone can build a website. Turning it into a valuable business asset is an entirely different challenge. A personal perspective from the founder of Raccoon SEO Studio on web development, SEO, AI and building projects from scratch.",
+        "source": "website-development-2026-raccoon-seo-studio-en.md",
+        "imageAlt": "A raccoon with a laptop in the Carpathian Mountains at sunrise, with a Ukrainian flag on the summit, symbolising the philosophy of Raccoon SEO Studio.",
+        "inlineLinks": [
+          {
+            "text": "web development",
+            "href": "/en/services/#web-development"
+          },
+          {
+            "text": "technical SEO",
+            "href": "/en/services/#technical-seo"
+          },
+          {
+            "text": "business process automation",
+            "href": "/en/services/#ai-automation"
+          },
+          {
+            "text": "ongoing support",
+            "href": "/en/#website-support"
+          },
+          {
+            "text": "completed projects",
+            "href": "/en/portfolio/"
+          },
+          {
+            "text": "volunteer projects",
+            "href": "/en/#ukraine-volunteer-support"
+          }
+        ]
+      }
+    },
+    "sourceIncludesH1": true
+  },
+  {
+    "id": "raccoon-ai-productivity-paradox",
+    "category": "automation",
+    "categories": [
+      "ai",
+      "automation"
+    ],
+    "authorId": "oleksandr-padalko",
+    "published": "2026-12-19",
+    "modified": "2026-12-19",
+    "image": "/images/blog/ai-productivity-paradox.webp",
+    "socialImage": "/images/blog/ai-productivity-paradox.webp",
+    "imageWidth": 1672,
+    "imageHeight": 941,
+    "tables": true,
+    "orderedLists": true,
+    "unorderedLists": true,
+    "faqSchema": true,
+    "genericFaqSchema": true,
+    "showCta": true,
+    "contactLink": true,
+    "series": {
+      "name": "AI & Business Automation",
+      "position": 7
+    },
+    "relatedIds": [
+      "raccoon-ai-agent-roi",
+      "raccoon-ai-agent-workflow-choice",
+      "raccoon-ai-agent-hidden-costs",
+      "raccoon-ai-agent-validation",
+      "raccoon-ai-business-automation-examples"
+    ],
+    "translations": {
+      "uk": {
+        "slug": "paradoks-produktyvnosti-ai",
+        "title": "Парадокс продуктивності штучного інтелекту: коли AI створює більше роботи, ніж виконує",
+        "seoTitle": "Парадокс продуктивності AI: коли автоматизація забирає час",
+        "description": "Чому штучний інтелект іноді збільшує витрати часу та грошей? Аналіз повторних ітерацій, помилок AI, людського контролю та реальної продуктивності.",
+        "excerpt": "Чому штучний інтелект іноді збільшує витрати часу та грошей? Аналіз повторних ітерацій, помилок AI, людського контролю та реальної продуктивності.",
+        "keywords": [
+          "парадокс продуктивності AI",
+          "ефективність штучного інтелекту",
+          "витрати на AI",
+          "помилки AI-агентів",
+          "продуктивність автоматизації",
+          "ефективність ChatGPT"
+        ],
+        "source": "ai-productivity-paradox-uk.md",
+        "imageAlt": "Медитувальний єнот із тризубом і павичевим пером поруч із workflow n8n, діаграмами та гірським краєвидом.",
+        "cta": "Хочете автоматизувати бізнес-процеси та отримувати вимірюваний результат? Обговорімо ваш проєкт.",
+        "button": "Обговорити проєкт",
+        "inlineLinks": [
+          {
+            "text": "Вартість успішно виконаного завдання",
+            "href": "/blog/koly-ai-agent-okupaietsia/"
+          },
+          {
+            "text": "Детерміновані workflow",
+            "href": "/blog/chy-potriben-biznesu-ai-agent/"
+          },
+          {
+            "text": "Прихована вартість повторних ітерацій",
+            "href": "/blog/prykhovani-vytraty-ai-ahentiv/"
+          },
+          {
+            "text": "контроль результатів",
+            "href": "/blog/yak-pereviryty-rezultat-ai-ahenta/"
+          },
+          {
+            "text": "практичні сценарії автоматизації",
+            "href": "/blog/avtomatyzatsiia-biznesu-n8n-pryklady/"
+          }
+        ]
+      },
+      "pl": {
+        "slug": "paradoks-produktywnosci-ai",
+        "title": "Paradoks produktywności sztucznej inteligencji: kiedy AI tworzy więcej pracy, niż wykonuje",
+        "seoTitle": "Paradoks produktywności AI: kiedy automatyzacja zabiera czas",
+        "description": "Dlaczego AI czasami zwiększa koszty i wydłuża pracę? Analiza błędów, ponownych iteracji, kontroli człowieka i rzeczywistej produktywności.",
+        "excerpt": "Dlaczego AI czasami zwiększa koszty i wydłuża pracę? Analiza błędów, ponownych iteracji, kontroli człowieka i rzeczywistej produktywności.",
+        "keywords": [
+          "paradoks produktywności AI",
+          "efektywność sztucznej inteligencji",
+          "koszty AI",
+          "błędy agentów AI",
+          "produktywność automatyzacji",
+          "efektywność ChatGPT"
+        ],
+        "source": "ai-productivity-paradox-pl.md",
+        "imageAlt": "Medytujący szop z trójzębem i pawim piórem obok workflow n8n, wykresów i górskiego krajobrazu.",
+        "cta": "Chcesz zautomatyzować procesy biznesowe i uzyskiwać mierzalne rezultaty? Porozmawiajmy o Twoim projekcie.",
+        "button": "Porozmawiajmy o projekcie",
+        "inlineLinks": [
+          {
+            "text": "Koszt skutecznie wykonanego zadania",
+            "href": "/pl/blog/kiedy-agent-ai-sie-zwraca/"
+          },
+          {
+            "text": "Deterministyczne workflow",
+            "href": "/pl/blog/czy-firma-potrzebuje-agenta-ai/"
+          },
+          {
+            "text": "Ukryty koszt kolejnych iteracji",
+            "href": "/pl/blog/ukryte-koszty-agentow-ai/"
+          },
+          {
+            "text": "kontrolę wyników",
+            "href": "/pl/blog/jak-weryfikowac-wyniki-agenta-ai/"
+          },
+          {
+            "text": "praktyczne scenariusze automatyzacji",
+            "href": "/pl/blog/automatyzacja-biznesu-n8n-przyklady/"
+          }
+        ]
+      },
+      "en": {
+        "slug": "ai-productivity-paradox",
+        "title": "The AI Productivity Paradox: When Artificial Intelligence Creates More Work Than It Completes",
+        "seoTitle": "The AI Productivity Paradox: When Automation Costs More Time",
+        "description": "Why can AI increase costs and workload? Explore repeated iterations, AI errors, human oversight and the real economics of AI productivity.",
+        "excerpt": "Why can AI increase costs and workload? Explore repeated iterations, AI errors, human oversight and the real economics of AI productivity.",
+        "keywords": [
+          "AI productivity paradox",
+          "AI productivity measurement",
+          "AI automation costs",
+          "AI agent reliability",
+          "AI rework costs",
+          "ChatGPT productivity",
+          "AI automation ROI"
+        ],
+        "source": "ai-productivity-paradox-en.md",
+        "imageAlt": "Meditating raccoon with a trident and peacock feather beside an n8n workflow, charts and a mountain landscape.",
+        "cta": "Want to automate business processes and achieve measurable results? Let's discuss your project.",
+        "button": "Discuss your project",
+        "inlineLinks": [
+          {
+            "text": "Cost per Successfully Completed Task",
+            "href": "/en/blog/when-does-an-ai-agent-pay-off/"
+          },
+          {
+            "text": "Deterministic workflows",
+            "href": "/en/blog/does-your-business-need-an-ai-agent/"
+          },
+          {
+            "text": "The Hidden Cost of Repeated Iterations",
+            "href": "/en/blog/hidden-costs-of-ai-agents/"
+          },
+          {
+            "text": "output verification",
+            "href": "/en/blog/how-to-verify-ai-agent-results/"
+          },
+          {
+            "text": "practical automation scenarios",
+            "href": "/en/blog/n8n-business-automation-examples/"
+          }
+        ]
+      }
+    },
+    "automationDiagrams": true,
+    "inlineStrong": true
+  },
+  {
+    "id": "raccoon-ai-business-automation-examples",
+    "category": "automation",
+    "categories": [
+      "ai",
+      "automation"
+    ],
+    "authorId": "oleksandr-padalko",
+    "published": "2026-12-19",
+    "modified": "2026-12-19",
+    "image": "/images/blog/n8n-business-automation-examples.webp",
+    "socialImage": "/images/blog/n8n-business-automation-examples.webp",
+    "imageWidth": 1672,
+    "imageHeight": 941,
+    "tables": true,
+    "orderedLists": true,
+    "unorderedLists": true,
+    "faqSchema": true,
+    "genericFaqSchema": true,
+    "showCta": true,
+    "contactLink": true,
+    "series": {
+      "name": "AI & Business Automation",
+      "position": 6
+    },
+    "relatedIds": [
+      "ga4-lead-reconciliation",
+      "raccoon-ai-agent-roi",
+      "raccoon-ai-agent-workflow-choice",
+      "raccoon-ai-agent-hidden-costs",
+      "raccoon-ai-agent-validation",
+      "raccoon-ai-productivity-paradox"
+    ],
+    "translations": {
+      "uk": {
+        "slug": "avtomatyzatsiia-biznesu-n8n-pryklady",
+        "title": "Автоматизація бізнесу через n8n: 7 практичних сценаріїв, які економлять час і гроші",
+        "seoTitle": "Автоматизація бізнесу через n8n: 7 практичних сценаріїв",
+        "description": "Сім практичних сценаріїв автоматизації бізнесу через n8n: заявки, CRM, GA4, SEO, звітність, документи та контроль виконання завдань.",
+        "excerpt": "Сім практичних сценаріїв автоматизації бізнесу через n8n: заявки, CRM, GA4, SEO, звітність, документи та контроль виконання завдань.",
+        "keywords": [
+          "автоматизація бізнесу n8n",
+          "автоматизація бізнес-процесів",
+          "приклади автоматизації n8n",
+          "автоматизація малого бізнесу",
+          "розробка workflow n8n",
+          "AI-агенти для бізнесу"
+        ],
+        "source": "n8n-business-automation-examples-uk.md",
+        "imageAlt": "Автоматизація бізнесу через n8n: медитувальний єнот, workflow на ноутбуці та тризуб.",
+        "cta": "Хочете автоматизувати бізнес-процеси та отримувати вимірюваний результат? Обговорімо ваш проєкт.",
+        "button": "Обговорити проєкт",
+        "inlineLinks": [
+          {
+            "text": "окупності",
+            "href": "/blog/koly-ai-agent-okupaietsia/"
+          },
+          {
+            "text": "Контроль результатів роботи AI-агентів",
+            "href": "/blog/yak-pereviryty-rezultat-ai-ahenta/"
+          },
+          {
+            "text": "вимірюваний результат",
+            "href": "/blog/paradoks-produktyvnosti-ai/"
+          },
+          {
+            "text": "Контроль заявок і конверсій GA4",
+            "href": "/blog/ga4-kontrol-zaiavok-n8n/"
+          },
+          {
+            "text": "звичайного workflow",
+            "href": "/blog/chy-potriben-biznesu-ai-agent/"
+          },
+          {
+            "text": "витрат на підтримку системи",
+            "href": "/blog/prykhovani-vytraty-ai-ahentiv/"
+          }
+        ]
+      },
+      "pl": {
+        "slug": "automatyzacja-biznesu-n8n-przyklady",
+        "title": "Automatyzacja biznesu w n8n: 7 praktycznych scenariuszy, które oszczędzają czas i pieniądze",
+        "seoTitle": "Automatyzacja biznesu w n8n: 7 praktycznych przykładów",
+        "description": "Poznaj 7 praktycznych zastosowań n8n w biznesie: obsługa leadów, CRM, GA4, SEO, raportowanie, dokumenty i kontrola zadań.",
+        "excerpt": "Poznaj 7 praktycznych zastosowań n8n w biznesie: obsługa leadów, CRM, GA4, SEO, raportowanie, dokumenty i kontrola zadań.",
+        "keywords": [
+          "automatyzacja biznesu n8n",
+          "automatyzacja procesów biznesowych",
+          "przykłady automatyzacji n8n",
+          "automatyzacja małych firm",
+          "tworzenie workflow n8n",
+          "agenci AI dla firm"
+        ],
+        "source": "n8n-business-automation-examples-pl.md",
+        "imageAlt": "Automatyzacja biznesu w n8n: medytujący szop, workflow na laptopie i trójząb.",
+        "cta": "Chcesz zautomatyzować procesy biznesowe i uzyskiwać mierzalne rezultaty? Porozmawiajmy o Twoim projekcie.",
+        "button": "Porozmawiajmy o projekcie",
+        "inlineLinks": [
+          {
+            "text": "okres zwrotu",
+            "href": "/pl/blog/kiedy-agent-ai-sie-zwraca/"
+          },
+          {
+            "text": "zwykły workflow",
+            "href": "/pl/blog/czy-firma-potrzebuje-agenta-ai/"
+          },
+          {
+            "text": "kosztów utrzymania systemu",
+            "href": "/pl/blog/ukryte-koszty-agentow-ai/"
+          },
+          {
+            "text": "Kontrola wyników pracy agentów AI",
+            "href": "/pl/blog/jak-weryfikowac-wyniki-agenta-ai/"
+          },
+          {
+            "text": "mierzalny rezultat",
+            "href": "/pl/blog/paradoks-produktywnosci-ai/"
+          },
+          {
+            "text": "Kontrola zapytań i konwersji GA4",
+            "href": "/pl/blog/ga4-monitorowanie-leadow-n8n/"
+          }
+        ]
+      },
+      "en": {
+        "slug": "n8n-business-automation-examples",
+        "title": "n8n Business Automation: 7 Practical Workflows That Save Time and Money",
+        "seoTitle": "n8n Business Automation: 7 Practical Workflow Examples",
+        "description": "Discover seven practical n8n business automation workflows for lead management, CRM, GA4, SEO, reporting, documents and task verification.",
+        "excerpt": "Discover seven practical n8n business automation workflows for lead management, CRM, GA4, SEO, reporting, documents and task verification.",
+        "keywords": [
+          "n8n business automation",
+          "n8n workflow examples",
+          "business process automation",
+          "n8n AI agent examples",
+          "small business automation",
+          "n8n automation use cases",
+          "n8n workflow development"
+        ],
+        "source": "n8n-business-automation-examples-en.md",
+        "imageAlt": "n8n business automation: meditating raccoon, workflow on a laptop and trident.",
+        "cta": "Want to automate business processes and achieve measurable results? Let's discuss your project.",
+        "button": "Discuss your project",
+        "inlineLinks": [
+          {
+            "text": "payback period",
+            "href": "/en/blog/when-does-an-ai-agent-pay-off/"
+          },
+          {
+            "text": "conventional workflow",
+            "href": "/en/blog/does-your-business-need-an-ai-agent/"
+          },
+          {
+            "text": "AI Agent Output Verification",
+            "href": "/en/blog/how-to-verify-ai-agent-results/"
+          },
+          {
+            "text": "measurable outcome",
+            "href": "/en/blog/ai-productivity-paradox/"
+          },
+          {
+            "text": "conventional workflows",
+            "href": "/en/blog/does-your-business-need-an-ai-agent/"
+          },
+          {
+            "text": "GA4 Lead and Conversion Verification",
+            "href": "/en/blog/ga4-lead-tracking-n8n/"
+          },
+          {
+            "text": "maintenance costs",
+            "href": "/en/blog/hidden-costs-of-ai-agents/"
+          }
+        ]
+      }
+    },
+    "automationDiagrams": true,
+    "inlineStrong": true
+  },
+  {
     "id": "raccoon-ai-agent-validation",
     "category": "automation",
     "categories": [
@@ -75,6 +540,10 @@
           {
             "text": "гайді зі створення AI-агента в n8n",
             "href": "/blog/yak-stvoryty-ai-agenta-n8n/"
+          },
+          {
+            "text": "виконання workflow",
+            "href": "/blog/avtomatyzatsiia-biznesu-n8n-pryklady/"
           }
         ]
       },
@@ -120,6 +589,10 @@
           {
             "text": "poradniku tworzenia agenta AI w n8n",
             "href": "/pl/blog/jak-stworzyc-agenta-ai-n8n/"
+          },
+          {
+            "text": "wykonania workflow",
+            "href": "/pl/blog/automatyzacja-biznesu-n8n-przyklady/"
           }
         ]
       },
@@ -168,6 +641,10 @@
           {
             "text": "guide to building an AI agent with n8n",
             "href": "/en/blog/how-to-build-ai-agent-n8n/"
+          },
+          {
+            "text": "workflow execution",
+            "href": "/en/blog/n8n-business-automation-examples/"
           }
         ]
       }
@@ -248,6 +725,14 @@
           {
             "text": "порівняти кількість заявок у CRM із кількістю аналітичних подій",
             "href": "/blog/ga4-kontrol-zaiavok-n8n/"
+          },
+          {
+            "text": "повторні запуски",
+            "href": "/blog/paradoks-produktyvnosti-ai/"
+          },
+          {
+            "text": "звичайного workflow",
+            "href": "/blog/avtomatyzatsiia-biznesu-n8n-pryklady/"
           }
         ]
       },
@@ -292,6 +777,14 @@
           {
             "text": "Porównanie liczby leadów w CRM z liczbą zdarzeń analitycznych",
             "href": "/pl/blog/ga4-monitorowanie-leadow-n8n/"
+          },
+          {
+            "text": "ponowne uruchomienia",
+            "href": "/pl/blog/paradoks-produktywnosci-ai/"
+          },
+          {
+            "text": "zwykły workflow",
+            "href": "/pl/blog/automatyzacja-biznesu-n8n-przyklady/"
           }
         ]
       },
@@ -338,6 +831,14 @@
           {
             "text": "Comparing the number of CRM leads with the number of analytics events",
             "href": "/en/blog/ga4-lead-tracking-n8n/"
+          },
+          {
+            "text": "Retries",
+            "href": "/en/blog/ai-productivity-paradox/"
+          },
+          {
+            "text": "conventional workflow",
+            "href": "/en/blog/n8n-business-automation-examples/"
           }
         ]
       }

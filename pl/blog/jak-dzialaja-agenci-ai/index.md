@@ -394,7 +394,7 @@ Moim zdaniem od tego należy zaczynać tworzenie każdej automatyzacji.
 
 Oleksandr Padalko
 
-Frontend Developer & SEO Engineer
+Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer
 
 Raccoon SEO Studio
 

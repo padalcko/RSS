@@ -224,7 +224,7 @@ The real value of AI automation is not the technology itself. It is the time you
 
 Oleksandr Padalko
 
-Frontend Developer & SEO Engineer
+Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer
 
 Raccoon SEO Studio
 

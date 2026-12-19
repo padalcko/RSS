@@ -84,6 +84,10 @@ def article_body(article,lang):
  t=article['translations'][lang]; c={**COPY[lang], 'author':author_name(article,lang)}; bc,_=breadcrumbs(lang,article)
  blocks=source(article,lang).split('\n\n')
  intro=blocks.pop(0)
+ if article.get('sourceIncludesH1') and intro.startswith('# '):
+  if not blocks:
+   raise ValueError(f"Article {article['id']} has a source H1 but no following introduction")
+  intro=blocks.pop(0)
  intro=re.sub(r"^#\s+", "", intro)
  signature=None
  if article.get('signatureAsAuthorBox'):
@@ -145,6 +149,9 @@ def article_body(article,lang):
  if article.get('inlineCode'): body=re.sub(r'`([^`]+)`',r'<code>\1</code>',body)
  if article.get('inlineStrong'): body=re.sub(r'\*\*(.+?)\*\*',r'<strong>\1</strong>',body)
  if article.get('inlineEmphasis'): body=re.sub(r'\*(.+?)\*',r'<em>\1</em>',body)
+ if article.get('automationDiagrams'):
+  from automation_article_diagrams import enhance
+  body=enhance(body,lang,article)
  intro_html=e(intro)
  linked_targets=set()
  for link in t.get('inlineLinks',[]):
@@ -185,9 +192,6 @@ def article_body(article,lang):
   body=enhance(body,lang)
  if article.get('roiCalculator'):
   from roi_calculator import enhance
-  body=enhance(body,lang)
- if article.get('automationDiagrams'):
-  from automation_article_diagrams import enhance
   body=enhance(body,lang)
  cta_button=(f"<a class=\"nav-cta\" style=\"color: var(--white)\" href=\"{home(lang)}#contacts\">{e(t.get('button',c['button']))}</a>" if article.get('contactLink') else f"<button type=\"button\" class=\"nav-cta js-open-modal\">{e(t.get('button',c['button']))}</button>")
  cta_heading=f"<h2>{e(t['ctaTitle'])}</h2>" if t.get('ctaTitle') else ''

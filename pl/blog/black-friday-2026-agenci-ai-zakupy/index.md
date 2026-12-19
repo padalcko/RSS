@@ -198,7 +198,7 @@ Podczas gdy klienci uczą się ufać agentom, sprzedawcy i operatorzy płatnośc
 
 Oleksandr Padalko
 
-Frontend Developer & SEO Engineer
+Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer
 
 Raccoon SEO Studio
 

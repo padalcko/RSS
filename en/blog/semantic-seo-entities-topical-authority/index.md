@@ -731,7 +731,7 @@ No. Local search queries, terminology, commercial conditions, customer expectati
 
 Oleksandr Padalko
 
-Frontend Developer & SEO Engineer
+Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer
 
 Raccoon SEO Studio
 

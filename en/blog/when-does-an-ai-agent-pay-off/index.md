@@ -152,7 +152,7 @@ We have covered the technical side in our [guide to building an AI agent with n8
 
 Oleksandr Padalko
 
-Frontend Developer & SEO Engineer
+Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer
 
 Raccoon SEO Studio
 

@@ -419,7 +419,7 @@ Yes, using supported APIs and data exports. Availability of specific metrics mus
 
 Oleksandr Padalko
 
-Frontend Developer & SEO Engineer
+Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer
 
 Raccoon SEO Studio
 

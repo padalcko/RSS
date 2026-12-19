@@ -116,7 +116,7 @@ Google не зобов'язаний показувати новий ресурс
 
 Олександр Падалко
 
-Frontend Developer & SEO Engineer
+Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer
 
 Raccoon SEO Studio
 

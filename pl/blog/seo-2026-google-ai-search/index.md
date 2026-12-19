@@ -248,7 +248,7 @@ Ostateczną miarą skuteczności SEO nadal powinni być klienci pozyskiwani prze
 
 Oleksandr Padalko
 
-Frontend Developer & SEO Engineer
+Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer
 
 Raccoon SEO Studio
 

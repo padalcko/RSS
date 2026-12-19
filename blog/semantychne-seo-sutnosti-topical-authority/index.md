@@ -729,7 +729,7 @@ ZIP · Workflow n8n · Версія 1.0 · UA / PL / EN · 5631 B
 
 Олександр Падалко
 
-Frontend Developer & SEO Engineer
+Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer
 
 Raccoon SEO Studio
 

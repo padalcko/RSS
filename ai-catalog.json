@@ -165,7 +165,7 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Олександр Падалко",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -183,12 +183,30 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Олександр Падалко",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
       },
       "image": "https://raccoon-studio.com.ua/images/blog/5-lazy-seo-techniques-uk.webp"
+    },
+    {
+      "name": "Автоматизація бізнесу через n8n: 7 практичних сценаріїв, які економлять час і гроші",
+      "description": "Сім практичних сценаріїв автоматизації бізнесу через n8n: заявки, CRM, GA4, SEO, звітність, документи та контроль виконання завдань.",
+      "language": "uk",
+      "url": "https://raccoon-studio.com.ua/blog/avtomatyzatsiia-biznesu-n8n-pryklady/",
+      "markdown": "https://raccoon-studio.com.ua/blog/avtomatyzatsiia-biznesu-n8n-pryklady/index.md",
+      "author": {
+        "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
+        "name": "Олександр Падалко",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/n8n-business-automation-examples.webp"
     },
     {
       "name": "Black Friday 2026: AI знаходить, порівнює та купує. Але чи готова до цього людина?",
@@ -201,7 +219,7 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Олександр Падалко",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -219,7 +237,7 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Олександр Падалко",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -237,7 +255,7 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Олександр Падалко",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -276,7 +294,7 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Олександр Падалко",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -294,7 +312,7 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Олександр Падалко",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -312,7 +330,7 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Олександр Падалко",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -330,7 +348,7 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Олександр Падалко",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -348,7 +366,7 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Олександр Падалко",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -366,7 +384,7 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Олександр Падалко",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -384,7 +402,7 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Олександр Падалко",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -402,12 +420,30 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Олександр Падалко",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
       },
       "image": "https://raccoon-studio.com.ua/images/blog/raccoon-seo-fake-traffic-detection.webp"
+    },
+    {
+      "name": "Парадокс продуктивності штучного інтелекту: коли AI створює більше роботи, ніж виконує",
+      "description": "Чому штучний інтелект іноді збільшує витрати часу та грошей? Аналіз повторних ітерацій, помилок AI, людського контролю та реальної продуктивності.",
+      "language": "uk",
+      "url": "https://raccoon-studio.com.ua/blog/paradoks-produktyvnosti-ai/",
+      "markdown": "https://raccoon-studio.com.ua/blog/paradoks-produktyvnosti-ai/index.md",
+      "author": {
+        "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
+        "name": "Олександр Падалко",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/ai-productivity-paradox.webp"
     },
     {
       "name": "Повернення до HTML: чому штучний інтелект змушує нас згадати основи веброзробки",
@@ -420,7 +456,7 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Олександр Падалко",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -514,7 +550,7 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Олександр Падалко",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -532,7 +568,7 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Олександр Падалко",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -550,7 +586,7 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Олександр Падалко",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -576,6 +612,24 @@
       "image": "https://raccoon-studio.com.ua/images/blog/state-of-ai-2026-raccoon.webp"
     },
     {
+      "name": "У 2026 році створити сайт може кожен. Але чи кожен може зробити його успішним?",
+      "description": "Авторська колонка Олександра Падалка про веброзробку у 2026 році, SEO, GEO, AEO, штучний інтелект та філософію створення Raccoon SEO Studio.",
+      "language": "uk",
+      "url": "https://raccoon-studio.com.ua/blog/stvorennia-saitiv-2026-filosofiia-raccoon-seo-studio/",
+      "markdown": "https://raccoon-studio.com.ua/blog/stvorennia-saitiv-2026-filosofiia-raccoon-seo-studio/index.md",
+      "author": {
+        "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
+        "name": "Олександр Падалко",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/website-development-2026-raccoon-seo-studio.webp"
+    },
+    {
       "name": "Три правила SEO, які я не раджу порушувати",
       "description": "Чому не варто бездумно змінювати URL, переробляти успішні сторінки та копіювати конкурентів. Три практичні правила технічного SEO.",
       "language": "uk",
@@ -586,7 +640,7 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Олександр Падалко",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -604,7 +658,7 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Олександр Падалко",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -622,7 +676,7 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Олександр Падалко",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -640,7 +694,7 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Олександр Падалко",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -658,7 +712,7 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Олександр Падалко",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -676,7 +730,7 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Олександр Падалко",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -789,7 +843,7 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -807,12 +861,30 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
       },
       "image": "https://raccoon-studio.com.ua/images/blog/5-lazy-seo-techniques-uk.webp"
+    },
+    {
+      "name": "The AI Productivity Paradox: When Artificial Intelligence Creates More Work Than It Completes",
+      "description": "Why can AI increase costs and workload? Explore repeated iterations, AI errors, human oversight and the real economics of AI productivity.",
+      "language": "en",
+      "url": "https://raccoon-studio.com.ua/en/blog/ai-productivity-paradox/",
+      "markdown": "https://raccoon-studio.com.ua/en/blog/ai-productivity-paradox/index.md",
+      "author": {
+        "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
+        "name": "Oleksandr Padalko",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/ai-productivity-paradox.webp"
     },
     {
       "name": "Black Friday 2026: AI Finds, Compares and Buys. Are Consumers Ready?",
@@ -825,7 +897,7 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -843,7 +915,7 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -861,7 +933,7 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -879,7 +951,7 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -897,7 +969,7 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -936,7 +1008,7 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -954,7 +1026,7 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -972,7 +1044,7 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -990,7 +1062,7 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -1008,7 +1080,7 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -1026,7 +1098,7 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -1044,12 +1116,30 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
       },
       "image": "https://raccoon-studio.com.ua/images/blog/n8n-ai-agent-knowledge-base.webp"
+    },
+    {
+      "name": "n8n Business Automation: 7 Practical Workflows That Save Time and Money",
+      "description": "Discover seven practical n8n business automation workflows for lead management, CRM, GA4, SEO, reporting, documents and task verification.",
+      "language": "en",
+      "url": "https://raccoon-studio.com.ua/en/blog/n8n-business-automation-examples/",
+      "markdown": "https://raccoon-studio.com.ua/en/blog/n8n-business-automation-examples/index.md",
+      "author": {
+        "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
+        "name": "Oleksandr Padalko",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/n8n-business-automation-examples.webp"
     },
     {
       "name": "n8n: How to Automate Business Workflows and Reduce Repetitive Work",
@@ -1062,7 +1152,7 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -1080,7 +1170,7 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -1098,7 +1188,7 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -1192,7 +1282,7 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -1210,7 +1300,7 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -1246,7 +1336,7 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -1264,7 +1354,7 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -1282,12 +1372,30 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
       },
       "image": "https://raccoon-studio.com.ua/images/blog/web-design-ai-era-raccoon.webp"
+    },
+    {
+      "name": "In 2026, Anyone Can Build a Website. But Can Everyone Make It Successful?",
+      "description": "Oleksandr Padalko shares his perspective on website development in 2026, SEO, GEO, AEO, artificial intelligence and the philosophy of Raccoon SEO Studio.",
+      "language": "en",
+      "url": "https://raccoon-studio.com.ua/en/blog/website-development-2026-raccoon-seo-studio-philosophy/",
+      "markdown": "https://raccoon-studio.com.ua/en/blog/website-development-2026-raccoon-seo-studio-philosophy/index.md",
+      "author": {
+        "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
+        "name": "Oleksandr Padalko",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/website-development-2026-raccoon-seo-studio.webp"
     },
     {
       "name": "When Does an AI Agent Pay Off? n8n ROI Calculator",
@@ -1300,7 +1408,7 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -1413,7 +1521,7 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -1431,12 +1539,30 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
       },
       "image": "https://raccoon-studio.com.ua/images/blog/5-lazy-seo-techniques-uk.webp"
+    },
+    {
+      "name": "Automatyzacja biznesu w n8n: 7 praktycznych scenariuszy, które oszczędzają czas i pieniądze",
+      "description": "Poznaj 7 praktycznych zastosowań n8n w biznesie: obsługa leadów, CRM, GA4, SEO, raportowanie, dokumenty i kontrola zadań.",
+      "language": "pl",
+      "url": "https://raccoon-studio.com.ua/pl/blog/automatyzacja-biznesu-n8n-przyklady/",
+      "markdown": "https://raccoon-studio.com.ua/pl/blog/automatyzacja-biznesu-n8n-przyklady/index.md",
+      "author": {
+        "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
+        "name": "Oleksandr Padalko",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/n8n-business-automation-examples.webp"
     },
     {
       "name": "n8n: jak automatyzować procesy biznesowe i ograniczyć rutynę",
@@ -1449,7 +1575,7 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -1467,7 +1593,7 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -1485,7 +1611,7 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -1503,7 +1629,7 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -1521,7 +1647,7 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -1539,7 +1665,7 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -1557,7 +1683,7 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -1575,7 +1701,7 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -1593,7 +1719,7 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -1611,7 +1737,7 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -1629,7 +1755,7 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -1647,12 +1773,30 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
       },
       "image": "https://raccoon-studio.com.ua/images/blog/n8n-ai-agent-knowledge-base.webp"
+    },
+    {
+      "name": "Paradoks produktywności sztucznej inteligencji: kiedy AI tworzy więcej pracy, niż wykonuje",
+      "description": "Dlaczego AI czasami zwiększa koszty i wydłuża pracę? Analiza błędów, ponownych iteracji, kontroli człowieka i rzeczywistej produktywności.",
+      "language": "pl",
+      "url": "https://raccoon-studio.com.ua/pl/blog/paradoks-produktywnosci-ai/",
+      "markdown": "https://raccoon-studio.com.ua/pl/blog/paradoks-produktywnosci-ai/index.md",
+      "author": {
+        "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
+        "name": "Oleksandr Padalko",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/ai-productivity-paradox.webp"
     },
     {
       "name": "Powrót do HTML: dlaczego sztuczna inteligencja przypomina nam o podstawach tworzenia stron internetowych",
@@ -1665,7 +1809,7 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -1780,7 +1924,7 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -1798,7 +1942,7 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -1816,7 +1960,7 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -1834,7 +1978,7 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -1852,7 +1996,7 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -1888,12 +2032,30 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
       },
       "image": "https://raccoon-studio.com.ua/images/blog/three-seo-rules-raccoon-studio.png"
+    },
+    {
+      "name": "W 2026 roku każdy może stworzyć stronę internetową. Ale czy każdy potrafi zapewnić jej sukces?",
+      "description": "Autorski felieton Oleksandra Padalko o tworzeniu stron w 2026 roku, SEO, GEO, AEO, sztucznej inteligencji i filozofii Raccoon SEO Studio.",
+      "language": "pl",
+      "url": "https://raccoon-studio.com.ua/pl/blog/tworzenie-stron-2026-filozofia-raccoon-seo-studio/",
+      "markdown": "https://raccoon-studio.com.ua/pl/blog/tworzenie-stron-2026-filozofia-raccoon-seo-studio/index.md",
+      "author": {
+        "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
+        "name": "Oleksandr Padalko",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/website-development-2026-raccoon-seo-studio.webp"
     },
     {
       "name": "Ukryte koszty agentów AI: za co naprawdę płaci biznes?",
@@ -1906,7 +2068,7 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -1924,7 +2086,7 @@
         "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
         "name": "Oleksandr Padalko",
         "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
-        "jobTitle": "Frontend Developer & SEO Engineer",
+        "jobTitle": "Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer",
         "worksFor": {
           "@id": "https://raccoon-studio.com.ua/#organization"
         }
@@ -2120,6 +2282,13 @@
       "markdown": "https://raccoon-studio.com.ua/blog/5-lazy-seo-techniques/index.md"
     },
     {
+      "name": "Автоматизація бізнесу через n8n: 7 практичних сценаріїв, які економлять час і гроші",
+      "description": "Сім практичних сценаріїв автоматизації бізнесу через n8n: заявки, CRM, GA4, SEO, звітність, документи та контроль виконання завдань.",
+      "language": "uk",
+      "url": "https://raccoon-studio.com.ua/blog/avtomatyzatsiia-biznesu-n8n-pryklady/",
+      "markdown": "https://raccoon-studio.com.ua/blog/avtomatyzatsiia-biznesu-n8n-pryklady/index.md"
+    },
+    {
       "name": "Black Friday 2026: AI знаходить, порівнює та купує. Але чи готова до цього людина?",
       "description": "Як AI-агенти шукають товари, порівнюють ціни та оформлюють покупки. Результати Black Friday 2026 і розвиток Agentic Commerce.",
       "language": "uk",
@@ -2204,6 +2373,13 @@
       "markdown": "https://raccoon-studio.com.ua/blog/nakrutka-seo-trafiku/index.md"
     },
     {
+      "name": "Парадокс продуктивності штучного інтелекту: коли AI створює більше роботи, ніж виконує",
+      "description": "Чому штучний інтелект іноді збільшує витрати часу та грошей? Аналіз повторних ітерацій, помилок AI, людського контролю та реальної продуктивності.",
+      "language": "uk",
+      "url": "https://raccoon-studio.com.ua/blog/paradoks-produktyvnosti-ai/",
+      "markdown": "https://raccoon-studio.com.ua/blog/paradoks-produktyvnosti-ai/index.md"
+    },
+    {
       "name": "Повернення до HTML: чому штучний інтелект змушує нас згадати основи веброзробки",
       "description": "Авторські роздуми Олександра Падалко про семантичний HTML, навчання в GoIT, відмову від CMS та значення фундаментальних принципів веброзробки для SEO і GEO.",
       "language": "uk",
@@ -2237,6 +2413,13 @@
       "language": "uk",
       "url": "https://raccoon-studio.com.ua/blog/state-of-ai-2026-ai-agenty-ekonomika/",
       "markdown": "https://raccoon-studio.com.ua/blog/state-of-ai-2026-ai-agenty-ekonomika/index.md"
+    },
+    {
+      "name": "У 2026 році створити сайт може кожен. Але чи кожен може зробити його успішним?",
+      "description": "Авторська колонка Олександра Падалка про веброзробку у 2026 році, SEO, GEO, AEO, штучний інтелект та філософію створення Raccoon SEO Studio.",
+      "language": "uk",
+      "url": "https://raccoon-studio.com.ua/blog/stvorennia-saitiv-2026-filosofiia-raccoon-seo-studio/",
+      "markdown": "https://raccoon-studio.com.ua/blog/stvorennia-saitiv-2026-filosofiia-raccoon-seo-studio/index.md"
     },
     {
       "name": "Три правила SEO, які я не раджу порушувати",
@@ -2873,6 +3056,13 @@
       "markdown": "https://raccoon-studio.com.ua/en/blog/5-lazy-seo-techniques/index.md"
     },
     {
+      "name": "The AI Productivity Paradox: When Artificial Intelligence Creates More Work Than It Completes",
+      "description": "Why can AI increase costs and workload? Explore repeated iterations, AI errors, human oversight and the real economics of AI productivity.",
+      "language": "en",
+      "url": "https://raccoon-studio.com.ua/en/blog/ai-productivity-paradox/",
+      "markdown": "https://raccoon-studio.com.ua/en/blog/ai-productivity-paradox/index.md"
+    },
+    {
       "name": "Black Friday 2026: AI Finds, Compares and Buys. Are Consumers Ready?",
       "description": "How AI shopping agents find products, compare prices and complete purchases. Black Friday 2026 results and the rise of agentic commerce.",
       "language": "en",
@@ -2964,6 +3154,13 @@
       "markdown": "https://raccoon-studio.com.ua/en/blog/n8n-ai-agent-knowledge-base/index.md"
     },
     {
+      "name": "n8n Business Automation: 7 Practical Workflows That Save Time and Money",
+      "description": "Discover seven practical n8n business automation workflows for lead management, CRM, GA4, SEO, reporting, documents and task verification.",
+      "language": "en",
+      "url": "https://raccoon-studio.com.ua/en/blog/n8n-business-automation-examples/",
+      "markdown": "https://raccoon-studio.com.ua/en/blog/n8n-business-automation-examples/index.md"
+    },
+    {
       "name": "n8n: How to Automate Business Workflows and Reduce Repetitive Work",
       "description": "Learn how n8n connects website forms, Telegram, Google Sheets, SEO reporting, AI agents and monitoring into practical business workflows.",
       "language": "en",
@@ -3025,6 +3222,13 @@
       "language": "en",
       "url": "https://raccoon-studio.com.ua/en/blog/web-design-in-the-ai-era/",
       "markdown": "https://raccoon-studio.com.ua/en/blog/web-design-in-the-ai-era/index.md"
+    },
+    {
+      "name": "In 2026, Anyone Can Build a Website. But Can Everyone Make It Successful?",
+      "description": "Oleksandr Padalko shares his perspective on website development in 2026, SEO, GEO, AEO, artificial intelligence and the philosophy of Raccoon SEO Studio.",
+      "language": "en",
+      "url": "https://raccoon-studio.com.ua/en/blog/website-development-2026-raccoon-seo-studio-philosophy/",
+      "markdown": "https://raccoon-studio.com.ua/en/blog/website-development-2026-raccoon-seo-studio-philosophy/index.md"
     },
     {
       "name": "When Does an AI Agent Pay Off? n8n ROI Calculator",
@@ -3697,6 +3901,13 @@
       "markdown": "https://raccoon-studio.com.ua/pl/blog/5-lazy-seo-techniques/index.md"
     },
     {
+      "name": "Automatyzacja biznesu w n8n: 7 praktycznych scenariuszy, które oszczędzają czas i pieniądze",
+      "description": "Poznaj 7 praktycznych zastosowań n8n w biznesie: obsługa leadów, CRM, GA4, SEO, raportowanie, dokumenty i kontrola zadań.",
+      "language": "pl",
+      "url": "https://raccoon-studio.com.ua/pl/blog/automatyzacja-biznesu-n8n-przyklady/",
+      "markdown": "https://raccoon-studio.com.ua/pl/blog/automatyzacja-biznesu-n8n-przyklady/index.md"
+    },
+    {
       "name": "n8n: jak automatyzować procesy biznesowe i ograniczyć rutynę",
       "description": "Jak wykorzystać n8n do automatyzacji formularzy, Telegrama, Google Sheets, raportów SEO i agentów AI? Praktyczny poradnik dla firm.",
       "language": "pl",
@@ -3781,6 +3992,13 @@
       "markdown": "https://raccoon-studio.com.ua/pl/blog/n8n-ai-agent-baza-wiedzy/index.md"
     },
     {
+      "name": "Paradoks produktywności sztucznej inteligencji: kiedy AI tworzy więcej pracy, niż wykonuje",
+      "description": "Dlaczego AI czasami zwiększa koszty i wydłuża pracę? Analiza błędów, ponownych iteracji, kontroli człowieka i rzeczywistej produktywności.",
+      "language": "pl",
+      "url": "https://raccoon-studio.com.ua/pl/blog/paradoks-produktywnosci-ai/",
+      "markdown": "https://raccoon-studio.com.ua/pl/blog/paradoks-produktywnosci-ai/index.md"
+    },
+    {
       "name": "Powrót do HTML: dlaczego sztuczna inteligencja przypomina nam o podstawach tworzenia stron internetowych",
       "description": "Autorskie przemyślenia Oleksandra Padalko o semantycznym HTML, nauce w GoIT, rezygnacji z CMS oraz znaczeniu fundamentów web developmentu dla SEO i GEO.",
       "language": "pl",
@@ -3842,6 +4060,13 @@
       "language": "pl",
       "url": "https://raccoon-studio.com.ua/pl/blog/trzy-zasady-seo/",
       "markdown": "https://raccoon-studio.com.ua/pl/blog/trzy-zasady-seo/index.md"
+    },
+    {
+      "name": "W 2026 roku każdy może stworzyć stronę internetową. Ale czy każdy potrafi zapewnić jej sukces?",
+      "description": "Autorski felieton Oleksandra Padalko o tworzeniu stron w 2026 roku, SEO, GEO, AEO, sztucznej inteligencji i filozofii Raccoon SEO Studio.",
+      "language": "pl",
+      "url": "https://raccoon-studio.com.ua/pl/blog/tworzenie-stron-2026-filozofia-raccoon-seo-studio/",
+      "markdown": "https://raccoon-studio.com.ua/pl/blog/tworzenie-stron-2026-filozofia-raccoon-seo-studio/index.md"
     },
     {
       "name": "Ukryte koszty agentów AI: za co naprawdę płaci biznes?",

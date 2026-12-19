@@ -191,7 +191,7 @@ Raccoon SEO Studio pomoże przeanalizować proces biznesowy i ustalić, gdzie wy
 
 Oleksandr Padalko
 
-Frontend Developer & SEO Engineer
+Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer
 
 Raccoon SEO Studio
 

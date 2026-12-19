@@ -246,7 +246,7 @@ A company should not expand its SEO architecture faster than it can genuinely se
 
 Oleksandr Padalko
 
-Frontend Developer & SEO Engineer
+Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer
 
 Raccoon SEO Studio
 

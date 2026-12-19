@@ -689,7 +689,7 @@ Model Context Protocol to protokół standaryzujący połączenia z kompatybilny
 
 Oleksandr Padalko
 
-Frontend Developer & SEO Engineer
+Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer
 
 Raccoon SEO Studio
 
