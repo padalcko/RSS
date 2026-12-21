@@ -35,7 +35,7 @@ In my own work, I would separate solutions into four levels. This is Raccoon's p
 | Solution | How it works | Business example |
 | --- | --- | --- |
 | Manual process | An employee performs the task, using a template if helpful | Bespoke negotiations with an important customer |
-| Conventional workflow | Software follows predefined steps and rules | A website enquiry enters the CRM and a staff member receives a notification |
+| Conventional workflow | Software follows predefined steps and rules | [A website enquiry enters the CRM and a staff member receives a notification](https://raccoon-studio.com.ua/en/blog/n8n-business-automation-examples/) |
 | Workflow with a language model | One or more predefined steps use AI | A model classifies an email; the system routes it to the right person |
 | AI agent | A model chooses permitted tools and next actions within a task | Researches competitors, checks available sources and refines search queries |
 

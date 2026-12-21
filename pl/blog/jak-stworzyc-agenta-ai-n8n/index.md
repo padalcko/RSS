@@ -160,6 +160,8 @@ Jeżeli zapis się nie powiedzie, przejdź do Executions i sprawdź historię wy
 
 Zweryfikuj połączenie z Google, wybór arkusza, nazwy kolumn oraz konfigurację narzędzia.
 
+Pomyślne zakończenie workflow nie oznacza jeszcze, że agent AI osiągnął wyznaczony cel biznesowy. Niezawodna automatyzacja wymaga [niezależnej weryfikacji wyników pracy agenta AI](https://raccoon-studio.com.ua/pl/blog/jak-weryfikowac-wyniki-agenta-ai/).
+
 ## Jakie inne zadania można automatyzować
 
 Podobny agent może obsługiwać zgłoszenia z formularza kontaktowego, analizować ich treść i przekazywać informacje do CRM.
@@ -169,6 +171,8 @@ Może również pomagać w przygotowywaniu raportów. Workflow uruchamiany wedł
 Kolejnym przykładem jest porządkowanie poczty. Agent może klasyfikować wiadomości, wyszukiwać pilne sprawy i przygotowywać wersje robocze odpowiedzi.
 
 Warto zaczynać od jednego zadania, a następnie stopniowo rozwijać system.
+
+Agenci AI są tylko jednym z elementów nowoczesnej automatyzacji. Obsługa zapytań, CRM, techniczne SEO, raportowanie i przetwarzanie dokumentów często mogą być realizowane przez standardowe workflow. Siedem takich scenariuszy przedstawiliśmy w [praktycznym przewodniku po automatyzacji biznesu w n8n](https://raccoon-studio.com.ua/pl/blog/automatyzacja-biznesu-n8n-przyklady/).
 
 ## Bezpieczeństwo i kontrola
 
@@ -190,6 +194,8 @@ Dodatkowe koszty mogą wynikać z korzystania z API modelu językowego i płatny
 
 Do prostych zadań nie zawsze potrzebny jest najbardziej zaawansowany model. Ważniejsza jest poprawna obsługa narzędzi i stabilność działania.
 
+Przed stworzeniem agenta AI warto określić, ile czasu pracy może on zaoszczędzić oraz jakie będą koszty jego wdrożenia, eksploatacji i utrzymania. Metodę obliczeń przedstawiliśmy w artykule o [opłacalności agentów AI w małych firmach](https://raccoon-studio.com.ua/pl/blog/kiedy-agent-ai-sie-zwraca/).
+
 ## Podsumowanie
 
 Pierwszy agent AI nie musi być rozbudowany.
@@ -209,6 +215,10 @@ Oleksandr Padalko
 Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer
 
 Raccoon SEO Studio
+
+Jeżeli Twoja firma potrzebuje integracji n8n, CRM, analityki lub agentów AI, możemy pomóc w zaprojektowaniu i wdrożeniu automatyzacji.
+
+[Usługi AI i automatyzacji](https://raccoon-studio.com.ua/pl/#ai-automation)
 
 ## Powiązane artykuły
 

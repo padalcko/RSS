@@ -32,7 +32,7 @@ For the next step, consider how to choose between a workflow and an [AI agent](h
 
 Google Analytics 4 may fail to display a contact form submission even when the business has successfully received the enquiry. Possible reasons include Google Tag Manager configuration, JavaScript form behaviour, analytics consent settings, blocked scripts and reporting delays.
 
-Monitoring these situations does not necessarily require an AI agent. A conventional n8n workflow can compare data from different sources and flag discrepancies using deterministic rules.
+Monitoring these situations does not necessarily require an AI agent. A [conventional n8n workflow](https://raccoon-studio.com.ua/en/blog/n8n-business-automation-examples/) can compare data from different sources and flag discrepancies using deterministic rules.
 
 ## The lead arrived, but the conversion was missing
 
@@ -229,7 +229,7 @@ I consider web analytics part of a company's digital infrastructure rather than 
 
 Installing GA4, configuring several triggers and marking an event as a key event is not enough. Businesses also need to understand whether their measurement data reflects actual business processes.
 
-Reliable automation begins with identifying data sources, verification rules and responsibility for the outcome.
+Reliable automation begins with identifying data sources, [verification rules and responsibility for the outcome](https://raccoon-studio.com.ua/en/blog/how-to-verify-ai-agent-results/).
 
 In many situations, a conventional n8n workflow is simpler, less expensive and more predictable than a complex AI agent.
 

@@ -37,7 +37,7 @@ W firmie usługowej, sklepie internetowym, szkole lub małej agencji możliwośc
 | Raporty reklamowe i SEO | Zbiera dane, sygnalizuje anomalie | Wyjaśnia zmiany i podejmuje decyzje |
 | Dokumenty i zamówienia | Wyodrębnia dane, sprawdza kompletność pól | Zatwierdza istotne zobowiązania |
 
-n8n umożliwia połączenie stron internetowych, poczty, CRM, arkuszy oraz API. Gdy proces ma jednoznaczne reguły, często wystarczy zwykły workflow. Jeśli potrzebna jest interpretacja dowolnych tekstów, wyszukiwanie informacji albo wybieranie kolejnego działania zależnie od sytuacji, przydatny może być model językowy lub agent.
+n8n umożliwia [połączenie stron internetowych, poczty, CRM, arkuszy oraz API](https://raccoon-studio.com.ua/pl/blog/automatyzacja-biznesu-n8n-przyklady/). Gdy proces ma jednoznaczne reguły, często wystarczy zwykły workflow. Jeśli potrzebna jest interpretacja dowolnych tekstów, wyszukiwanie informacji albo wybieranie kolejnego działania zależnie od sytuacji, przydatny może być model językowy lub agent.
 
 Osobno przyjrzyjmy się temu, [kiedy firma naprawdę potrzebuje agenta](https://raccoon-studio.com.ua/pl/blog/czy-firma-potrzebuje-agenta-ai/).
 
@@ -102,7 +102,7 @@ Zmiana liczby zadań lub udziału produktywnie wykorzystanego czasu zmieni wynik
 
 Jeśli pracownik otrzymuje stałe wynagrodzenie, samo wdrożenie automatyzacji nie zmniejsza wypłaty na koniec miesiąca.
 
-Uwolniony czas może jednak pozwolić obsłużyć więcej klientów, szybciej przygotować oferty lub ograniczyć nadgodziny. W okresie wysokiego popytu może pomóc uniknąć zatrudnienia dodatkowej osoby. Wtedy istnieje konkretny związek między oszczędnością czasu a wynikiem biznesowym.
+[Uwolniony czas może jednak pozwolić obsłużyć więcej klientów](https://raccoon-studio.com.ua/pl/blog/paradoks-produktywnosci-ai/), szybciej przygotować oferty lub ograniczyć nadgodziny. W okresie wysokiego popytu może pomóc uniknąć zatrudnienia dodatkowej osoby. Wtedy istnieje konkretny związek między oszczędnością czasu a wynikiem biznesowym.
 
 Jeżeli firma nie ma dodatkowych zadań lub nie zmienia organizacji pracy, rzeczywista korzyść może być znacznie niższa od szacowanej. Dlatego w kalkulatorze można obniżyć udział wykorzystanej korzyści, np. do 50%. W przypadku firmy A zmniejsza to miesięczny efekt z 6 200 do 2 200 UAH i wydłuża okres zwrotu do około 5,45 miesiąca.
 

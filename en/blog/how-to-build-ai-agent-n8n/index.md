@@ -166,7 +166,7 @@ After reviewing the response, enter:
 
 "Save these three ideas to Google Sheets."
 
-Open your spreadsheet and check whether three new rows have been created.
+Open your spreadsheet and [check whether three new rows have been created](https://raccoon-studio.com.ua/en/blog/how-to-verify-ai-agent-results/).
 
 If the operation fails, inspect the Executions history in n8n.
 
@@ -176,7 +176,7 @@ Check the Google credentials, spreadsheet selection, column names and tool confi
 
 Once the first workflow is working, you can apply the same principles to more useful tasks.
 
-An agent can help process website inquiries, classify messages and record relevant information in a CRM.
+An agent can help [process website inquiries, classify messages and record relevant information in a CRM](https://raccoon-studio.com.ua/en/blog/n8n-business-automation-examples/).
 
 Another workflow can run on a schedule, collect business metrics and ask an agent to prepare a short report.
 
@@ -208,6 +208,8 @@ For a simple workflow, the most expensive AI model is not necessarily the best c
 
 Reliable tool use and predictable results matter more than model size alone.
 
+Before building an AI agent, it is worth estimating how much working time it can save and how much its implementation, operation and maintenance will cost. We explain the calculation methodology in our guide to [AI agent ROI for small businesses](https://raccoon-studio.com.ua/en/blog/when-does-an-ai-agent-pay-off/).
+
 ## Final thoughts
 
 Your first AI agent does not need to be a complicated system.
@@ -227,6 +229,10 @@ Oleksandr Padalko
 Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer
 
 Raccoon SEO Studio
+
+If your business needs n8n, CRM, analytics or AI agent integrations, we can help design and implement the automation.
+
+[AI and Automation Services](https://raccoon-studio.com.ua/en/#ai-automation)
 
 ## Related articles
 

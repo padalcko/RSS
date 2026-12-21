@@ -37,7 +37,7 @@ For a service company, online shop, school or small agency, the division of work
 | Advertising and SEO reports | Collects metrics and flags anomalies | Explains changes and makes decisions |
 | Documents and orders | Extracts data and checks required fields | Approves important commitments |
 
-n8n can connect websites, email, CRM systems, spreadsheets and APIs. If a process has explicit rules, an ordinary workflow is often enough. If it requires interpreting unstructured text, researching information or deciding what to do next depending on the situation, a language model or agent may be useful.
+n8n can [connect websites, email, CRM systems, spreadsheets and APIs](https://raccoon-studio.com.ua/en/blog/n8n-business-automation-examples/). If a process has explicit rules, an ordinary workflow is often enough. If it requires interpreting unstructured text, researching information or deciding what to do next depending on the situation, a language model or agent may be useful.
 
 A separate question is [when a business actually needs an agent](https://raccoon-studio.com.ua/en/blog/does-your-business-need-an-ai-agent/).
 
@@ -102,7 +102,7 @@ Changes in task volume or productive use of time will change the result. The mod
 
 If an employee receives a fixed salary, introducing automation does not automatically reduce the company's payroll at the end of the month.
 
-But freed time may allow the business to handle more enquiries, prepare proposals faster or reduce overtime. During a busy season, it may help avoid an additional hire. These are concrete ways time savings can translate into a business outcome.
+But [freed time may allow the business to handle more enquiries](https://raccoon-studio.com.ua/en/blog/ai-productivity-paradox/), prepare proposals faster or reduce overtime. During a busy season, it may help avoid an additional hire. These are concrete ways time savings can translate into a business outcome.
 
 If a company has no additional work or does not change how its team operates, the actual benefit may be much smaller than estimated. That is why the calculator lets you reduce the share of realised value, for example to 50%. For Business A, this reduces the estimated monthly benefit from UAH 6,200 to UAH 2,200 and extends payback to approximately 5.45 months.
 

@@ -194,6 +194,8 @@ For a simple workflow, the most expensive AI model is not necessarily the best c
 
 Reliable tool use and predictable results matter more than model size alone.
 
+Before building an AI agent, it is worth estimating how much working time it can save and how much its implementation, operation and maintenance will cost. We explain the calculation methodology in our guide to AI agent ROI for small businesses.
+
 ## Final thoughts
 
 Your first AI agent does not need to be a complicated system.

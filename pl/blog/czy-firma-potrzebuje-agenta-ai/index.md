@@ -35,7 +35,7 @@ W swojej pracy dzieliłbym rozwiązania na cztery poziomy. To praktyczny model w
 | Rozwiązanie | Jak działa | Przykład biznesowy |
 | --- | --- | --- |
 | Proces ręczny | Pracownik wykonuje zadanie, korzystając w razie potrzeby z szablonu | Indywidualne negocjacje z ważnym klientem |
-| Zwykły workflow | Program wykonuje ustaloną sekwencję kroków i reguły | Zgłoszenie trafia do CRM, pracownik otrzymuje powiadomienie |
+| Zwykły workflow | Program wykonuje ustaloną sekwencję kroków i reguły | [Zgłoszenie trafia do CRM, pracownik otrzymuje powiadomienie](https://raccoon-studio.com.ua/pl/blog/automatyzacja-biznesu-n8n-przyklady/) |
 | Workflow z modelem językowym | Jeden lub kilka ustalonych etapów wykorzystuje AI | Model klasyfikuje e-mail, system przekazuje go właściwej osobie |
 | Agent AI | Model wybiera dozwolone narzędzia i kolejne działania w ramach zadania | Bada konkurencję, sprawdza dostępne źródła i doprecyzowuje zapytania |
 

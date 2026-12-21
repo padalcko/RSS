@@ -974,6 +974,10 @@
           {
             "text": "як перевірити результат AI-агента",
             "href": "/blog/yak-pereviryty-rezultat-ai-ahenta/"
+          },
+          {
+            "text": "Заявка з сайту потрапляє в CRM, менеджер отримує сповіщення",
+            "href": "/blog/avtomatyzatsiia-biznesu-n8n-pryklady/"
           }
         ],
         "faqSchema": true
@@ -1026,6 +1030,10 @@
           {
             "text": "jak weryfikować wyniki agenta AI",
             "href": "/pl/blog/jak-weryfikowac-wyniki-agenta-ai/"
+          },
+          {
+            "text": "Zgłoszenie trafia do CRM, pracownik otrzymuje powiadomienie",
+            "href": "/pl/blog/automatyzacja-biznesu-n8n-przyklady/"
           }
         ],
         "faqSchema": true
@@ -1079,6 +1087,10 @@
           {
             "text": "how to verify AI agent results",
             "href": "/en/blog/how-to-verify-ai-agent-results/"
+          },
+          {
+            "text": "A website enquiry enters the CRM and a staff member receives a notification",
+            "href": "/en/blog/n8n-business-automation-examples/"
           }
         ],
         "faqSchema": true
@@ -1147,6 +1159,14 @@
           {
             "text": "приховані витрати AI-агентів",
             "href": "/blog/prykhovani-vytraty-ai-ahentiv/"
+          },
+          {
+            "text": "поєднати сайти, пошту, CRM, таблиці та API",
+            "href": "/blog/avtomatyzatsiia-biznesu-n8n-pryklady/"
+          },
+          {
+            "text": "звільнений час може дозволити обробити більше звернень",
+            "href": "/blog/paradoks-produktyvnosti-ai/"
           }
         ],
         "serviceLinkText": "автоматизації бізнес-процесів",
@@ -1187,6 +1207,14 @@
           {
             "text": "ukrytych kosztach agentów AI",
             "href": "/pl/blog/ukryte-koszty-agentow-ai/"
+          },
+          {
+            "text": "połączenie stron internetowych, poczty, CRM, arkuszy oraz API",
+            "href": "/pl/blog/automatyzacja-biznesu-n8n-przyklady/"
+          },
+          {
+            "text": "Uwolniony czas może jednak pozwolić obsłużyć więcej klientów",
+            "href": "/pl/blog/paradoks-produktywnosci-ai/"
           }
         ],
         "serviceLinkText": "automatyzacji procesów biznesowych",
@@ -1227,6 +1255,14 @@
           {
             "text": "hidden costs of AI agents",
             "href": "/en/blog/hidden-costs-of-ai-agents/"
+          },
+          {
+            "text": "connect websites, email, CRM systems, spreadsheets and APIs",
+            "href": "/en/blog/n8n-business-automation-examples/"
+          },
+          {
+            "text": "freed time may allow the business to handle more enquiries",
+            "href": "/en/blog/ai-productivity-paradox/"
           }
         ],
         "serviceLinkText": "business process automation",
@@ -1343,6 +1379,14 @@
           {
             "text": "як обрати між workflow та AI-агентом",
             "href": "/blog/chy-potriben-biznesu-ai-agent/"
+          },
+          {
+            "text": "правил їх перевірки та відповідальності за результат",
+            "href": "/blog/yak-pereviryty-rezultat-ai-ahenta/"
+          },
+          {
+            "text": "звичайний workflow в n8n",
+            "href": "/blog/avtomatyzatsiia-biznesu-n8n-pryklady/"
           }
         ],
         "downloadButton": "Завантажити workflow для n8n",
@@ -1393,6 +1437,14 @@
           {
             "text": "jak wybrać między workflow a agentem AI",
             "href": "/pl/blog/czy-firma-potrzebuje-agenta-ai/"
+          },
+          {
+            "text": "reguł ich weryfikacji i odpowiedzialności za wynik",
+            "href": "/pl/blog/jak-weryfikowac-wyniki-agenta-ai/"
+          },
+          {
+            "text": "zwykły workflow n8n",
+            "href": "/pl/blog/automatyzacja-biznesu-n8n-przyklady/"
           }
         ],
         "downloadButton": "Pobierz workflow n8n",
@@ -1445,6 +1497,14 @@
           {
             "text": "how to choose between a workflow and an AI agent",
             "href": "/en/blog/does-your-business-need-an-ai-agent/"
+          },
+          {
+            "text": "verification rules and responsibility for the outcome",
+            "href": "/en/blog/how-to-verify-ai-agent-results/"
+          },
+          {
+            "text": "conventional n8n workflow",
+            "href": "/en/blog/n8n-business-automation-examples/"
           }
         ],
         "downloadButton": "Download n8n Workflow",
@@ -4237,7 +4297,7 @@
     "socialImage": "/images/blog/n8n-ai-agent-automation-2026.webp",
     "imageWidth": 1672,
     "imageHeight": 941,
-    "showCta": false,
+    "showCta": true,
     "relatedIds": [
       "n8n-business-automation"
     ],
@@ -4257,8 +4317,24 @@
           {
             "text": "чи потрібен вашому бізнесу AI-агент",
             "href": "/blog/chy-potriben-biznesu-ai-agent/"
+          },
+          {
+            "text": "окупність AI-агентів для малого бізнесу",
+            "href": "/blog/koly-ai-agent-okupaietsia/"
+          },
+          {
+            "text": "незалежну перевірку результатів роботи AI-агента",
+            "href": "/blog/yak-pereviryty-rezultat-ai-ahenta/"
+          },
+          {
+            "text": "практичному посібнику з автоматизації бізнесу через n8n",
+            "href": "/blog/avtomatyzatsiia-biznesu-n8n-pryklady/"
           }
-        ]
+        ],
+        "serviceHref": "/#ai-automation",
+        "serviceLinkLabel": "Послуги AI та автоматизації",
+        "button": "Обговорити автоматизацію",
+        "cta": "Якщо вашому бізнесу потрібна інтеграція n8n, CRM, аналітики або AI-агентів, ми можемо допомогти з проєктуванням та впровадженням автоматизації."
       },
       "pl": {
         "slug": "jak-stworzyc-agenta-ai-n8n",
@@ -4275,8 +4351,24 @@
           {
             "text": "czy Twoja firma potrzebuje agenta AI",
             "href": "/pl/blog/czy-firma-potrzebuje-agenta-ai/"
+          },
+          {
+            "text": "opłacalności agentów AI w małych firmach",
+            "href": "/pl/blog/kiedy-agent-ai-sie-zwraca/"
+          },
+          {
+            "text": "niezależnej weryfikacji wyników pracy agenta AI",
+            "href": "/pl/blog/jak-weryfikowac-wyniki-agenta-ai/"
+          },
+          {
+            "text": "praktycznym przewodniku po automatyzacji biznesu w n8n",
+            "href": "/pl/blog/automatyzacja-biznesu-n8n-przyklady/"
           }
-        ]
+        ],
+        "serviceHref": "/pl/#ai-automation",
+        "serviceLinkLabel": "Usługi AI i automatyzacji",
+        "button": "Porozmawiajmy o automatyzacji",
+        "cta": "Jeżeli Twoja firma potrzebuje integracji n8n, CRM, analityki lub agentów AI, możemy pomóc w zaprojektowaniu i wdrożeniu automatyzacji."
       },
       "en": {
         "slug": "how-to-build-ai-agent-n8n",
@@ -4293,8 +4385,24 @@
           {
             "text": "does your business need an AI agent",
             "href": "/en/blog/does-your-business-need-an-ai-agent/"
+          },
+          {
+            "text": "AI agent ROI for small businesses",
+            "href": "/en/blog/when-does-an-ai-agent-pay-off/"
+          },
+          {
+            "text": "check whether three new rows have been created",
+            "href": "/en/blog/how-to-verify-ai-agent-results/"
+          },
+          {
+            "text": "process website inquiries, classify messages and record relevant information in a CRM",
+            "href": "/en/blog/n8n-business-automation-examples/"
           }
-        ]
+        ],
+        "serviceHref": "/en/#ai-automation",
+        "serviceLinkLabel": "AI and Automation Services",
+        "button": "Discuss Your Automation Project",
+        "cta": "If your business needs n8n, CRM, analytics or AI agent integrations, we can help design and implement the automation."
       }
     },
     "authorId": "oleksandr-padalko"
