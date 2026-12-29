@@ -12,18 +12,6 @@
 
 [Переглянути роботи](https://raccoon-studio.com.ua/#work)
 
-Наші роботи
-
-- [Laser Tech Service](https://raccoon-studio.com.ua/cases/laser-tech-service/)
-
-- [VELORA](https://raccoon-studio.com.ua/cases/velora-studio/)
-
-- [Gloss Garage](https://raccoon-studio.com.ua/cases/gloss-garage/)
-
-- [Expres Polish](https://raccoon-studio.com.ua/cases/expres-polish/)
-
-- [LTS Market](https://raccoon-studio.com.ua/cases/lts-market/)
-
 ## Підтримуємо тих, хто підтримує Україну
 
 Ви волонтери, допомагаєте українській армії, організовуєте збори або підтримуєте Україну? Безкоштовно розробимо для вас сайт, забезпечимо його технічний супровід та пошукове просування.

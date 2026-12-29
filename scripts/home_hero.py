@@ -12,7 +12,7 @@ LANGS = {'uk': {'geo': 'Вроцлав · Польща · Європа',
                    'шукають рішення.',
         'cta': 'Обговорити проєкт',
         'works': 'Переглянути роботи',
-        'strip': 'Наші роботи',
+
         'ask': 'Запит клієнта',
         'example': 'Приклад відповіді',
         'notice': 'Ілюстрація GEO, не результат живого запиту.',
@@ -49,7 +49,7 @@ LANGS = {'uk': {'geo': 'Вроцлав · Польща · Європа',
                    'szukają rozwiązań.',
         'cta': 'Porozmawiajmy o projekcie',
         'works': 'Zobacz realizacje',
-        'strip': 'Nasze realizacje',
+
         'ask': 'Zapytanie klienta',
         'example': 'Przykład odpowiedzi',
         'notice': 'Ilustracja GEO, nie wynik zapytania na żywo.',
@@ -86,7 +86,7 @@ LANGS = {'uk': {'geo': 'Вроцлав · Польща · Європа',
                    'look for solutions.',
         'cta': 'Discuss your project',
         'works': 'See our work',
-        'strip': 'Our work',
+
         'ask': 'Customer query',
         'example': 'Example response',
         'notice': 'GEO illustration, not a live search result.',
@@ -118,8 +118,6 @@ LANGS = {'uk': {'geo': 'Вроцлав · Польща · Європа',
                       'https://ltsmarket.pl/',
                       'lts-market']]}}
 PROVIDERS = (("ChatGPT", "✳"), ("Perplexity", "◈"), ("Gemini", "✦"))
-PROJECTS = (("Laser Tech Service", "laser-tech-service"), ("VELORA", "velora-studio"),
-            ("Gloss Garage", "gloss-garage"), ("Expres Polish", "expres-polish"), ("LTS Market", "lts-market"))
 
 def panel(lang, t):
     prefix = "" if lang == "uk" else "/" + lang
@@ -159,7 +157,6 @@ def render(lang, t):
     matches = list(re.finditer(pattern, html, re.S))
     if len(matches) != 1:
         raise ValueError(f"{path}: expected exactly one homepage hero")
-    projects = "".join(f'<li><a href="{prefix}/cases/{slug}/">{escape(name)}</a></li>' for name, slug in PROJECTS)
     section = f'''<section class="hero home-geo-hero" id="studio">
 <div class="container">
   <div class="geo-hero-grid">
@@ -171,7 +168,6 @@ def render(lang, t):
     </div>
     {panel(lang, t)}
   </div>
-  <div class="geo-project-strip"><p>{escape(t["strip"])}</p><ul class="geo-project-list">{projects}</ul></div>
 </div>
 </section>'''
     match = matches[0]

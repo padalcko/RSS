@@ -12,18 +12,6 @@ Web development, SEO, GEO and AI automation. We help businesses become visible w
 
 [See our work](https://raccoon-studio.com.ua/en/#work)
 
-Our work
-
-- [Laser Tech Service](https://raccoon-studio.com.ua/en/cases/laser-tech-service/)
-
-- [VELORA](https://raccoon-studio.com.ua/en/cases/velora-studio/)
-
-- [Gloss Garage](https://raccoon-studio.com.ua/en/cases/gloss-garage/)
-
-- [Expres Polish](https://raccoon-studio.com.ua/en/cases/expres-polish/)
-
-- [LTS Market](https://raccoon-studio.com.ua/en/cases/lts-market/)
-
 ## Supporting Those Who Support Ukraine
 
 Are you volunteers supporting the Ukrainian army, organising fundraisers or helping Ukraine? We will build your website and provide ongoing technical support and SEO services free of charge.

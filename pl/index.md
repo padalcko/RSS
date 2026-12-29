@@ -12,18 +12,6 @@ Tworzenie stron, SEO, GEO i automatyzacja AI. Pomagamy firmom być widocznymi ta
 
 [Zobacz realizacje](https://raccoon-studio.com.ua/pl/#work)
 
-Nasze realizacje
-
-- [Laser Tech Service](https://raccoon-studio.com.ua/pl/cases/laser-tech-service/)
-
-- [VELORA](https://raccoon-studio.com.ua/pl/cases/velora-studio/)
-
-- [Gloss Garage](https://raccoon-studio.com.ua/pl/cases/gloss-garage/)
-
-- [Expres Polish](https://raccoon-studio.com.ua/pl/cases/expres-polish/)
-
-- [LTS Market](https://raccoon-studio.com.ua/pl/cases/lts-market/)
-
 ## Wspieramy tych, którzy wspierają Ukrainę
 
 Jesteście wolontariuszami, wspieracie ukraińską armię, organizujecie zbiórki lub pomagacie Ukrainie? Bezpłatnie stworzymy dla Was stronę internetową, zapewnimy jej obsługę techniczną oraz pozycjonowanie.
