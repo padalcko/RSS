@@ -208,6 +208,4 @@ They need real people who are genuinely interested in their products and service
 
 Oleksandr Padalko
 
-Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend & SEO Specialist

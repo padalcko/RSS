@@ -250,9 +250,7 @@ W serwisie technicznym najważniejsze są dokładność, kompletność i dostęp
 
 Oleksandr Padalko
 
-Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Specjalista frontend i SEO
 
 ## Planujesz nową stronę internetową lub rozwój platformy informacyjnej?
 

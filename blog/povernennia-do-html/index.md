@@ -241,9 +241,7 @@ Google прямо зазначає, що для його генеративни�
 
 Олександр Падалко
 
-Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend та SEO-спеціаліст
 
 ## Плануєте новий вебсайт або розвиток наявного?
 

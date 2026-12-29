@@ -226,9 +226,7 @@ Google Search Console допомагає оцінювати пошукову в�
 
 Олександр Падалко
 
-Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend та SEO-спеціаліст
 
 ## Плануєте вихід у нові регіони?
 

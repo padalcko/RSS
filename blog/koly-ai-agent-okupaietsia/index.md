@@ -152,9 +152,7 @@ ROI за 12 місяців: —
 
 Олександр Падалко
 
-Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend та SEO-спеціаліст
 
 Raccoon SEO Studio проєктує автоматизацію бізнес-процесів з урахуванням їхньої економіки.
 

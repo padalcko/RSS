@@ -260,9 +260,7 @@ That should be the foundation of professional AI adoption.
 
 Oleksandr Padalko
 
-Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend & SEO Specialist
 
 Want to automate business processes and achieve measurable results? Let's discuss your project.
 

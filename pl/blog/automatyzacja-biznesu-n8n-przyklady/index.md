@@ -286,9 +286,7 @@ Zacznij od konkretnego procesu, określ [mierzalny rezultat](https://raccoon-stu
 
 Oleksandr Padalko
 
-Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Specjalista frontend i SEO
 
 Chcesz zautomatyzować procesy biznesowe i uzyskiwać mierzalne rezultaty? Porozmawiajmy o Twoim projekcie.
 

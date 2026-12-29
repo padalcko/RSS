@@ -288,9 +288,7 @@ Start with a specific process, define a [measurable outcome](https://raccoon-stu
 
 Oleksandr Padalko
 
-Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend & SEO Specialist
 
 Want to automate business processes and achieve measurable results? Let's discuss your project.
 

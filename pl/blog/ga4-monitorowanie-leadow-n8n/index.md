@@ -297,9 +297,7 @@ Tak. Zwykłe workflow nie wymagają modelu językowego, chociaż mogą generowa�
 
 Oleksandr Padalko
 
-Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Specjalista frontend i SEO
 
 Raccoon SEO Studio projektuje systemy analityki internetowej, monitorowania konwersji oraz automatyzacji procesów biznesowych.
 
@@ -307,13 +305,13 @@ Raccoon SEO Studio projektuje systemy analityki internetowej, monitorowania konw
 
 ## Powiązane artykuły
 
-![Medytujący szop pracz ze złotym trójzębem i pawim piórem obok kliniki, rejestracji mobilnej i symbolu ochrony danych.](https://raccoon-studio.com.ua/images/blog/small-clinic-website-raccoon.webp)
+![Szop-lekarz w białym fartuchu i okularach ze złotym trójzębem i pawim piórem obok kliniki, rejestracji i symbolu ochrony danych.](https://raccoon-studio.com.ua/images/blog/small-clinic-website-raccoon-doctor.webp)
 
 Tworzenie stron · SEO · Automatyzacja
 
-### [Jak stworzyłbym stronę internetową dla niewielkiej kliniki: od pierwszego wyszukiwania do wizyty](https://raccoon-studio.com.ua/pl/blog/strona-internetowa-malej-kliniki/)
+### [Jak zaprojektowałem stronę niewielkiej kliniki: od pierwszego wyszukiwania do wizyty](https://raccoon-studio.com.ua/pl/blog/strona-internetowa-malej-kliniki/)
 
-Zacząłbym nie od projektu graficznego, lecz od pracy kliniki. Jak stworzyć stronę, dzięki której pacjent znajdzie specjalistę, a recepcja nie zgubi jego zgłoszenia?
+Zacząłem od poznania pracy kliniki, a nie od projektu graficznego. Jak projektuję ścieżkę pacjenta, aby znalazł specjalistę, a recepcja otrzymała jego zgłoszenie?
 
 Oleksandr Padalko · 29.12.2026 · 6 min czytania
 

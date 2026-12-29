@@ -212,9 +212,7 @@ Największą korzyścią nie jest samo korzystanie ze sztucznej inteligencji. Je
 
 Oleksandr Padalko
 
-Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Specjalista frontend i SEO
 
 Jeżeli Twoja firma potrzebuje integracji n8n, CRM, analityki lub agentów AI, możemy pomóc w zaprojektowaniu i wdrożeniu automatyzacji.
 

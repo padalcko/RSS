@@ -42,7 +42,7 @@ def component(article, lang):
     data = author(article)
     professional_title = job_title(article, lang)
     title = '<p>' + escape(professional_title) + '</p>' if professional_title else ''
-    organization = ('<p>' + escape(DATA['authors'][data['organization']]['names'][lang]) + '</p>') if data.get('organization') else ''
+    organization = ('<p>' + escape(DATA['authors'][data['organization']]['names'][lang]) + '</p>') if data.get('organization') and data.get('showOrganization', True) else ''
     return (f'<aside class="blog-author"><h2>{escape(DATA["labels"][lang])}</h2>'
             f'<img class="blog-author-photo" src="{escape(data["image"], quote=True)}" width="96" height="96" alt="{escape(data["names"][lang], quote=True)}" loading="lazy" decoding="async">'
             f'<p>{escape(data["names"][lang])}</p>{title}{organization}</aside>')

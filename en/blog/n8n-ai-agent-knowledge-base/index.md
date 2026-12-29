@@ -745,9 +745,7 @@ Model Context Protocol is a standardized protocol for connecting compatible tool
 
 Oleksandr Padalko
 
-Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend & SEO Specialist
 
 ## Related articles
 

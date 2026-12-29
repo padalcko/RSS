@@ -226,9 +226,7 @@ Należy porównać całkowite koszty z wartością zaakceptowanych wyników, uwz
 
 Oleksandr Padalko
 
-Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Specjalista frontend i SEO
 
 Raccoon SEO Studio projektuje systemy automatyzacji uwzględniające zarówno możliwości sztucznej inteligencji, jak i potrzeby ekonomiczne przedsiębiorstwa. Pomagamy określić, gdzie AI jest rzeczywiście potrzebne, a gdzie zwykła automatyzacja zapewni lepszy rezultat.
 

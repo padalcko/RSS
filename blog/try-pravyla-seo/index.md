@@ -172,9 +172,7 @@ SEO не завжди означає, що потрібно постійно щ�
 
 Олександр Падалко
 
-Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend та SEO-спеціаліст
 
 ## Плануєте оновлення сайту?
 

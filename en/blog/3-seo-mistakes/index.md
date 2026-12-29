@@ -254,6 +254,4 @@ It's about helping potential customers find the business they actually need.
 
 Oleksandr Padalko
 
-Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend & SEO Specialist

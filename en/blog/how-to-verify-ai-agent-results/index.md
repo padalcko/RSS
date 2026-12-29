@@ -285,9 +285,7 @@ It depends on the nature of the task and the consequences of errors. Important b
 
 Oleksandr Padalko
 
-Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend & SEO Specialist
 
 Raccoon SEO Studio develops automation systems with controlled processes, result verification and transparent execution logic. We help businesses implement AI not merely as an information generation tool, but as a manageable component of their digital infrastructure.
 

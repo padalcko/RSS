@@ -285,9 +285,7 @@ Zależy to od rodzaju zadania i konsekwencji błędu. Ważne decyzje biznesowe m
 
 Oleksandr Padalko
 
-Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Specjalista frontend i SEO
 
 Raccoon SEO Studio projektuje systemy automatyzacji z kontrolowanymi procesami, weryfikacją wyników i przejrzystą logiką wykonania. Pomagamy przedsiębiorstwom wdrażać AI nie tylko jako narzędzie generowania informacji, ale również jako kontrolowany element infrastruktury cyfrowej.
 

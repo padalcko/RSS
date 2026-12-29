@@ -198,9 +198,7 @@ Black Friday 2026 показує, що агентна комерція вже п
 
 Олександр Падалко
 
-Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend та SEO-спеціаліст
 
 ## Пов’язані статті
 

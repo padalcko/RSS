@@ -298,9 +298,7 @@ And if someone asked me what I enjoy most about my profession, my answer would b
 
 Oleksandr Padalko
 
-Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend & SEO Specialist
 
 Planning a new website or trying to understand why your existing site gets little organic traffic? Raccoon SEO Studio works with technical SEO, web development and website optimization.
 
@@ -308,13 +306,13 @@ Planning a new website or trying to understand why your existing site gets littl
 
 ## Related articles
 
-![Meditating raccoon with a golden trident and peacock feather beside a clinic, mobile booking interface and privacy symbol.](https://raccoon-studio.com.ua/images/blog/small-clinic-website-raccoon.webp)
+![Raccoon doctor in a white lab coat and glasses with a golden trident and peacock feather beside a clinic, appointment booking and privacy symbol.](https://raccoon-studio.com.ua/images/blog/small-clinic-website-raccoon-doctor.webp)
 
 Web Development · SEO · Automation
 
-### [How I Would Build a Website for a Small Clinic: From First Search to Appointment](https://raccoon-studio.com.ua/en/blog/small-clinic-website-design/)
+### [How I Designed a Small Clinic Website: From First Search to Appointment](https://raccoon-studio.com.ua/en/blog/small-clinic-website-design/)
 
-I would start with the clinic's operations, not the design. How can a website help patients find the right professional and ensure reception receives their requests?
+I began by understanding the clinic's operations, not the design. How I design the patient journey so people find the right specialist and reception receives their requests.
 
 Oleksandr Padalko · 29/12/2026 · 7 min read
 

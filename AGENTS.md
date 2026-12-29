@@ -4,7 +4,7 @@
 
 All existing and future blog articles in UK, PL and EN must use the centralized author component.
 
-The author component must include the author's existing circular profile photograph, localized name, consistent professional title and organization name.
+The author component must include the author's existing circular profile photograph, localized name and consistent professional title. Show the organization name according to the centralized author registry. For Oleksandr Padalko, display the localized Frontend & SEO Specialist title only, without the founder title or separate studio name; preserve the verified organization relationship in structured data.
 
 Author information must originate from a single centralized data source.
 

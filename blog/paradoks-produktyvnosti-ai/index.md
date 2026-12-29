@@ -282,9 +282,7 @@ FPY = N_first_pass / N_total × 100%.
 
 Олександр Падалко
 
-Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend та SEO-спеціаліст
 
 Хочете автоматизувати бізнес-процеси та отримувати вимірюваний результат? Обговорімо ваш проєкт.
 

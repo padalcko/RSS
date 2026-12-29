@@ -729,9 +729,7 @@ Nie. Należy uwzględnić lokalne zapytania, terminologię, warunki handlowe, oc
 
 Oleksandr Padalko
 
-Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Specjalista frontend i SEO
 
 ## Czy Twoja strona jest gotowa na wyszukiwanie semantyczne i AI?
 

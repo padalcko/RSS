@@ -260,9 +260,7 @@ To powinno być podstawą profesjonalnego wykorzystania sztucznej inteligencji.
 
 Oleksandr Padalko
 
-Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Specjalista frontend i SEO
 
 Chcesz zautomatyzować procesy biznesowe i uzyskiwać mierzalne rezultaty? Porozmawiajmy o Twoim projekcie.
 

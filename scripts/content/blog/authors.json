@@ -13,14 +13,15 @@
         "pl": "Oleksandr Padalko",
         "en": "Oleksandr Padalko"
       },
-      "jobTitle": "Frontend Developer & SEO Engineer",
+      "jobTitle": "Frontend & SEO Specialist",
       "jobTitles": {
-        "uk": "Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer",
-        "pl": "Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer",
-        "en": "Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer"
+        "uk": "Frontend та SEO-спеціаліст",
+        "pl": "Specjalista frontend i SEO",
+        "en": "Frontend & SEO Specialist"
       },
       "image": "/images/optimized/oleksandr-400.webp",
-      "organization": "raccoon-seo-studio"
+      "organization": "raccoon-seo-studio",
+      "showOrganization": false
     },
     "raccoon-seo-studio": {
       "type": "Organization",

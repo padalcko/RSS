@@ -226,9 +226,7 @@ The real value of AI automation is not the technology itself. It is the time you
 
 Oleksandr Padalko
 
-Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend & SEO Specialist
 
 If your business needs n8n, CRM, analytics or AI agent integrations, we can help design and implement the automation.
 

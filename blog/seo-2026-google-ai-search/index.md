@@ -246,9 +246,7 @@ SEO у 2026 році не втратило свого значення. Змін
 
 Олександр Падалко
 
-Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend та SEO-спеціаліст
 
 ## Пов’язані статті
 

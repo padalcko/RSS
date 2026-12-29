@@ -241,9 +241,7 @@ Nie. AI może prezentować informacje o firmie we własnym interfejsie, ale desi
 
 Oleksandr Padalko
 
-Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Specjalista frontend i SEO
 
 ## Planujesz nową stronę lub rozwój obecnej?
 

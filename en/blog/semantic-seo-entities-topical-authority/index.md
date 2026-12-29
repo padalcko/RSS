@@ -731,9 +731,7 @@ No. Local search queries, terminology, commercial conditions, customer expectati
 
 Oleksandr Padalko
 
-Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend & SEO Specialist
 
 ## Is your website ready for semantic and AI-powered search?
 

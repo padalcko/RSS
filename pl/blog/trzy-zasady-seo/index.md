@@ -168,9 +168,7 @@ W SEO liczy się nie liczba wprowadzonych zmian, ale ich rzeczywisty wpływ na u
 
 Oleksandr Padalko
 
-Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Specjalista frontend i SEO
 
 ## Planujesz modernizację strony?
 

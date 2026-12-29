@@ -242,6 +242,4 @@ Celem jest dotarcie do osób, które naprawdę potrzebują Twoich usług.
 
 Oleksandr Padalko
 
-Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Specjalista frontend i SEO

@@ -198,9 +198,7 @@ As shoppers learn to trust agents, retailers and payment providers are developin
 
 Oleksandr Padalko
 
-Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend & SEO Specialist
 
 ## Related articles
 

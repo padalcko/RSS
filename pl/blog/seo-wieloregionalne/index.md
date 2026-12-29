@@ -226,9 +226,7 @@ Nie warto rozwijać struktury SEO szybciej, niż firma jest w stanie zapewnić r
 
 Oleksandr Padalko
 
-Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Specjalista frontend i SEO
 
 ## Planujesz rozwój na nowych rynkach?
 

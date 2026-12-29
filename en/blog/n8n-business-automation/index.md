@@ -242,9 +242,7 @@ Which specific task do we want to stop doing manually?
 
 Oleksandr Padalko
 
-Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend & SEO Specialist
 
 ## Want to Automate Your Business Workflows?
 

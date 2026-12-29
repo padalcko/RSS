@@ -10,8 +10,8 @@
     "authorId": "oleksandr-padalko",
     "published": "2026-12-29",
     "modified": "2026-12-29",
-    "image": "/images/blog/small-clinic-website-raccoon.webp",
-    "socialImage": "/images/blog/small-clinic-website-raccoon.webp",
+    "image": "/images/blog/small-clinic-website-raccoon-doctor.webp",
+    "socialImage": "/images/blog/small-clinic-website-raccoon-doctor.webp",
     "imageWidth": 1600,
     "imageHeight": 900,
     "faqSchema": true,
@@ -24,11 +24,11 @@
     "translations": {
       "uk": {
         "slug": "sait-nevelykoi-kliniky",
-        "title": "Як я створював би сайт для невеликої клініки: від першого пошуку до запису пацієнта",
+        "title": "Як я спроєктував сайт невеликої клініки: від першого пошуку до запису пацієнта",
         "seoTitle": "Сайт для клініки: розробка, SEO та онлайн-запис",
         "description": "Особистий погляд Олександра Падалка на створення сайту приватної клініки: шлях пацієнта, локальне SEO, GEO/AEO, онлайн-запис, аналітика та безпека.",
-        "excerpt": "Я почав би не з дизайну, а з роботи клініки. Як побудувати сайт, на якому пацієнт знайде потрібного лікаря, а рецепція не втратить його звернення?",
-        "imageAlt": "Медитувальний єнот із золотим тризубом та павичевим пером поруч із клінікою, мобільним записом і символом захисту даних.",
+        "excerpt": "Я почав не з дизайну, а з вивчення роботи клініки. Як я вибудовую шлях пацієнта, щоб він знайшов спеціаліста, а рецепція не втратила його звернення?",
+        "imageAlt": "Єнот-лікар у білому халаті та окулярах із золотим тризубом і павичевим пером поруч із клінікою, записом на прийом і символом захисту даних.",
         "source": "small-clinic-website-uk.md",
         "inlineLinks": [
           {
@@ -71,11 +71,11 @@
       },
       "pl": {
         "slug": "strona-internetowa-malej-kliniki",
-        "title": "Jak stworzyłbym stronę internetową dla niewielkiej kliniki: od pierwszego wyszukiwania do wizyty",
+        "title": "Jak zaprojektowałem stronę niewielkiej kliniki: od pierwszego wyszukiwania do wizyty",
         "seoTitle": "Strona internetowa kliniki: tworzenie, SEO i rejestracja",
         "description": "Autorski felieton Oleksandra Padalko o stronie prywatnej kliniki: ścieżka pacjenta, SEO lokalne, GEO/AEO, rejestracja online, analityka i bezpieczeństwo.",
-        "excerpt": "Zacząłbym nie od projektu graficznego, lecz od pracy kliniki. Jak stworzyć stronę, dzięki której pacjent znajdzie specjalistę, a recepcja nie zgubi jego zgłoszenia?",
-        "imageAlt": "Medytujący szop pracz ze złotym trójzębem i pawim piórem obok kliniki, rejestracji mobilnej i symbolu ochrony danych.",
+        "excerpt": "Zacząłem od poznania pracy kliniki, a nie od projektu graficznego. Jak projektuję ścieżkę pacjenta, aby znalazł specjalistę, a recepcja otrzymała jego zgłoszenie?",
+        "imageAlt": "Szop-lekarz w białym fartuchu i okularach ze złotym trójzębem i pawim piórem obok kliniki, rejestracji i symbolu ochrony danych.",
         "source": "small-clinic-website-pl.md",
         "inlineLinks": [
           {
@@ -118,11 +118,11 @@
       },
       "en": {
         "slug": "small-clinic-website-design",
-        "title": "How I Would Build a Website for a Small Clinic: From First Search to Appointment",
+        "title": "How I Designed a Small Clinic Website: From First Search to Appointment",
         "seoTitle": "Small Clinic Website Design: SEO and Patient Booking",
         "description": "Oleksandr Padalko's personal approach to private clinic website development: patient journey, local SEO, GEO/AEO, booking, analytics and privacy.",
-        "excerpt": "I would start with the clinic's operations, not the design. How can a website help patients find the right professional and ensure reception receives their requests?",
-        "imageAlt": "Meditating raccoon with a golden trident and peacock feather beside a clinic, mobile booking interface and privacy symbol.",
+        "excerpt": "I began by understanding the clinic's operations, not the design. How I design the patient journey so people find the right specialist and reception receives their requests.",
+        "imageAlt": "Raccoon doctor in a white lab coat and glasses with a golden trident and peacock feather beside a clinic, appointment booking and privacy symbol.",
         "source": "small-clinic-website-en.md",
         "inlineLinks": [
           {

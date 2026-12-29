@@ -264,9 +264,7 @@ Self-hosted варіант дає більше контролю над сере�
 
 Олександр Падалко
 
-Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend та SEO-спеціаліст
 
 ## Хочете автоматизувати роботу свого бізнесу?
 

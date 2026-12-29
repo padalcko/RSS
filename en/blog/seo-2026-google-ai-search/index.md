@@ -248,9 +248,7 @@ Ultimately, the effectiveness of SEO should still be measured by the customers i
 
 Oleksandr Padalko
 
-Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend & SEO Specialist
 
 ## Related articles
 

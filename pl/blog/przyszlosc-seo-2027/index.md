@@ -167,6 +167,4 @@ Moim zdaniem właśnie to powinno stanowić podstawę długoterminowej strategii
 
 Oleksandr Padalko
 
-Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Specjalista frontend i SEO

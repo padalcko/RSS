@@ -250,9 +250,7 @@ Accuracy, completeness and accessibility of information are primary consideratio
 
 Oleksandr Padalko
 
-Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend & SEO Specialist
 
 ## Planning a new website or information platform?
 

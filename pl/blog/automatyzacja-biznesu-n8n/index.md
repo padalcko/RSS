@@ -226,9 +226,7 @@ Którą czynność naprawdę chcemy przestać wykonywać ręcznie?
 
 Oleksandr Padalko
 
-Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Specjalista frontend i SEO
 
 ## Chcesz zautomatyzować procesy w swojej firmie?
 

@@ -375,13 +375,13 @@ GA4, GTM, Search Console, відстеження конверсій та ана�
 
 SEO, AI, розробка сайтів та автоматизація. Пишемо про те, що перевіряємо на практиці.
 
-![Медитувальний єнот із золотим тризубом та павичевим пером поруч із клінікою, мобільним записом і символом захисту даних.](https://raccoon-studio.com.ua/images/blog/small-clinic-website-raccoon.webp)
+![Єнот-лікар у білому халаті та окулярах із золотим тризубом і павичевим пером поруч із клінікою, записом на прийом і символом захисту даних.](https://raccoon-studio.com.ua/images/blog/small-clinic-website-raccoon-doctor.webp)
 
 Розробка сайтів · SEO · Автоматизація
 
-### [Як я створював би сайт для невеликої клініки: від першого пошуку до запису пацієнта](https://raccoon-studio.com.ua/blog/sait-nevelykoi-kliniky/)
+### [Як я спроєктував сайт невеликої клініки: від першого пошуку до запису пацієнта](https://raccoon-studio.com.ua/blog/sait-nevelykoi-kliniky/)
 
-Я почав би не з дизайну, а з роботи клініки. Як побудувати сайт, на якому пацієнт знайде потрібного лікаря, а рецепція не втратить його звернення?
+Я почав не з дизайну, а з вивчення роботи клініки. Як я вибудовую шлях пацієнта, щоб він знайшов спеціаліста, а рецепція не втратила його звернення?
 
 Олександр Падалко · 29.12.2026 · 6 хв читання
 
@@ -907,9 +907,7 @@ SEO не працює за принципом «виправив заголов�
 
 Олександр Падалко
 
-Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend та SEO-спеціаліст
 
 ---
 
@@ -1169,9 +1167,7 @@ SEO давно не зводиться до того, скільки разів 
 
 Олександр Падалко
 
-Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend та SEO-спеціаліст
 
 ---
 
@@ -1467,9 +1463,7 @@ AI-агент може повідомити, що роботу завершен�
 
 Олександр Падалко
 
-Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend та SEO-спеціаліст
 
 Хочете автоматизувати бізнес-процеси та отримувати вимірюваний результат? Обговорімо ваш проєкт.
 
@@ -1709,9 +1703,7 @@ Black Friday 2026 показує, що агентна комерція вже п
 
 Олександр Падалко
 
-Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend та SEO-спеціаліст
 
 ### Пов’язані статті
 
@@ -1940,9 +1932,7 @@ Raccoon SEO Studio допоможе розібрати ваш бізнес-пр�
 
 Олександр Падалко
 
-Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend та SEO-спеціаліст
 
 Плануєте запуск нового сайту або хочете зрозуміти, чому чинний сайт не отримує трафіку? Raccoon SEO Studio допомагає з технічним SEO, розробкою та оптимізацією сайтів.
 
@@ -2297,9 +2287,7 @@ Workflow не підключається до реальних Google Sheets, Go
 
 Олександр Падалко
 
-Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend та SEO-спеціаліст
 
 Raccoon SEO Studio розробляє системи вебаналітики, контролю конверсій та автоматизації бізнес-процесів.
 
@@ -2307,13 +2295,13 @@ Raccoon SEO Studio розробляє системи вебаналітики, �
 
 ### Пов’язані статті
 
-![Медитувальний єнот із золотим тризубом та павичевим пером поруч із клінікою, мобільним записом і символом захисту даних.](https://raccoon-studio.com.ua/images/blog/small-clinic-website-raccoon.webp)
+![Єнот-лікар у білому халаті та окулярах із золотим тризубом і павичевим пером поруч із клінікою, записом на прийом і символом захисту даних.](https://raccoon-studio.com.ua/images/blog/small-clinic-website-raccoon-doctor.webp)
 
 Розробка сайтів · SEO · Автоматизація
 
-#### [Як я створював би сайт для невеликої клініки: від першого пошуку до запису пацієнта](https://raccoon-studio.com.ua/blog/sait-nevelykoi-kliniky/)
+#### [Як я спроєктував сайт невеликої клініки: від першого пошуку до запису пацієнта](https://raccoon-studio.com.ua/blog/sait-nevelykoi-kliniky/)
 
-Я почав би не з дизайну, а з роботи клініки. Як побудувати сайт, на якому пацієнт знайде потрібного лікаря, а рецепція не втратить його звернення?
+Я почав не з дизайну, а з вивчення роботи клініки. Як я вибудовую шлях пацієнта, щоб він знайшов спеціаліста, а рецепція не втратила його звернення?
 
 Олександр Падалко · 29.12.2026 · 6 хв читання
 
@@ -3144,9 +3132,7 @@ Google не встановлює llms.txt як обов'язкову умову 
 
 Олександр Падалко
 
-Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend та SEO-спеціаліст
 
 Плануєте запуск нового сайту або хочете зрозуміти, чому чинний сайт не отримує трафіку? Raccoon SEO Studio допомагає з технічним SEO, розробкою та оптимізацією сайтів.
 
@@ -3320,9 +3306,7 @@ ROI за 12 місяців: —
 
 Олександр Падалко
 
-Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend та SEO-спеціаліст
 
 Raccoon SEO Studio проєктує автоматизацію бізнес-процесів з урахуванням їхньої економіки.
 
@@ -3521,9 +3505,7 @@ SEO · Штучний інтелект · Автоматизація
 
 Олександр Падалко
 
-Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend та SEO-спеціаліст
 
 ---
 
@@ -3755,9 +3737,7 @@ Google Search Console допомагає оцінювати пошукову в�
 
 Олександр Падалко
 
-Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend та SEO-спеціаліст
 
 ### Плануєте вихід у нові регіони?
 
@@ -4614,9 +4594,7 @@ Model Context Protocol — протокол стандартизованого �
 
 Олександр Падалко
 
-Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend та SEO-спеціаліст
 
 ### Пов’язані статті
 
@@ -4898,9 +4876,7 @@ Self-hosted варіант дає більше контролю над сере�
 
 Олександр Падалко
 
-Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend та SEO-спеціаліст
 
 ### Хочете автоматизувати роботу свого бізнесу?
 
@@ -5228,9 +5204,7 @@ Google Analytics автоматично виключає відомих боті
 
 Олександр Падалко
 
-Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend та SEO-спеціаліст
 
 Плануєте запуск нового сайту або хочете зрозуміти, чому чинний сайт не отримує трафіку? Raccoon SEO Studio допомагає з технічним SEO, розробкою та оптимізацією сайтів.
 
@@ -5450,9 +5424,7 @@ Google Search Console показує пошукові покази та клік
 
 Олександр Падалко
 
-Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend та SEO-спеціаліст
 
 ---
 
@@ -5740,9 +5712,7 @@ FPY = N_first_pass / N_total × 100%.
 
 Олександр Падалко
 
-Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend та SEO-спеціаліст
 
 Хочете автоматизувати бізнес-процеси та отримувати вимірюваний результат? Обговорімо ваш проєкт.
 
@@ -6025,9 +5995,7 @@ Google прямо зазначає, що для його генеративни�
 
 Олександр Падалко
 
-Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend та SEO-спеціаліст
 
 ### Плануєте новий вебсайт або розвиток наявного?
 
@@ -6301,9 +6269,7 @@ AI-агент може коштувати підприємству значно 
 
 Олександр Падалко
 
-Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend та SEO-спеціаліст
 
 Raccoon SEO Studio розробляє системи автоматизації, які враховують не лише технічні можливості штучного інтелекту, а й економічні потреби підприємства. Ми допомагаємо визначити, де AI справді необхідний, а де звичайна автоматизація забезпечить кращий результат.
 
@@ -6343,7 +6309,7 @@ Raccoon SEO Studio розробляє системи автоматизації,
 
 ---
 
-## Як я створював би сайт для невеликої клініки: від першого пошуку до запису пацієнта
+## Як я спроєктував сайт невеликої клініки: від першого пошуку до запису пацієнта
 
 Мова: Українська
 
@@ -6353,19 +6319,19 @@ Raccoon SEO Studio розробляє системи автоматизації,
 
 Розробка сайтів · SEO · Автоматизація
 
-Коли я думаю про створення сайту для невеликої клініки, мене цікавить не стільки те, як він буде виглядати, скільки те, що відбуватиметься після його запуску. Чи знайде пацієнт потрібного спеціаліста? Чи зможе записатися на прийом? І чи дізнається рецепція про його звернення?
+Коли я працюю над сайтом невеликої клініки, мене цікавить не стільки його зовнішній вигляд, скільки те, що відбувається після запуску. Чи знаходить пацієнт потрібного спеціаліста? Чи може записатися на прийом? І чи отримує рецепція його звернення? Саме з цих питань я вибудував свою концепцію сайту для клініки.
 
 Олександр Падалко · 29.12.2026 · 6 хв читання
 
-![Медитувальний єнот із золотим тризубом та павичевим пером поруч із клінікою, мобільним записом і символом захисту даних.](https://raccoon-studio.com.ua/images/blog/small-clinic-website-raccoon.webp)
+![Єнот-лікар у білому халаті та окулярах із золотим тризубом і павичевим пером поруч із клінікою, записом на прийом і символом захисту даних.](https://raccoon-studio.com.ua/images/blog/small-clinic-website-raccoon-doctor.webp)
 
-### Я почав би не з дизайну, а з роботи клініки
+### Роботу я почав не з дизайну, а з вивчення клініки
 
-Припустімо, власник приватної клініки у Вроцлаві звертається до мене із завданням створити сайт. Він має кілька кабінетів, команду спеціалістів і рецепцію. Йому потрібна сучасна сторінка, яка гарно виглядатиме та допоможе людям записуватися на прийом.
+Працюючи над такими проєктами, я не обмежуюсь розмовою з власником. Проводжу певний час безпосередньо в клініці, спілкуюся з адміністраторами, рецепцією та спеціалістами. Мені потрібно зрозуміти, як організована робота команди, хто за що відповідає і де виникають труднощі. Не втручаюся в медичні процедури й не збираю даних пацієнтів для цієї мети.
 
-Мої перші запитання стосувалися б зовсім не кольорів, шрифтів чи анімацій. Як зараз пацієнти знаходять клініку? Хто приймає дзвінки? Де зберігається розклад? Що відбувається із заявкою, якщо вона надходить о десятій вечора?
+Особливо цікаво спостерігати за роботою рецепції. Як люди знаходять клініку? Хто приймає дзвінки? Де зберігається розклад? Що відбувається із заявкою, якщо вона надходить о десятій вечора? Звідси починається розуміння того, який сайт насправді потрібен.
 
-Від цих відповідей залежить архітектура сайту. Якщо процесу немає, автоматизувати його неможливо. Можна зробити красиву форму, але не вирішити проблему, заради якої вона створювалася.
+Це не просто збір інформації для написання текстів. Я вивчаю сам процес, щоб цифрова система доповнювала роботу людей, а не створювала їм ще одне джерело обов'язків. Від цих відповідей залежить архітектура сайту. Якщо процесу немає, автоматизувати його неможливо. Можна зробити красиву форму, але не вирішити проблему, заради якої вона створювалася.
 
 ### Поставити себе на місце пацієнта
 
@@ -6373,7 +6339,7 @@ Raccoon SEO Studio розробляє системи автоматизації,
 
 Я не хочу розгадувати дизайнерську концепцію. Я хочу знайти відповідь.
 
-Тому я почав би з мобільної версії: зрозумілий перелік напрямів, сторінки спеціалістів, доступний прайс або пояснення, від чого залежить вартість, адреса, години роботи, видима кнопка запису та номер рецепції. Достатній контраст, читабельний текст, підписані поля форми й керування клавіатурою для мене так само важливі, як красива фотографія інтер'єру.
+Тому основу сайту я будую за принципом Mobile First: зрозумілий перелік напрямів, сторінки спеціалістів, доступний прайс або пояснення, від чого залежить вартість, адреса, години роботи, видима кнопка запису та номер рецепції. Достатній контраст, читабельний текст, підписані поля форми й керування клавіатурою для мене так само важливі, як красива фотографія інтер'єру.
 
 Якщо клініка приймає іноземців, варто чесно зазначати, якими мовами спілкуються спеціалісти. Мовна версія сайту має допомогти людині записатися, а не просто демонструвати наявність перекладу.
 
@@ -6389,7 +6355,7 @@ Raccoon SEO Studio розробляє системи автоматизації,
 
 Пацієнт може шукати клініку через Google Maps, звичайний пошук або запитати AI-асистента, де приймає потрібний спеціаліст. В усіх випадках він потребує достовірної відповіді.
 
-Я б структурував інформацію так, щоб конкретні питання мали конкретні відповіді: чи приймають без направлення, як підготуватися до прийому (за інформацією клініки), чи можна записатися онлайн, де знаходиться вхід. Це корисно для людей і полегшує машинне розуміння сторінки. Семантичний HTML, канонічні адреси, коректний hreflang, sitemap та достовірна структурована інформація про клініку є частиною фундаменту. GEO та AEO не замінюють технічне SEO і [не гарантують цитування](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) в AI-відповідях.
+Інформацію я структурую так, щоб конкретні питання мали конкретні відповіді: чи приймають без направлення, як підготуватися до прийому (за інформацією клініки), чи можна записатися онлайн, де знаходиться вхід. Це корисно для людей і полегшує машинне розуміння сторінки. Семантичний HTML, канонічні адреси, коректний hreflang, sitemap та достовірна структурована інформація про клініку є частиною фундаменту. GEO та AEO не замінюють технічне SEO і [не гарантують цитування](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) в AI-відповідях.
 
 ### Заявка ще не означає запис на прийом
 
@@ -6397,7 +6363,7 @@ Raccoon SEO Studio розробляє системи автоматизації,
 
 Для мене це не успішна конверсія. Це помилка в організації процесу.
 
-Я б розділив три події: запит на запис, його отримання клінікою та підтвердження конкретного часу. Якщо сайт не підключений до актуального розкладу, він повинен чесно повідомляти, що заявка очікує підтвердження. Якщо передача не вдалася, необхідно показати помилку, запропонувати інший канал зв'язку та передбачити контроль збою.
+У процесі запису я розділяю три події: запит на запис, його отримання клінікою та підтвердження конкретного часу. Якщо сайт не підключений до актуального розкладу, він повинен чесно повідомляти, що заявка очікує підтвердження. Якщо передача не вдалася, необхідно показати помилку, запропонувати інший канал зв'язку та передбачити контроль збою.
 
 [Звичайний workflow](https://raccoon-studio.com.ua/blog/chy-potriben-biznesu-ai-agent/) може зареєструвати звернення, сповістити відповідального працівника, нагадати про необроблені заявки та зафіксувати результат. AI тут не завжди потрібен. Він може допомогти з адміністративними питаннями на основі перевіреної бази знань, але не повинен ставити діагнози, оцінювати терміновість стану чи гарантувати доступність лікаря без перевірки розкладу.
 
@@ -6405,15 +6371,15 @@ Raccoon SEO Studio розробляє системи автоматизації,
 
 Для мене питання конфіденційності вирішується до запуску сайту, а не після. В ЄС [GDPR](https://eur-lex.europa.eu/eli/reg/2016/679/oj) вимагає, зокрема, мінімізувати персональні дані; дані про здоров'я належать до спеціальних категорій. Клініка разом із відповідальним за захист даних має визначити мету обробки, правові підстави, обсяг даних, строки зберігання та допустимі інтеграції.
 
-Я не передавав би опис симптомів, ім'я, номер телефону, записи пацієнтів або діагнози у звичайні системи рекламної аналітики чи сторонні AI-інструменти. Для реєстрації потрібен захищений процес із відповідним контролем доступу. Аналітичні й рекламні теги мають відповідати вимогам щодо конфіденційності та згоди.
+Я не передаю опис симптомів, ім'я, номер телефону, записи пацієнтів або діагнози у звичайні системи рекламної аналітики чи сторонні AI-інструменти. Для реєстрації потрібен захищений процес із відповідним контролем доступу. Аналітичні й рекламні теги мають відповідати вимогам щодо конфіденційності та згоди.
 
 ### Як зрозуміти, що сайт працює
 
-Мене цікавила б не просто кількість відвідувачів. Я хочу знати, чи знаходять люди клініку за цільовими запитами, чи доходять до сторінки запису, чи отримує рецепція звернення, скільки записів підтверджено та скільки з них завершилися візитом. Такі показники можна аналізувати агреговано, не розкриваючи медичні дані.
+Мене цікавить не просто кількість відвідувачів. Я хочу знати, чи знаходять люди клініку за цільовими запитами, чи доходять до сторінки запису, чи отримує рецепція звернення, скільки записів підтверджено та скільки з них завершилися візитом. Такі показники можна аналізувати агреговано, не розкриваючи медичні дані.
 
-Покази та кліки з Google Search Console, дозволені події аналітики GA4 і підсумки внутрішньої системи запису відповідають на різні питання. Я не вважав би клік на телефон підтвердженим пацієнтом. Саме тому важливий [контроль реальних звернень](https://raccoon-studio.com.ua/blog/ga4-kontrol-zaiavok-n8n/).
+Покази та кліки з Google Search Console, дозволені події аналітики GA4 і підсумки внутрішньої системи запису відповідають на різні питання. Я не вважаю клік на телефон підтвердженим записом. Саме тому важливий [контроль реальних звернень](https://raccoon-studio.com.ua/blog/ga4-kontrol-zaiavok-n8n/).
 
-Не обов'язково будувати все одразу. Спочатку я створив би надійну основу, далі перевірив би шлях пацієнта, а вже після цього додавав інтеграції там, де вони справді економлять час.
+Не обов'язково будувати все одразу. Спочатку я створюю надійну основу, далі перевіряю шлях пацієнта, а вже після цього додаю інтеграції там, де вони справді економлять час.
 
 ### Мій висновок
 
@@ -6447,9 +6413,7 @@ Raccoon SEO Studio розробляє системи автоматизації,
 
 Олександр Падалко
 
-Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend та SEO-спеціаліст
 
 Плануєте запуск нового сайту або хочете зрозуміти, чому чинний сайт не отримує трафіку? Raccoon SEO Studio допомагає з технічним SEO, розробкою та оптимізацією сайтів.
 
@@ -7220,9 +7184,7 @@ ZIP · Workflow n8n · Версія 1.0 · UA / PL / EN · 5631 B
 
 Олександр Падалко
 
-Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend та SEO-спеціаліст
 
 ### Ваш сайт готовий до семантичного та AI-пошуку?
 
@@ -7522,9 +7484,7 @@ SEO у 2026 році не втратило свого значення. Змін
 
 Олександр Падалко
 
-Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend та SEO-спеціаліст
 
 ### Пов’язані статті
 
@@ -8226,9 +8186,7 @@ Raccoon SEO Studio стала для мене можливістю об'єдна
 
 Олександр Падалко
 
-Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend та SEO-спеціаліст
 
 Плануєте запуск нового сайту або хочете зрозуміти, чому чинний сайт не отримує трафіку? Raccoon SEO Studio допомагає з технічним SEO, розробкою та оптимізацією сайтів.
 
@@ -8236,13 +8194,13 @@ Raccoon SEO Studio
 
 ### Пов’язані статті
 
-![Медитувальний єнот із золотим тризубом та павичевим пером поруч із клінікою, мобільним записом і символом захисту даних.](https://raccoon-studio.com.ua/images/blog/small-clinic-website-raccoon.webp)
+![Єнот-лікар у білому халаті та окулярах із золотим тризубом і павичевим пером поруч із клінікою, записом на прийом і символом захисту даних.](https://raccoon-studio.com.ua/images/blog/small-clinic-website-raccoon-doctor.webp)
 
 Розробка сайтів · SEO · Автоматизація
 
-#### [Як я створював би сайт для невеликої клініки: від першого пошуку до запису пацієнта](https://raccoon-studio.com.ua/blog/sait-nevelykoi-kliniky/)
+#### [Як я спроєктував сайт невеликої клініки: від першого пошуку до запису пацієнта](https://raccoon-studio.com.ua/blog/sait-nevelykoi-kliniky/)
 
-Я почав би не з дизайну, а з роботи клініки. Як побудувати сайт, на якому пацієнт знайде потрібного лікаря, а рецепція не втратить його звернення?
+Я почав не з дизайну, а з вивчення роботи клініки. Як я вибудовую шлях пацієнта, щоб він знайшов спеціаліста, а рецепція не втратила його звернення?
 
 Олександр Падалко · 29.12.2026 · 6 хв читання
 
@@ -8442,9 +8400,7 @@ SEO не завжди означає, що потрібно постійно щ�
 
 Олександр Падалко
 
-Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend та SEO-спеціаліст
 
 ### Плануєте оновлення сайту?
 
@@ -8718,9 +8674,7 @@ AI-асистент може виконувати частину цих дій �
 
 Олександр Падалко
 
-Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend та SEO-спеціаліст
 
 ### Плануєте новий вебсайт або розвиток інформаційної платформи?
 
@@ -9051,9 +9005,7 @@ Error Trigger допомагає реагувати на помилки [вик�
 
 Олександр Падалко
 
-Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend та SEO-спеціаліст
 
 Raccoon SEO Studio розробляє системи автоматизації з контрольованими процесами, перевіркою результатів та прозорою логікою виконання. Ми допомагаємо бізнесу впроваджувати AI не лише як інструмент генерації інформації, а як керований компонент цифрової інфраструктури.
 
@@ -9489,9 +9441,7 @@ AI та автоматизація
 
 Олександр Падалко
 
-Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend та SEO-спеціаліст
 
 Плануєте запуск нового сайту або хочете зрозуміти, чому чинний сайт не отримує трафіку? Raccoon SEO Studio допомагає з технічним SEO, розробкою та оптимізацією сайтів.
 
@@ -9739,9 +9689,7 @@ AI-агент не повинен бути складною системою, я
 
 Олександр Падалко
 
-Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend та SEO-спеціаліст
 
 Якщо вашому бізнесу потрібна інтеграція n8n, CRM, аналітики або AI-агентів, ми можемо допомогти з проєктуванням та впровадженням автоматизації.
 
@@ -9879,9 +9827,7 @@ Google не зобов'язаний показувати новий ресурс
 
 Олександр Падалко
 
-Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend та SEO-спеціаліст
 
 Плануєте запуск нового сайту або хочете зрозуміти, чому чинний сайт не отримує трафіку? Raccoon SEO Studio допомагає з технічним SEO, розробкою та оптимізацією сайтів.
 
@@ -10825,13 +10771,13 @@ Canonical HTML page: https://raccoon-studio.com.ua/en/blog/
 
 SEO, AI, web development and automation. We write about what we actually test.
 
-![Meditating raccoon with a golden trident and peacock feather beside a clinic, mobile booking interface and privacy symbol.](https://raccoon-studio.com.ua/images/blog/small-clinic-website-raccoon.webp)
+![Raccoon doctor in a white lab coat and glasses with a golden trident and peacock feather beside a clinic, appointment booking and privacy symbol.](https://raccoon-studio.com.ua/images/blog/small-clinic-website-raccoon-doctor.webp)
 
 Web Development · SEO · Automation
 
-### [How I Would Build a Website for a Small Clinic: From First Search to Appointment](https://raccoon-studio.com.ua/en/blog/small-clinic-website-design/)
+### [How I Designed a Small Clinic Website: From First Search to Appointment](https://raccoon-studio.com.ua/en/blog/small-clinic-website-design/)
 
-I would start with the clinic's operations, not the design. How can a website help patients find the right professional and ensure reception receives their requests?
+I began by understanding the clinic's operations, not the design. How I design the patient journey so people find the right specialist and reception receives their requests.
 
 Oleksandr Padalko · 29/12/2026 · 7 min read
 
@@ -11373,9 +11319,7 @@ It's about helping potential customers find the business they actually need.
 
 Oleksandr Padalko
 
-Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend & SEO Specialist
 
 ---
 
@@ -11647,9 +11591,7 @@ It's the person who understands which work is actually worth doing.
 
 Oleksandr Padalko
 
-Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend & SEO Specialist
 
 ---
 
@@ -11915,9 +11857,7 @@ That should be the foundation of professional AI adoption.
 
 Oleksandr Padalko
 
-Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend & SEO Specialist
 
 Want to automate business processes and achieve measurable results? Let's discuss your project.
 
@@ -12157,9 +12097,7 @@ As shoppers learn to trust agents, retailers and payment providers are developin
 
 Oleksandr Padalko
 
-Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend & SEO Specialist
 
 ### Related articles
 
@@ -12388,9 +12326,7 @@ Raccoon SEO Studio can help examine your business process and identify where con
 
 Oleksandr Padalko
 
-Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend & SEO Specialist
 
 Planning a new website or trying to understand why your existing site gets little organic traffic? Raccoon SEO Studio works with technical SEO, web development and website optimization.
 
@@ -12640,9 +12576,7 @@ They need real people who are genuinely interested in their products and service
 
 Oleksandr Padalko
 
-Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend & SEO Specialist
 
 ---
 
@@ -12815,9 +12749,7 @@ In my opinion, these should form the foundation of a long-term SEO strategy for 
 
 Oleksandr Padalko
 
-Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend & SEO Specialist
 
 ---
 
@@ -13120,9 +13052,7 @@ Yes. Conventional workflows do not require a language model, although infrastruc
 
 Oleksandr Padalko
 
-Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend & SEO Specialist
 
 Raccoon SEO Studio develops web analytics, conversion monitoring and business process automation systems.
 
@@ -13130,13 +13060,13 @@ Raccoon SEO Studio develops web analytics, conversion monitoring and business pr
 
 ### Related articles
 
-![Meditating raccoon with a golden trident and peacock feather beside a clinic, mobile booking interface and privacy symbol.](https://raccoon-studio.com.ua/images/blog/small-clinic-website-raccoon.webp)
+![Raccoon doctor in a white lab coat and glasses with a golden trident and peacock feather beside a clinic, appointment booking and privacy symbol.](https://raccoon-studio.com.ua/images/blog/small-clinic-website-raccoon-doctor.webp)
 
 Web Development · SEO · Automation
 
-#### [How I Would Build a Website for a Small Clinic: From First Search to Appointment](https://raccoon-studio.com.ua/en/blog/small-clinic-website-design/)
+#### [How I Designed a Small Clinic Website: From First Search to Appointment](https://raccoon-studio.com.ua/en/blog/small-clinic-website-design/)
 
-I would start with the clinic's operations, not the design. How can a website help patients find the right professional and ensure reception receives their requests?
+I began by understanding the clinic's operations, not the design. How I design the patient journey so people find the right specialist and reception receives their requests.
 
 Oleksandr Padalko · 29/12/2026 · 7 min read
 
@@ -13929,9 +13859,7 @@ Yes, using supported APIs and data exports. Availability of specific metrics mus
 
 Oleksandr Padalko
 
-Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend & SEO Specialist
 
 Planning a new website or trying to understand why your existing site gets little organic traffic? Raccoon SEO Studio works with technical SEO, web development and website optimization.
 
@@ -14179,9 +14107,7 @@ Compare total expenditure with the value of accepted results, including the time
 
 Oleksandr Padalko
 
-Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend & SEO Specialist
 
 Raccoon SEO Studio develops automation systems that consider both the technical capabilities of artificial intelligence and the economic requirements of businesses. We help determine where AI is genuinely necessary and where conventional automation can deliver a better result.
 
@@ -14615,9 +14541,7 @@ In my opinion, that is where the development of any automation should begin.
 
 Oleksandr Padalko
 
-Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend & SEO Specialist
 
 Planning a new website or trying to understand why your existing site gets little organic traffic? Raccoon SEO Studio works with technical SEO, web development and website optimization.
 
@@ -14875,9 +14799,7 @@ The real value of AI automation is not the technology itself. It is the time you
 
 Oleksandr Padalko
 
-Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend & SEO Specialist
 
 If your business needs n8n, CRM, analytics or AI agent integrations, we can help design and implement the automation.
 
@@ -15184,9 +15106,7 @@ It depends on the nature of the task and the consequences of errors. Important b
 
 Oleksandr Padalko
 
-Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend & SEO Specialist
 
 Raccoon SEO Studio develops automation systems with controlled processes, result verification and transparent execution logic. We help businesses implement AI not merely as an information generation tool, but as a manageable component of their digital infrastructure.
 
@@ -15474,9 +15394,7 @@ A company should not expand its SEO architecture faster than it can genuinely se
 
 Oleksandr Padalko
 
-Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend & SEO Specialist
 
 ### Expanding Into New Markets?
 
@@ -16265,9 +16183,7 @@ Model Context Protocol is a standardized protocol for connecting compatible tool
 
 Oleksandr Padalko
 
-Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend & SEO Specialist
 
 ### Related articles
 
@@ -16573,9 +16489,7 @@ Start with a specific process, define a [measurable outcome](https://raccoon-stu
 
 Oleksandr Padalko
 
-Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend & SEO Specialist
 
 Want to automate business processes and achieve measurable results? Let's discuss your project.
 
@@ -16859,9 +16773,7 @@ Which specific task do we want to stop doing manually?
 
 Oleksandr Padalko
 
-Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend & SEO Specialist
 
 ### Want to Automate Your Business Workflows?
 
@@ -17045,9 +16957,7 @@ For me, that is where good SEO begins.
 
 Oleksandr Padalko
 
-Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend & SEO Specialist
 
 Planning a new website or trying to understand why your existing site gets little organic traffic? Raccoon SEO Studio works with technical SEO, web development and website optimization.
 
@@ -17310,9 +17220,7 @@ No. AI can present business information through its own interface, but website d
 
 Oleksandr Padalko
 
-Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend & SEO Specialist
 
 ### Planning a new website or improving an existing one?
 
@@ -18087,9 +17995,7 @@ No. Local search queries, terminology, commercial conditions, customer expectati
 
 Oleksandr Padalko
 
-Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend & SEO Specialist
 
 ### Is your website ready for semantic and AI-powered search?
 
@@ -18391,9 +18297,7 @@ Ultimately, the effectiveness of SEO should still be measured by the customers i
 
 Oleksandr Padalko
 
-Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend & SEO Specialist
 
 ### Related articles
 
@@ -18429,7 +18333,7 @@ Oleksandr Padalko · 24/11/2026 · 10 min read
 
 ---
 
-## How I Would Build a Website for a Small Clinic: From First Search to Appointment
+## How I Designed a Small Clinic Website: From First Search to Appointment
 
 Language: English
 
@@ -18439,19 +18343,19 @@ Canonical HTML page: https://raccoon-studio.com.ua/en/blog/small-clinic-website-
 
 Web Development · SEO · Automation
 
-When I think about building a website for a small clinic, I am less interested in how it will look than in what will happen after launch. Will a patient find the right professional? Will they be able to request an appointment? And will reception actually receive that request?
+When I work on a small clinic website, I am less interested in its appearance than in what happens after launch. Does a patient find the right professional? Can they arrange an appointment? And does reception actually receive the request? These are the questions that shaped my approach to designing a clinic website.
 
 Oleksandr Padalko · 29/12/2026 · 7 min read
 
-![Meditating raccoon with a golden trident and peacock feather beside a clinic, mobile booking interface and privacy symbol.](https://raccoon-studio.com.ua/images/blog/small-clinic-website-raccoon.webp)
+![Raccoon doctor in a white lab coat and glasses with a golden trident and peacock feather beside a clinic, appointment booking and privacy symbol.](https://raccoon-studio.com.ua/images/blog/small-clinic-website-raccoon-doctor.webp)
 
-### I would start with the clinic's operations, not the design
+### I began with understanding the clinic, not with design
 
-Imagine the owner of a private clinic in Wrocław approaches me about a website. They have a few consultation rooms, a team of specialists and a reception desk. They want a modern website that looks good and helps patients book appointments.
+When working on projects like this, I do not limit myself to a conversation with the owner. I spend time in the clinic itself and speak with administrative staff, receptionists and specialists. I want to understand the team's structure, who is responsible for what and where difficulties arise. I do not interrupt clinical procedures or collect patient data for this purpose.
 
-My first questions would not concern colours, fonts or animations. How do patients find the clinic today? Who answers the phone? Where is the appointment schedule kept? What happens to a request submitted at ten in the evening?
+There is a great deal to learn from observing the reception desk. How do patients find the clinic? Who answers the phone? Where is the appointment schedule kept? What happens to a request submitted at ten in the evening? That is how I understand what kind of website the clinic actually needs.
 
-The answers determine the architecture. If there is no defined process, it cannot be meaningfully automated. You can build a beautiful contact form without solving the problem it was meant to address.
+This is not merely collecting information to write website copy. I study the process so that the digital system supports the people who use it rather than becoming another task for them. The answers determine the architecture. If there is no defined process, it cannot be meaningfully automated. You can build a beautiful contact form without solving the problem it was meant to address.
 
 ### Put yourself in the patient's place
 
@@ -18459,7 +18363,7 @@ Imagine I am looking for a doctor in an unfamiliar city. I want to know whether 
 
 I do not want to decipher a design concept. I want an answer.
 
-That is why I would start with mobile: a clear service catalogue, professional profiles, a price list or explanation of how fees are determined, the address, opening hours, a prominent booking button and the reception number. Adequate contrast, legible text, labelled form fields and keyboard access matter to me just as much as a beautiful interior photograph.
+That is why I build around a mobile-first approach: a clear service catalogue, professional profiles, a price list or explanation of how fees are determined, the address, opening hours, a prominent booking button and the reception number. Adequate contrast, legible text, labelled form fields and keyboard access matter to me just as much as a beautiful interior photograph.
 
 If a clinic welcomes international patients, it should accurately identify the languages its specialists speak. A translated website should help a patient arrange a visit, not simply demonstrate that a translation exists.
 
@@ -18475,7 +18379,7 @@ In healthcare, it is particularly important to know who is accountable for the i
 
 A patient may look for the clinic on Google Maps, in traditional search results, or ask an AI assistant where a specialist practises. In every case, they need a reliable answer.
 
-I would organize information around questions that have clear answers: whether referrals are needed, how to prepare for a visit (according to the clinic's own guidance), whether online booking is available and where the entrance is. This helps people and makes information easier for machines to interpret. Semantic HTML, canonical URLs, correct hreflang, a sitemap and accurate structured information about the clinic form part of that foundation. GEO and AEO do not replace technical SEO or [guarantee citations](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) in AI-generated answers.
+I organize information around questions that have clear answers: whether referrals are needed, how to prepare for a visit (according to the clinic's own guidance), whether online booking is available and where the entrance is. This helps people and makes information easier for machines to interpret. Semantic HTML, canonical URLs, correct hreflang, a sitemap and accurate structured information about the clinic form part of that foundation. GEO and AEO do not replace technical SEO or [guarantee citations](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) in AI-generated answers.
 
 ### A booking request is not a confirmed appointment
 
@@ -18483,7 +18387,7 @@ Imagine a patient completes a form. The screen says, "Thank you for booking." Ye
 
 To me, that is not a successful conversion. It is an operational failure.
 
-I would distinguish three events: the appointment request, its receipt by the clinic, and confirmation of a specific time. If the site is not connected to a live schedule, it should clearly say the request is awaiting confirmation. When delivery fails, the site should show an error, provide an alternative contact channel and make the failure visible to the responsible team.
+In appointment management I distinguish three events: the appointment request, its receipt by the clinic, and confirmation of a specific time. If the site is not connected to a live schedule, it should clearly say the request is awaiting confirmation. When delivery fails, the site should show an error, provide an alternative contact channel and make the failure visible to the responsible team.
 
 A [conventional workflow](https://raccoon-studio.com.ua/en/blog/does-your-business-need-an-ai-agent/) can register a request, notify a staff member, flag unprocessed enquiries and record the outcome. AI is not always necessary. It may help with administrative questions using verified knowledge, but should not diagnose patients, assess the urgency of their condition or promise a clinician's availability without checking the schedule.
 
@@ -18491,15 +18395,15 @@ A [conventional workflow](https://raccoon-studio.com.ua/en/blog/does-your-busine
 
 I believe privacy is something to resolve before launching a site, not afterwards. In the EU, [GDPR](https://eur-lex.europa.eu/eli/reg/2016/679/oj) requires data minimization, among other principles; health data belong to special categories of personal data. The clinic and its data protection advisers should determine the purpose and legal basis of processing, the data required, retention periods and acceptable integrations.
 
-I would not transmit symptom descriptions, names, phone numbers, patient registration details or diagnoses to ordinary advertising analytics systems or external AI tools. Appointment management needs a secure process with appropriate access controls. Analytics and advertising tags must respect applicable privacy and consent requirements.
+I do not transmit symptom descriptions, names, phone numbers, patient registration details or diagnoses to ordinary advertising analytics systems or external AI tools. Appointment management needs a secure process with appropriate access controls. Analytics and advertising tags must respect applicable privacy and consent requirements.
 
 ### How can I tell whether the website is working?
 
-Visitor numbers alone would not satisfy me. I want to know whether people find the clinic through relevant queries, reach the appointment page, whether reception receives their requests, how many appointments are confirmed and how many actually take place. These measures can be analysed in aggregate without disclosing clinical data.
+Visitor numbers alone do not satisfy me. I want to know whether people find the clinic through relevant queries, reach the appointment page, whether reception receives their requests, how many appointments are confirmed and how many actually take place. These measures can be analysed in aggregate without disclosing clinical data.
 
-Google Search Console impressions and clicks, permitted GA4 analytics events and the internal appointment system's totals answer different questions. I would not count a phone-number click as a confirmed patient. That is why I care about [reconciliation of actual enquiries](https://raccoon-studio.com.ua/en/blog/ga4-lead-tracking-n8n/).
+Google Search Console impressions and clicks, permitted GA4 analytics events and the internal appointment system's totals answer different questions. I do not count a phone-number click as a confirmed appointment. That is why I care about [reconciliation of actual enquiries](https://raccoon-studio.com.ua/en/blog/ga4-lead-tracking-n8n/).
 
-There is no need to build everything at once. I would establish a reliable foundation, verify the patient's journey and only then add integrations where they genuinely save time.
+There is no need to build everything at once. I establish a reliable foundation, verify the patient's journey and only then add integrations where they genuinely save time.
 
 ### My conclusion
 
@@ -18533,9 +18437,7 @@ It can help provide verified administrative information and route enquiries. Cli
 
 Oleksandr Padalko
 
-Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend & SEO Specialist
 
 Planning a new website or trying to understand why your existing site gets little organic traffic? Raccoon SEO Studio works with technical SEO, web development and website optimization.
 
@@ -19037,9 +18939,7 @@ It is measured by whether those changes help people find useful information and 
 
 Oleksandr Padalko
 
-Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend & SEO Specialist
 
 ### Planning a Website Redesign?
 
@@ -19347,9 +19247,7 @@ For a business, those are two very different things.
 
 Oleksandr Padalko
 
-Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend & SEO Specialist
 
 Planning a new website or trying to understand why your existing site gets little organic traffic? Raccoon SEO Studio works with technical SEO, web development and website optimization.
 
@@ -19631,9 +19529,7 @@ Accuracy, completeness and accessibility of information are primary consideratio
 
 Oleksandr Padalko
 
-Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend & SEO Specialist
 
 ### Planning a new website or information platform?
 
@@ -19975,9 +19871,7 @@ And if someone asked me what I enjoy most about my profession, my answer would b
 
 Oleksandr Padalko
 
-Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend & SEO Specialist
 
 Planning a new website or trying to understand why your existing site gets little organic traffic? Raccoon SEO Studio works with technical SEO, web development and website optimization.
 
@@ -19985,13 +19879,13 @@ Planning a new website or trying to understand why your existing site gets littl
 
 ### Related articles
 
-![Meditating raccoon with a golden trident and peacock feather beside a clinic, mobile booking interface and privacy symbol.](https://raccoon-studio.com.ua/images/blog/small-clinic-website-raccoon.webp)
+![Raccoon doctor in a white lab coat and glasses with a golden trident and peacock feather beside a clinic, appointment booking and privacy symbol.](https://raccoon-studio.com.ua/images/blog/small-clinic-website-raccoon-doctor.webp)
 
 Web Development · SEO · Automation
 
-#### [How I Would Build a Website for a Small Clinic: From First Search to Appointment](https://raccoon-studio.com.ua/en/blog/small-clinic-website-design/)
+#### [How I Designed a Small Clinic Website: From First Search to Appointment](https://raccoon-studio.com.ua/en/blog/small-clinic-website-design/)
 
-I would start with the clinic's operations, not the design. How can a website help patients find the right professional and ensure reception receives their requests?
+I began by understanding the clinic's operations, not the design. How I design the patient journey so people find the right specialist and reception receives their requests.
 
 Oleksandr Padalko · 29/12/2026 · 7 min read
 
@@ -20171,9 +20065,7 @@ We have covered the technical side in our [guide to building an AI agent with n8
 
 Oleksandr Padalko
 
-Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend & SEO Specialist
 
 Raccoon SEO Studio designs business process automation with its economics in mind.
 
@@ -21599,13 +21491,13 @@ Kanoniczna strona HTML: https://raccoon-studio.com.ua/pl/blog/
 
 SEO, AI, tworzenie stron i automatyzacja. Piszemy o tym, co sprawdzamy w praktyce.
 
-![Medytujący szop pracz ze złotym trójzębem i pawim piórem obok kliniki, rejestracji mobilnej i symbolu ochrony danych.](https://raccoon-studio.com.ua/images/blog/small-clinic-website-raccoon.webp)
+![Szop-lekarz w białym fartuchu i okularach ze złotym trójzębem i pawim piórem obok kliniki, rejestracji i symbolu ochrony danych.](https://raccoon-studio.com.ua/images/blog/small-clinic-website-raccoon-doctor.webp)
 
 Tworzenie stron · SEO · Automatyzacja
 
-### [Jak stworzyłbym stronę internetową dla niewielkiej kliniki: od pierwszego wyszukiwania do wizyty](https://raccoon-studio.com.ua/pl/blog/strona-internetowa-malej-kliniki/)
+### [Jak zaprojektowałem stronę niewielkiej kliniki: od pierwszego wyszukiwania do wizyty](https://raccoon-studio.com.ua/pl/blog/strona-internetowa-malej-kliniki/)
 
-Zacząłbym nie od projektu graficznego, lecz od pracy kliniki. Jak stworzyć stronę, dzięki której pacjent znajdzie specjalistę, a recepcja nie zgubi jego zgłoszenia?
+Zacząłem od poznania pracy kliniki, a nie od projektu graficznego. Jak projektuję ścieżkę pacjenta, aby znalazł specjalistę, a recepcja otrzymała jego zgłoszenie?
 
 Oleksandr Padalko · 29.12.2026 · 6 min czytania
 
@@ -22135,9 +22027,7 @@ Celem jest dotarcie do osób, które naprawdę potrzebują Twoich usług.
 
 Oleksandr Padalko
 
-Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Specjalista frontend i SEO
 
 ---
 
@@ -22381,9 +22271,7 @@ Dobry specjalista SEO nie musi wykonywać największej liczby zadań. Powinien w
 
 Oleksandr Padalko
 
-Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Specjalista frontend i SEO
 
 ---
 
@@ -22675,9 +22563,7 @@ Zacznij od konkretnego procesu, określ [mierzalny rezultat](https://raccoon-stu
 
 Oleksandr Padalko
 
-Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Specjalista frontend i SEO
 
 Chcesz zautomatyzować procesy biznesowe i uzyskiwać mierzalne rezultaty? Porozmawiajmy o Twoim projekcie.
 
@@ -22945,9 +22831,7 @@ Którą czynność naprawdę chcemy przestać wykonywać ręcznie?
 
 Oleksandr Padalko
 
-Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Specjalista frontend i SEO
 
 ### Chcesz zautomatyzować procesy w swojej firmie?
 
@@ -23189,9 +23073,7 @@ Podczas gdy klienci uczą się ufać agentom, sprzedawcy i operatorzy płatnośc
 
 Oleksandr Padalko
 
-Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Specjalista frontend i SEO
 
 ### Powiązane artykuły
 
@@ -23420,9 +23302,7 @@ Raccoon SEO Studio pomoże przeanalizować proces biznesowy i ustalić, gdzie wy
 
 Oleksandr Padalko
 
-Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Specjalista frontend i SEO
 
 Planujesz uruchomienie nowej strony lub chcesz sprawdzić, dlaczego obecna witryna nie zdobywa ruchu? Raccoon SEO Studio zajmuje się technicznym SEO, tworzeniem i optymalizacją stron internetowych.
 
@@ -23660,9 +23540,7 @@ Potrzebni są prawdziwi klienci.
 
 Oleksandr Padalko
 
-Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Specjalista frontend i SEO
 
 ---
 
@@ -23965,9 +23843,7 @@ Tak. Zwykłe workflow nie wymagają modelu językowego, chociaż mogą generowa�
 
 Oleksandr Padalko
 
-Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Specjalista frontend i SEO
 
 Raccoon SEO Studio projektuje systemy analityki internetowej, monitorowania konwersji oraz automatyzacji procesów biznesowych.
 
@@ -23975,13 +23851,13 @@ Raccoon SEO Studio projektuje systemy analityki internetowej, monitorowania konw
 
 ### Powiązane artykuły
 
-![Medytujący szop pracz ze złotym trójzębem i pawim piórem obok kliniki, rejestracji mobilnej i symbolu ochrony danych.](https://raccoon-studio.com.ua/images/blog/small-clinic-website-raccoon.webp)
+![Szop-lekarz w białym fartuchu i okularach ze złotym trójzębem i pawim piórem obok kliniki, rejestracji i symbolu ochrony danych.](https://raccoon-studio.com.ua/images/blog/small-clinic-website-raccoon-doctor.webp)
 
 Tworzenie stron · SEO · Automatyzacja
 
-#### [Jak stworzyłbym stronę internetową dla niewielkiej kliniki: od pierwszego wyszukiwania do wizyty](https://raccoon-studio.com.ua/pl/blog/strona-internetowa-malej-kliniki/)
+#### [Jak zaprojektowałem stronę niewielkiej kliniki: od pierwszego wyszukiwania do wizyty](https://raccoon-studio.com.ua/pl/blog/strona-internetowa-malej-kliniki/)
 
-Zacząłbym nie od projektu graficznego, lecz od pracy kliniki. Jak stworzyć stronę, dzięki której pacjent znajdzie specjalistę, a recepcja nie zgubi jego zgłoszenia?
+Zacząłem od poznania pracy kliniki, a nie od projektu graficznego. Jak projektuję ścieżkę pacjenta, aby znalazł specjalistę, a recepcja otrzymała jego zgłoszenie?
 
 Oleksandr Padalko · 29.12.2026 · 6 min czytania
 
@@ -24422,9 +24298,7 @@ Tak, korzystając z dostępnych API i eksportu danych. Obsługę poszczególnych
 
 Oleksandr Padalko
 
-Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Specjalista frontend i SEO
 
 Planujesz uruchomienie nowej strony lub chcesz sprawdzić, dlaczego obecna witryna nie zdobywa ruchu? Raccoon SEO Studio zajmuje się technicznym SEO, tworzeniem i optymalizacją stron internetowych.
 
@@ -24840,9 +24714,7 @@ Moim zdaniem od tego należy zaczynać tworzenie każdej automatyzacji.
 
 Oleksandr Padalko
 
-Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Specjalista frontend i SEO
 
 Planujesz uruchomienie nowej strony lub chcesz sprawdzić, dlaczego obecna witryna nie zdobywa ruchu? Raccoon SEO Studio zajmuje się technicznym SEO, tworzeniem i optymalizacją stron internetowych.
 
@@ -25086,9 +24958,7 @@ Największą korzyścią nie jest samo korzystanie ze sztucznej inteligencji. Je
 
 Oleksandr Padalko
 
-Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Specjalista frontend i SEO
 
 Jeżeli Twoja firma potrzebuje integracji n8n, CRM, analityki lub agentów AI, możemy pomóc w zaprojektowaniu i wdrożeniu automatyzacji.
 
@@ -25395,9 +25265,7 @@ Zależy to od rodzaju zadania i konsekwencji błędu. Ważne decyzje biznesowe m
 
 Oleksandr Padalko
 
-Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Specjalista frontend i SEO
 
 Raccoon SEO Studio projektuje systemy automatyzacji z kontrolowanymi procesami, weryfikacją wyników i przejrzystą logiką wykonania. Pomagamy przedsiębiorstwom wdrażać AI nie tylko jako narzędzie generowania informacji, ale również jako kontrolowany element infrastruktury cyfrowej.
 
@@ -25591,9 +25459,7 @@ Aspekty techniczne opisaliśmy w [poradniku tworzenia agenta AI w n8n][N8N_GUIDE
 
 Oleksandr Padalko
 
-Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Specjalista frontend i SEO
 
 Raccoon SEO Studio projektuje automatyzację procesów biznesowych z uwzględnieniem ich ekonomiki.
 
@@ -25907,9 +25773,7 @@ Z perspektywy biznesu to zupełnie różne rzeczy.
 
 Oleksandr Padalko
 
-Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Specjalista frontend i SEO
 
 Planujesz uruchomienie nowej strony lub chcesz sprawdzić, dlaczego obecna witryna nie zdobywa ruchu? Raccoon SEO Studio zajmuje się technicznym SEO, tworzeniem i optymalizacją stron internetowych.
 
@@ -26630,9 +26494,7 @@ Model Context Protocol to protokół standaryzujący połączenia z kompatybilny
 
 Oleksandr Padalko
 
-Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Specjalista frontend i SEO
 
 ### Powiązane artykuły
 
@@ -26910,9 +26772,7 @@ To powinno być podstawą profesjonalnego wykorzystania sztucznej inteligencji.
 
 Oleksandr Padalko
 
-Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Specjalista frontend i SEO
 
 Chcesz zautomatyzować procesy biznesowe i uzyskiwać mierzalne rezultaty? Porozmawiajmy o Twoim projekcie.
 
@@ -27195,9 +27055,7 @@ Nie. AI może prezentować informacje o firmie we własnym interfejsie, ale desi
 
 Oleksandr Padalko
 
-Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Specjalista frontend i SEO
 
 ### Planujesz nową stronę lub rozwój obecnej?
 
@@ -27732,9 +27590,7 @@ Moim zdaniem właśnie to powinno stanowić podstawę długoterminowej strategii
 
 Oleksandr Padalko
 
-Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Specjalista frontend i SEO
 
 ---
 
@@ -27988,9 +27844,7 @@ Ostateczną miarą skuteczności SEO nadal powinni być klienci pozyskiwani prze
 
 Oleksandr Padalko
 
-Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Specjalista frontend i SEO
 
 ### Powiązane artykuły
 
@@ -28757,9 +28611,7 @@ Nie. Należy uwzględnić lokalne zapytania, terminologię, warunki handlowe, oc
 
 Oleksandr Padalko
 
-Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Specjalista frontend i SEO
 
 ### Czy Twoja strona jest gotowa na wyszukiwanie semantyczne i AI?
 
@@ -29039,9 +28891,7 @@ Nie warto rozwijać struktury SEO szybciej, niż firma jest w stanie zapewnić r
 
 Oleksandr Padalko
 
-Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Specjalista frontend i SEO
 
 ### Planujesz rozwój na nowych rynkach?
 
@@ -29213,9 +29063,7 @@ I właśnie od tego warto rozpocząć pozycjonowanie.
 
 Oleksandr Padalko
 
-Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Specjalista frontend i SEO
 
 Planujesz uruchomienie nowej strony lub chcesz sprawdzić, dlaczego obecna witryna nie zdobywa ruchu? Raccoon SEO Studio zajmuje się technicznym SEO, tworzeniem i optymalizacją stron internetowych.
 
@@ -29505,7 +29353,7 @@ Oleksandr Padalko · 25.11.2026 · 7 min czytania
 
 ---
 
-## Jak stworzyłbym stronę internetową dla niewielkiej kliniki: od pierwszego wyszukiwania do wizyty
+## Jak zaprojektowałem stronę niewielkiej kliniki: od pierwszego wyszukiwania do wizyty
 
 Język: Polski
 
@@ -29515,19 +29363,19 @@ Kanoniczna strona HTML: https://raccoon-studio.com.ua/pl/blog/strona-internetowa
 
 Tworzenie stron · SEO · Automatyzacja
 
-Kiedy myślę o stworzeniu strony internetowej dla niewielkiej kliniki, interesuje mnie nie tyle jej wygląd, ile to, co wydarzy się po uruchomieniu. Czy pacjent znajdzie właściwego specjalistę? Czy uda mu się umówić wizytę? I czy recepcja rzeczywiście otrzyma zgłoszenie?
+Kiedy pracuję nad stroną niewielkiej kliniki, interesuje mnie nie tyle jej wygląd, ile to, co dzieje się po uruchomieniu. Czy pacjent znajduje właściwego specjalistę? Czy może umówić wizytę? I czy recepcja rzeczywiście otrzymuje zgłoszenie? Właśnie na tych pytaniach oparłem swoją koncepcję strony kliniki.
 
 Oleksandr Padalko · 29.12.2026 · 6 min czytania
 
-![Medytujący szop pracz ze złotym trójzębem i pawim piórem obok kliniki, rejestracji mobilnej i symbolu ochrony danych.](https://raccoon-studio.com.ua/images/blog/small-clinic-website-raccoon.webp)
+![Szop-lekarz w białym fartuchu i okularach ze złotym trójzębem i pawim piórem obok kliniki, rejestracji i symbolu ochrony danych.](https://raccoon-studio.com.ua/images/blog/small-clinic-website-raccoon-doctor.webp)
 
-### Zacząłbym nie od projektu graficznego, lecz od pracy kliniki
+### Pracę zacząłem nie od projektu graficznego, lecz od poznania kliniki
 
-Wyobraźmy sobie, że właściciel prywatnej kliniki we Wrocławiu zgłasza się do mnie z prośbą o stworzenie strony. Ma kilka gabinetów, zespół specjalistów i recepcję. Potrzebuje nowoczesnej witryny, która dobrze wygląda i ułatwia pacjentom rejestrację.
+Przy takich projektach nie ograniczam się do rozmowy z właścicielem. Spędzam pewien czas bezpośrednio w klinice i rozmawiam z pracownikami administracji, recepcją oraz specjalistami. Chcę zrozumieć organizację pracy zespołu, podział obowiązków i miejsca, w których pojawiają się trudności. Nie ingeruję w procedury medyczne ani nie zbieram w tym celu danych pacjentów.
 
-Moje pierwsze pytania nie dotyczyłyby kolorów, fontów ani animacji. Jak obecnie pacjenci trafiają do kliniki? Kto odbiera telefony? Gdzie prowadzony jest terminarz? Co dzieje się ze zgłoszeniem wysłanym o dziesiątej wieczorem?
+Szczególnie dużo można dowiedzieć się, obserwując pracę recepcji. Jak pacjenci trafiają do kliniki? Kto odbiera telefony? Gdzie prowadzony jest terminarz? Co dzieje się ze zgłoszeniem wysłanym o dziesiątej wieczorem? To pozwala zrozumieć, jakiej strony rzeczywiście potrzebuje placówka.
 
-Od tych odpowiedzi zależy architektura strony. Jeśli nie ma ustalonego procesu, nie da się go sensownie zautomatyzować. Można stworzyć piękny formularz, nie rozwiązując problemu, dla którego powstał.
+Nie chodzi tylko o zgromadzenie informacji do tekstów. Poznaję proces, aby rozwiązanie cyfrowe wspierało ludzi, a nie stawało się dodatkowym obowiązkiem. Od tych odpowiedzi zależy architektura strony. Jeśli nie ma ustalonego procesu, nie da się go sensownie zautomatyzować. Można stworzyć piękny formularz, nie rozwiązując problemu, dla którego powstał.
 
 ### Postawić się na miejscu pacjenta
 
@@ -29535,7 +29383,7 @@ Załóżmy, że szukam lekarza w obcym mieście. Chcę wiedzieć, czy placówka 
 
 Nie chcę rozszyfrowywać koncepcji graficznej. Chcę znaleźć odpowiedź.
 
-Dlatego zacząłbym od wersji mobilnej: czytelna oferta, profile specjalistów, cennik lub wyjaśnienie sposobu ustalania ceny, adres, godziny pracy, widoczny przycisk rejestracji i numer telefonu do recepcji. Odpowiedni kontrast, czytelne teksty, opisane pola formularza i obsługa klawiaturą są dla mnie równie ważne jak piękne zdjęcie wnętrza.
+Dlatego buduję stronę zgodnie z zasadą Mobile First: czytelna oferta, profile specjalistów, cennik lub wyjaśnienie sposobu ustalania ceny, adres, godziny pracy, widoczny przycisk rejestracji i numer telefonu do recepcji. Odpowiedni kontrast, czytelne teksty, opisane pola formularza i obsługa klawiaturą są dla mnie równie ważne jak piękne zdjęcie wnętrza.
 
 Jeżeli klinika przyjmuje cudzoziemców, warto rzetelnie wskazać języki, w których komunikują się specjaliści. Wersja językowa strony ma pomóc pacjentowi w rejestracji, a nie tylko pokazać, że istnieje tłumaczenie.
 
@@ -29551,7 +29399,7 @@ W medycynie szczególnie ważne jest to, kto odpowiada za informacje. Oddzielam 
 
 Pacjent może szukać kliniki w Google Maps, zwykłych wynikach wyszukiwania lub zapytać asystenta AI, gdzie przyjmuje dany specjalista. W każdym przypadku potrzebuje wiarygodnej odpowiedzi.
 
-Uporządkowałbym informacje tak, aby konkretne pytania miały konkretne odpowiedzi: czy można przyjść bez skierowania, jak przygotować się do wizyty (zgodnie z informacjami placówki), czy działa rejestracja online i gdzie jest wejście. To pomaga ludziom, a zarazem ułatwia systemom odczytanie treści. Semantyczny HTML, adresy kanoniczne, poprawny hreflang, mapa witryny i rzetelne dane strukturalne o klinice tworzą fundament. GEO i AEO nie zastępują technicznego SEO ani [nie gwarantują cytowania](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) w odpowiedziach AI.
+Porządkuję informacje tak, aby konkretne pytania miały konkretne odpowiedzi: czy można przyjść bez skierowania, jak przygotować się do wizyty (zgodnie z informacjami placówki), czy działa rejestracja online i gdzie jest wejście. To pomaga ludziom, a zarazem ułatwia systemom odczytanie treści. Semantyczny HTML, adresy kanoniczne, poprawny hreflang, mapa witryny i rzetelne dane strukturalne o klinice tworzą fundament. GEO i AEO nie zastępują technicznego SEO ani [nie gwarantują cytowania](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) w odpowiedziach AI.
 
 ### Zgłoszenie nie jest jeszcze umówioną wizytą
 
@@ -29559,7 +29407,7 @@ Wyobraźmy sobie, że pacjent wypełnił formularz. Na ekranie pojawia się komu
 
 Dla mnie to nie jest skuteczna konwersja. To błąd organizacyjny.
 
-Oddzieliłbym trzy zdarzenia: prośbę o termin, odebranie jej przez klinikę i potwierdzenie konkretnej wizyty. Jeżeli strona nie jest połączona z aktualnym terminarzem, powinna jasno informować, że zgłoszenie czeka na potwierdzenie. Gdy wysyłka się nie uda, trzeba pokazać błąd, podać alternatywny sposób kontaktu i przewidzieć kontrolę awarii.
+W procesie rejestracji rozdzielam trzy zdarzenia: prośbę o termin, odebranie jej przez klinikę i potwierdzenie konkretnej wizyty. Jeżeli strona nie jest połączona z aktualnym terminarzem, powinna jasno informować, że zgłoszenie czeka na potwierdzenie. Gdy wysyłka się nie uda, trzeba pokazać błąd, podać alternatywny sposób kontaktu i przewidzieć kontrolę awarii.
 
 [Zwykły workflow](https://raccoon-studio.com.ua/pl/blog/czy-firma-potrzebuje-agenta-ai/) może zarejestrować zgłoszenie, powiadomić odpowiedzialnego pracownika, przypomnieć o nieobsłużonych sprawach i zapisać rezultat. AI nie zawsze jest tu potrzebna. Może pomóc w sprawach administracyjnych, korzystając ze sprawdzonej bazy wiedzy, ale nie powinna diagnozować, oceniać pilności stanu ani gwarantować dostępności lekarza bez sprawdzenia grafiku.
 
@@ -29567,15 +29415,15 @@ Oddzieliłbym trzy zdarzenia: prośbę o termin, odebranie jej przez klinikę i 
 
 Dla mnie kwestie prywatności rozstrzyga się przed uruchomieniem strony, a nie po nim. [RODO](https://eur-lex.europa.eu/eli/reg/2016/679/oj) wymaga między innymi minimalizacji danych osobowych; dane dotyczące zdrowia należą do szczególnych kategorii. Klinika, wspólnie z osobami odpowiedzialnymi za ochronę danych, powinna określić cel i podstawy prawne przetwarzania, zakres danych, okres przechowywania oraz dopuszczalne integracje.
 
-Nie przekazywałbym opisów objawów, nazwisk, numerów telefonu, danych rejestracyjnych pacjentów ani diagnoz do zwykłych narzędzi analityki reklamowej lub zewnętrznych systemów AI. Rejestracja wymaga bezpiecznego procesu z odpowiednią kontrolą dostępu. Tagi analityczne i reklamowe muszą uwzględniać wymagania dotyczące prywatności i zgody.
+Nie przekazuję opisów objawów, nazwisk, numerów telefonu, danych rejestracyjnych pacjentów ani diagnoz do zwykłych narzędzi analityki reklamowej lub zewnętrznych systemów AI. Rejestracja wymaga bezpiecznego procesu z odpowiednią kontrolą dostępu. Tagi analityczne i reklamowe muszą uwzględniać wymagania dotyczące prywatności i zgody.
 
 ### Jak sprawdzić, czy strona działa?
 
-Nie interesowałaby mnie wyłącznie liczba odwiedzających. Chciałbym wiedzieć, czy ludzie znajdują klinikę po istotnych zapytaniach, docierają do rejestracji, czy recepcja otrzymuje zgłoszenia, ile wizyt potwierdzono i ile rzeczywiście się odbyło. Można analizować te wskaźniki zbiorczo, bez ujawniania danych medycznych.
+Nie interesuje mnie wyłącznie liczba odwiedzających. Chcę wiedzieć, czy ludzie znajdują klinikę po istotnych zapytaniach, docierają do rejestracji, czy recepcja otrzymuje zgłoszenia, ile wizyt potwierdzono i ile rzeczywiście się odbyło. Można analizować te wskaźniki zbiorczo, bez ujawniania danych medycznych.
 
-Wyświetlenia i kliknięcia w Google Search Console, dozwolone zdarzenia w GA4 oraz wyniki z wewnętrznego systemu rejestracji odpowiadają na różne pytania. Nie traktowałbym kliknięcia numeru telefonu jako potwierdzonego pacjenta. Dlatego istotna jest [kontrola rzeczywistych zgłoszeń](https://raccoon-studio.com.ua/pl/blog/ga4-monitorowanie-leadow-n8n/).
+Wyświetlenia i kliknięcia w Google Search Console, dozwolone zdarzenia w GA4 oraz wyniki z wewnętrznego systemu rejestracji odpowiadają na różne pytania. Nie traktuję kliknięcia numeru telefonu jako potwierdzonej wizyty. Dlatego istotna jest [kontrola rzeczywistych zgłoszeń](https://raccoon-studio.com.ua/pl/blog/ga4-monitorowanie-leadow-n8n/).
 
-Nie trzeba budować wszystkiego od razu. Najpierw stworzyłbym solidne podstawy, potem sprawdził ścieżkę pacjenta i dopiero później dodawał integracje tam, gdzie naprawdę oszczędzają czas.
+Nie trzeba budować wszystkiego od razu. Najpierw tworzę solidne podstawy, potem sprawdzam ścieżkę pacjenta i dopiero później dodaję integracje tam, gdzie naprawdę oszczędzają czas.
 
 ### Mój wniosek
 
@@ -29609,9 +29457,7 @@ Może pomagać w udzielaniu sprawdzonych informacji administracyjnych i przekazy
 
 Oleksandr Padalko
 
-Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Specjalista frontend i SEO
 
 Planujesz uruchomienie nowej strony lub chcesz sprawdzić, dlaczego obecna witryna nie zdobywa ruchu? Raccoon SEO Studio zajmuje się technicznym SEO, tworzeniem i optymalizacją stron internetowych.
 
@@ -29821,9 +29667,7 @@ W SEO liczy się nie liczba wprowadzonych zmian, ale ich rzeczywisty wpływ na u
 
 Oleksandr Padalko
 
-Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Specjalista frontend i SEO
 
 ### Planujesz modernizację strony?
 
@@ -30145,9 +29989,7 @@ A gdyby ktoś zapytał mnie, co najbardziej lubię w swoim zawodzie, odpowiedź 
 
 Oleksandr Padalko
 
-Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Specjalista frontend i SEO
 
 Planujesz uruchomienie nowej strony lub chcesz sprawdzić, dlaczego obecna witryna nie zdobywa ruchu? Raccoon SEO Studio zajmuje się technicznym SEO, tworzeniem i optymalizacją stron internetowych.
 
@@ -30155,13 +29997,13 @@ Planujesz uruchomienie nowej strony lub chcesz sprawdzić, dlaczego obecna witry
 
 ### Powiązane artykuły
 
-![Medytujący szop pracz ze złotym trójzębem i pawim piórem obok kliniki, rejestracji mobilnej i symbolu ochrony danych.](https://raccoon-studio.com.ua/images/blog/small-clinic-website-raccoon.webp)
+![Szop-lekarz w białym fartuchu i okularach ze złotym trójzębem i pawim piórem obok kliniki, rejestracji i symbolu ochrony danych.](https://raccoon-studio.com.ua/images/blog/small-clinic-website-raccoon-doctor.webp)
 
 Tworzenie stron · SEO · Automatyzacja
 
-#### [Jak stworzyłbym stronę internetową dla niewielkiej kliniki: od pierwszego wyszukiwania do wizyty](https://raccoon-studio.com.ua/pl/blog/strona-internetowa-malej-kliniki/)
+#### [Jak zaprojektowałem stronę niewielkiej kliniki: od pierwszego wyszukiwania do wizyty](https://raccoon-studio.com.ua/pl/blog/strona-internetowa-malej-kliniki/)
 
-Zacząłbym nie od projektu graficznego, lecz od pracy kliniki. Jak stworzyć stronę, dzięki której pacjent znajdzie specjalistę, a recepcja nie zgubi jego zgłoszenia?
+Zacząłem od poznania pracy kliniki, a nie od projektu graficznego. Jak projektuję ścieżkę pacjenta, aby znalazł specjalistę, a recepcja otrzymała jego zgłoszenie?
 
 Oleksandr Padalko · 29.12.2026 · 6 min czytania
 
@@ -30415,9 +30257,7 @@ Należy porównać całkowite koszty z wartością zaakceptowanych wyników, uwz
 
 Oleksandr Padalko
 
-Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Specjalista frontend i SEO
 
 Raccoon SEO Studio projektuje systemy automatyzacji uwzględniające zarówno możliwości sztucznej inteligencji, jak i potrzeby ekonomiczne przedsiębiorstwa. Pomagamy określić, gdzie AI jest rzeczywiście potrzebne, a gdzie zwykła automatyzacja zapewni lepszy rezultat.
 
@@ -30709,9 +30549,7 @@ W serwisie technicznym najważniejsze są dokładność, kompletność i dostęp
 
 Oleksandr Padalko
 
-Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Specjalista frontend i SEO
 
 ### Planujesz nową stronę internetową lub rozwój platformy informacyjnej?
 

@@ -167,6 +167,4 @@ In my opinion, these should form the foundation of a long-term SEO strategy for 
 
 Oleksandr Padalko
 
-Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend & SEO Specialist

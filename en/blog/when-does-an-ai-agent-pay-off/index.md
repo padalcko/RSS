@@ -152,9 +152,7 @@ We have covered the technical side in our [guide to building an AI agent with n8
 
 Oleksandr Padalko
 
-Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend & SEO Specialist
 
 Raccoon SEO Studio designs business process automation with its economics in mind.
 

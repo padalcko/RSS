@@ -176,9 +176,7 @@ It is measured by whether those changes help people find useful information and 
 
 Oleksandr Padalko
 
-Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer
-
-Raccoon SEO Studio
+Frontend & SEO Specialist
 
 ## Planning a Website Redesign?
 
