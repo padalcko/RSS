@@ -1,4 +1,4 @@
-# Розробка сайтів, SEO та AI-автоматизація для бізнесу
+# Сайти, які знаходять у Google та AI.
 
 Мова: Українська
 
@@ -8,9 +8,21 @@
 
 > Створення сайтів під ключ, SEO, GEO, AEO та AI-автоматизація для бізнесу в Польщі та Європі. Реальні кейси, прозорі ціни. Обговорімо ваш проєкт.
 
-Створюємо та розвиваємо цифрові рішення для компаній у Польщі, Україні та Європі. Від професійного сайту до пошукового просування й автоматизації бізнес-процесів.
+Розробка сайтів, SEO, GEO та AI-автоматизація. Допомагаємо бізнесу бути помітним там, де клієнти шукають рішення.
 
-[Наші роботи](https://raccoon-studio.com.ua/#work)
+[Переглянути роботи](https://raccoon-studio.com.ua/#work)
+
+Наші роботи
+
+- [Laser Tech Service](https://raccoon-studio.com.ua/cases/laser-tech-service/)
+
+- [VELORA](https://raccoon-studio.com.ua/cases/velora-studio/)
+
+- [Gloss Garage](https://raccoon-studio.com.ua/cases/gloss-garage/)
+
+- [Expres Polish](https://raccoon-studio.com.ua/cases/expres-polish/)
+
+- [LTS Market](https://raccoon-studio.com.ua/cases/lts-market/)
 
 ## Підтримуємо тих, хто підтримує Україну
 

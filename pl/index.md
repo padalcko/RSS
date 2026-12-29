@@ -1,4 +1,4 @@
-# Tworzenie stron internetowych, SEO i automatyzacja AI
+# Strony, które można znaleźć w Google i AI.
 
 Język: Polski
 
@@ -8,9 +8,21 @@ Meta tytuł: Tworzenie stron, SEO i AI Wrocław | Raccoon SEO Studio
 
 > Tworzymy strony internetowe, rozwijamy SEO, GEO i AEO oraz automatyzujemy procesy biznesowe. Wrocław i cała Polska. Poznaj realizacje i wyceń projekt.
 
-Projektujemy i rozwijamy rozwiązania cyfrowe dla firm we Wrocławiu, w całej Polsce i Europie. Od profesjonalnej strony internetowej po pozycjonowanie i automatyzację procesów biznesowych.
+Tworzenie stron, SEO, GEO i automatyzacja AI. Pomagamy firmom być widocznymi tam, gdzie klienci szukają rozwiązań.
 
-[Nasze realizacje](https://raccoon-studio.com.ua/pl/#work)
+[Zobacz realizacje](https://raccoon-studio.com.ua/pl/#work)
+
+Nasze realizacje
+
+- [Laser Tech Service](https://raccoon-studio.com.ua/pl/cases/laser-tech-service/)
+
+- [VELORA](https://raccoon-studio.com.ua/pl/cases/velora-studio/)
+
+- [Gloss Garage](https://raccoon-studio.com.ua/pl/cases/gloss-garage/)
+
+- [Expres Polish](https://raccoon-studio.com.ua/pl/cases/expres-polish/)
+
+- [LTS Market](https://raccoon-studio.com.ua/pl/cases/lts-market/)
 
 ## Wspieramy tych, którzy wspierają Ukrainę
 

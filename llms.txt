@@ -73,7 +73,7 @@ Data sources, measurement periods, methodology, and detailed results are provide
 
 ## Pages / Сторінки / Strony
 
-- [uk — Розробка сайтів, SEO та AI-автоматизація для бізнесу](https://raccoon-studio.com.ua/) — [Markdown](https://raccoon-studio.com.ua/index.md)
+- [uk — Сайти, які знаходять у Google та AI.](https://raccoon-studio.com.ua/) — [Markdown](https://raccoon-studio.com.ua/index.md)
 - [uk — Блог SEO-Єнота](https://raccoon-studio.com.ua/blog/) — [Markdown](https://raccoon-studio.com.ua/blog/index.md)
 - [uk — 3 помилки SEO, через які сайт втрачає клієнтів із Google](https://raccoon-studio.com.ua/blog/3-pomylky-seo/) — [Markdown](https://raccoon-studio.com.ua/blog/3-pomylky-seo/index.md)
 - [uk — 5 лінивих SEO-методів, які реально можуть принести трафік](https://raccoon-studio.com.ua/blog/5-lazy-seo-techniques/) — [Markdown](https://raccoon-studio.com.ua/blog/5-lazy-seo-techniques/index.md)
@@ -109,7 +109,7 @@ Data sources, measurement periods, methodology, and detailed results are provide
 - [uk — Laser Tech Service: цифрова платформа технічного сервісу та експертна база знань](https://raccoon-studio.com.ua/cases/laser-tech-service/) — [Markdown](https://raccoon-studio.com.ua/cases/laser-tech-service/index.md) — 25 000 PLN · 3 000 PLN/міс. — [Результати в цифрах](https://raccoon-studio.com.ua/cases/laser-tech-service/#project-results) — Зростання пошукової видимості: +317% · Зростання органічних кліків: +249% · Сеансів із AI Assistant: 50 · Переглядів сторінок: 7 377 · Мовні версії: 3 · Днів збору аналітики: 111
 - [uk — LTS Market: B2B-платформа продажу професійного обладнання](https://raccoon-studio.com.ua/cases/lts-market/) — [Markdown](https://raccoon-studio.com.ua/cases/lts-market/index.md) — 20 000 PLN · 2 000 PLN/міс. — [Результати в цифрах](https://raccoon-studio.com.ua/cases/lts-market/#project-results) — LTS Market — багатомовний B2B-каталог професійного косметологічного обладнання на польському ринку. Raccoon SEO Studio забезпечує розробку та комплексне SEO, AEO і GEO-просування проєкту. Станом на 7 грудня 2026 року зафіксовано зростання пошукової видимості на 859% та зростання показів у генеративних функціях Google на 1775%. Google Analytics 4 зафіксував 40 активних користувачів, уперше залучених через ChatGPT, та 2 133 перегляди сторінок. Сайт має три мовні версії. Аналітичний період становить 89 днів від початку збору даних. Показники зростання розраховано за двома однаковими 30-денними періодами: 08.09–07.10.2026 та 06.11–05.12.2026.
 - [uk — VELORA Studio: від сайту-візитки до автоматизованої системи залучення клієнтів](https://raccoon-studio.com.ua/cases/velora-studio/) — [Markdown](https://raccoon-studio.com.ua/cases/velora-studio/index.md) — 4 000 PLN · 500 PLN/міс. · Перші три місяці супроводу надаються безкоштовно.
-- [en — Web Development, SEO and AI Automation for Business](https://raccoon-studio.com.ua/en/) — [Markdown](https://raccoon-studio.com.ua/en/index.md)
+- [en — Websites people find on Google and AI.](https://raccoon-studio.com.ua/en/) — [Markdown](https://raccoon-studio.com.ua/en/index.md)
 - [en — SEO Raccoon's Blog](https://raccoon-studio.com.ua/en/blog/) — [Markdown](https://raccoon-studio.com.ua/en/blog/index.md)
 - [en — 3 SEO Mistakes That Cost Your Website Google Traffic and Customers](https://raccoon-studio.com.ua/en/blog/3-seo-mistakes/) — [Markdown](https://raccoon-studio.com.ua/en/blog/3-seo-mistakes/index.md)
 - [en — 5 Lazy SEO Techniques That Can Actually Bring More Traffic](https://raccoon-studio.com.ua/en/blog/5-lazy-seo-techniques/) — [Markdown](https://raccoon-studio.com.ua/en/blog/5-lazy-seo-techniques/index.md)
@@ -147,7 +147,7 @@ Data sources, measurement periods, methodology, and detailed results are provide
 - [en — VELORA Studio: from a business website to an automated lead management system](https://raccoon-studio.com.ua/en/cases/velora-studio/) — [Markdown](https://raccoon-studio.com.ua/en/cases/velora-studio/index.md) — PLN 4,000 · PLN 500/month · The first three months of support are free of charge.
 - [en — Raccoon SEO Studio Portfolio](https://raccoon-studio.com.ua/en/portfolio/) — [Markdown](https://raccoon-studio.com.ua/en/portfolio/index.md)
 - [en — Digital services for your business growth](https://raccoon-studio.com.ua/en/services/) — [Markdown](https://raccoon-studio.com.ua/en/services/index.md)
-- [pl — Tworzenie stron internetowych, SEO i automatyzacja AI](https://raccoon-studio.com.ua/pl/) — [Markdown](https://raccoon-studio.com.ua/pl/index.md)
+- [pl — Strony, które można znaleźć w Google i AI.](https://raccoon-studio.com.ua/pl/) — [Markdown](https://raccoon-studio.com.ua/pl/index.md)
 - [pl — Blog SEO Szopa](https://raccoon-studio.com.ua/pl/blog/) — [Markdown](https://raccoon-studio.com.ua/pl/blog/index.md)
 - [pl — 3 błędy SEO, przez które Twoja strona traci klientów z Google](https://raccoon-studio.com.ua/pl/blog/3-bledy-seo/) — [Markdown](https://raccoon-studio.com.ua/pl/blog/3-bledy-seo/index.md)
 - [pl — 5 leniwych sposobów na SEO, które naprawdę mogą zwiększyć ruch](https://raccoon-studio.com.ua/pl/blog/5-lazy-seo-techniques/) — [Markdown](https://raccoon-studio.com.ua/pl/blog/5-lazy-seo-techniques/index.md)

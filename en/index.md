@@ -1,4 +1,4 @@
-# Web Development, SEO and AI Automation for Business
+# Websites people find on Google and AI.
 
 Language: English
 
@@ -8,9 +8,21 @@ Meta title: Web Development, SEO & AI in Europe | Raccoon SEO Studio
 
 > Web development, technical SEO, GEO, AEO and AI automation for businesses in Poland and Europe. Explore our projects, transparent pricing and ongoing support.
 
-We build and develop digital solutions for businesses in Poland and across Europe, from professional websites to search engine optimisation and business process automation.
+Web development, SEO, GEO and AI automation. We help businesses become visible wherever customers look for solutions.
 
-[Our work](https://raccoon-studio.com.ua/en/#work)
+[See our work](https://raccoon-studio.com.ua/en/#work)
+
+Our work
+
+- [Laser Tech Service](https://raccoon-studio.com.ua/en/cases/laser-tech-service/)
+
+- [VELORA](https://raccoon-studio.com.ua/en/cases/velora-studio/)
+
+- [Gloss Garage](https://raccoon-studio.com.ua/en/cases/gloss-garage/)
+
+- [Expres Polish](https://raccoon-studio.com.ua/en/cases/expres-polish/)
+
+- [LTS Market](https://raccoon-studio.com.ua/en/cases/lts-market/)
 
 ## Supporting Those Who Support Ukraine
 
