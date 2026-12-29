@@ -8,6 +8,16 @@ Canonical HTML page: https://raccoon-studio.com.ua/en/blog/
 
 SEO, AI, web development and automation. We write about what we actually test.
 
+![Meditating raccoon with a golden trident and peacock feather beside a clinic, mobile booking interface and privacy symbol.](https://raccoon-studio.com.ua/images/blog/small-clinic-website-raccoon.webp)
+
+Web Development · SEO · Automation
+
+## [How I Would Build a Website for a Small Clinic: From First Search to Appointment](https://raccoon-studio.com.ua/en/blog/small-clinic-website-design/)
+
+I would start with the clinic's operations, not the design. How can a website help patients find the right professional and ensure reception receives their requests?
+
+Oleksandr Padalko · 29/12/2026 · 7 min read
+
 ![A raccoon with a laptop in the Carpathian Mountains at sunrise, with a Ukrainian flag on the summit, symbolising the philosophy of Raccoon SEO Studio.](https://raccoon-studio.com.ua/images/blog/website-development-2026-raccoon-seo-studio.webp)
 
 Web Development

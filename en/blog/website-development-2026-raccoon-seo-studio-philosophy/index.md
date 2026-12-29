@@ -308,6 +308,16 @@ Planning a new website or trying to understand why your existing site gets littl
 
 ## Related articles
 
+![Meditating raccoon with a golden trident and peacock feather beside a clinic, mobile booking interface and privacy symbol.](https://raccoon-studio.com.ua/images/blog/small-clinic-website-raccoon.webp)
+
+Web Development · SEO · Automation
+
+### [How I Would Build a Website for a Small Clinic: From First Search to Appointment](https://raccoon-studio.com.ua/en/blog/small-clinic-website-design/)
+
+I would start with the clinic's operations, not the design. How can a website help patients find the right professional and ensure reception receives their requests?
+
+Oleksandr Padalko · 29/12/2026 · 7 min read
+
 ![n8n business automation: meditating raccoon, workflow on a laptop and trident.](https://raccoon-studio.com.ua/images/blog/n8n-business-automation-examples.webp)
 
 Artificial Intelligence · Automation
@@ -327,13 +337,3 @@ Artificial Intelligence · Automation
 Find out when n8n automation makes business sense. Estimate time savings, running costs and AI agent payback in UAH.
 
 Oleksandr Padalko · 15/12/2026 · 8 min read
-
-![Raccoon SEO Studio mascot exploring GEO and business visibility in ChatGPT, Google AI and Perplexity.](https://raccoon-studio.com.ua/images/blog/geo-raccoon-studio.png)
-
-SEO
-
-### [GEO in Europe: How to Make Your Business Visible in ChatGPT and Google AI](https://raccoon-studio.com.ua/en/blog/geo-optimization-europe-ai-search/)
-
-Learn how European businesses can make accurate, useful information easier for AI-powered search systems to discover and understand.
-
-Raccoon SEO Studio · 21/11/2026 · 12 min read

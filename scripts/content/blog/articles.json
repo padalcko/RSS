@@ -1,5 +1,171 @@
 [
   {
+    "id": "small-clinic-website-patient-journey",
+    "category": "development",
+    "categories": [
+      "development",
+      "seo",
+      "automation"
+    ],
+    "authorId": "oleksandr-padalko",
+    "published": "2026-12-29",
+    "modified": "2026-12-29",
+    "image": "/images/blog/small-clinic-website-raccoon.webp",
+    "socialImage": "/images/blog/small-clinic-website-raccoon.webp",
+    "imageWidth": 1600,
+    "imageHeight": 900,
+    "faqSchema": true,
+    "genericFaqSchema": true,
+    "relatedIds": [
+      "raccoon-website-development-philosophy-2026",
+      "ga4-lead-reconciliation",
+      "geo-optimization-europe"
+    ],
+    "translations": {
+      "uk": {
+        "slug": "sait-nevelykoi-kliniky",
+        "title": "Як я створював би сайт для невеликої клініки: від першого пошуку до запису пацієнта",
+        "seoTitle": "Сайт для клініки: розробка, SEO та онлайн-запис",
+        "description": "Особистий погляд Олександра Падалка на створення сайту приватної клініки: шлях пацієнта, локальне SEO, GEO/AEO, онлайн-запис, аналітика та безпека.",
+        "excerpt": "Я почав би не з дизайну, а з роботи клініки. Як побудувати сайт, на якому пацієнт знайде потрібного лікаря, а рецепція не втратить його звернення?",
+        "imageAlt": "Медитувальний єнот із золотим тризубом та павичевим пером поруч із клінікою, мобільним записом і символом захисту даних.",
+        "source": "small-clinic-website-uk.md",
+        "inlineLinks": [
+          {
+            "text": "Локальне SEO",
+            "href": "/services/#technical-seo"
+          },
+          {
+            "text": "Google пояснює локальну видачу",
+            "href": "https://support.google.com/business/answer/7091?hl=en"
+          },
+          {
+            "text": "GEO та AEO",
+            "href": "/blog/geo-prosuvannia-chatgpt-google-ai/"
+          },
+          {
+            "text": "не гарантують цитування",
+            "href": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+          },
+          {
+            "text": "Звичайний workflow",
+            "href": "/blog/chy-potriben-biznesu-ai-agent/"
+          },
+          {
+            "text": "GDPR",
+            "href": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+          },
+          {
+            "text": "контроль реальних звернень",
+            "href": "/blog/ga4-kontrol-zaiavok-n8n/"
+          },
+          {
+            "text": "створювати проєкти саме з такої точки",
+            "href": "/blog/stvorennia-saitiv-2026-filosofiia-raccoon-seo-studio/"
+          },
+          {
+            "text": "стаття про створення сайту невеликої клініки на DEV Community",
+            "href": "https://dev.to/pradeesh_31/things-to-consider-when-building-a-website-for-a-small-clinic-3n9b"
+          }
+        ]
+      },
+      "pl": {
+        "slug": "strona-internetowa-malej-kliniki",
+        "title": "Jak stworzyłbym stronę internetową dla niewielkiej kliniki: od pierwszego wyszukiwania do wizyty",
+        "seoTitle": "Strona internetowa kliniki: tworzenie, SEO i rejestracja",
+        "description": "Autorski felieton Oleksandra Padalko o stronie prywatnej kliniki: ścieżka pacjenta, SEO lokalne, GEO/AEO, rejestracja online, analityka i bezpieczeństwo.",
+        "excerpt": "Zacząłbym nie od projektu graficznego, lecz od pracy kliniki. Jak stworzyć stronę, dzięki której pacjent znajdzie specjalistę, a recepcja nie zgubi jego zgłoszenia?",
+        "imageAlt": "Medytujący szop pracz ze złotym trójzębem i pawim piórem obok kliniki, rejestracji mobilnej i symbolu ochrony danych.",
+        "source": "small-clinic-website-pl.md",
+        "inlineLinks": [
+          {
+            "text": "Lokalne SEO",
+            "href": "/pl/uslugi/#technical-seo"
+          },
+          {
+            "text": "Google opisuje wyniki lokalne",
+            "href": "https://support.google.com/business/answer/7091?hl=pl"
+          },
+          {
+            "text": "GEO i AEO",
+            "href": "/pl/blog/pozycjonowanie-geo-w-polsce/"
+          },
+          {
+            "text": "nie gwarantują cytowania",
+            "href": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+          },
+          {
+            "text": "Zwykły workflow",
+            "href": "/pl/blog/czy-firma-potrzebuje-agenta-ai/"
+          },
+          {
+            "text": "RODO",
+            "href": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+          },
+          {
+            "text": "kontrola rzeczywistych zgłoszeń",
+            "href": "/pl/blog/ga4-monitorowanie-leadow-n8n/"
+          },
+          {
+            "text": "zaczynać projekty właśnie od tego",
+            "href": "/pl/blog/tworzenie-stron-2026-filozofia-raccoon-seo-studio/"
+          },
+          {
+            "text": "artykuł o tworzeniu strony niewielkiej kliniki na DEV Community",
+            "href": "https://dev.to/pradeesh_31/things-to-consider-when-building-a-website-for-a-small-clinic-3n9b"
+          }
+        ]
+      },
+      "en": {
+        "slug": "small-clinic-website-design",
+        "title": "How I Would Build a Website for a Small Clinic: From First Search to Appointment",
+        "seoTitle": "Small Clinic Website Design: SEO and Patient Booking",
+        "description": "Oleksandr Padalko's personal approach to private clinic website development: patient journey, local SEO, GEO/AEO, booking, analytics and privacy.",
+        "excerpt": "I would start with the clinic's operations, not the design. How can a website help patients find the right professional and ensure reception receives their requests?",
+        "imageAlt": "Meditating raccoon with a golden trident and peacock feather beside a clinic, mobile booking interface and privacy symbol.",
+        "source": "small-clinic-website-en.md",
+        "inlineLinks": [
+          {
+            "text": "Local SEO",
+            "href": "/en/services/#technical-seo"
+          },
+          {
+            "text": "Google describes local results",
+            "href": "https://support.google.com/business/answer/7091?hl=en"
+          },
+          {
+            "text": "GEO and AEO",
+            "href": "/en/blog/geo-optimization-europe-ai-search/"
+          },
+          {
+            "text": "guarantee citations",
+            "href": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+          },
+          {
+            "text": "conventional workflow",
+            "href": "/en/blog/does-your-business-need-an-ai-agent/"
+          },
+          {
+            "text": "GDPR",
+            "href": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+          },
+          {
+            "text": "reconciliation of actual enquiries",
+            "href": "/en/blog/ga4-lead-tracking-n8n/"
+          },
+          {
+            "text": "approaching projects from the beginning",
+            "href": "/en/blog/website-development-2026-raccoon-seo-studio-philosophy/"
+          },
+          {
+            "text": "article about building a small clinic website on DEV Community",
+            "href": "https://dev.to/pradeesh_31/things-to-consider-when-building-a-website-for-a-small-clinic-3n9b"
+          }
+        ]
+      }
+    }
+  },
+  {
     "id": "raccoon-website-development-philosophy-2026",
     "category": "development",
     "authorId": "oleksandr-padalko",
@@ -12,6 +178,7 @@
     "unorderedLists": true,
     "inlineStrong": true,
     "relatedIds": [
+      "small-clinic-website-patient-journey",
       "geo-optimization-europe",
       "raccoon-ai-agent-roi",
       "raccoon-ai-business-automation-examples"
@@ -1309,6 +1476,7 @@
       "https://support.google.com/analytics/answer/6366371?hl=en"
     ],
     "relatedIds": [
+      "small-clinic-website-patient-journey",
       "n8n-ai-agent-knowledge-base",
       "ai-agents-work"
     ],

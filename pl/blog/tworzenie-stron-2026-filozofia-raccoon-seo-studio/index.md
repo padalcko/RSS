@@ -308,6 +308,16 @@ Planujesz uruchomienie nowej strony lub chcesz sprawdzić, dlaczego obecna witry
 
 ## Powiązane artykuły
 
+![Medytujący szop pracz ze złotym trójzębem i pawim piórem obok kliniki, rejestracji mobilnej i symbolu ochrony danych.](https://raccoon-studio.com.ua/images/blog/small-clinic-website-raccoon.webp)
+
+Tworzenie stron · SEO · Automatyzacja
+
+### [Jak stworzyłbym stronę internetową dla niewielkiej kliniki: od pierwszego wyszukiwania do wizyty](https://raccoon-studio.com.ua/pl/blog/strona-internetowa-malej-kliniki/)
+
+Zacząłbym nie od projektu graficznego, lecz od pracy kliniki. Jak stworzyć stronę, dzięki której pacjent znajdzie specjalistę, a recepcja nie zgubi jego zgłoszenia?
+
+Oleksandr Padalko · 29.12.2026 · 6 min czytania
+
 ![Automatyzacja biznesu w n8n: medytujący szop, workflow na laptopie i trójząb.](https://raccoon-studio.com.ua/images/blog/n8n-business-automation-examples.webp)
 
 Sztuczna inteligencja · Automatyzacja
@@ -327,13 +337,3 @@ Sztuczna inteligencja · Automatyzacja
 Sprawdź, kiedy automatyzacja n8n opłaca się firmie. Oblicz oszczędność czasu, koszty i zwrot z inwestycji w UAH.
 
 Oleksandr Padalko · 15.12.2026 · 7 min czytania
-
-![Maskotka Raccoon SEO Studio omawia GEO i widoczność firmy w ChatGPT, Google AI oraz Perplexity.](https://raccoon-studio.com.ua/images/blog/geo-raccoon-studio.png)
-
-SEO
-
-### [GEO w Polsce. Jak sprawić, żeby ChatGPT i Google AI zauważyły Twoją firmę?](https://raccoon-studio.com.ua/pl/blog/pozycjonowanie-geo-w-polsce/)
-
-Jak zwiększać widoczność firmy w ChatGPT, Google AI i Perplexity? Praktyczny przewodnik po GEO dla polskiego rynku.
-
-Raccoon SEO Studio · 21.11.2026 · 12 min czytania

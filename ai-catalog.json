@@ -558,6 +558,24 @@
       "image": "https://raccoon-studio.com.ua/images/blog/hidden-costs-of-ai-agents.webp"
     },
     {
+      "name": "Як я створював би сайт для невеликої клініки: від першого пошуку до запису пацієнта",
+      "description": "Особистий погляд Олександра Падалка на створення сайту приватної клініки: шлях пацієнта, локальне SEO, GEO/AEO, онлайн-запис, аналітика та безпека.",
+      "language": "uk",
+      "url": "https://raccoon-studio.com.ua/blog/sait-nevelykoi-kliniky/",
+      "markdown": "https://raccoon-studio.com.ua/blog/sait-nevelykoi-kliniky/index.md",
+      "author": {
+        "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
+        "name": "Олександр Падалко",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Засновник Raccoon SEO Studio, Frontend Developer & SEO Engineer",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/small-clinic-website-raccoon.webp"
+    },
+    {
       "name": "Семантичне SEO у 2026–2027 роках: чому ключових слів більше недостатньо для просування бізнесу",
       "description": "Як працює семантичне SEO у 2027 році: сутності, тематичні кластери, Topical Authority, GEO, AEO та AI-агенти для розвитку бізнесу.",
       "language": "uk",
@@ -1308,6 +1326,24 @@
       "image": "https://raccoon-studio.com.ua/images/blog/seo-2026-google-ai-search.webp"
     },
     {
+      "name": "How I Would Build a Website for a Small Clinic: From First Search to Appointment",
+      "description": "Oleksandr Padalko's personal approach to private clinic website development: patient journey, local SEO, GEO/AEO, booking, analytics and privacy.",
+      "language": "en",
+      "url": "https://raccoon-studio.com.ua/en/blog/small-clinic-website-design/",
+      "markdown": "https://raccoon-studio.com.ua/en/blog/small-clinic-website-design/index.md",
+      "author": {
+        "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
+        "name": "Oleksandr Padalko",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Founder of Raccoon SEO Studio, Frontend Developer & SEO Engineer",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/small-clinic-website-raccoon.webp"
+    },
+    {
       "name": "State of AI 2026: From Chatbots to AI Agents and a New Business Economy",
       "description": "Analysis of OpenRouter's State of AI 2026 report: AI agents, token economics, business automation, SEO, GEO and predictions for 2027.",
       "language": "en",
@@ -2022,6 +2058,24 @@
       "image": "https://raccoon-studio.com.ua/images/blog/state-of-ai-2026-raccoon.webp"
     },
     {
+      "name": "Jak stworzyłbym stronę internetową dla niewielkiej kliniki: od pierwszego wyszukiwania do wizyty",
+      "description": "Autorski felieton Oleksandra Padalko o stronie prywatnej kliniki: ścieżka pacjenta, SEO lokalne, GEO/AEO, rejestracja online, analityka i bezpieczeństwo.",
+      "language": "pl",
+      "url": "https://raccoon-studio.com.ua/pl/blog/strona-internetowa-malej-kliniki/",
+      "markdown": "https://raccoon-studio.com.ua/pl/blog/strona-internetowa-malej-kliniki/index.md",
+      "author": {
+        "@type": "Person",
+        "@id": "https://raccoon-studio.com.ua/#oleksandr-padalko",
+        "name": "Oleksandr Padalko",
+        "image": "https://raccoon-studio.com.ua/images/optimized/oleksandr-400.webp",
+        "jobTitle": "Założyciel Raccoon SEO Studio, Frontend Developer & SEO Engineer",
+        "worksFor": {
+          "@id": "https://raccoon-studio.com.ua/#organization"
+        }
+      },
+      "image": "https://raccoon-studio.com.ua/images/blog/small-clinic-website-raccoon.webp"
+    },
+    {
       "name": "Trzy zasady SEO, których nie warto łamać",
       "description": "Zmiana adresów URL, przebudowa działających stron i kopiowanie konkurencji mogą zaszkodzić SEO. Poznaj trzy praktyczne zasady.",
       "language": "pl",
@@ -2392,6 +2446,13 @@
       "language": "uk",
       "url": "https://raccoon-studio.com.ua/blog/prykhovani-vytraty-ai-ahentiv/",
       "markdown": "https://raccoon-studio.com.ua/blog/prykhovani-vytraty-ai-ahentiv/index.md"
+    },
+    {
+      "name": "Як я створював би сайт для невеликої клініки: від першого пошуку до запису пацієнта",
+      "description": "Особистий погляд Олександра Падалка на створення сайту приватної клініки: шлях пацієнта, локальне SEO, GEO/AEO, онлайн-запис, аналітика та безпека.",
+      "language": "uk",
+      "url": "https://raccoon-studio.com.ua/blog/sait-nevelykoi-kliniky/",
+      "markdown": "https://raccoon-studio.com.ua/blog/sait-nevelykoi-kliniky/index.md"
     },
     {
       "name": "Семантичне SEO у 2026–2027 роках: чому ключових слів більше недостатньо для просування бізнесу",
@@ -3194,6 +3255,13 @@
       "language": "en",
       "url": "https://raccoon-studio.com.ua/en/blog/seo-2026-google-ai-search/",
       "markdown": "https://raccoon-studio.com.ua/en/blog/seo-2026-google-ai-search/index.md"
+    },
+    {
+      "name": "How I Would Build a Website for a Small Clinic: From First Search to Appointment",
+      "description": "Oleksandr Padalko's personal approach to private clinic website development: patient journey, local SEO, GEO/AEO, booking, analytics and privacy.",
+      "language": "en",
+      "url": "https://raccoon-studio.com.ua/en/blog/small-clinic-website-design/",
+      "markdown": "https://raccoon-studio.com.ua/en/blog/small-clinic-website-design/index.md"
     },
     {
       "name": "State of AI 2026: From Chatbots to AI Agents and a New Business Economy",
@@ -4053,6 +4121,13 @@
       "language": "pl",
       "url": "https://raccoon-studio.com.ua/pl/blog/state-of-ai-2026-agenci-ai-ekonomia/",
       "markdown": "https://raccoon-studio.com.ua/pl/blog/state-of-ai-2026-agenci-ai-ekonomia/index.md"
+    },
+    {
+      "name": "Jak stworzyłbym stronę internetową dla niewielkiej kliniki: od pierwszego wyszukiwania do wizyty",
+      "description": "Autorski felieton Oleksandra Padalko o stronie prywatnej kliniki: ścieżka pacjenta, SEO lokalne, GEO/AEO, rejestracja online, analityka i bezpieczeństwo.",
+      "language": "pl",
+      "url": "https://raccoon-studio.com.ua/pl/blog/strona-internetowa-malej-kliniki/",
+      "markdown": "https://raccoon-studio.com.ua/pl/blog/strona-internetowa-malej-kliniki/index.md"
     },
     {
       "name": "Trzy zasady SEO, których nie warto łamać",
