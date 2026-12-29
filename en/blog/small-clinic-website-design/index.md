@@ -12,7 +12,7 @@ When I work on a small clinic website, I am less interested in its appearance th
 
 Oleksandr Padalko · 29/12/2026 · 7 min read
 
-![Raccoon doctor in a white lab coat and glasses with a golden trident and peacock feather beside a clinic, appointment booking and privacy symbol.](https://raccoon-studio.com.ua/images/blog/small-clinic-website-raccoon-doctor.webp)
+![Raccoon doctor in a white coat and glasses at a laptop in a modern clinic shows the patient's journey to appointment booking.](https://raccoon-studio.com.ua/images/blog/small-clinic-website-editorial.webp)
 
 ## I began with understanding the clinic, not with design
 

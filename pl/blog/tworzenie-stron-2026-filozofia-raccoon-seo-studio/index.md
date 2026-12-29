@@ -306,7 +306,7 @@ Planujesz uruchomienie nowej strony lub chcesz sprawdzić, dlaczego obecna witry
 
 ## Powiązane artykuły
 
-![Szop-lekarz w białym fartuchu i okularach ze złotym trójzębem i pawim piórem obok kliniki, rejestracji i symbolu ochrony danych.](https://raccoon-studio.com.ua/images/blog/small-clinic-website-raccoon-doctor.webp)
+![Szop-lekarz w białym fartuchu i okularach przy laptopie w nowoczesnej klinice pokazuje ścieżkę pacjenta do rejestracji.](https://raccoon-studio.com.ua/images/blog/small-clinic-website-editorial.webp)
 
 Tworzenie stron · SEO · Automatyzacja
 

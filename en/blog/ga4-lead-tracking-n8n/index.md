@@ -305,7 +305,7 @@ Raccoon SEO Studio develops web analytics, conversion monitoring and business pr
 
 ## Related articles
 
-![Raccoon doctor in a white lab coat and glasses with a golden trident and peacock feather beside a clinic, appointment booking and privacy symbol.](https://raccoon-studio.com.ua/images/blog/small-clinic-website-raccoon-doctor.webp)
+![Raccoon doctor in a white coat and glasses at a laptop in a modern clinic shows the patient's journey to appointment booking.](https://raccoon-studio.com.ua/images/blog/small-clinic-website-editorial.webp)
 
 Web Development · SEO · Automation
 

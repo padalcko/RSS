@@ -321,7 +321,7 @@ Raccoon SEO Studio розробляє системи вебаналітики, �
 
 ## Пов’язані статті
 
-![Єнот-лікар у білому халаті та окулярах із золотим тризубом і павичевим пером поруч із клінікою, записом на прийом і символом захисту даних.](https://raccoon-studio.com.ua/images/blog/small-clinic-website-raccoon-doctor.webp)
+![Єнот-лікар у білому халаті та окулярах за ноутбуком у сучасній клініці показує шлях пацієнта до запису на прийом.](https://raccoon-studio.com.ua/images/blog/small-clinic-website-editorial.webp)
 
 Розробка сайтів · SEO · Автоматизація
 
