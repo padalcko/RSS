@@ -4,7 +4,7 @@ Język: Polski
 
 Kanoniczna strona HTML: https://raccoon-studio.com.ua/pl/cases/laser-tech-service/
 
-> Realizacja Laser Tech Service: wielojęzyczna strona, baza napraw, 107 kodów błędów, blog techniczny, asystent Lazar i stała obsługa SEO.
+> Laser Tech Service: wielojęzyczna strona, baza napraw i kodów błędów, blog techniczny, Lazar AI, bot Telegram LTS Service Desk i obsługa SEO.
 
 Realizacja
 
@@ -22,7 +22,7 @@ Zakres prac [Web Development](https://raccoon-studio.com.ua/pl/uslugi/#web-devel
 
 Status Strona działa, obsługa trwa
 
-Aktualizacja 07.12.2026
+Aktualizacja 29.12.2026
 
 ![Prezentacja projektu strony Laser Tech Service na komputerze i urządzeniu mobilnym.](https://raccoon-studio.com.ua/images/cases/laser-tech-service-portfolio.webp)
 
@@ -62,6 +62,16 @@ Na stronie zintegrowano wielojęzycznego asystenta AI Lazar, który pomaga użyt
 Dla użytkowników mobilnych wdrożono panel szybkiego kontaktu przez telefon, WhatsApp, Instagram i asystenta AI.
 
 Wdrożono analitykę internetową umożliwiającą ocenę zachowań użytkowników i interakcji z elementami kontaktowymi.
+
+### Automatyzacja pracy techników serwisu
+
+Dla Laser Tech Service opracowano wewnętrzny system **LTS Service Desk** oparty na Telegramie, n8n i sztucznej inteligencji. [Automatyzuje dokumentowanie napraw](https://raccoon-studio.com.ua/pl/uslugi/#ai-automation) i nadzorowanie pracy techników serwisu.
+
+Technik przesyła zdjęcia urządzenia oraz głosowy opis wykonanych czynności. AI transkrybuje nagranie, porządkuje dane techniczne, tworzy kartę naprawy i zapisuje materiały w cyfrowym archiwum.
+
+Po zakończeniu naprawy system automatycznie wysyła na firmową skrzynkę e-mail raport ze zdjęciami, transkrypcją i danymi technicznymi. Niezakończone zlecenia pozostają pod kontrolą: technicy otrzymują przypomnienia o otwartych naprawach i zbliżających się przeglądach technicznych urządzeń.
+
+System jest już wykorzystywany w codziennej pracy Laser Tech Service. Ogranicza ręczną dokumentację, umożliwia centralną ewidencję i gromadzenie historii technicznej urządzeń, a także wspiera tworzenie treści eksperckich na podstawie rzeczywistych napraw.
 
 ## Stały rozwój
 

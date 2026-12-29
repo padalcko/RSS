@@ -795,7 +795,7 @@
     },
     {
       "name": "Laser Tech Service: цифрова платформа технічного сервісу та експертна база знань",
-      "description": "Кейс Laser Tech Service: багатомовний сайт, база ремонтів, 107 кодів помилок, технічний блог, AI-помічник Lazar та постійний SEO-супровід.",
+      "description": "Кейс Laser Tech Service: багатомовний сайт, база ремонтів і кодів помилок, технічний блог, Lazar AI, Telegram-бот LTS Service Desk та SEO-супровід.",
       "language": "uk",
       "url": "https://raccoon-studio.com.ua/cases/laser-tech-service/",
       "markdown": "https://raccoon-studio.com.ua/cases/laser-tech-service/index.md",
@@ -1491,7 +1491,7 @@
     },
     {
       "name": "Laser Tech Service: a digital service platform and expert knowledge base",
-      "description": "A multilingual service website, repair knowledge base, 107 error codes, technical blog, Lazar AI assistant and ongoing SEO support.",
+      "description": "Laser Tech Service case study: multilingual website, repair and error code knowledge base, technical blog, Lazar AI, LTS Service Desk Telegram bot and SEO.",
       "language": "en",
       "url": "https://raccoon-studio.com.ua/en/cases/laser-tech-service/",
       "markdown": "https://raccoon-studio.com.ua/en/cases/laser-tech-service/index.md",
@@ -2187,7 +2187,7 @@
     },
     {
       "name": "Laser Tech Service: cyfrowa platforma serwisowa i ekspercka baza wiedzy",
-      "description": "Realizacja Laser Tech Service: wielojęzyczna strona, baza napraw, 107 kodów błędów, blog techniczny, asystent Lazar i stała obsługa SEO.",
+      "description": "Laser Tech Service: wielojęzyczna strona, baza napraw i kodów błędów, blog techniczny, Lazar AI, bot Telegram LTS Service Desk i obsługa SEO.",
       "language": "pl",
       "url": "https://raccoon-studio.com.ua/pl/cases/laser-tech-service/",
       "markdown": "https://raccoon-studio.com.ua/pl/cases/laser-tech-service/index.md",
@@ -2750,7 +2750,7 @@
     },
     {
       "name": "Laser Tech Service: цифрова платформа технічного сервісу та експертна база знань",
-      "description": "Кейс Laser Tech Service: багатомовний сайт, база ремонтів, 107 кодів помилок, технічний блог, AI-помічник Lazar та постійний SEO-супровід.",
+      "description": "Кейс Laser Tech Service: багатомовний сайт, база ремонтів і кодів помилок, технічний блог, Lazar AI, Telegram-бот LTS Service Desk та SEO-супровід.",
       "language": "uk",
       "url": "https://raccoon-studio.com.ua/cases/laser-tech-service/",
       "markdown": "https://raccoon-studio.com.ua/cases/laser-tech-service/index.md",
@@ -2797,7 +2797,11 @@
             "paragraphs": [
               "На сайті інтегровано багатомовного AI-помічника Lazar. Він допомагає відвідувачам орієнтуватися в інформації про сервісні послуги та знаходити потрібні матеріали.",
               "Для мобільних користувачів реалізовано панель швидкого зв'язку через телефон, WhatsApp, Instagram та AI-помічника.",
-              "Підключено вебаналітику для оцінювання поведінки відвідувачів і взаємодії з контактними елементами."
+              "Підключено вебаналітику для оцінювання поведінки відвідувачів і взаємодії з контактними елементами.",
+              "Для Laser Tech Service розроблено внутрішню систему LTS Service Desk на базі Telegram, n8n та штучного інтелекту. Вона автоматизує документування ремонтів і контроль роботи сервісних майстрів.",
+              "Майстер надсилає фотографії обладнання та голосовий опис виконаних робіт. AI транскрибує аудіо, структурує технічні дані, формує картку ремонту й зберігає матеріали в цифровому архіві.",
+              "Після завершення ремонту система автоматично надсилає звіт із фотографіями, транскрипцією та технічними даними на корпоративну пошту. Незавершені роботи залишаються на контролі: майстри отримують нагадування про відкриті ремонти та майбутнє технічне обслуговування обладнання.",
+              "Система вже використовується в повсякденній роботі Laser Tech Service. Вона скорочує обсяг ручної документації, забезпечує централізований облік і накопичення технічної історії обладнання, а також допомагає створювати експертний контент на основі реальних сервісних робіт."
             ]
           },
           {
@@ -2808,12 +2812,15 @@
           }
         ],
         "integrations": [
-          "Lazar"
+          "Lazar",
+          "LTS Service Desk",
+          "Telegram",
+          "n8n"
         ],
         "initialCost": 25000,
         "monthlySupport": 3000,
         "currency": "PLN",
-        "dateModified": "2026-12-07",
+        "dateModified": "2026-12-29",
         "image": "https://raccoon-studio.com.ua/images/cases/laser-tech-service-portfolio.webp",
         "translations": {
           "uk": "https://raccoon-studio.com.ua/cases/laser-tech-service/",
@@ -3531,7 +3538,7 @@
     },
     {
       "name": "Laser Tech Service: a digital service platform and expert knowledge base",
-      "description": "A multilingual service website, repair knowledge base, 107 error codes, technical blog, Lazar AI assistant and ongoing SEO support.",
+      "description": "Laser Tech Service case study: multilingual website, repair and error code knowledge base, technical blog, Lazar AI, LTS Service Desk Telegram bot and SEO.",
       "language": "en",
       "url": "https://raccoon-studio.com.ua/en/cases/laser-tech-service/",
       "markdown": "https://raccoon-studio.com.ua/en/cases/laser-tech-service/index.md",
@@ -3578,7 +3585,11 @@
             "paragraphs": [
               "The website includes Lazar, a multilingual AI assistant that helps visitors navigate service information and find relevant resources.",
               "A mobile contact panel provides quick access to phone calls, WhatsApp, Instagram and the AI assistant.",
-              "Web analytics supports the assessment of visitor behaviour and interactions with contact elements."
+              "Web analytics supports the assessment of visitor behaviour and interactions with contact elements.",
+              "We developed LTS Service Desk, an internal system for Laser Tech Service built with Telegram, n8n and artificial intelligence. It automates repair documentation and helps oversee technicians’ service workflows.",
+              "A technician submits photographs of the equipment and a voice description of the work performed. AI transcribes the audio, structures the technical data, creates a repair record and stores the materials in a digital archive.",
+              "When a repair is completed, the system automatically emails a report containing photographs, transcription and technical information to the company’s mailbox. Open repairs remain under review: technicians receive reminders about unfinished work and upcoming equipment maintenance.",
+              "The system is already used in everyday operations at Laser Tech Service. It reduces manual documentation, centralises repair records, builds equipment service histories and supports expert content based on real service work."
             ]
           },
           {
@@ -3589,12 +3600,15 @@
           }
         ],
         "integrations": [
-          "Lazar"
+          "Lazar",
+          "LTS Service Desk",
+          "Telegram",
+          "n8n"
         ],
         "initialCost": 25000,
         "monthlySupport": 3000,
         "currency": "PLN",
-        "dateModified": "2026-12-07",
+        "dateModified": "2026-12-29",
         "image": "https://raccoon-studio.com.ua/images/cases/laser-tech-service-portfolio.webp",
         "translations": {
           "uk": "https://raccoon-studio.com.ua/cases/laser-tech-service/",
@@ -4383,7 +4397,7 @@
     },
     {
       "name": "Laser Tech Service: cyfrowa platforma serwisowa i ekspercka baza wiedzy",
-      "description": "Realizacja Laser Tech Service: wielojęzyczna strona, baza napraw, 107 kodów błędów, blog techniczny, asystent Lazar i stała obsługa SEO.",
+      "description": "Laser Tech Service: wielojęzyczna strona, baza napraw i kodów błędów, blog techniczny, Lazar AI, bot Telegram LTS Service Desk i obsługa SEO.",
       "language": "pl",
       "url": "https://raccoon-studio.com.ua/pl/cases/laser-tech-service/",
       "markdown": "https://raccoon-studio.com.ua/pl/cases/laser-tech-service/index.md",
@@ -4430,7 +4444,11 @@
             "paragraphs": [
               "Na stronie zintegrowano wielojęzycznego asystenta AI Lazar, który pomaga użytkownikom odnaleźć informacje o usługach serwisowych i odpowiednie materiały.",
               "Dla użytkowników mobilnych wdrożono panel szybkiego kontaktu przez telefon, WhatsApp, Instagram i asystenta AI.",
-              "Wdrożono analitykę internetową umożliwiającą ocenę zachowań użytkowników i interakcji z elementami kontaktowymi."
+              "Wdrożono analitykę internetową umożliwiającą ocenę zachowań użytkowników i interakcji z elementami kontaktowymi.",
+              "Dla Laser Tech Service opracowano wewnętrzny system LTS Service Desk oparty na Telegramie, n8n i sztucznej inteligencji. Automatyzuje dokumentowanie napraw i nadzorowanie pracy techników serwisu.",
+              "Technik przesyła zdjęcia urządzenia oraz głosowy opis wykonanych czynności. AI transkrybuje nagranie, porządkuje dane techniczne, tworzy kartę naprawy i zapisuje materiały w cyfrowym archiwum.",
+              "Po zakończeniu naprawy system automatycznie wysyła na firmową skrzynkę e-mail raport ze zdjęciami, transkrypcją i danymi technicznymi. Niezakończone zlecenia pozostają pod kontrolą: technicy otrzymują przypomnienia o otwartych naprawach i zbliżających się przeglądach technicznych urządzeń.",
+              "System jest już wykorzystywany w codziennej pracy Laser Tech Service. Ogranicza ręczną dokumentację, umożliwia centralną ewidencję i gromadzenie historii technicznej urządzeń, a także wspiera tworzenie treści eksperckich na podstawie rzeczywistych napraw."
             ]
           },
           {
@@ -4441,12 +4459,15 @@
           }
         ],
         "integrations": [
-          "Lazar"
+          "Lazar",
+          "LTS Service Desk",
+          "Telegram",
+          "n8n"
         ],
         "initialCost": 25000,
         "monthlySupport": 3000,
         "currency": "PLN",
-        "dateModified": "2026-12-07",
+        "dateModified": "2026-12-29",
         "image": "https://raccoon-studio.com.ua/images/cases/laser-tech-service-portfolio.webp",
         "translations": {
           "uk": "https://raccoon-studio.com.ua/cases/laser-tech-service/",

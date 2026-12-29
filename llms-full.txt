@@ -10112,7 +10112,7 @@ Raccoon SEO Studio активно розвиває наявний сайт пр�
 
 Канонічна HTML-сторінка: https://raccoon-studio.com.ua/cases/laser-tech-service/
 
-> Кейс Laser Tech Service: багатомовний сайт, база ремонтів, 107 кодів помилок, технічний блог, AI-помічник Lazar та постійний SEO-супровід.
+> Кейс Laser Tech Service: багатомовний сайт, база ремонтів і кодів помилок, технічний блог, Lazar AI, Telegram-бот LTS Service Desk та SEO-супровід.
 
 Кейс
 
@@ -10130,7 +10130,7 @@ Raccoon SEO Studio активно розвиває наявний сайт пр�
 
 Статус Запущено, супровід триває
 
-Оновлено 07.12.2026
+Оновлено 29.12.2026
 
 ![Презентація дизайну сайту Laser Tech Service на комп'ютері та мобільному пристрої.](https://raccoon-studio.com.ua/images/cases/laser-tech-service-portfolio.webp)
 
@@ -10170,6 +10170,16 @@ Laser Tech Service спеціалізується на ремонті й тех�
 Для мобільних користувачів реалізовано панель швидкого зв'язку через телефон, WhatsApp, Instagram та AI-помічника.
 
 Підключено вебаналітику для оцінювання поведінки відвідувачів і взаємодії з контактними елементами.
+
+#### Автоматизація роботи сервісних майстрів
+
+Для Laser Tech Service розроблено внутрішню систему **LTS Service Desk** на базі Telegram, n8n та штучного інтелекту. Вона [автоматизує документування ремонтів](https://raccoon-studio.com.ua/services/#ai-automation) і контроль роботи сервісних майстрів.
+
+Майстер надсилає фотографії обладнання та голосовий опис виконаних робіт. AI транскрибує аудіо, структурує технічні дані, формує картку ремонту й зберігає матеріали в цифровому архіві.
+
+Після завершення ремонту система автоматично надсилає звіт із фотографіями, транскрипцією та технічними даними на корпоративну пошту. Незавершені роботи залишаються на контролі: майстри отримують нагадування про відкриті ремонти та майбутнє технічне обслуговування обладнання.
+
+Система вже використовується в повсякденній роботі Laser Tech Service. Вона скорочує обсяг ручної документації, забезпечує централізований облік і накопичення технічної історії обладнання, а також допомагає створювати експертний контент на основі реальних сервісних робіт.
 
 ### Постійний розвиток
 
@@ -20360,7 +20370,7 @@ Language: English
 
 Canonical HTML page: https://raccoon-studio.com.ua/en/cases/laser-tech-service/
 
-> A multilingual service website, repair knowledge base, 107 error codes, technical blog, Lazar AI assistant and ongoing SEO support.
+> Laser Tech Service case study: multilingual website, repair and error code knowledge base, technical blog, Lazar AI, LTS Service Desk Telegram bot and SEO.
 
 Case study
 
@@ -20378,7 +20388,7 @@ Scope of work [Web Development](https://raccoon-studio.com.ua/en/services/#web-d
 
 Status Launched, ongoing support
 
-Updated 07.12.2026
+Updated 29.12.2026
 
 ![Laser Tech Service website design presentation on desktop and mobile devices.](https://raccoon-studio.com.ua/images/cases/laser-tech-service-portfolio.webp)
 
@@ -20418,6 +20428,16 @@ The website includes Lazar, a multilingual AI assistant that helps visitors navi
 A mobile contact panel provides quick access to phone calls, WhatsApp, Instagram and the AI assistant.
 
 Web analytics supports the assessment of visitor behaviour and interactions with contact elements.
+
+#### Service technician workflow automation
+
+We developed **LTS Service Desk**, an internal system for Laser Tech Service built with Telegram, n8n and artificial intelligence. It [automates repair documentation](https://raccoon-studio.com.ua/en/services/#ai-automation) and helps oversee technicians’ service workflows.
+
+A technician submits photographs of the equipment and a voice description of the work performed. AI transcribes the audio, structures the technical data, creates a repair record and stores the materials in a digital archive.
+
+When a repair is completed, the system automatically emails a report containing photographs, transcription and technical information to the company’s mailbox. Open repairs remain under review: technicians receive reminders about unfinished work and upcoming equipment maintenance.
+
+The system is already used in everyday operations at Laser Tech Service. It reduces manual documentation, centralises repair records, builds equipment service histories and supports expert content based on real service work.
 
 ### Continuous development
 
@@ -30864,7 +30884,7 @@ Język: Polski
 
 Kanoniczna strona HTML: https://raccoon-studio.com.ua/pl/cases/laser-tech-service/
 
-> Realizacja Laser Tech Service: wielojęzyczna strona, baza napraw, 107 kodów błędów, blog techniczny, asystent Lazar i stała obsługa SEO.
+> Laser Tech Service: wielojęzyczna strona, baza napraw i kodów błędów, blog techniczny, Lazar AI, bot Telegram LTS Service Desk i obsługa SEO.
 
 Realizacja
 
@@ -30882,7 +30902,7 @@ Zakres prac [Web Development](https://raccoon-studio.com.ua/pl/uslugi/#web-devel
 
 Status Strona działa, obsługa trwa
 
-Aktualizacja 07.12.2026
+Aktualizacja 29.12.2026
 
 ![Prezentacja projektu strony Laser Tech Service na komputerze i urządzeniu mobilnym.](https://raccoon-studio.com.ua/images/cases/laser-tech-service-portfolio.webp)
 
@@ -30922,6 +30942,16 @@ Na stronie zintegrowano wielojęzycznego asystenta AI Lazar, który pomaga użyt
 Dla użytkowników mobilnych wdrożono panel szybkiego kontaktu przez telefon, WhatsApp, Instagram i asystenta AI.
 
 Wdrożono analitykę internetową umożliwiającą ocenę zachowań użytkowników i interakcji z elementami kontaktowymi.
+
+#### Automatyzacja pracy techników serwisu
+
+Dla Laser Tech Service opracowano wewnętrzny system **LTS Service Desk** oparty na Telegramie, n8n i sztucznej inteligencji. [Automatyzuje dokumentowanie napraw](https://raccoon-studio.com.ua/pl/uslugi/#ai-automation) i nadzorowanie pracy techników serwisu.
+
+Technik przesyła zdjęcia urządzenia oraz głosowy opis wykonanych czynności. AI transkrybuje nagranie, porządkuje dane techniczne, tworzy kartę naprawy i zapisuje materiały w cyfrowym archiwum.
+
+Po zakończeniu naprawy system automatycznie wysyła na firmową skrzynkę e-mail raport ze zdjęciami, transkrypcją i danymi technicznymi. Niezakończone zlecenia pozostają pod kontrolą: technicy otrzymują przypomnienia o otwartych naprawach i zbliżających się przeglądach technicznych urządzeń.
+
+System jest już wykorzystywany w codziennej pracy Laser Tech Service. Ogranicza ręczną dokumentację, umożliwia centralną ewidencję i gromadzenie historii technicznej urządzeń, a także wspiera tworzenie treści eksperckich na podstawie rzeczywistych napraw.
 
 ### Stały rozwój
 

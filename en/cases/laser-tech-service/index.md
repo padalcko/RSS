@@ -4,7 +4,7 @@ Language: English
 
 Canonical HTML page: https://raccoon-studio.com.ua/en/cases/laser-tech-service/
 
-> A multilingual service website, repair knowledge base, 107 error codes, technical blog, Lazar AI assistant and ongoing SEO support.
+> Laser Tech Service case study: multilingual website, repair and error code knowledge base, technical blog, Lazar AI, LTS Service Desk Telegram bot and SEO.
 
 Case study
 
@@ -22,7 +22,7 @@ Scope of work [Web Development](https://raccoon-studio.com.ua/en/services/#web-d
 
 Status Launched, ongoing support
 
-Updated 07.12.2026
+Updated 29.12.2026
 
 ![Laser Tech Service website design presentation on desktop and mobile devices.](https://raccoon-studio.com.ua/images/cases/laser-tech-service-portfolio.webp)
 
@@ -62,6 +62,16 @@ The website includes Lazar, a multilingual AI assistant that helps visitors navi
 A mobile contact panel provides quick access to phone calls, WhatsApp, Instagram and the AI assistant.
 
 Web analytics supports the assessment of visitor behaviour and interactions with contact elements.
+
+### Service technician workflow automation
+
+We developed **LTS Service Desk**, an internal system for Laser Tech Service built with Telegram, n8n and artificial intelligence. It [automates repair documentation](https://raccoon-studio.com.ua/en/services/#ai-automation) and helps oversee technicians’ service workflows.
+
+A technician submits photographs of the equipment and a voice description of the work performed. AI transcribes the audio, structures the technical data, creates a repair record and stores the materials in a digital archive.
+
+When a repair is completed, the system automatically emails a report containing photographs, transcription and technical information to the company’s mailbox. Open repairs remain under review: technicians receive reminders about unfinished work and upcoming equipment maintenance.
+
+The system is already used in everyday operations at Laser Tech Service. It reduces manual documentation, centralises repair records, builds equipment service histories and supports expert content based on real service work.
 
 ## Continuous development
 
