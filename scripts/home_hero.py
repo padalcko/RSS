@@ -2,6 +2,7 @@
 from pathlib import Path
 from html import escape
 import json
+import hashlib
 import re
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -174,7 +175,16 @@ def render(lang, t):
 </div>
 </section>'''
     match = matches[0]
-    path.write_text(html[:match.start()] + section + html[match.end():], encoding="utf-8")
+    html = html[:match.start()] + section + html[match.end():]
+    # Assets retain a one-hour browser cache; content versioning pairs fresh HTML
+    # with its matching CSS/JS after every hero update.
+    for asset in ("styles/home-hero.css", "script/home-hero.js"):
+        version = hashlib.sha256((ROOT / asset).read_bytes()).hexdigest()[:12]
+        html, count = re.subn(r'(/' + re.escape(asset) + r')(?:\?v=[^"]*)?(?=")',
+                              lambda found: found[1] + "?v=" + version, html)
+        if count != 1:
+            raise ValueError(f"{path}: expected exactly one reference to {asset}")
+    path.write_text(html, encoding="utf-8")
 
 if __name__ == "__main__":
     for lang, translations in LANGS.items():
